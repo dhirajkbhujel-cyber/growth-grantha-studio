@@ -26,6 +26,8 @@ export type Timeline = {
   wordSource: string;
   voices: {src: string; fromFrame: number; durationSec: number}[];
   music: {file: string; volume?: number; duckedVolume?: number; bpm?: number} | null;
+  /** sound-effect levels (multipliers, 1 = default): level = all SFX, transition = whooshes at cuts and wipes */
+  sfx?: {level?: number; transition?: number} | null;
   theme?: 'dark' | 'light';
   brand: {logo?: string | null; handle?: string};
   thumbnail?: Record<string, any>;

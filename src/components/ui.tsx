@@ -1,6 +1,7 @@
 import React from 'react';
 import {interpolate, spring, useCurrentFrame, useVideoConfig, Sequence, Audio, staticFile} from 'remotion';
 import {C, FONT, color, outline} from '../theme';
+import {useMaybeTimeline} from '../lib/context';
 
 /** Spring value 0->1 starting at `at` (scene-relative). at=null => already 1 (frame-0 visible). */
 export const usePop = (at: number | null, damping = 12) => {
@@ -105,11 +106,17 @@ export const useCountUp = (to: number, at: number, dur = 30, from = 0) => {
 export type SfxName = 'whoosh' | 'pop' | 'ding' | 'tick' | 'coin' | 'rise' | 'notify' | 'impact' | 'engine' | 'cash' | 'pay';
 
 /** One-shot sound effect at a scene-relative frame. Kept well under the voice. */
-export const Sfx: React.FC<{name: SfxName; at: number; volume?: number}> = ({name, at, volume = 0.3}) => (
-  <Sequence from={Math.max(0, at)} durationInFrames={60} layout="none">
-    <Audio src={staticFile(`audio/sfx/${name}.wav`)} volume={volume} />
-  </Sequence>
-);
+export const Sfx: React.FC<{name: SfxName; at: number; volume?: number}> = ({name, at, volume = 0.3}) => {
+  // per-project levels from project.json "sfx": {"level": 0.8, "transition": 0.4}
+  const s = useMaybeTimeline()?.sfx;
+  const k = (s?.level ?? 1) * (name === 'whoosh' ? s?.transition ?? 1 : 1);
+  if (k <= 0) return null;
+  return (
+    <Sequence from={Math.max(0, at)} durationInFrames={60} layout="none">
+      <Audio src={staticFile(`audio/sfx/${name}.wav`)} volume={volume * k} />
+    </Sequence>
+  );
+};
 
 /** Punch-in zoom (5-8%) at the given frames that relaxes back - a cheap pattern interrupt. */
 export const usePunch = (frames: number[], amount = 0.06) => {

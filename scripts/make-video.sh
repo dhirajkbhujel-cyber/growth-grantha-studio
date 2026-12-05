@@ -16,6 +16,8 @@ done
 
 echo "== 1/4 import voice-over"
 if [[ -n "$FILE" ]]; then python3 scripts/import_voice.py "$SLUG" --file "$FILE"; else python3 scripts/import_voice.py "$SLUG"; fi
+# loud, clear, natural voice (EQ, de-ess, gentle compression, -16 LUFS); timings unchanged
+python3 scripts/enhance_voice.py "$SLUG" --strength "${VOICE_STRENGTH:-normal}"
 
 echo "== 2/4 word timings ($TIMING)"
 case "$TIMING" in
