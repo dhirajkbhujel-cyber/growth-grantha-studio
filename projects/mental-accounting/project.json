@@ -1,0 +1,127 @@
+{
+  "fps": 30,
+  "theme": "light",
+  "timing": {
+    "leadSec": 0.3,
+    "endHoldSec": 3.0,
+    "transitionFrames": 12,
+    "cutBeforeWordSec": 0.3
+  },
+  "music": {
+    "file": "audio/music/gg-inspire-84bpm.mp3",
+    "bpm": 84,
+    "volume": 0.1,
+    "duckedVolume": 0.028
+  },
+  "sfx": {
+    "level": 0.8,
+    "transition": 0.35
+  },
+  "brand": {
+    "logo": null,
+    "handle": "@growthgrantha"
+  },
+  "slug": "mental-accounting",
+  "topic": "MentalAccounting",
+  "title": "The Mental Accounting Trap",
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "ma-hook",
+      "narration": "तपाईंको बैंकमा १० लाख रुपैयाँ छ। तर तपाईंले १ लाख रुपैयाँ ऋण लिनुभयो! किन?",
+      "transition": "none",
+      "data": {}
+    },
+    {
+      "id": "s02",
+      "type": "ma-barrier",
+      "narration": "किनकि बैंकको पैसा घर बनाउन राखेको, अनि ऋण चाहिँ व्यक्तिगत खर्चका लागि लिएको! सुन्दा सामान्य लाग्छ, तर यसको हिसाब हेर्नुहोस्।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s03",
+      "type": "ma-ramesh",
+      "narration": "रमेशले १० लाख रुपैयाँ ५ प्रतिशत ब्याजमा बैंकमा राखेका थिए। अचानक उनलाई एक लाख रुपैयाँ आवश्यक पर्‍यो।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s04",
+      "type": "ma-choice",
+      "narration": "उनले बैंकको बचत चलाउन चाहेनन्। बरु १५ प्रतिशत ब्याजमा ऋण लिए।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s05",
+      "type": "ma-xray",
+      "narration": "अब त्यो एक लाखबाट बैंकले उनलाई वर्षको ५ हजार ब्याज दिन्छ। तर त्यही बराबरको ऋणमा उनले १५ हजार ब्याज तिर्छन्।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s06",
+      "type": "ma-reveal",
+      "narration": "अर्थात् वर्षको १० हजार रुपैयाँ अतिरिक्त आर्थिक भार!",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s07",
+      "type": "ma-concept",
+      "narration": "Finance मा पैसालाई फरक-फरक मानसिक खातामा राखेर निर्णय गर्ने व्यवहारलाई Mental Accounting भनिन्छ।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s08",
+      "type": "ma-solution",
+      "narration": "बचतलाई उद्देश्यअनुसार छुट्याउनु राम्रो हो। तर आफ्नो पैसा चलाउनुभन्दा महँगो ऋण लिनु फाइदाजनक छ कि छैन, त्यो पनि Calculate गर्नुपर्छ।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s09",
+      "type": "ma-safety",
+      "narration": "Emergency Fund, भविष्यको आवश्यकता र बचत तोड्दा लाग्ने शुल्क पनि विचार गर्नुहोस्।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s10",
+      "type": "ma-lesson",
+      "narration": "किनकि Financial Intelligence भनेको पैसा जम्मा गर्नु मात्र होइन। आफ्नै पैसाको सही उपयोग गर्न जान्नु पनि हो।",
+      "transition": "whip",
+      "data": {
+        "subtitleY": 900
+      }
+    },
+    {
+      "id": "s11",
+      "type": "ma-ending",
+      "narration": "पैसालाई नाम दिनुहोस्। तर निर्णय गर्दा नाम होइन, हिसाब हेर्नुहोस्!",
+      "transition": "whip",
+      "data": {
+        "hideWatermarkLast": 90,
+        "subtitleY": 900
+      }
+    }
+  ],
+  "avatar": {
+    "keys": [
+      {
+        "scene": "s10",
+        "word": "आफ्नै",
+        "mode": "half",
+        "pos": "bottom"
+      },
+      {
+        "scene": "s11",
+        "frame": 2362,
+        "mode": "hidden",
+        "pos": "bottom"
+      }
+    ]
+  }
+}

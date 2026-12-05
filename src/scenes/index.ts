@@ -6,6 +6,9 @@ import {BarsScene, CtaScene, PointsScene, TransferScene} from './MoreScenes';
 import {LiFriends, LiHook, LiTrap} from './lifestyle/Act1';
 import {LiContrast, LiDecisions, LiReveal} from './lifestyle/Act2';
 import {LiEnding, LiSolution, LiWisdom} from './lifestyle/Act3';
+import {MaBarrier, MaChoice, MaHook, MaRamesh} from './mental/Act1';
+import {MaConcept, MaReveal, MaSolution, MaXray} from './mental/Act2';
+import {MaEnding, MaLesson, MaSafety} from './mental/Act3';
 
 /**
  * Scene type registry: project.json `"type"` -> component.
@@ -31,4 +34,16 @@ export const SCENES: Record<string, React.FC> = {
   'li-solution': LiSolution,
   'li-wisdom': LiWisdom,
   'li-ending': LiEnding,
+  // Mental Accounting
+  'ma-hook': MaHook,
+  'ma-barrier': MaBarrier,
+  'ma-ramesh': MaRamesh,
+  'ma-choice': MaChoice,
+  'ma-xray': MaXray,
+  'ma-reveal': MaReveal,
+  'ma-concept': MaConcept,
+  'ma-solution': MaSolution,
+  'ma-safety': MaSafety,
+  'ma-lesson': MaLesson,
+  'ma-ending': MaEnding,
 };
