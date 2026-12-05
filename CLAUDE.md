@@ -39,6 +39,26 @@ the user in romanized Nepali; all on-screen text and voice-over are in Devanagar
 - Story videos with characters: `theme: "light"`, reuse `CAST` + `Person`, `story/kit.tsx` and `story/props.tsx`;
   time every action with `useAt()` on the real spoken word. Check `npm run stills` sheets before the full render.
 
+## Cinematic story films (theme `cinema`, e.g. `projects/ek-thopa-maha`)
+Reuse the film kit; write only the new scenes. Don't re-explore the codebase, it is all here:
+- `src/components/film/kit.tsx`: `k()` keyframes, `rp()`, `camPath()` + `World`/`Layer` (camera, parallax),
+  `Sky` moods, `Sun/Moon/Stars/Ridge/Fog/Rays`, `Particles`, `Grade`, `Vignette`, `FadeBlack` (uses scene frames), `MotionBlur`.
+- `Figure.tsx` (side-view rig, poses `P`, `walkPose/runPose`, cast `FILM_CAST`), `FaceCU.tsx` (big faces, `WHO`),
+  `Animals.tsx` (Tiger, Python, Mouse, Bees, Hive, HoneyDrop), `Cliff.tsx` (`CliffWorld`, `CLIFF`), `Forest.tsx`,
+  `Closeups.tsx` (RootCU, HoneyCU, DropFall), `Sets.tsx` (Room, furniture, Phone, WallClock, Calendar, Diya, KrishnaFrame,
+  SunriseLand, `Title` serif text).
+- Scenes: `src/scenes/film/Act1-4.tsx`, registered in `src/scenes/film/index.ts`. Time actions with `useAt()`;
+  `at(word, n)` is a PREFIX match, so pass `n` when an earlier word shares the prefix (e.g. `गर्ने` vs `गर्न`).
+- Dev page for poses/faces/animals: composition `FilmLab`.
+- Audio: `python3 scripts/make_film_audio.py <slug>` synthesises score + SFX cued on spoken words and ducked under
+  the voice -> `public/projects/<slug>/score.mp3` (project.json music volume 1, duck 1). Write a new cue list per film.
+- `data.subtitles: false` hides subtitles for a scene (e.g. a final title card).
+- Gotchas: never put `letterSpacing` on Devanagari (breaks conjuncts); Tiro's reph (र्) is a tall curl, not a bug;
+  `stills.mjs` needs at least 2 frames.
+- Token-saving checklist: one session per video; get the final script + voice together; check ~6 key frames
+  (`node scripts/stills.mjs <slug> f1,f2,...`), one short sample render, then the full render
+  (`bash scripts/render.sh <slug> reels --no-thumbs`, ~15 min) and `bash scripts/verify.sh <slug>`.
+
 ## Brand (official, from the user's reference designs)
 - `public/brand/logo.png` (circular, transparent corners) is the default for `<Logo>` (watermark, outros, thumbnails).
 - `public/brand/endcard-9x16.png` + `<EndCard p>` (`src/components/EndCard.tsx`): end screen for every video

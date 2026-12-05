@@ -10,8 +10,10 @@ const weights = [
   ['ExtraBold', '800'],
 ] as const;
 
-export const fontsLoaded = Promise.all(
-  weights.map(([name, weight]) =>
+export const fontsLoaded = Promise.all([
+  ...weights.map(([name, weight]) =>
     loadFont({family: 'Mukta', url: staticFile(`fonts/Mukta-${name}.ttf`), weight, format: 'truetype'}),
   ),
-);
+  // Tiro Devanagari Hindi (OFL 1.1): elegant serif for cinematic titles
+  loadFont({family: 'Tiro Devanagari Hindi', url: staticFile('fonts/TiroDevanagariHindi-Regular.ttf'), weight: '400', format: 'truetype'}),
+]);

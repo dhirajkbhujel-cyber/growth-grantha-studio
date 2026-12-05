@@ -1,3 +1,4 @@
+import {FilmLab} from './FilmLab';
 import React from 'react';
 import {CalculateMetadataFunction, Composition, continueRender, delayRender, staticFile, Still} from 'remotion';
 import {fontsLoaded} from './lib/fonts';
@@ -52,6 +53,7 @@ export const RemotionRoot: React.FC = () => (
     {/* light-theme story thumbnails: --props='{"variant":0|1|2}' */}
     <Still id="StoryThumbTikTok" component={LifestyleThumb} width={1080} height={1920} defaultProps={{variant: 0}} />
     <Still id="StoryThumbYouTube" component={LifestyleThumb} width={1280} height={720} defaultProps={{variant: 0}} />
+    <Composition id="FilmLab" component={FilmLab} width={1080} height={1920} fps={30} durationInFrames={600} />
     <Still id="CastSheet" component={CastSheet} width={1080} height={1920} />
     <Still id="ThumbTikTok" component={Thumbnail} width={1080} height={1920} defaultProps={defaultProps} calculateMetadata={loadTimeline} />
   </>

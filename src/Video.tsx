@@ -104,9 +104,13 @@ export const GrowthGranthaVideo: React.FC<VideoProps> = ({timeline}) => {
     series.push(
       <TransitionSeries.Sequence key={s.id} durationInFrames={dur}>
         <SceneProvider scene={s}>
-          <Camera duration={dur} seed={s.id}>
+          {tl.theme === 'cinema' ? (
             <Comp />
-          </Camera>
+          ) : (
+            <Camera duration={dur} seed={s.id}>
+              <Comp />
+            </Camera>
+          )}
         </SceneProvider>
       </TransitionSeries.Sequence>,
     );
@@ -119,12 +123,12 @@ export const GrowthGranthaVideo: React.FC<VideoProps> = ({timeline}) => {
     <TimelineProvider value={tl}>
       <AbsoluteFill>
         <GrainPreload />
-        {tl.theme === 'light' ? <LightBackground /> : <Background />}
+        {tl.theme === 'light' ? <LightBackground /> : tl.theme === 'cinema' ? <AbsoluteFill style={{background: '#000'}} /> : <Background />}
         <TransitionSeries>{series}</TransitionSeries>
         <AvatarTrack />
         <Subtitles />
         <Watermark tl={tl} />
-        <ProgressBar />
+        {tl.theme !== 'cinema' && <ProgressBar />}
         {/* your recorded voice-over: absolute positions, independent of visual transitions */}
         {tl.voices.map((v) => (
           <Sequence key={v.src} from={v.fromFrame} layout="none">
@@ -133,7 +137,7 @@ export const GrowthGranthaVideo: React.FC<VideoProps> = ({timeline}) => {
         ))}
         {/* whoosh on each scene cut */}
         {tl.scenes.slice(1).map((s) =>
-          s.transition !== 'none' ? (
+          s.transition !== 'none' && (tl.theme !== 'cinema' || s.transition.startsWith('whip')) ? (
             <Sequence key={`w-${s.id}`} from={Math.max(0, s.from - 4)} layout="none">
               <Sfx name="whoosh" at={0} volume={0.2} />
             </Sequence>

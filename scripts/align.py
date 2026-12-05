@@ -171,15 +171,90 @@ def align_level(words, regions, level):
     return align_level(words, regions, level + 1) if level < 2 else (warp(words, regions) or "warp")
 
 
+PHRASE_OR_DOTS = re.compile(r"([,，।!?:;]|\.\.\.)$")
+
+
+def align_flat(words, regions, max_merge=4, max_span=24):
+    """Global DP: phrases (split at punctuation) -> contiguous groups of speech regions.
+    Consecutive phrases may share a group when the speaker did not pause between them.
+    Cost: speech duration vs expected (global speaking rate), long pauses inside a group,
+    merged phrases. Avoids the error cascade of the scene->sentence tree."""
+    units, cur = [], []
+    for w in words:
+        cur.append(w)
+        if PHRASE_OR_DOTS.search(w["text"]):
+            units.append(cur)
+            cur = []
+    if cur:
+        units.append(cur)
+    K, R = len(units), len(regions)
+    wt = [sum(weight(x["text"]) for x in u) for u in units]
+    speech = [b - a for a, b in regions]
+    rate = sum(speech) / sum(wt)  # seconds per weight unit
+    pre = [0.0]
+    for d in speech:
+        pre.append(pre[-1] + d)
+    gap = [regions[i + 1][0] - regions[i][1] for i in range(R - 1)] + [0.0]
+    gpre = [0.0]
+    for g in gap:
+        gpre.append(gpre[-1] + min(g, 1.2) ** 1.5)
+    wpre = [0.0]
+    for x in wt:
+        wpre.append(wpre[-1] + x)
+    INF = float("inf")
+    best = [[INF] * (R + 1) for _ in range(K + 1)]
+    back = [[None] * (R + 1) for _ in range(K + 1)]
+    best[0][0] = 0.0
+    for k in range(K):
+        for i in range(R):
+            b0 = best[k][i]
+            if b0 == INF:
+                continue
+            for m in range(1, min(max_merge, K - k) + 1):
+                e = (wpre[k + m] - wpre[k]) * rate
+                for j in range(i + 1, min(R, i + max_span) + 1):
+                    d = pre[j] - pre[i]
+                    if d > e * 2.6 + 1.0:
+                        break
+                    cost = ((d - e) / max(e, 0.6)) ** 2 * 4
+                    cost += 1.2 * (gpre[j - 1] - gpre[i])  # pauses inside this group
+                    cost += 0.9 * (m - 1)  # phrase breaks with no pause
+                    if j < R:
+                        cost -= 0.8 * min(gap[j - 1], 1.2)  # reward ending at a pause
+                    c = b0 + cost
+                    if c < best[k + m][j]:
+                        best[k + m][j], back[k + m][j] = c, (k, i)
+    if best[K][R] == INF:
+        return None
+    k, j, groups = K, R, []
+    while k > 0:
+        pk, pi = back[k][j]
+        groups.append((units[pk:k], regions[pi:j]))
+        k, j = pk, pi
+    for us, rg in groups[::-1]:
+        warp([w for u in us for w in u], rg)
+    return "flat"
+
+
 def align(words, audio):
     """words: [{text, scene}] in spoken order. Fills startMs/endMs in place."""
+    if ALIGN_MODE == "flat":
+        r = align_flat(words, speech_regions(audio))
+        if r:
+            return r
     return align_level(words, speech_regions(audio), 0)
+
+
+ALIGN_MODE = "flat"
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("slug")
+    ap.add_argument("--mode", choices=["flat", "tree"], default="flat", help="flat: global phrase DP (default); tree: scene->sentence->phrase")
     a = ap.parse_args()
+    global ALIGN_MODE
+    ALIGN_MODE = a.mode
     proj = json.loads((ROOT / "projects" / a.slug / "project.json").read_text(encoding="utf-8"))
     base = ROOT / "public" / "projects" / a.slug
     (base / "words").mkdir(parents=True, exist_ok=True)
