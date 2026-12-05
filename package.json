@@ -8,6 +8,7 @@
     "setup": "bash scripts/setup.sh",
     "studio": "remotion studio",
     "import-voice": "python3 scripts/import_voice.py",
+    "enhance-voice": "python3 scripts/enhance_voice.py",
     "transcribe": "node scripts/transcribe.mjs",
     "align": "python3 scripts/align.py",
     "music": "python3 scripts/make_music.py",

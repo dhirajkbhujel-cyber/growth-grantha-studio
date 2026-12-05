@@ -13,8 +13,8 @@
   "music": {
     "file": "audio/music/gg-inspire-84bpm.mp3",
     "bpm": 84,
-    "volume": 0.13,
-    "duckedVolume": 0.045
+    "volume": 0.1,
+    "duckedVolume": 0.028
   },
   "sfx": {
     "level": 0.8,
