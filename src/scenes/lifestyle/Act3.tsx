@@ -6,7 +6,7 @@ import {CAST} from '../../components/people/characters';
 import {At, Head, Hi, ramp, Sparkles, Tag, useAt, useSpring, Zoom} from '../../components/story/kit';
 import {Bag, ChartIcon, GoldBars, House, Jar, npr, Sun, Tank, Tree} from '../../components/story/props';
 import {Coin} from '../../components/charts';
-import {Logo} from '../../components/Logo';
+import {EndCard} from '../../components/EndCard';
 import {Sfx} from '../../components/ui';
 import {useTimeline} from '../../lib/context';
 import {FONT, LC} from '../../theme';
@@ -314,23 +314,8 @@ export const LiEnding: React.FC = () => {
         ≠ Wealth Growth
       </Head>
 
-      {/* brand outro */}
-      {brand > 0 && (
-        <AbsoluteFill style={{background: `rgba(251,250,246,${0.94 * brand})`, alignItems: 'center', justifyContent: 'center', flexDirection: 'column', opacity: brand}}>
-          <div style={{transform: `scale(${0.7 + 0.3 * brand})`, display: 'flex', flexDirection: 'column', alignItems: 'center', marginTop: -160}}>
-            <Logo size={300} src={tl.brand?.logo} />
-            <div style={{fontFamily: FONT, fontWeight: 800, fontSize: 110, color: LC.emeraldDeep, marginTop: 30, letterSpacing: 2}}>
-              GROWTH <span style={{color: LC.goldDeep}}>GRANTHA</span>
-            </div>
-            <div style={{fontFamily: FONT, fontWeight: 700, fontSize: 52, color: LC.muted}}>व्यापार • वित्त • वृद्धि</div>
-            <div style={{marginTop: 40}}>
-              <Tag bg={LC.emerald} size={48}>
-                फलो गर्नुहोस् · {tl.brand?.handle ?? '@growthgrantha'}
-              </Tag>
-            </div>
-          </div>
-        </AbsoluteFill>
-      )}
+      {/* official end card */}
+      <EndCard p={brand} />
       <Sfx name="rise" at={tBut} volume={0.22} />
       <Sfx name="pop" at={tDiff} volume={0.3} />
       <Sfx name="ding" at={tLast + 28} volume={0.3} />

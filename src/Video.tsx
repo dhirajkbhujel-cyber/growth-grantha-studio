@@ -10,6 +10,7 @@ import {LightBackground} from './components/LightBackground';
 import {Camera, ProgressBar, whip} from './components/fx';
 import {Logo} from './components/Logo';
 import {Subtitles} from './components/Subtitles';
+import {AvatarTrack} from './components/avatar/Avatar';
 import {Sfx} from './components/ui';
 import {SceneProvider, TimelineProvider, useLayout} from './lib/context';
 import {SCENES} from './scenes';
@@ -120,6 +121,7 @@ export const GrowthGranthaVideo: React.FC<VideoProps> = ({timeline}) => {
         <GrainPreload />
         {tl.theme === 'light' ? <LightBackground /> : <Background />}
         <TransitionSeries>{series}</TransitionSeries>
+        <AvatarTrack />
         <Subtitles />
         <Watermark tl={tl} />
         <ProgressBar />

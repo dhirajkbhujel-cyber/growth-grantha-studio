@@ -28,6 +28,8 @@ export type Timeline = {
   music: {file: string; volume?: number; duckedVolume?: number; bpm?: number} | null;
   /** sound-effect levels (multipliers, 1 = default): level = all SFX, transition = whooshes at cuts and wipes */
   sfx?: {level?: number; transition?: number} | null;
+  /** creator avatar track (see src/components/avatar/Avatar.tsx) */
+  avatar?: {src?: string; keys: AvatarKey[]} | null;
   theme?: 'dark' | 'light';
   brand: {logo?: string | null; handle?: string};
   thumbnail?: Record<string, any>;
@@ -35,3 +37,8 @@ export type Timeline = {
 };
 
 export type VideoProps = {slug: string; timeline?: Timeline; variant?: number};
+
+export type AvatarMode = 'hidden' | 'small' | 'quarter' | 'half' | 'full';
+export type AvatarPos = 'tl' | 'tr' | 'bl' | 'br' | 'left' | 'right' | 'center' | 'bottom';
+/** from this scene (optionally from the moment `word` is spoken, or an absolute `frame`) use mode/pos */
+export type AvatarKey = {scene?: string; word?: string; frame?: number; mode: AvatarMode; pos?: AvatarPos};

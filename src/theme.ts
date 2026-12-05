@@ -15,6 +15,18 @@ export const C = {
 export type ColorName = 'green' | 'bronze' | 'gold' | 'red' | 'white';
 export const color = (c?: string): string => (c && c in C ? (C as Record<string, string>)[c] : c ?? C.gold);
 
+/** Official brand assets + copy (public/brand/, references in public/brand/reference/). */
+export const BRAND = {
+  logo: 'brand/logo.png',
+  endcard: 'brand/endcard-9x16.png',
+  taglineA: 'वित्तीय निर्णय,',
+  taglineB: 'बुझेर गरौं।',
+  pillars: 'Finance • Business • Growth',
+  footer: 'थप व्यावहारिक वित्तीय ज्ञानका लागि',
+  green: '#0B4A1E',
+  gold: '#E8A90C',
+} as const;
+
 export const FONT = "'Mukta', 'Noto Sans Devanagari', sans-serif";
 
 /** Solid text outline built from shadows (renders reliably in headless Chrome, unlike -webkit-text-stroke on HTML text). */

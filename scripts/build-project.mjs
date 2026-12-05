@@ -204,6 +204,7 @@ const timeline = {
   voices,
   music: proj.music ?? null,
   sfx: proj.sfx ?? null,
+  avatar: proj.avatar ?? null,
   brand: proj.brand ?? {},
   theme: proj.theme ?? 'dark',
   thumbnail: proj.thumbnail ?? null,
