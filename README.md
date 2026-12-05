@@ -93,6 +93,8 @@ Check frames quickly before a full render: `npm run stills -- <slug> 10,120,300,
 
 ## Creator avatar (lip-synced)
 
+Off by default: only added to a video when the creator asks for it.
+
 `project.json`:
 ```json
 "avatar": {"keys": [
