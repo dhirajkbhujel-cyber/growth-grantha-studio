@@ -1,16 +1,18 @@
 import React from 'react';
 import {Img, staticFile} from 'remotion';
-import {C} from '../theme';
+import {BRAND, C} from '../theme';
 
 /**
  * Growth Grantha logo. Uses brand.logo (e.g. "brand/logo.png" in public/) when
  * set, masked to a circle; otherwise a vector placeholder emblem
  * (white circle, green leaf, gold arrow) drawn here.
  */
-export const Logo: React.FC<{size: number; src?: string | null; style?: React.CSSProperties}> = ({size, src, style}) => {
+export const Logo: React.FC<{size: number; src?: string | null; style?: React.CSSProperties}> = ({size, src: given, style}) => {
+  // official logo by default; pass src="vector" for the drawn placeholder emblem
+  const src = given === 'vector' ? null : given || BRAND.logo;
   if (src) {
     return (
-      <div style={{width: size, height: size, borderRadius: '50%', overflow: 'hidden', background: C.white, boxShadow: '0 6px 24px rgba(0,0,0,0.35)', ...style}}>
+      <div style={{width: size, height: size, borderRadius: '50%', overflow: 'hidden', background: C.white, boxShadow: '0 6px 20px rgba(0,0,0,0.25)', ...style}}>
         <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
       </div>
     );

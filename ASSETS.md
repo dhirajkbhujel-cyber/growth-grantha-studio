@@ -32,3 +32,6 @@ Everything in this repository may be used in commercial (monetised) videos.
 
 Fonts, music and SFX are committed or generated locally, so no network is needed for them.
 Chrome Headless Shell is preinstalled in cloud sessions; on other machines Remotion downloads it once.
+
+## Brand assets
+- `public/brand/logo.png`, `public/brand/endcard-9x16.png` and `public/brand/reference/*`: the channel owner's own Growth Grantha logo and end-card artwork, supplied by them for use in their videos.

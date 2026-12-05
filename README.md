@@ -91,7 +91,21 @@ Check frames quickly before a full render: `npm run stills -- <slug> 10,120,300,
 `out/stills/<slug>/sheet.png`. Render only the vertical version: `npm run render -- <slug> reels --no-thumbs`.
 `npx remotion still CastSheet out/cast.png` shows every character, pose and expression.
 
-## Project settings
+## Creator avatar (lip-synced)
+
+`project.json`:
+```json
+"avatar": {"keys": [
+  {"scene": "s01", "mode": "full", "pos": "bottom"},
+  {"scene": "s01", "word": "आज", "mode": "small", "pos": "br"},
+  {"scene": "s05", "mode": "hidden"},
+  {"scene": "s09", "mode": "half", "pos": "bottom"}
+]}
+```
+Modes `hidden | small | quarter | half | full`, positions `tl tr bl br left right center bottom`. A key starts at the
+scene start, or at `word` within it, or at an absolute `frame`; changes animate. The mouth moves with the loudness
+of your recorded voice (`src/components/avatar/Avatar.tsx`); the art is `public/brand/avatar.png`.
+
 
 ```jsonc
 "targetDurationSec": 15,          // optional: minimum length (end hold is extended; your voice is never cut)
