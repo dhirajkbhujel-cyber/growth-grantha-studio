@@ -3,13 +3,6 @@
   "topic": "showcase",
   "title": "Scene showcase (4% / 7% / 10% assumed returns)",
   "fps": 30,
-  "voice": {
-    "provider": "espeak",
-    "edgeVoice": "ne-NP-SagarNeural",
-    "edgeRate": "+0%",
-    "espeakVoice": "ne",
-    "espeakSpeed": 175
-  },
   "timing": {
     "leadSec": 0.3,
     "tailSec": 0.4,

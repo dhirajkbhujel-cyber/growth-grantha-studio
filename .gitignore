@@ -4,3 +4,7 @@ out/
 whisper.cpp/
 *.tmp.*
 .DS_Store
+# generated from your voice-over by import-voice / transcribe / align / build:project
+public/projects/
+__pycache__/
+*.pyc

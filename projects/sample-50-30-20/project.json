@@ -4,13 +4,6 @@
   "title": "५०-३०-२० नियम",
   "fps": 30,
   "targetDurationSec": 15,
-  "voice": {
-    "provider": "espeak",
-    "edgeVoice": "ne-NP-SagarNeural",
-    "edgeRate": "+0%",
-    "espeakVoice": "ne",
-    "espeakSpeed": 180
-  },
   "timing": {
     "leadSec": 0.2,
     "tailSec": 0.3,

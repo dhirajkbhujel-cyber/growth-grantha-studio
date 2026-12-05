@@ -8,7 +8,6 @@ SUDO=""; [[ $(id -u) -ne 0 ]] && command -v sudo >/dev/null && SUDO="sudo"
 
 need_apt=()
 command -v ffmpeg >/dev/null || need_apt+=(ffmpeg)
-command -v espeak-ng >/dev/null || need_apt+=(espeak-ng)
 if [[ ${#need_apt[@]} -gt 0 ]]; then
   if command -v apt-get >/dev/null; then
     echo "Installing: ${need_apt[*]}"
@@ -22,7 +21,7 @@ fi
 
 PIP="python3 -m pip install -q"
 python3 -m pip install --help 2>/dev/null | grep -q -- --break-system-packages && PIP="$PIP --break-system-packages"
-$PIP edge-tts numpy
+$PIP numpy   # music/SFX generators
 
 [[ -d node_modules/remotion ]] || npm ci --no-audit --no-fund
 
@@ -35,4 +34,4 @@ fi
 [[ -f public/audio/sfx/whoosh.wav ]] || python3 scripts/make_sfx.py
 
 echo
-echo "Setup OK:  node $(node -v) | $(ffmpeg -version | head -1 | cut -d' ' -f1-3) | espeak-ng $(command -v espeak-ng >/dev/null && echo yes || echo no) | edge-tts $(python3 -c 'import edge_tts;print("yes")' 2>/dev/null || echo no)"
+echo "Setup OK:  node $(node -v) | $(ffmpeg -version | head -1 | cut -d' ' -f1-3) | whisper.cpp $([[ -x whisper.cpp/build/bin/whisper-cli ]] && echo built || echo 'not built (WHISPER=1 npm run setup)')"

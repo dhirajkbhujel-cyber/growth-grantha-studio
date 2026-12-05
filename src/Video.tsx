@@ -31,20 +31,29 @@ const presentation = (name: string, W: number, H: number): TransitionPresentatio
   }
 };
 
-/** Music under the whole video, ducked while the voice speaks, faded in/out. */
+/** Music under the whole video, ducked while words are being spoken, faded in/out. */
 const Music: React.FC<{tl: Timeline}> = ({tl}) => {
   const {durationInFrames, fps} = useVideoConfig();
   if (!tl.music?.file) return null;
   const vol = tl.music.volume ?? 0.16;
   const duck = tl.music.duckedVolume ?? 0.06;
-  const windows = tl.scenes.map((s) => [s.voice.fromFrame, s.voice.fromFrame + Math.round(s.voice.durationSec * fps)]);
+  // speech windows from word timings (merged when the pause is < 0.6 s)
+  const windows: [number, number][] = [];
+  for (const s of tl.scenes) {
+    for (const w of s.words) {
+      const a = s.from + (w.startMs / 1000) * fps;
+      const b = s.from + (w.endMs / 1000) * fps;
+      const last = windows[windows.length - 1];
+      if (last && a - last[1] < 0.6 * fps) last[1] = Math.max(last[1], b);
+      else windows.push([a, b]);
+    }
+  }
   const ramp = 8;
   return (
     <Audio
       src={staticFile(tl.music.file)}
       loop
       volume={(f) => {
-        // distance (frames) to nearest voice window
         let dist = Infinity;
         for (const [a, b] of windows) dist = Math.min(dist, f < a ? a - f : f > b ? f - b : 0);
         const v = interpolate(dist, [0, ramp], [duck, vol], {extrapolateRight: 'clamp'});
@@ -102,10 +111,10 @@ export const GrowthGranthaVideo: React.FC<VideoProps> = ({timeline}) => {
         <TransitionSeries>{series}</TransitionSeries>
         <Subtitles />
         <Watermark tl={tl} />
-        {/* voice-over: absolute positions, independent of visual transitions */}
-        {tl.scenes.map((s) => (
-          <Sequence key={s.id} from={s.voice.fromFrame} layout="none">
-            <Audio src={staticFile(s.voice.src)} />
+        {/* your recorded voice-over: absolute positions, independent of visual transitions */}
+        {tl.voices.map((v) => (
+          <Sequence key={v.src} from={v.fromFrame} layout="none">
+            <Audio src={staticFile(v.src)} />
           </Sequence>
         ))}
         {/* whoosh on each scene cut */}

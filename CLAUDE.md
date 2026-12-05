@@ -6,22 +6,26 @@ approval first, hook rules, brand colours, mascot, captions, thumbnails, TikTok 
 the user in romanized Nepali; all on-screen text and voice-over are in Devanagari.
 
 ## Start of every session
-1. `npm run setup` (installs ffmpeg/espeak-ng/edge-tts/npm deps if missing; idempotent).
-2. Check the network: the edge voice needs `speech.platform.bing.com`; whisper's model download needs
-   `huggingface.co`. If they are blocked, use `--provider espeak` (draft) / `npm run align`.
+1. `npm run setup` (ffmpeg/numpy/npm deps if missing; idempotent). `WHISPER=1 npm run setup` builds whisper.cpp.
+2. Whisper's model download needs `huggingface.co` + `us.aws.cdn.hf.co`. If they are blocked, use
+   `npm run align` (offline) and say so.
 
 ## Workflow for a new video
 1. Agree the topic and get the Devanagari script approved (skill section 1). Check every number
    by running code; projections need the note "*10% वार्षिक प्रतिफल मानिएको, ग्यारेन्टी होइन".
 2. Create `projects/<slug>/project.json` (copy `projects/sample-50-30-20`). Pick a scene `type`
    per scene (see README table) and set `on` cue words that actually appear in that scene's narration.
-3. `npm run make -- <slug>` (voice -> timings -> render both formats + thumbnails -> verify).
+3. Get the user's recorded voice-over (uploaded file): `projects/<slug>/voiceover.<ext>` or
+   `projects/<slug>/recordings/<sceneId>.<ext>`. The narration in project.json must match what they say.
+   `npm run make -- <slug> [--file path]` (import -> timings -> render both formats + thumbnails -> verify).
 4. Before the full render, check key frames:
    `npx remotion still Reels out/f.png --frame=N --props='{"slug":"<slug>"}' --scale=0.5`
 5. Always look at the verify contact sheets and report the verify output honestly.
 6. Offer the ~60 s cut-down for Reels/Shorts and the TikTok captions (skill section 6).
 
 ## Rules
+- **Voice = the user's own uploaded recording only.** Never use text-to-speech (no Bing/edge-tts, espeak,
+  ElevenLabs, OpenAI). If no recording has been uploaded, ask for it; never synthesise one.
 - Use only commercially permitted assets (see ASSETS.md). Generate music/SFX with the scripts and
   don't download third-party music. **Ask before using any paid API** (e.g. ElevenLabs/OpenAI TTS).
 - Don't build a separate app or dashboard; this stays a CLI + Remotion project.

@@ -7,7 +7,7 @@
   "scripts": {
     "setup": "bash scripts/setup.sh",
     "studio": "remotion studio",
-    "voice": "python3 scripts/tts.py",
+    "import-voice": "python3 scripts/import_voice.py",
     "transcribe": "node scripts/transcribe.mjs",
     "align": "python3 scripts/align.py",
     "music": "python3 scripts/make_music.py",

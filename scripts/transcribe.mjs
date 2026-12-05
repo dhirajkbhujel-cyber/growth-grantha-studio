@@ -1,15 +1,18 @@
 #!/usr/bin/env node
 // Word-level transcription with whisper.cpp (local, free, MIT licensed).
 //
-//   npm run transcribe -- <slug> [--model small] [--only <sceneId>] [--raw] [--write-narration]
-//   npm run transcribe -- --file path/to/audio.mp3 [--model small]      (just print a transcript)
+//   npm run transcribe -- <slug> [--model small] [--raw] [--write-narration]
+//   npm run transcribe -- --file path/to/voiceover.m4a [--json]   (just print a transcript)
+//
+// Works on your imported voice-over: voice/full.mp3 (one continuous recording,
+// scenes found by matching each scene's narration) or voice/<sceneId>.mp3.
 //
 // Default mode keeps your script text and uses whisper only for the TIMING:
 // script words are mapped onto whisper's timeline by character position, so
 // small recognition mistakes (common for Nepali) never reach the subtitles.
 // --raw            use whisper's own words instead of the script text
-// --write-narration  copy whisper's text into project.json narration (for
-//                  your own recordings that have no script yet)
+// --write-narration  per-scene recordings only: copy whisper's text into the
+//                  project.json narration (when you recorded without a script)
 //
 // First run builds whisper.cpp into ./whisper.cpp and downloads the model from
 // huggingface.co (one time; small = 466 MB, base = 142 MB, medium = 1.5 GB).
@@ -99,29 +102,40 @@ async function main() {
   await ensureWhisper();
   const file = opt('file');
   if (file) {
+    // just print a transcript (e.g. to draft project.json narration from your recording)
     const w = await whisperWords(path.resolve(file));
     console.log(w.map((x) => x.text).join(' '));
-    console.log(JSON.stringify(w, null, 1));
+    if (flag('json')) console.log(JSON.stringify(w, null, 1));
     return;
   }
-  const slug = args.find((a) => !a.startsWith('--') && a !== opt('model') && a !== opt('only'));
+  const slug = args.find((a) => !a.startsWith('--') && a !== opt('model'));
   if (!slug) throw new Error('Usage: npm run transcribe -- <slug>');
   const projPath = path.join(ROOT, 'projects', slug, 'project.json');
   const proj = JSON.parse(fs.readFileSync(projPath, 'utf8'));
   const base = path.join(ROOT, 'public', 'projects', slug);
   fs.mkdirSync(path.join(base, 'words'), {recursive: true});
+
+  const full = path.join(base, 'voice', 'full.mp3');
+  if (fs.existsSync(full)) {
+    // continuous voice-over: map the whole script (all scenes) onto whisper's timeline
+    const ww = await whisperWords(full);
+    console.log(`heard: "${ww.map((w) => w.text).join(' ')}"`);
+    const scriptText = proj.scenes.map((s) => s.narration).join(' ');
+    const sceneOf = proj.scenes.flatMap((s) => s.narration.split(/\s+/).filter(Boolean).map(() => s.id));
+    const words = projectScript(scriptText, ww).map((w, i) => ({...w, scene: sceneOf[i]}));
+    fs.writeFileSync(path.join(base, 'words', 'full.json'), JSON.stringify({source: `whisper-${model}`, words}, null, 1));
+    console.log(`Transcription done: ${words.length} words over ${proj.scenes.length} scenes.`);
+    return;
+  }
   for (const s of proj.scenes) {
-    if (opt('only') && s.id !== opt('only')) continue;
     const audio = path.join(base, 'voice', `${s.id}.mp3`);
+    if (!fs.existsSync(audio)) throw new Error(`Missing ${audio} - run: npm run import-voice -- ${slug}`);
     const ww = await whisperWords(audio);
     const heard = ww.map((w) => w.text).join(' ');
     console.log(`${s.id}: heard "${heard}"`);
     if (flag('write-narration')) s.narration = heard;
     const words = flag('raw') || flag('write-narration') ? ww : projectScript(s.narration, ww);
-    fs.writeFileSync(
-      path.join(base, 'words', `${s.id}.json`),
-      JSON.stringify({source: `whisper-${model}`, words}, null, 1),
-    );
+    fs.writeFileSync(path.join(base, 'words', `${s.id}.json`), JSON.stringify({source: `whisper-${model}`, words}, null, 1));
   }
   if (flag('write-narration')) fs.writeFileSync(projPath, JSON.stringify(proj, null, 2) + '\n');
   console.log('Transcription done.');

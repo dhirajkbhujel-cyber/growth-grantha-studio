@@ -10,9 +10,7 @@ export type TimelineScene = {
   narration: string;
   from: number;
   durationInFrames: number;
-  voice: {src: string; fromFrame: number; durationSec: number};
   words: Word[]; // ms relative to scene start
-  wordSource: string;
   cues: Record<string, number | null>; // ms relative to scene start
 };
 
@@ -23,6 +21,10 @@ export type Timeline = {
   fps: number;
   durationInFrames: number;
   transitionFrames: number;
+  /** your recorded voice-over: one continuous track, or one per scene */
+  voiceMode: 'continuous' | 'per-scene';
+  wordSource: string;
+  voices: {src: string; fromFrame: number; durationSec: number}[];
   music: {file: string; volume?: number; duckedVolume?: number} | null;
   brand: {logo?: string | null; handle?: string};
   thumbnail?: Record<string, any>;
