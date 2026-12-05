@@ -86,6 +86,8 @@ Reusable building blocks:
 | `src/components/story/kit.tsx` | `useAt()` (frame where a word is spoken: `at('लाख')`, `at('Salary', 2)`), `Head`/`Hi` headlines, `At` pop-in, `Tag`, `Toast` bank notification, `NameTag`, `Wipe` (in-scene diagonal wipe), `Zoom`, `Sparkles`, `useShake` |
 | `src/components/story/props.tsx` | BankCard, Jar, Bag, Bill, Gadget, Bike, PhoneBox, HandPhone, Desk+laptop, OfficeBackdrop, Elevator, Treadmill, Tank (leaking or filling), House, GoldBars, ChartIcon, Sun, Tree, Season |
 | `src/scenes/lifestyle/Act1-3.tsx` | the 9 `li-*` scenes of the Lifestyle Inflation video: templates to copy for the next story |
+| `src/scenes/mental/Act1-3.tsx` | the 11 `ma-*` scenes of the Mental Accounting video (bank, loan, interest x-ray, mental compartments, avatar presenter ending) |
+| `src/components/story/finance-props.tsx` | finance props: CashStack, Note, Wallet, Calculator, LoanDoc, Pen, Meter, Scale, Shield, Icon set, Grocery, QuestionMark, MindBubble, BankInterior, HomeRoom |
 
 Check frames quickly before a full render: `npm run stills -- <slug> 10,120,300,600` writes
 `out/stills/<slug>/sheet.png`. Render only the vertical version: `npm run render -- <slug> reels --no-thumbs`.
