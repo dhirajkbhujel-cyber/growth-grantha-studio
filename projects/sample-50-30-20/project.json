@@ -1,0 +1,119 @@
+{
+  "slug": "sample-50-30-20",
+  "topic": "50-30-20",
+  "title": "५०-३०-२० नियम",
+  "fps": 30,
+  "targetDurationSec": 15,
+  "timing": {
+    "leadSec": 0.2,
+    "tailSec": 0.3,
+    "endHoldSec": 1.0,
+    "transitionFrames": 10
+  },
+  "music": {
+    "file": "audio/music/gg-lofi-90bpm.mp3",
+    "volume": 0.16,
+    "duckedVolume": 0.06,
+    "bpm": 90
+  },
+  "brand": {
+    "logo": null,
+    "handle": "@growthgrantha"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "narration": "तलब पचास हजार, तर बीस गतेमै सकिन्छ?",
+      "transition": "none",
+      "data": {
+        "pill": "तपाईंलाई पनि यस्तै हुन्छ?",
+        "lines": [
+          "तलब Rs 50,000",
+          "तर २० गतेमै सकिन्छ?"
+        ],
+        "highlight": "२० गतेमै",
+        "mascot": "worried",
+        "highlightOn": "बीस"
+      }
+    },
+    {
+      "id": "rule",
+      "type": "donut",
+      "narration": "पचास तीस बीस नियम: आवश्यकता, चाहना र बचत।",
+      "transition": "whip",
+      "data": {
+        "heading": "५०-३०-२० नियम",
+        "total": 50000,
+        "segments": [
+          {
+            "label": "आवश्यकता",
+            "percent": 50,
+            "color": "green",
+            "on": "आवश्यकता"
+          },
+          {
+            "label": "चाहना",
+            "percent": 30,
+            "color": "bronze",
+            "on": "चाहना"
+          },
+          {
+            "label": "बचत",
+            "percent": 20,
+            "color": "gold",
+            "on": "बचत"
+          }
+        ],
+        "mascot": "happy"
+      }
+    },
+    {
+      "id": "growth",
+      "type": "growth",
+      "narration": "महिनाको दस हजार बचत, दस वर्षमा बीस लाख!",
+      "transition": "whip-up",
+      "data": {
+        "monthly": 10000,
+        "years": 10,
+        "annualRate": 0.1,
+        "label": "महिनाको Rs 10,000 बचत",
+        "resultLabel": "१० वर्षमा",
+        "coinOn": "बचत",
+        "revealOn": "लाख",
+        "note": "*10% वार्षिक प्रतिफल मानिएको, ग्यारेन्टी होइन",
+        "mascot": "wow"
+      }
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "सेभ गर्नुहोस्, ग्रोथ ग्रन्थलाई फलो गर्नुहोस्!",
+      "transition": "iris",
+      "data": {
+        "tagline": "व्यापार  •  वित्त  •  वृद्धि",
+        "buttons": [
+          "सेभ गर्नुहोस्",
+          "फलो गर्नुहोस्"
+        ],
+        "mascot": "wave"
+      }
+    }
+  ],
+  "thumbnail": {
+    "variants": [
+      {
+        "question": "तलब कहाँ जान्छ?",
+        "title": "५०-३०-२० नियम",
+        "pill": "Rs 50,000 तलब",
+        "mascot": "wow"
+      },
+      {
+        "question": "२० गतेमै पैसा सकियो?",
+        "title": "यो नियम सिक्नुस्",
+        "pill": "Rs 10,000 = २० लाख",
+        "mascot": "worried"
+      }
+    ]
+  }
+}
