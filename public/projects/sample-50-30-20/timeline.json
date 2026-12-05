@@ -1,0 +1,308 @@
+{
+ "slug": "sample-50-30-20",
+ "topic": "50-30-20",
+ "title": "५०-३०-२० नियम",
+ "fps": 30,
+ "durationInFrames": 450,
+ "transitionFrames": 10,
+ "music": {
+  "file": "audio/music/gg-lofi-90bpm.mp3",
+  "volume": 0.16,
+  "duckedVolume": 0.06
+ },
+ "brand": {
+  "logo": null,
+  "handle": "@growthgrantha"
+ },
+ "thumbnail": {
+  "variants": [
+   {
+    "question": "तलब कहाँ जान्छ?",
+    "title": "५०-३०-२० नियम",
+    "pill": "Rs 50,000 तलब",
+    "mascot": "wow"
+   },
+   {
+    "question": "२० गतेमै पैसा सकियो?",
+    "title": "यो नियम सिक्नुस्",
+    "pill": "Rs 10,000 = २० लाख",
+    "mascot": "worried"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "transition": "none",
+   "data": {
+    "pill": "तपाईंलाई पनि यस्तै हुन्छ?",
+    "lines": [
+     "तलब Rs 50,000",
+     "तर २० गतेमै सकिन्छ?"
+    ],
+    "highlight": "२० गतेमै",
+    "mascot": "worried"
+   },
+   "narration": "तलब पचास हजार, तर बीस गतेमै सकिन्छ?",
+   "from": 0,
+   "durationInFrames": 101,
+   "voice": {
+    "src": "projects/sample-50-30-20/voice/hook.mp3",
+    "fromFrame": 5,
+    "durationSec": 2.899592
+   },
+   "words": [
+    {
+     "text": "तलब",
+     "startMs": 183,
+     "endMs": 534
+    },
+    {
+     "text": "पचास",
+     "startMs": 534,
+     "endMs": 938
+    },
+    {
+     "text": "हजार,",
+     "startMs": 938,
+     "endMs": 1342
+    },
+    {
+     "text": "तर",
+     "startMs": 1547,
+     "endMs": 1778
+    },
+    {
+     "text": "बीस",
+     "startMs": 1778,
+     "endMs": 2062
+    },
+    {
+     "text": "गतेमै",
+     "startMs": 2062,
+     "endMs": 2515
+    },
+    {
+     "text": "सकिन्छ?",
+     "startMs": 2515,
+     "endMs": 3083
+    }
+   ],
+   "wordSource": "align-phrase",
+   "cues": {}
+  },
+  {
+   "id": "rule",
+   "type": "donut",
+   "transition": "slide",
+   "data": {
+    "heading": "५०-३०-२० नियम",
+    "total": 50000,
+    "segments": [
+     {
+      "label": "आवश्यकता",
+      "percent": 50,
+      "color": "green",
+      "on": "आवश्यकता"
+     },
+     {
+      "label": "चाहना",
+      "percent": 30,
+      "color": "bronze",
+      "on": "चाहना"
+     },
+     {
+      "label": "बचत",
+      "percent": 20,
+      "color": "gold",
+      "on": "बचत"
+     }
+    ],
+    "mascot": "happy"
+   },
+   "narration": "पचास तीस बीस नियम: आवश्यकता, चाहना र बचत।",
+   "from": 101,
+   "durationInFrames": 117,
+   "voice": {
+    "src": "projects/sample-50-30-20/voice/rule.mp3",
+    "fromFrame": 106,
+    "durationSec": 3.448163
+   },
+   "words": [
+    {
+     "text": "पचास",
+     "startMs": 183,
+     "endMs": 534
+    },
+    {
+     "text": "तीस",
+     "startMs": 534,
+     "endMs": 783
+    },
+    {
+     "text": "बीस",
+     "startMs": 783,
+     "endMs": 1032
+    },
+    {
+     "text": "नियम:",
+     "startMs": 1032,
+     "endMs": 1382
+    },
+    {
+     "text": "आवश्यकता,",
+     "startMs": 1600,
+     "endMs": 2398
+    },
+    {
+     "text": "चाहना",
+     "startMs": 2588,
+     "endMs": 3103
+    },
+    {
+     "text": "र",
+     "startMs": 3103,
+     "endMs": 3235
+    },
+    {
+     "text": "बचत।",
+     "startMs": 3235,
+     "endMs": 3631
+    }
+   ],
+   "wordSource": "align-phrase",
+   "cues": {
+    "आवश्यकता": 1600,
+    "चाहना": 2588,
+    "बचत": 3235
+   }
+  },
+  {
+   "id": "growth",
+   "type": "growth",
+   "transition": "wipe",
+   "data": {
+    "monthly": 10000,
+    "years": 10,
+    "annualRate": 0.1,
+    "label": "महिनाको Rs 10,000 बचत",
+    "resultLabel": "१० वर्षमा",
+    "coinOn": "बचत",
+    "revealOn": "लाख",
+    "note": "*10% वार्षिक प्रतिफल मानिएको, ग्यारेन्टी होइन",
+    "mascot": "wow"
+   },
+   "narration": "महिनाको दस हजार बचत, दस वर्षमा बीस लाख!",
+   "from": 218,
+   "durationInFrames": 105,
+   "voice": {
+    "src": "projects/sample-50-30-20/voice/growth.mp3",
+    "fromFrame": 223,
+    "durationSec": 3.056327
+   },
+   "words": [
+    {
+     "text": "महिनाको",
+     "startMs": 183,
+     "endMs": 795
+    },
+    {
+     "text": "दस",
+     "startMs": 795,
+     "endMs": 1024
+    },
+    {
+     "text": "हजार",
+     "startMs": 1024,
+     "endMs": 1419
+    },
+    {
+     "text": "बचत,",
+     "startMs": 1419,
+     "endMs": 1762
+    },
+    {
+     "text": "दस",
+     "startMs": 1919,
+     "endMs": 2143
+    },
+    {
+     "text": "वर्षमा",
+     "startMs": 2143,
+     "endMs": 2691
+    },
+    {
+     "text": "बीस",
+     "startMs": 2691,
+     "endMs": 2965
+    },
+    {
+     "text": "लाख!",
+     "startMs": 2965,
+     "endMs": 3239
+    }
+   ],
+   "wordSource": "align-phrase",
+   "cues": {
+    "बचत": 1419,
+    "लाख": 2965
+   }
+  },
+  {
+   "id": "cta",
+   "type": "cta",
+   "transition": "fade",
+   "data": {
+    "tagline": "व्यापार  •  वित्त  •  वृद्धि",
+    "buttons": [
+     "सेभ गर्नुहोस्",
+     "फलो गर्नुहोस्"
+    ],
+    "mascot": "wave"
+   },
+   "narration": "सेभ गर्नुहोस्, ग्रोथ ग्रन्थलाई फलो गर्नुहोस्!",
+   "from": 323,
+   "durationInFrames": 127,
+   "voice": {
+    "src": "projects/sample-50-30-20/voice/cta.mp3",
+    "fromFrame": 328,
+    "durationSec": 2.847347
+   },
+   "words": [
+    {
+     "text": "सेभ",
+     "startMs": 183,
+     "endMs": 415
+    },
+    {
+     "text": "गर्नुहोस्,",
+     "startMs": 415,
+     "endMs": 1060
+    },
+    {
+     "text": "ग्रोथ",
+     "startMs": 1215,
+     "endMs": 1560
+    },
+    {
+     "text": "ग्रन्थलाई",
+     "startMs": 1560,
+     "endMs": 2211
+    },
+    {
+     "text": "फलो",
+     "startMs": 2211,
+     "endMs": 2428
+    },
+    {
+     "text": "गर्नुहोस्!",
+     "startMs": 2428,
+     "endMs": 3030
+    }
+   ],
+   "wordSource": "align-phrase",
+   "cues": {}
+  }
+ ]
+}

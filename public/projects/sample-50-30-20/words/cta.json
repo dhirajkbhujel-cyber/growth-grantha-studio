@@ -1,0 +1,35 @@
+{
+ "source": "align-phrase",
+ "words": [
+  {
+   "text": "सेभ",
+   "startMs": 0,
+   "endMs": 232
+  },
+  {
+   "text": "गर्नुहोस्,",
+   "startMs": 232,
+   "endMs": 877
+  },
+  {
+   "text": "ग्रोथ",
+   "startMs": 1032,
+   "endMs": 1377
+  },
+  {
+   "text": "ग्रन्थलाई",
+   "startMs": 1377,
+   "endMs": 2028
+  },
+  {
+   "text": "फलो",
+   "startMs": 2028,
+   "endMs": 2245
+  },
+  {
+   "text": "गर्नुहोस्!",
+   "startMs": 2245,
+   "endMs": 2847
+  }
+ ]
+}

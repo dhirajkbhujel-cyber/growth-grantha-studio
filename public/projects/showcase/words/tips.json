@@ -1,0 +1,45 @@
+{
+ "source": "align-phrase",
+ "words": [
+  {
+   "text": "तलब",
+   "startMs": 0,
+   "endMs": 310
+  },
+  {
+   "text": "आउनेबित्तिकै",
+   "startMs": 310,
+   "endMs": 1266
+  },
+  {
+   "text": "पहिले",
+   "startMs": 1266,
+   "endMs": 1669
+  },
+  {
+   "text": "बचत",
+   "startMs": 1669,
+   "endMs": 1979
+  },
+  {
+   "text": "छुट्याउनुहोस्,",
+   "startMs": 1979,
+   "endMs": 2981
+  },
+  {
+   "text": "अनि",
+   "startMs": 3131,
+   "endMs": 3400
+  },
+  {
+   "text": "मात्र",
+   "startMs": 3400,
+   "endMs": 3827
+  },
+  {
+   "text": "खर्च।",
+   "startMs": 3827,
+   "endMs": 4206
+  }
+ ]
+}

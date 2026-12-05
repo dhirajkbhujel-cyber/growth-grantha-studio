@@ -1,0 +1,45 @@
+{
+ "source": "align-phrase",
+ "words": [
+  {
+   "text": "ध्यान",
+   "startMs": 0,
+   "endMs": 330
+  },
+  {
+   "text": "दिनुहोस्:",
+   "startMs": 330,
+   "endMs": 821
+  },
+  {
+   "text": "क्रेडिट",
+   "startMs": 1096,
+   "endMs": 1643
+  },
+  {
+   "text": "कार्डको",
+   "startMs": 1643,
+   "endMs": 2190
+  },
+  {
+   "text": "ब्याज",
+   "startMs": 2190,
+   "endMs": 2589
+  },
+  {
+   "text": "धेरै",
+   "startMs": 2589,
+   "endMs": 2886
+  },
+  {
+   "text": "महँगो",
+   "startMs": 2886,
+   "endMs": 3284
+  },
+  {
+   "text": "हुन्छ।",
+   "startMs": 3284,
+   "endMs": 3683
+  }
+ ]
+}

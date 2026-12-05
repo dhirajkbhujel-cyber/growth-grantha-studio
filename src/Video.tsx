@@ -1,0 +1,123 @@
+import React from 'react';
+import {linearTiming, TransitionSeries, type TransitionPresentation} from '@remotion/transitions';
+import {fade} from '@remotion/transitions/fade';
+import {slide} from '@remotion/transitions/slide';
+import {wipe} from '@remotion/transitions/wipe';
+import {iris} from '@remotion/transitions/iris';
+import {AbsoluteFill, Audio, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {Background} from './components/Background';
+import {Logo} from './components/Logo';
+import {Subtitles} from './components/Subtitles';
+import {Sfx} from './components/ui';
+import {SceneProvider, TimelineProvider, useLayout} from './lib/context';
+import {SCENES} from './scenes';
+import type {Timeline, VideoProps} from './types';
+
+const presentation = (name: string, W: number, H: number): TransitionPresentation<any> | null => {
+  switch (name) {
+    case 'none':
+      return null;
+    case 'slide':
+      return slide({direction: 'from-right'});
+    case 'slide-up':
+      return slide({direction: 'from-bottom'});
+    case 'wipe':
+      return wipe({direction: 'from-left'});
+    case 'iris':
+      return iris({width: W, height: H});
+    case 'fade':
+    default:
+      return fade();
+  }
+};
+
+/** Music under the whole video, ducked while the voice speaks, faded in/out. */
+const Music: React.FC<{tl: Timeline}> = ({tl}) => {
+  const {durationInFrames, fps} = useVideoConfig();
+  if (!tl.music?.file) return null;
+  const vol = tl.music.volume ?? 0.16;
+  const duck = tl.music.duckedVolume ?? 0.06;
+  const windows = tl.scenes.map((s) => [s.voice.fromFrame, s.voice.fromFrame + Math.round(s.voice.durationSec * fps)]);
+  const ramp = 8;
+  return (
+    <Audio
+      src={staticFile(tl.music.file)}
+      loop
+      volume={(f) => {
+        // distance (frames) to nearest voice window
+        let dist = Infinity;
+        for (const [a, b] of windows) dist = Math.min(dist, f < a ? a - f : f > b ? f - b : 0);
+        const v = interpolate(dist, [0, ramp], [duck, vol], {extrapolateRight: 'clamp'});
+        const fadeIn = interpolate(f, [0, 6], [0.4, 1], {extrapolateRight: 'clamp'});
+        const fadeOut = interpolate(f, [durationInFrames - 30, durationInFrames - 1], [1, 0], {extrapolateLeft: 'clamp'});
+        return v * fadeIn * fadeOut;
+      }}
+    />
+  );
+};
+
+const Watermark: React.FC<{tl: Timeline}> = ({tl}) => {
+  const frame = useCurrentFrame();
+  const L = useLayout();
+  const cur = tl.scenes.find((s) => frame >= s.from && frame < s.from + s.durationInFrames);
+  if (cur?.type === 'cta') return null; // big logo is on screen there
+  const size = L.vertical ? 112 : 96;
+  return (
+    <div style={{position: 'absolute', top: L.vertical ? 90 : 36, right: L.vertical ? 40 : 40, opacity: 0.95}}>
+      <Logo size={size} src={tl.brand?.logo} />
+    </div>
+  );
+};
+
+export const GrowthGranthaVideo: React.FC<VideoProps> = ({timeline}) => {
+  const {width, height} = useVideoConfig();
+  if (!timeline) return <AbsoluteFill style={{background: 'black'}} />;
+  const tl = timeline;
+  const T = tl.transitionFrames;
+
+  const series: React.ReactNode[] = [];
+  tl.scenes.forEach((s, i) => {
+    const Comp = SCENES[s.type];
+    if (!Comp) throw new Error(`Unknown scene type "${s.type}" (scene ${s.id}). Known: ${Object.keys(SCENES).join(', ')}`);
+    const next = tl.scenes[i + 1];
+    const nextPres = next ? presentation(next.transition, width, height) : null;
+    // extend each scene by T when a transition follows, so every scene still starts at its timeline frame
+    const dur = s.durationInFrames + (nextPres ? T : 0);
+    series.push(
+      <TransitionSeries.Sequence key={s.id} durationInFrames={dur}>
+        <SceneProvider scene={s}>
+          <Comp />
+        </SceneProvider>
+      </TransitionSeries.Sequence>,
+    );
+    if (nextPres) {
+      series.push(<TransitionSeries.Transition key={`${s.id}-t`} presentation={nextPres} timing={linearTiming({durationInFrames: T})} />);
+    }
+  });
+
+  return (
+    <TimelineProvider value={tl}>
+      <AbsoluteFill>
+        <Background />
+        <TransitionSeries>{series}</TransitionSeries>
+        <Subtitles />
+        <Watermark tl={tl} />
+        {/* voice-over: absolute positions, independent of visual transitions */}
+        {tl.scenes.map((s) => (
+          <Sequence key={s.id} from={s.voice.fromFrame} layout="none">
+            <Audio src={staticFile(s.voice.src)} />
+          </Sequence>
+        ))}
+        {/* whoosh on each scene cut */}
+        {tl.scenes.slice(1).map((s) =>
+          s.transition !== 'none' ? (
+            <Sequence key={`w-${s.id}`} from={Math.max(0, s.from - 4)} layout="none">
+              <Sfx name="whoosh" at={0} volume={0.2} />
+            </Sequence>
+          ) : null,
+        )}
+        <Music tl={tl} />
+      </AbsoluteFill>
+    </TimelineProvider>
+  );
+};

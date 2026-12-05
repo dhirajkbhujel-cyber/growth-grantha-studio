@@ -1,0 +1,40 @@
+{
+ "source": "align-phrase",
+ "words": [
+  {
+   "text": "बैंक",
+   "startMs": 0,
+   "endMs": 378
+  },
+  {
+   "text": "बचत,",
+   "startMs": 378,
+   "endMs": 769
+  },
+  {
+   "text": "फिक्स",
+   "startMs": 972,
+   "endMs": 1387
+  },
+  {
+   "text": "डिपोजिट",
+   "startMs": 1387,
+   "endMs": 1958
+  },
+  {
+   "text": "र",
+   "startMs": 1958,
+   "endMs": 2064
+  },
+  {
+   "text": "म्युचुअल",
+   "startMs": 2064,
+   "endMs": 2741
+  },
+  {
+   "text": "फन्ड।",
+   "startMs": 2741,
+   "endMs": 3109
+  }
+ ]
+}

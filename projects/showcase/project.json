@@ -1,0 +1,121 @@
+{
+  "slug": "showcase",
+  "topic": "showcase",
+  "title": "Scene showcase (4% / 7% / 10% assumed returns)",
+  "fps": 30,
+  "voice": {
+    "provider": "espeak",
+    "edgeVoice": "ne-NP-SagarNeural",
+    "edgeRate": "+0%",
+    "espeakVoice": "ne",
+    "espeakSpeed": 175
+  },
+  "timing": {
+    "leadSec": 0.3,
+    "tailSec": 0.4,
+    "endHoldSec": 1.0,
+    "transitionFrames": 12
+  },
+  "music": {
+    "file": "audio/music/gg-lofi-90bpm.mp3",
+    "volume": 0.16,
+    "duckedVolume": 0.06
+  },
+  "brand": {
+    "logo": null,
+    "handle": "@growthgrantha"
+  },
+  "scenes": [
+    {
+      "id": "compare",
+      "type": "bars",
+      "transition": "none",
+      "narration": "बैंक बचत, फिक्स डिपोजिट र म्युचुअल फन्ड।",
+      "data": {
+        "heading": "महिनाको १० हजार, १० वर्षमा",
+        "bars": [
+          {
+            "label": "बचत खाता",
+            "value": 1472498,
+            "display": "14.7 लाख",
+            "color": "bronze",
+            "on": "बैंक"
+          },
+          {
+            "label": "FD",
+            "value": 1730848,
+            "display": "17.3 लाख",
+            "color": "green",
+            "on": "फिक्स"
+          },
+          {
+            "label": "म्युचुअल फन्ड",
+            "value": 2048450,
+            "display": "20.5 लाख",
+            "color": "gold",
+            "on": "म्युचुअल"
+          }
+        ],
+        "subtitleY": 1640,
+        "note": "*४%, ७%, १०% वार्षिक प्रतिफल मानिएको, ग्यारेन्टी होइन"
+      }
+    },
+    {
+      "id": "tips",
+      "type": "tip",
+      "transition": "slide-up",
+      "narration": "तलब आउनेबित्तिकै पहिले बचत छुट्याउनुहोस्, अनि मात्र खर्च।",
+      "data": {
+        "heading": "एउटा कडा टिप",
+        "icon": "tip",
+        "points": [
+          {
+            "text": "पहिले बचत",
+            "on": "पहिले",
+            "color": "gold"
+          },
+          {
+            "text": "अनि मात्र खर्च",
+            "on": "खर्च",
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "id": "move",
+      "type": "transfer",
+      "transition": "iris",
+      "narration": "हरेक महिना दस हजार बचत खातामा सार्नुहोस्।",
+      "data": {
+        "from": {
+          "label": "तलब खाता",
+          "amount": "Rs 50,000"
+        },
+        "to": {
+          "label": "बचत खाता",
+          "amount": "+ Rs 10,000"
+        },
+        "on": "बचत",
+        "caption": "Auto-transfer = पक्का बचत"
+      }
+    },
+    {
+      "id": "warn",
+      "type": "points",
+      "transition": "fade",
+      "narration": "ध्यान दिनुहोस्: क्रेडिट कार्डको ब्याज धेरै महँगो हुन्छ।",
+      "data": {
+        "heading": "सावधान!",
+        "icon": "warn",
+        "points": [
+          {
+            "text": "क्रेडिट कार्ड ब्याज ३६%+",
+            "on": "क्रेडिट",
+            "color": "red"
+          }
+        ]
+      }
+    }
+  ]
+}

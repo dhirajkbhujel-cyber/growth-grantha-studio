@@ -1,0 +1,45 @@
+{
+ "source": "align-phrase",
+ "words": [
+  {
+   "text": "महिनाको",
+   "startMs": 0,
+   "endMs": 612
+  },
+  {
+   "text": "दस",
+   "startMs": 612,
+   "endMs": 841
+  },
+  {
+   "text": "हजार",
+   "startMs": 841,
+   "endMs": 1236
+  },
+  {
+   "text": "बचत,",
+   "startMs": 1236,
+   "endMs": 1579
+  },
+  {
+   "text": "दस",
+   "startMs": 1736,
+   "endMs": 1960
+  },
+  {
+   "text": "वर्षमा",
+   "startMs": 1960,
+   "endMs": 2508
+  },
+  {
+   "text": "बीस",
+   "startMs": 2508,
+   "endMs": 2782
+  },
+  {
+   "text": "लाख!",
+   "startMs": 2782,
+   "endMs": 3056
+  }
+ ]
+}
