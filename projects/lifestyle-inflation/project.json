@@ -16,6 +16,10 @@
     "volume": 0.13,
     "duckedVolume": 0.045
   },
+  "sfx": {
+    "level": 0.8,
+    "transition": 0.35
+  },
   "brand": {
     "logo": null,
     "handle": "@growthgrantha"

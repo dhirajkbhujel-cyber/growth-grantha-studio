@@ -27,6 +27,8 @@ export const useV = <T,>(vertical: T, horizontal: T): T => (useLayout().vertical
 // ---------------------------------------------------------------- timeline
 const TimelineCtx = createContext<Timeline | null>(null);
 export const TimelineProvider = TimelineCtx.Provider;
+/** timeline or null (safe outside the video, e.g. in stills) */
+export const useMaybeTimeline = (): Timeline | null => useContext(TimelineCtx);
 export const useTimeline = (): Timeline => {
   const t = useContext(TimelineCtx);
   if (!t) throw new Error('No timeline');
