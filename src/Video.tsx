@@ -6,6 +6,7 @@ import {wipe} from '@remotion/transitions/wipe';
 import {iris} from '@remotion/transitions/iris';
 import {AbsoluteFill, Audio, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Background, GrainPreload} from './components/Background';
+import {LightBackground} from './components/LightBackground';
 import {Camera, ProgressBar, whip} from './components/fx';
 import {Logo} from './components/Logo';
 import {Subtitles} from './components/Subtitles';
@@ -75,7 +76,8 @@ const Watermark: React.FC<{tl: Timeline}> = ({tl}) => {
   const frame = useCurrentFrame();
   const L = useLayout();
   const cur = tl.scenes.find((s) => frame >= s.from && frame < s.from + s.durationInFrames);
-  if (cur?.type === 'cta') return null; // big logo is on screen there
+  if (cur?.type === 'cta' || cur?.data?.hideWatermark) return null;
+  if (cur?.data?.hideWatermarkLast && frame > cur.from + cur.durationInFrames - Number(cur.data.hideWatermarkLast)) return null; // big logo is on screen there
   const size = L.vertical ? 112 : 96;
   return (
     <div style={{position: 'absolute', top: L.vertical ? 90 : 36, right: L.vertical ? 40 : 40, opacity: 0.95}}>
@@ -116,7 +118,7 @@ export const GrowthGranthaVideo: React.FC<VideoProps> = ({timeline}) => {
     <TimelineProvider value={tl}>
       <AbsoluteFill>
         <GrainPreload />
-        <Background />
+        {tl.theme === 'light' ? <LightBackground /> : <Background />}
         <TransitionSeries>{series}</TransitionSeries>
         <Subtitles />
         <Watermark tl={tl} />

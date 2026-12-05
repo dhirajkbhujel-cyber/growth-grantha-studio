@@ -21,6 +21,8 @@ SR = 44100
 PROGRESSIONS = {
     "lofi": [[57, 60, 64, 67], [53, 57, 60, 64], [48, 52, 55, 59], [55, 59, 62, 64]],
     "bright": [[48, 52, 55, 59], [55, 59, 62, 66], [57, 60, 64, 67], [53, 57, 60, 65]],
+    # I - V - vi - IV, open voicings: hopeful "financial journey" feel
+    "inspire": [[48, 55, 60, 64], [43, 50, 59, 62], [45, 52, 57, 60], [41, 48, 57, 60]],
 }
 
 
@@ -88,16 +90,21 @@ def build(style, bpm, bars, seed):
             add(L, bass, s)
             add(R, bass, s)
         # --- electric-piano style arpeggio (8th notes, some skipped for groove)
-        pattern = [0, 2, 1, 3, 2, 1, 3, 2]
+        pattern = [0, 1, 2, 3, 2, 1, 2, 3] if style == "inspire" else [0, 2, 1, 3, 2, 1, 3, 2]
         for i, k in enumerate(pattern):
             if style == "lofi" and rng.random() < 0.18:
                 continue
             note = chord[k] + 12
-            n = int(beat * 1.5 * SR)
+            n = int(beat * (2.2 if style == "inspire" else 1.5) * SR)
             t = np.arange(n) / SR
             f = hz(note)
-            tone = np.sin(2 * np.pi * f * t) + 0.35 * np.sin(4 * np.pi * f * t) * np.exp(-t * 9)
-            tone *= np.exp(-t * 3.2) * (0.05 + 0.015 * rng.random())
+            if style == "inspire":  # piano-like: bright attack, harmonics decaying faster
+                tone = (np.sin(2 * np.pi * f * t) + 0.5 * np.sin(4 * np.pi * f * t) * np.exp(-t * 5)
+                        + 0.25 * np.sin(6 * np.pi * f * t) * np.exp(-t * 8) + 0.1 * np.sin(8 * np.pi * f * t) * np.exp(-t * 12))
+                tone *= np.exp(-t * 2.4) * np.minimum(1, t / 0.004) * (0.045 + 0.01 * rng.random())
+            else:
+                tone = np.sin(2 * np.pi * f * t) + 0.35 * np.sin(4 * np.pi * f * t) * np.exp(-t * 9)
+                tone *= np.exp(-t * 3.2) * (0.05 + 0.015 * rng.random())
             s = t0 + int((i * 0.5 * beat + rng.normal(0, 0.006)) * SR)  # tiny humanise
             pan = 0.3 + 0.4 * rng.random()
             add(L, tone * (1 - pan), s)
@@ -111,7 +118,7 @@ def build(style, bpm, bars, seed):
             s = t0 + int(k * beat * SR)
             add(L, kick, s)
             add(R, kick, s)
-        for k in [1, 3]:
+        for k in ([] if style == "inspire" else [1, 3]):
             n = int(0.12 * SR)
             t = np.arange(n) / SR
             rim = (rng.standard_normal(n) * 0.5 + np.sin(2 * np.pi * 900 * t)) * np.exp(-t * 45) * 0.05
@@ -121,6 +128,8 @@ def build(style, bpm, bars, seed):
         for k in range(8):
             n = int(0.05 * SR)
             hat = np.diff(rng.standard_normal(n + 1)) * np.exp(-np.arange(n) / SR * 90) * (0.018 if k % 2 else 0.01)
+            if style == "inspire":
+                hat *= 0.5
             s = t0 + int((k * 0.5 + (0.04 if k % 2 else 0)) * beat * SR)  # light swing
             add(L, hat * 0.8, s)
             add(R, hat, s)

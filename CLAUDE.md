@@ -36,6 +36,8 @@ the user in romanized Nepali; all on-screen text and voice-over are in Devanagar
 - Premium effects live in `src/components/fx.tsx` (KineticText, Glass, Burst, Ring, Camera, ProgressBar,
   whip transition). Reuse them in new scenes instead of plain fades.
 - Keep content clear of the TikTok right rail (x > 950) and bottom UI (y > 1650) in 9:16.
+- Story videos with characters: `theme: "light"`, reuse `CAST` + `Person`, `story/kit.tsx` and `story/props.tsx`;
+  time every action with `useAt()` on the real spoken word. Check `npm run stills` sheets before the full render.
 
 ## Layout
 - `projects/<slug>/project.json`: the script and scene data (source of truth)

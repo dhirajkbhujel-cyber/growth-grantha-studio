@@ -28,3 +28,23 @@ export const outline = (px: number, c: string = C.stroke, glow = '0 6px 18px rgb
   }
   return [...parts, glow].join(', ');
 };
+
+/** Light "premium white" palette (project.json "theme": "light"). */
+export const LC = {
+  bg1: '#FBFAF6',
+  bg2: '#EEF3EC',
+  ink: '#13241A',
+  muted: '#5E6E63',
+  emerald: '#0E9F6E',
+  emeraldDeep: '#05603A',
+  emeraldSoft: '#D5F2E4',
+  gold: '#E3A008',
+  goldDeep: '#A86B00',
+  goldSoft: '#FDF1C7',
+  red: '#E5484D',
+  redSoft: '#FDE2E1',
+  blue: '#2F6FD6',
+  card: '#FFFFFF',
+  line: 'rgba(19,36,26,0.10)',
+  shadow: '0 18px 40px rgba(19,36,26,0.12), 0 4px 10px rgba(19,36,26,0.06)',
+} as const;

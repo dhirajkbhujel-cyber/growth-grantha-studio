@@ -16,7 +16,8 @@
     "render": "bash scripts/render.sh",
     "verify": "bash scripts/verify.sh",
     "make": "bash scripts/make-video.sh",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "stills": "node scripts/stills.mjs"
   },
   "dependencies": {
     "@remotion/cli": "4.0.548",

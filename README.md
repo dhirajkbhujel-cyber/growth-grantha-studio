@@ -72,6 +72,25 @@ again to get the final `..._SFX.mp4`, timed to your voice.
 - Mascot expressions: `happy | worried | wow | wave | think`.
 - To add a scene type, create `src/scenes/MyScene.tsx` (use `useScene`, `useLayout`, `useCue`) and register it in `src/scenes/index.ts`.
 
+## Illustrated story videos (light theme, characters)
+
+For narrative videos (e.g. `projects/lifestyle-inflation`) set `"theme": "light"` in project.json:
+premium off-white background, dark-ink subtitles with an emerald active word.
+
+Reusable building blocks:
+
+| file | what |
+|---|---|
+| `src/components/people/Person.tsx` | flat 2D character: poses (idle, phone, celebrate, shocked, wave, handshake, point, typing, thinking, holdBox, thumbsUp, armsCrossed, present, handsOnHips) blended over keys, expressions with auto-blink, walk/run cycles, sit, hand items, `dim` for "years later" |
+| `src/components/people/characters.ts` | fixed cast so people look identical everywhere: `employee`, `ramesh` (blue shirt), `suresh` (emerald shirt), `wife`, `child` |
+| `src/components/story/kit.tsx` | `useAt()` (frame where a word is spoken: `at('लाख')`, `at('Salary', 2)`), `Head`/`Hi` headlines, `At` pop-in, `Tag`, `Toast` bank notification, `NameTag`, `Wipe` (in-scene diagonal wipe), `Zoom`, `Sparkles`, `useShake` |
+| `src/components/story/props.tsx` | BankCard, Jar, Bag, Bill, Gadget, Bike, PhoneBox, HandPhone, Desk+laptop, OfficeBackdrop, Elevator, Treadmill, Tank (leaking or filling), House, GoldBars, ChartIcon, Sun, Tree, Season |
+| `src/scenes/lifestyle/Act1-3.tsx` | the 9 `li-*` scenes of the Lifestyle Inflation video: templates to copy for the next story |
+
+Check frames quickly before a full render: `npm run stills -- <slug> 10,120,300,600` writes
+`out/stills/<slug>/sheet.png`. Render only the vertical version: `npm run render -- <slug> reels --no-thumbs`.
+`npx remotion still CastSheet out/cast.png` shows every character, pose and expression.
+
 ## Project settings
 
 ```jsonc

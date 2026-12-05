@@ -5,10 +5,10 @@ Maps the narration text in project.json onto the speech detected in the
 recording:
   1. ffmpeg silencedetect finds speech regions (pauses split them).
   2. The script is split into phrases (at , । ? ! : and at scene ends).
-  3. Hierarchical: scenes are matched to the speech separated by the LONGEST
-     pauses, then phrases inside each scene the same way, then words get time
-     proportional to their spoken length (pauses skipped). Where a level has
-     fewer pauses than units, words are spread over the speech time.
+  3. Hierarchical: scenes, then sentences, then phrases are matched to the
+     speech regions by dynamic programming (each unit's speech duration should
+     match its share of the script; cuts prefer long pauses). Words then get
+     time proportional to their spoken length (pauses skipped).
 
 Usually within ~150-250 ms: fine for word-highlight captions. For exact timing
 use whisper (npm run transcribe).
@@ -95,22 +95,58 @@ def warp(words, regions):
         w["endMs"] = round(at(acc / total) * 1000)
 
 
-def merge_to(regions, n):
-    """Merge the shortest pauses until there are n regions. Returns groups of original regions."""
-    groups = [[r] for r in regions]
-    while len(groups) > n:
-        gaps = [groups[i + 1][0][0] - groups[i][-1][1] for i in range(len(groups) - 1)]
-        i = gaps.index(min(gaps))
-        groups[i:i + 2] = [groups[i] + groups[i + 1]]
-    return groups
+SENTENCE_END = re.compile(r"[।!?]$")
 
 
-def split_units(words, by_scene):
+def segment_dp(regions, units):
+    """Split the speech regions (in order) into len(units) contiguous groups so each
+    group's speech duration matches the unit's expected share (by spoken length),
+    preferring to split at long pauses. Returns a list of region groups."""
+    R, K = len(regions), len(units)
+    w = [sum(weight(x["text"]) for x in u) for u in units]
+    speech = [b - a for a, b in regions]
+    total_w, total_s = sum(w), sum(speech)
+    expect = [total_s * x / total_w for x in w]
+    pre = [0.0]
+    for d in speech:
+        pre.append(pre[-1] + d)
+    gap_after = [regions[i + 1][0] - regions[i][1] for i in range(R - 1)] + [0.0]
+    INF = float("inf")
+    best = [[INF] * (R + 1) for _ in range(K + 1)]
+    back = [[0] * (R + 1) for _ in range(K + 1)]
+    best[0][0] = 0.0
+    for k in range(1, K + 1):
+        for j in range(k, R - (K - k) + 1):
+            for i in range(k - 1, j):
+                if best[k - 1][i] == INF:
+                    continue
+                d = pre[j] - pre[i]
+                cost = ((d - expect[k - 1]) / max(expect[k - 1], 0.3)) ** 2
+                if k < K:
+                    cost -= 1.5 * min(gap_after[j - 1], 1.2)  # reward cutting at a long pause
+                c = best[k - 1][i] + cost
+                if c < best[k][j]:
+                    best[k][j], back[k][j] = c, i
+    groups, j = [], R
+    for k in range(K, 0, -1):
+        i = back[k][j]
+        groups.append(regions[i:j])
+        j = i
+    return groups[::-1]
+
+
+def split_units(words, level):
+    """level 0: scenes, 1: sentences (। ! ?), 2: phrases (, : ;)"""
     units, cur = [], []
     for i, w in enumerate(words):
         cur.append(w)
         nxt = words[i + 1] if i + 1 < len(words) else None
-        brk = (nxt and nxt["scene"] != w["scene"]) if by_scene else bool(PHRASE_END.search(w["text"]))
+        if level == 0:
+            brk = bool(nxt and nxt["scene"] != w["scene"])
+        elif level == 1:
+            brk = bool(SENTENCE_END.search(w["text"]))
+        else:
+            brk = bool(PHRASE_END.search(w["text"]))
         if brk:
             units.append(cur)
             cur = []
@@ -120,22 +156,19 @@ def split_units(words, by_scene):
 
 
 def align_level(words, regions, level):
-    """level 0: scenes -> level 1: phrases -> level 2: words (proportional)."""
-    if level >= 2:
+    """scenes -> sentences -> phrases -> words (proportional, pauses skipped)."""
+    if level >= 3:
         warp(words, regions)
         return "word"
-    units = split_units(words, by_scene=(level == 0))
+    units = split_units(words, level)
     if len(units) == 1:
         return align_level(words, regions, level + 1)
     if len(regions) >= len(units):
-        # the longest pauses separate the units (speakers pause most between sections)
-        modes = [align_level(u, g, level + 1) for u, g in zip(units, merge_to(regions, len(units)))]
-        return "scene" if level == 0 else ("phrase" if all(m != "warp" for m in modes) else "mixed")
-    if level == 0:
-        # fewer pauses than scenes: can't anchor scenes, try phrases over everything
-        return align_level(words, regions, 1)
-    warp(words, regions)
-    return "warp"
+        for u, g in zip(units, segment_dp(regions, units)):
+            align_level(u, g, level + 1)
+        return "dp"
+    # fewer pauses than units at this level: try the next finer level, else spread
+    return align_level(words, regions, level + 1) if level < 2 else (warp(words, regions) or "warp")
 
 
 def align(words, audio):

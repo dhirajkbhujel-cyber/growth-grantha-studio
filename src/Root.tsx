@@ -2,6 +2,7 @@ import React from 'react';
 import {CalculateMetadataFunction, Composition, continueRender, delayRender, staticFile, Still} from 'remotion';
 import {fontsLoaded} from './lib/fonts';
 import {Thumbnail} from './Thumbnail';
+import {CastSheet} from './dev/CastSheet';
 import type {Timeline, VideoProps} from './types';
 import {GrowthGranthaVideo} from './Video';
 
@@ -47,6 +48,7 @@ export const RemotionRoot: React.FC = () => (
     />
     {/* Thumbnails */}
     <Still id="ThumbYouTube" component={Thumbnail} width={1280} height={720} defaultProps={defaultProps} calculateMetadata={loadTimeline} />
+    <Still id="CastSheet" component={CastSheet} width={1080} height={1920} />
     <Still id="ThumbTikTok" component={Thumbnail} width={1080} height={1920} defaultProps={defaultProps} calculateMetadata={loadTimeline} />
   </>
 );

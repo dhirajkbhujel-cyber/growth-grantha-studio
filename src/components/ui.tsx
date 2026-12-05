@@ -102,7 +102,7 @@ export const useCountUp = (to: number, at: number, dur = 30, from = 0) => {
   return from + (to - from) * eased;
 };
 
-export type SfxName = 'whoosh' | 'pop' | 'ding' | 'tick' | 'coin' | 'rise';
+export type SfxName = 'whoosh' | 'pop' | 'ding' | 'tick' | 'coin' | 'rise' | 'notify' | 'impact' | 'engine' | 'cash' | 'pay';
 
 /** One-shot sound effect at a scene-relative frame. Kept well under the voice. */
 export const Sfx: React.FC<{name: SfxName; at: number; volume?: number}> = ({name, at, volume = 0.3}) => (

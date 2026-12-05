@@ -20,6 +20,7 @@ PROPS="{\"slug\":\"$SLUG\"}"
 # Split CPU between the two parallel renders
 CORES=$(node -e "console.log(require('os').cpus().length)")
 HALF=$(( CORES > 1 ? CORES / 2 : 1 ))
+[[ "$WHICH" != "both" ]] && HALF=$CORES   # one render gets every core
 
 # bundle once, then both renders share it (faster, no webpack cache race)
 BUNDLE=".cache/bundle"

@@ -1,7 +1,7 @@
 import React, {useMemo} from 'react';
 import {spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import {useLayout, useTimeline} from '../lib/context';
-import {C, FONT, outline} from '../theme';
+import {C, FONT, LC, outline} from '../theme';
 
 type W = {text: string; startMs: number; endMs: number; scene: number};
 type Line = {words: W[]; startMs: number; endMs: number; scene: number};
@@ -74,6 +74,7 @@ export const Subtitles: React.FC = () => {
   const lineFrame = Math.round((line.startMs / 1000) * fps);
   const enter = spring({frame: frame - lineFrame + 2, fps, config: {damping: 14, stiffness: 220}});
   const size = L.vertical ? 76 : 64;
+  const light = tl.theme === 'light';
 
   return (
     <div
@@ -102,11 +103,11 @@ export const Subtitles: React.FC = () => {
               fontWeight: 800,
               fontSize: size,
               lineHeight: 1.35,
-              color: active ? C.gold : C.white,
+              color: light ? (active ? LC.emerald : LC.ink) : active ? C.gold : C.white,
 
               display: 'inline-block',
               transform: `scale(${popS})`,
-              textShadow: outline(size * 0.085, C.stroke, '0 6px 16px rgba(0,0,0,0.55)'),
+              textShadow: light ? outline(size * 0.09, '#FFFFFF', '0 6px 18px rgba(19,36,26,0.18)') : outline(size * 0.085, C.stroke, '0 6px 16px rgba(0,0,0,0.55)'),
               margin: active ? `0 ${size * 0.06}px` : 0,
             }}
           >

@@ -1,0 +1,90 @@
+{
+  "slug": "lifestyle-inflation",
+  "topic": "LifestyleInflation",
+  "title": "Lifestyle Inflation",
+  "fps": 30,
+  "theme": "light",
+  "timing": {
+    "leadSec": 0.3,
+    "endHoldSec": 3.0,
+    "transitionFrames": 12,
+    "cutBeforeWordSec": 0.3
+  },
+  "music": {
+    "file": "audio/music/gg-inspire-84bpm.mp3",
+    "bpm": 84,
+    "volume": 0.13,
+    "duckedVolume": 0.045
+  },
+  "brand": {
+    "logo": null,
+    "handle": "@growthgrantha"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "li-hook",
+      "narration": "पहिले तपाईंको Salary ३० हजार थियो, महिनाको ५ हजार बचाउनुहुन्थ्यो। आज Salary एक लाख पुग्यो, तर महिनाको अन्त्यमा बैंक खातामा पैसा छैन!",
+      "transition": "none",
+      "data": {}
+    },
+    {
+      "id": "s02",
+      "type": "li-trap",
+      "narration": "त्यसो भए तपाईंको आम्दानी बढ्यो कि गरिबी? Finance मा यसलाई Lifestyle Inflation भनिन्छ।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s03",
+      "type": "li-friends",
+      "narration": "रमेश र सुरेश दुई साथी थिए। दुवैको Salary ५० हजारबाट बढेर एक लाख पुग्यो।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s04",
+      "type": "li-decisions",
+      "narration": "रमेशले नयाँ बाइक किन्यो, महँगो फोन किन्यो, आफ्नो Lifestyle Upgrade गर्‍यो। तर सुरेशले बढेको Salary मध्ये ३० हजार हरेक महिना Invest गर्न थाल्यो।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s05",
+      "type": "li-reveal",
+      "narration": "यदि सुरेशले वार्षिक १२ प्रतिशतको औसत प्रतिफल पायो भने, २० वर्षमा उसको Investment करिब ३ करोड पुग्न सक्छ।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s06",
+      "type": "li-contrast",
+      "narration": "रमेशले आफ्नो आजको जीवन Upgrade गर्‍यो। सुरेशले आफ्नो भविष्य Upgrade गर्‍यो।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s07",
+      "type": "li-solution",
+      "narration": "यसको अर्थ जीवनमा रमाइलो नगर्नु भन्ने होइन। Salary बढ्दा बढेको रकमको कम्तीमा आधा हिस्सा Saving र Investment मा छुट्याउने बानी बसाल्नुहोस्।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s08",
+      "type": "li-wisdom",
+      "narration": "किनकि धनी बन्ने कुरा तपाईंले कति कमाउनुहुन्छ भन्नेमा मात्र निर्भर हुँदैन। तपाईंले कमाएको पैसामध्ये कति पैसा आफ्नो भविष्यका लागि राख्नुहुन्छ भन्नेमा पनि निर्भर हुन्छ।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s09",
+      "type": "li-ending",
+      "narration": "Salary बढ्नु Career Growth हो। तर सम्पत्ति बढ्नु Financial Growth हो। यी दुईबीचको फरक बुझ्नुहोस्।",
+      "transition": "whip",
+      "data": {
+        "hideWatermarkLast": 90
+      }
+    }
+  ]
+}

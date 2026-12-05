@@ -25,7 +25,8 @@ export type Timeline = {
   voiceMode: 'continuous' | 'per-scene' | 'none'; // none = preview, no voice-over imported yet
   wordSource: string;
   voices: {src: string; fromFrame: number; durationSec: number}[];
-  music: {file: string; volume?: number; duckedVolume?: number} | null;
+  music: {file: string; volume?: number; duckedVolume?: number; bpm?: number} | null;
+  theme?: 'dark' | 'light';
   brand: {logo?: string | null; handle?: string};
   thumbnail?: Record<string, any>;
   scenes: TimelineScene[];

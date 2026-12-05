@@ -169,7 +169,9 @@ const out = scenesIn.map((s, i) => {
     if (!o || typeof o !== 'object') return;
     for (const [k, v] of Object.entries(o)) {
       if ((k === 'on' || /On$/.test(k)) && typeof v === 'string') {
-        const hit = words.find((w) => norm(w.text).includes(norm(v)));
+        // "word" = first occurrence, "word@2" = second occurrence in this scene
+        const [needle, nth] = v.split('@');
+        const hit = words.filter((w) => norm(w.text).includes(norm(needle)))[Number(nth || 1) - 1];
         if (!hit) console.warn(`  ! scene "${s.id}": cue word "${v}" not found in narration - using fallback timing`);
         cues[v] = hit ? hit.startMs : null;
       } else visit(v);
@@ -202,6 +204,7 @@ const timeline = {
   voices,
   music: proj.music ?? null,
   brand: proj.brand ?? {},
+  theme: proj.theme ?? 'dark',
   thumbnail: proj.thumbnail ?? null,
   scenes: out,
 };
