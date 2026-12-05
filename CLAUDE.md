@@ -46,7 +46,10 @@ the user in romanized Nepali; all on-screen text and voice-over are in Devanagar
 - Copy in `BRAND` (`src/theme.ts`): tagline "वित्तीय निर्णय, बुझेर गरौं।", "Finance • Business • Growth",
   footer "थप व्यावहारिक वित्तीय ज्ञानका लागि", Follow / Subscribe / Like / Share.
 
-## Creator avatar (the user's own illustrated portrait; they asked for it in every video where it helps)
+## Creator avatar (the user's own illustrated portrait)
+- **OFF by default. Do not add the avatar or lip-sync to any video unless the user explicitly asks for it
+  for that video.** No `"avatar"` key in project.json otherwise. Don't suggest it unprompted either.
+- When the user does ask, follow the rules below.
 - Art: `public/brand/avatar.png` (original in `public/brand/reference/`). Component: `src/components/avatar/Avatar.tsx`.
 - **Lip-sync to the voice-over is mandatory** whenever the avatar is on screen: `AvatarTrack` opens the mouth from
   the real audio loudness of the user's recording, frame by frame (jaw drop + mouth interior + teeth). Never show
@@ -55,7 +58,7 @@ the user in romanized Nepali; all on-screen text and voice-over are in Devanagar
   `"avatar": {"keys": [{"scene": "s01", "mode": "quarter", "pos": "bl"}, {"scene": "s02", "word": "Finance", "mode": "hidden"}]}`
   - modes: `hidden` | `small` (corner badge) | `quarter` | `half` | `full` (full screen, creator talking to camera)
   - positions: `tl` `tr` `bl` `br` `left` `right` `center` `bottom`; changes animate smoothly (move/scale/slide).
-  - Typical use: `full`/`half` for the hook, opinions and the CTA; `small`/`quarter` in a corner while charts or
+  - When asked, typical use: `full`/`half` for the hook, opinions and the CTA; `small`/`quarter` in a corner while charts or
     character scenes explain; `hidden` when the visual needs the whole screen.
 - Keep it out of the TikTok right rail / bottom UI (the boxes already respect them) and don't cover the scene's
   key number. With `half`/`full` at the bottom, move subtitles up for that scene (`data.subtitleY`, e.g. 420).
