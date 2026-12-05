@@ -76,7 +76,6 @@ export const MaLesson: React.FC = () => {
     {x0: 300, y0: 1420, r0: 12, x1: 650, y1: 600},
     {x0: 760, y0: 1460, r0: -16, x1: 850, y1: 600},
   ];
-  const ram = 1 - ramp(f, tOwn - 10, tOwn + 4);
   return (
     <AbsoluteFill>
       <LightBackground tint="gold" />
@@ -105,11 +104,12 @@ export const MaLesson: React.FC = () => {
         <path d="M230 790 L850 790" stroke={LC.gold} strokeWidth="6" strokeLinecap="round" strokeDasharray={`${ramp(f, tFI + 30, tFI + 56) * 620} 999`} />
       </svg>
       <Ring x={540} y={600} at={tUse} c={LC.gold} size={700} />
-      {ram > 0 && (
-        <div style={{opacity: ram}}>
-          <Person look={R} x={540} y={1600} size={420} seed={30} poses={[{at: 0, pose: 'shocked'}, {at: tFI + 20, pose: 'thinking'}, {at: tNot, pose: 'present'}]} exprs={[{at: 0, expr: 'surprised'}, {at: tFI + 20, expr: 'thinking'}, {at: tNot, expr: 'happy'}]} />
-        </div>
-      )}
+      <Person look={R} x={540} y={1440} size={420} seed={30} poses={[{at: 0, pose: 'shocked'}, {at: tFI + 20, pose: 'thinking'}, {at: tNot, pose: 'present'}, {at: tOwn, pose: 'thumbsUp'}]} exprs={[{at: 0, expr: 'surprised'}, {at: tFI + 20, expr: 'thinking'}, {at: tNot, expr: 'happy'}, {at: tOwn, expr: 'confident'}]} />
+      <At at={tOwn} x={800} y={1080}>
+        <Tag bg={LC.emerald} size={36}>
+          सही उपयोग ✓
+        </Tag>
+      </At>
       <Sfx name="whoosh" at={tFI + 6} volume={0.15} />
       <Sfx name="ding" at={tFI + 34} volume={0.2} />
       <Sfx name="pop" at={tNot - 4} volume={0.16} />
@@ -164,6 +164,7 @@ export const MaEnding: React.FC = () => {
           GROWTH GRANTHA
         </Tag>
       </At>
+      <Person look={R} x={540} y={1440} size={400} seed={31} poses={[{at: 0, pose: 'present'}, {at: tBut, pose: 'thinking'}, {at: tCalc, pose: 'thumbsUp'}]} exprs={[{at: 0, expr: 'smile'}, {at: tBut, expr: 'thinking'}, {at: tCalc, expr: 'confident'}]} />
       <EndCard p={brand} />
       <Sfx name="pop" at={tName} volume={0.16} />
       <Sfx name="whoosh" at={tBut} volume={0.15} />

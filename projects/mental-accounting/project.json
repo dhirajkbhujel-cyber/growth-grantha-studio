@@ -93,9 +93,7 @@
       "type": "ma-lesson",
       "narration": "किनकि Financial Intelligence भनेको पैसा जम्मा गर्नु मात्र होइन। आफ्नै पैसाको सही उपयोग गर्न जान्नु पनि हो।",
       "transition": "whip",
-      "data": {
-        "subtitleY": 900
-      }
+      "data": {}
     },
     {
       "id": "s11",
@@ -103,25 +101,8 @@
       "narration": "पैसालाई नाम दिनुहोस्। तर निर्णय गर्दा नाम होइन, हिसाब हेर्नुहोस्!",
       "transition": "whip",
       "data": {
-        "hideWatermarkLast": 90,
-        "subtitleY": 900
+        "hideWatermarkLast": 90
       }
     }
-  ],
-  "avatar": {
-    "keys": [
-      {
-        "scene": "s10",
-        "word": "आफ्नै",
-        "mode": "half",
-        "pos": "bottom"
-      },
-      {
-        "scene": "s11",
-        "frame": 2362,
-        "mode": "hidden",
-        "pos": "bottom"
-      }
-    ]
-  }
+  ]
 }
