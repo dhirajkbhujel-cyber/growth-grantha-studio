@@ -34,7 +34,16 @@ export const Mascot: React.FC<Props> = ({expression = 'happy', size, talking = f
   let dx = 0;
   let dy = 0;
   let rot = 0;
-  if (expression === 'happy' || expression === 'wave') dy = -Math.abs(Math.sin(f / 5.5)) * size * 0.05;
+  // squash & stretch: stretch while the entry spring overshoots, squash as it settles
+  let sx = pop - (pop - 1) * 0.5;
+  let sy = pop + (pop - 1) * 0.9;
+  if (expression === 'happy' || expression === 'wave') {
+    const hop = Math.abs(Math.sin(f / 5.5));
+    dy = -hop * size * 0.05;
+    const contact = Math.max(0, 1 - hop * 4); // 1 at the moment it lands
+    sx *= 1 + 0.07 * contact;
+    sy *= 1 - 0.07 * contact;
+  }
   if (expression === 'worried') {
     dx = Math.sin(f * 1.3) * size * 0.012;
     rot = Math.sin(f / 9) * 3;
@@ -116,7 +125,7 @@ export const Mascot: React.FC<Props> = ({expression = 'happy', size, talking = f
       style={{
         width: size * 0.84,
         height: size,
-        transform: `translate(${dx}px, ${dy}px) scale(${pop}) rotate(${rot}deg) ${flip ? 'scaleX(-1)' : ''}`,
+        transform: `translate(${dx}px, ${dy}px) scale(${sx}, ${sy}) rotate(${rot}deg) ${flip ? 'scaleX(-1)' : ''}`,
         transformOrigin: '50% 90%',
         ...style,
       }}

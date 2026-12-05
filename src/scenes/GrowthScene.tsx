@@ -1,10 +1,11 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {CoinFly, LineChart} from '../components/charts';
+import {Burst, Ring} from '../components/fx';
 import {Mascot} from '../components/Mascot';
 import {Pill, PopIn, Sfx, Txt, useCountUp, usePunch} from '../components/ui';
 import {useCue, useIsTalking, useLayout, useScene} from '../lib/context';
-import {devDigits, rs, sipFutureValue} from '../lib/format';
+import {devDigits, lakhLabel, rs, sipFutureValue} from '../lib/format';
 import {C} from '../theme';
 
 /**
@@ -53,9 +54,18 @@ export const GrowthScene: React.FC = () => {
       </div>
       <div style={{position: 'absolute', left: chart.x, top: chart.y}}>
         <PopIn at={4} from="up">
-          <LineChart width={chart.w} height={chart.h} values={values} compare={invested} at={lineAt} dur={lineDur} xLabels={xl} />
+          <LineChart width={chart.w} height={chart.h} values={values} compare={invested} at={lineAt} dur={lineDur} xLabels={xl} tag={(v) => (v < 1e5 ? rs(v) : lakhLabel(v))} />
         </PopIn>
       </div>
+      {(() => {
+        const c = V ? {x: L.W / 2, y: 1240} : {x: 1500, y: 420};
+        return (
+          <>
+            <Ring x={c.x} y={c.y} at={revealAt} size={V ? 900 : 760} />
+            <Burst x={c.x} y={c.y} at={revealAt} count={24} spread={1.1} seed="growth" />
+          </>
+        );
+      })()}
       <CoinFly x0={L.W / 2} y0={V ? 320 : 130} x1={chart.x + 20} y1={chart.y + chart.h - 60} at={coinAt} size={V ? 80 : 70} />
       {V ? (
         <div style={{position: 'absolute', top: 1130, width: '100%'}}>{num}</div>

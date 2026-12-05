@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Render Full HD MP4s (+ thumbnails) for a project.
 #   npm run render -- <slug> [reels|youtube|both] [--no-thumbs]
-# Output: out/<slug>/GrowthGrantha_<topic>_Reels_9x16_SFX.mp4
+# Output: out/<slug>/GrowthGrantha_<topic>_Reels_9x16_SFX.mp4   (_PREVIEW-noVO before a voice-over is imported)
 #         out/<slug>/GrowthGrantha_<topic>_YouTube_16x9_SFX.mp4
 #         out/<slug>/thumb_youtube_v<N>.png, thumb_tiktok_v<N>.png
 set -euo pipefail
@@ -13,6 +13,8 @@ THUMBS=1; for a in "$@"; do [[ "$a" == "--no-thumbs" ]] && THUMBS=0; done
 
 node scripts/build-project.mjs "$SLUG"
 TOPIC=$(node -e "console.log(require('./public/projects/$SLUG/timeline.json').topic.replace(/[^\w-]+/g,'-'))")
+MODE=$(node -e "console.log(require('./public/projects/$SLUG/timeline.json').voiceMode)")
+SUFFIX="SFX"; [[ "$MODE" == "none" ]] && SUFFIX="PREVIEW-noVO"   # no voice-over imported yet
 OUT="out/$SLUG"; mkdir -p "$OUT"
 PROPS="{\"slug\":\"$SLUG\"}"
 # Split CPU between the two parallel renders
@@ -43,8 +45,8 @@ render_one () { # comp name
 
 START=$(date +%s)
 pids=()
-if [[ "$WHICH" == "reels" || "$WHICH" == "both" ]]; then render_one Reels "GrowthGrantha_${TOPIC}_Reels_9x16_SFX" & pids+=($!); fi
-if [[ "$WHICH" == "youtube" || "$WHICH" == "both" ]]; then render_one YouTube "GrowthGrantha_${TOPIC}_YouTube_16x9_SFX" & pids+=($!); fi
+if [[ "$WHICH" == "reels" || "$WHICH" == "both" ]]; then render_one Reels "GrowthGrantha_${TOPIC}_Reels_9x16_${SUFFIX}" & pids+=($!); fi
+if [[ "$WHICH" == "youtube" || "$WHICH" == "both" ]]; then render_one YouTube "GrowthGrantha_${TOPIC}_YouTube_16x9_${SUFFIX}" & pids+=($!); fi
 for p in "${pids[@]}"; do wait "$p"; done
 
 if [[ $THUMBS == 1 ]]; then

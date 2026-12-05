@@ -37,6 +37,29 @@ const readJson = (p, hint) => {
 };
 const timingHint = `run: npm run transcribe -- ${slug}  (offline: npm run align -- ${slug})`;
 
+// ---- music beat grid (cuts snap to the beat when the speech allows it)
+const bpm = proj.music?.bpm ?? null;
+const beat = bpm ? 60 / bpm : null;
+/** nearest beat to `t` inside [lo, hi]; t itself if no beat fits */
+const snapBeat = (t, lo, hi) => {
+  if (!beat) return t;
+  const cands = [Math.floor(t / beat), Math.ceil(t / beat)].map((k) => k * beat).filter((b) => b >= lo - 1e-6 && b <= hi + 1e-6);
+  return cands.length ? cands.sort((a, b) => Math.abs(a - t) - Math.abs(b - t))[0] : t;
+};
+
+// ---- preview pacing when no recording has been imported yet (no TTS: silent voice track)
+const PACE = {charsPerSec: 13, commaSec: 0.22, sentenceSec: 0.32, ...(proj.previewPacing ?? {})};
+const spoken = (w) => [...w].reduce((a, ch) => a + (/\p{L}/u.test(ch) ? 1 : /\p{M}/u.test(ch) ? 0.45 : /\p{N}/u.test(ch) ? 1.2 : 0), 0);
+const estimateWords = (text) => {
+  let t = 0;
+  return text.split(/\s+/).filter(Boolean).map((text) => {
+    const d = Math.max(0.18, spoken(text) / PACE.charsPerSec);
+    const w = {text, startMs: Math.round(t * 1000), endMs: Math.round((t + d) * 1000)};
+    t += d + (/[।!?]$/u.test(text) ? PACE.sentenceSec : /[,:;]$/u.test(text) ? PACE.commaSec : 0.04);
+    return w;
+  });
+};
+
 const fullVoice = path.join(pub, 'voice', 'full.mp3');
 const continuous = fs.existsSync(fullVoice);
 const scenesIn = proj.scenes;
@@ -44,6 +67,7 @@ let voices = [];
 let sceneTimes = []; // [{startSec, endSec, words (ms, video time)}]
 let wordSource = '';
 let report = '';
+let previewMode = false;
 
 if (continuous) {
   const voiceSec = probe(fullVoice);
@@ -66,7 +90,8 @@ if (continuous) {
     if (i === 0) return 0;
     const first = ws[0].startMs / 1000;
     const prevEnd = byScene[i - 1][byScene[i - 1].length - 1].endMs / 1000;
-    return lead + Math.min(first, Math.max(prevEnd, first - T.cutBeforeWordSec));
+    const target = Math.min(first, Math.max(prevEnd, first - T.cutBeforeWordSec));
+    return lead + snapBeat(lead + target, lead + prevEnd, lead + first) - lead;
   });
   sceneTimes = byScene.map((ws, i) => ({
     startSec: starts[i],
@@ -75,13 +100,23 @@ if (continuous) {
   }));
   report = `continuous voice-over ${voiceSec.toFixed(2)}s, lead ${lead.toFixed(2)}s, end hold ${endHold.toFixed(2)}s`;
 } else {
+  const hasVoice = scenesIn.every((s) => fs.existsSync(path.join(pub, 'voice', `${s.id}.mp3`)));
+  if (!hasVoice) {
+    console.warn(`  ! No voice-over imported (npm run import-voice -- ${slug}).`);
+    console.warn('    Building a PREVIEW: scenes paced from the script, no voice track. Outputs are marked _PREVIEW-noVO.');
+  }
   const per = scenesIn.map((s) => {
+    if (!hasVoice) {
+      const words = estimateWords(s.narration);
+      wordSource = 'script-estimate';
+      return {voiceSec: words[words.length - 1].endMs / 1000, words, preview: true};
+    }
     const voice = path.join(pub, 'voice', `${s.id}.mp3`);
-    if (!fs.existsSync(voice)) throw new Error(`No voice-over imported - run: npm run import-voice -- ${slug}`);
     const w = readJson(path.join(pub, 'words', `${s.id}.json`), timingHint);
     wordSource = w.source;
     return {voiceSec: probe(voice), words: w.words};
   });
+  previewMode = !hasVoice;
   let lead = T.leadSec;
   let tail = T.tailSec;
   let endHold = T.endHoldSec;
@@ -104,14 +139,24 @@ if (continuous) {
   }
   let cursor = 0;
   per.forEach((p, i) => {
+    if (i > 0) cursor = snapBeat(cursor, cursor, cursor + (beat ?? 0) * 0.99);
     const startSec = cursor;
     cursor += lead + p.voiceSec + tail + (i === per.length - 1 ? endHold : 0);
-    voices.push({src: `projects/${slug}/voice/${scenesIn[i].id}.mp3`, fromFrame: f(startSec + lead), durationSec: p.voiceSec});
+    if (!p.preview) voices.push({src: `projects/${slug}/voice/${scenesIn[i].id}.mp3`, fromFrame: f(startSec + lead), durationSec: p.voiceSec});
     const off = (startSec + lead) * 1000;
     sceneTimes.push({startSec, endSec: cursor, words: p.words.map((x) => ({text: x.text, startMs: x.startMs + off, endMs: x.endMs + off}))});
   });
-  if (proj.targetDurationSec && Math.abs(cursor - proj.targetDurationSec) < 0.01) sceneTimes[sceneTimes.length - 1].endSec = proj.targetDurationSec;
-  report = `per-scene recordings ${voiceTotal.toFixed(2)}s, lead ${lead.toFixed(2)}s, tail ${tail.toFixed(2)}s, end hold ${endHold.toFixed(2)}s`;
+  // each scene runs until the next one starts (beat snapping may have moved the starts)
+  for (let i = 0; i + 1 < sceneTimes.length; i++) sceneTimes[i].endSec = sceneTimes[i + 1].startSec;
+  if (proj.targetDurationSec) {
+    // beat snapping may have shifted things: land exactly on the target if the last
+    // scene keeps at least 0.6 s after its last word
+    const last = sceneTimes[sceneTimes.length - 1];
+    const lastWordEnd = last.words.length ? last.words[last.words.length - 1].endMs / 1000 : last.startSec;
+    if (proj.targetDurationSec >= lastWordEnd + 0.6) last.endSec = proj.targetDurationSec;
+    else console.warn(`  ! cannot fit targetDurationSec=${proj.targetDurationSec}; video is ${last.endSec.toFixed(2)}s`);
+  }
+  report = `${previewMode ? 'PREVIEW (no voice) script-paced' : 'per-scene recordings'} ${voiceTotal.toFixed(2)}s, lead ${lead.toFixed(2)}s, tail ${tail.toFixed(2)}s, end hold ${endHold.toFixed(2)}s`;
 }
 
 const out = scenesIn.map((s, i) => {
@@ -151,7 +196,8 @@ const timeline = {
   fps,
   durationInFrames: out.reduce((a, s) => a + s.durationInFrames, 0),
   transitionFrames: T.transitionFrames,
-  voiceMode: continuous ? 'continuous' : 'per-scene',
+  voiceMode: continuous ? 'continuous' : previewMode ? 'none' : 'per-scene',
+  bpm,
   wordSource,
   voices,
   music: proj.music ?? null,
@@ -159,6 +205,7 @@ const timeline = {
   thumbnail: proj.thumbnail ?? null,
   scenes: out,
 };
+fs.mkdirSync(pub, {recursive: true});
 fs.writeFileSync(path.join(pub, 'timeline.json'), JSON.stringify(timeline, null, 1));
 console.log(`timeline.json: ${out.length} scenes, ${(timeline.durationInFrames / fps).toFixed(2)}s (${report}; timings: ${wordSource})`);
 for (const s of out) console.log(`  ${s.id.padEnd(10)} ${String(s.from).padStart(5)}f  +${s.durationInFrames}f  cues:${JSON.stringify(s.cues)}`);

@@ -18,6 +18,7 @@ the user in romanized Nepali; all on-screen text and voice-over are in Devanagar
 3. Get the user's recorded voice-over (uploaded file): `projects/<slug>/voiceover.<ext>` or
    `projects/<slug>/recordings/<sceneId>.<ext>`. The narration in project.json must match what they say.
    `npm run make -- <slug> [--file path]` (import -> timings -> render both formats + thumbnails -> verify).
+   Without a recording, renders are PREVIEWS (script-paced, no voice, `_PREVIEW-noVO`). Say so clearly.
 4. Before the full render, check key frames:
    `npx remotion still Reels out/f.png --frame=N --props='{"slug":"<slug>"}' --scale=0.5`
 5. Always look at the verify contact sheets and report the verify output honestly.
@@ -32,6 +33,8 @@ the user in romanized Nepali; all on-screen text and voice-over are in Devanagar
 - Text outline: use `outline()` from `src/theme.ts` (text-shadow). `-webkit-text-stroke` does not
   render on HTML text in headless Chrome.
 - No emoji in scenes (headless Chrome has no emoji font); use inline SVG icons.
+- Premium effects live in `src/components/fx.tsx` (KineticText, Glass, Burst, Ring, Camera, ProgressBar,
+  whip transition). Reuse them in new scenes instead of plain fades.
 - Keep content clear of the TikTok right rail (x > 950) and bottom UI (y > 1650) in 9:16.
 
 ## Layout

@@ -5,7 +5,8 @@ import {slide} from '@remotion/transitions/slide';
 import {wipe} from '@remotion/transitions/wipe';
 import {iris} from '@remotion/transitions/iris';
 import {AbsoluteFill, Audio, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
-import {Background} from './components/Background';
+import {Background, GrainPreload} from './components/Background';
+import {Camera, ProgressBar, whip} from './components/fx';
 import {Logo} from './components/Logo';
 import {Subtitles} from './components/Subtitles';
 import {Sfx} from './components/ui';
@@ -23,6 +24,10 @@ const presentation = (name: string, W: number, H: number): TransitionPresentatio
       return slide({direction: 'from-bottom'});
     case 'wipe':
       return wipe({direction: 'from-left'});
+    case 'whip':
+      return whip({direction: 'left'});
+    case 'whip-up':
+      return whip({direction: 'up'});
     case 'iris':
       return iris({width: W, height: H});
     case 'fade':
@@ -39,7 +44,8 @@ const Music: React.FC<{tl: Timeline}> = ({tl}) => {
   const duck = tl.music.duckedVolume ?? 0.06;
   // speech windows from word timings (merged when the pause is < 0.6 s)
   const windows: [number, number][] = [];
-  for (const s of tl.scenes) {
+  // preview without a voice-over: nothing to duck under
+  for (const s of tl.voiceMode === 'none' ? [] : tl.scenes) {
     for (const w of s.words) {
       const a = s.from + (w.startMs / 1000) * fps;
       const b = s.from + (w.endMs / 1000) * fps;
@@ -95,7 +101,9 @@ export const GrowthGranthaVideo: React.FC<VideoProps> = ({timeline}) => {
     series.push(
       <TransitionSeries.Sequence key={s.id} durationInFrames={dur}>
         <SceneProvider scene={s}>
-          <Comp />
+          <Camera duration={dur} seed={s.id}>
+            <Comp />
+          </Camera>
         </SceneProvider>
       </TransitionSeries.Sequence>,
     );
@@ -107,10 +115,12 @@ export const GrowthGranthaVideo: React.FC<VideoProps> = ({timeline}) => {
   return (
     <TimelineProvider value={tl}>
       <AbsoluteFill>
+        <GrainPreload />
         <Background />
         <TransitionSeries>{series}</TransitionSeries>
         <Subtitles />
         <Watermark tl={tl} />
+        <ProgressBar />
         {/* your recorded voice-over: absolute positions, independent of visual transitions */}
         {tl.voices.map((v) => (
           <Sequence key={v.src} from={v.fromFrame} layout="none">

@@ -22,7 +22,7 @@ export type Timeline = {
   durationInFrames: number;
   transitionFrames: number;
   /** your recorded voice-over: one continuous track, or one per scene */
-  voiceMode: 'continuous' | 'per-scene';
+  voiceMode: 'continuous' | 'per-scene' | 'none'; // none = preview, no voice-over imported yet
   wordSource: string;
   voices: {src: string; fromFrame: number; durationSec: number}[];
   music: {file: string; volume?: number; duckedVolume?: number} | null;

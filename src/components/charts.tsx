@@ -4,6 +4,16 @@ import {interpolate, spring, useCurrentFrame, useVideoConfig, Easing} from 'remo
 import {C, FONT, color} from '../theme';
 import {devDigits} from '../lib/format';
 
+/** lighten (amt>0) / darken (amt<0) a #RRGGBB colour */
+export const shade = (hex: string, amt: number): string => {
+  const n = parseInt(hex.replace('#', ''), 16);
+  const ch = (v: number) => Math.max(0, Math.min(255, Math.round(amt > 0 ? v + (255 - v) * amt : v * (1 + amt))));
+  const r = ch((n >> 16) & 255);
+  const g = ch((n >> 8) & 255);
+  const b = ch(n & 255);
+  return `#${((r << 16) | (g << 8) | b).toString(16).padStart(6, '0')}`;
+};
+
 // ------------------------------------------------------------------ Donut
 export type DonutSeg = {percent: number; color: string; at: number; label?: string};
 
@@ -23,8 +33,17 @@ export const Donut: React.FC<{size: number; thickness?: number; segments: DonutS
   let acc = 0;
   return (
     <div style={{width: size, height: size, position: 'relative', transform: `scale(${0.6 + 0.4 * ring})`, opacity: ring}}>
-      <svg viewBox="0 0 100 100" width={size} height={size} style={{transform: 'rotate(-90deg)', overflow: 'visible'}}>
+      <svg viewBox="0 0 100 100" width={size} height={size} style={{transform: 'rotate(-90deg)', overflow: 'visible', filter: 'drop-shadow(0 0 14px rgba(253,192,12,0.28)) drop-shadow(0 18px 30px rgba(0,0,0,0.35))'}}>
+        <defs>
+          {segments.map((sg, i) => (
+            <linearGradient key={i} id={`dg${i}`} x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor={shade(color(sg.color), 0.28)} />
+              <stop offset="100%" stopColor={shade(color(sg.color), -0.18)} />
+            </linearGradient>
+          ))}
+        </defs>
         <circle cx="50" cy="50" r={r} fill="none" stroke="rgba(255,255,255,0.10)" strokeWidth={thickness * 100} />
+        <circle cx="50" cy="50" r={r - (thickness * 100) / 2 - 1.2} fill="rgba(0,0,0,0.18)" />
         {segments.map((s, i) => {
           const p = interpolate(frame, [s.at, s.at + 16], [0, 1], {
             extrapolateLeft: 'clamp',
@@ -42,7 +61,7 @@ export const Donut: React.FC<{size: number; thickness?: number; segments: DonutS
               cy="50"
               r={r}
               fill="none"
-              stroke={color(s.color)}
+              stroke={`url(#dg${i})`}
               strokeWidth={thickness * 100 * (0.9 + 0.1 * grow)}
               strokeDasharray={`${Math.max(0, len - 0.6)} ${circ}`}
               strokeDashoffset={offset}
@@ -93,7 +112,8 @@ export const LineChart: React.FC<{
   xLabels?: string[];
   stroke?: string;
   compare?: number[]; // optional dashed comparison series (e.g. money invested)
-}> = ({width, height, values, at, dur = 45, xLabels, stroke = 'gold', compare}) => {
+  tag?: (value: number) => string; // value bubble that follows the tip
+}> = ({width, height, values, at, dur = 45, xLabels, stroke = 'gold', compare, tag}) => {
   const frame = useCurrentFrame();
   const max = Math.max(...values, ...(compare ?? [])) * 1.08;
   const pad = {l: 10, r: 24, t: 20, b: xLabels ? 56 : 16};
@@ -136,8 +156,29 @@ export const LineChart: React.FC<{
         <path d={toPath(compare)} stroke="rgba(255,255,255,0.55)" strokeWidth="4" strokeDasharray="10 10" fill="none" clipPath="url(#reveal)" />
       )}
       <path d={area} fill="url(#areaFill)" clipPath="url(#reveal)" />
+      <path d={d} stroke={color(stroke)} strokeWidth="22" opacity="0.25" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeDasharray={evolved.strokeDasharray} strokeDashoffset={evolved.strokeDashoffset} style={{filter: 'blur(6px)'}} />
       <path d={d} stroke={color(stroke)} strokeWidth="9" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeDasharray={evolved.strokeDasharray} strokeDashoffset={evolved.strokeDashoffset} />
-      {p > 0 && <circle cx={ex} cy={ey} r={14} fill={C.white} stroke={color(stroke)} strokeWidth="6" />}
+      {/* milestone dots pop as the line passes them */}
+      {values.map((val, i) => {
+        if (i === 0 || i % Math.max(1, Math.round((n - 1) / 5)) !== 0) return null;
+        const [mx, my] = pt(val, i, n);
+        const k = Math.max(0, Math.min(1, (fIdx - i) * 3));
+        return k > 0 ? <circle key={i} cx={mx} cy={my} r={9 * k} fill={color(stroke)} stroke={C.white} strokeWidth={3 * k} /> : null;
+      })}
+      {p > 0 && (
+        <>
+          <circle cx={ex} cy={ey} r={26} fill={color(stroke)} opacity={0.25 + 0.15 * Math.sin(frame / 3)} />
+          <circle cx={ex} cy={ey} r={14} fill={C.white} stroke={color(stroke)} strokeWidth="6" />
+        </>
+      )}
+      {p > 0 && tag && (
+        <g transform={`translate(${Math.min(ex, pad.l + iw - 110)}, ${Math.max(ey - 70, 30)})`}>
+          <rect x={-110} y={-34} width={220} height={60} rx={30} fill="#0B2E0F" stroke={color(stroke)} strokeWidth="3" />
+          <text x={0} y={8} textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={32} fill={C.white}>
+            {tag(v)}
+          </text>
+        </g>
+      )}
       {xLabels?.map((l, i) => {
         const [x] = pt(0, i, xLabels.length);
         return (

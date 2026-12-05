@@ -21,7 +21,7 @@ fi
 
 PIP="python3 -m pip install -q"
 python3 -m pip install --help 2>/dev/null | grep -q -- --break-system-packages && PIP="$PIP --break-system-packages"
-$PIP numpy   # music/SFX generators
+$PIP numpy pillow   # music/SFX/texture generators
 
 [[ -d node_modules/remotion ]] || npm ci --no-audit --no-fund
 
@@ -32,6 +32,7 @@ fi
 # brand assets are committed; regenerate only if missing
 [[ -f public/audio/music/gg-lofi-90bpm.mp3 ]] || python3 scripts/make_music.py
 [[ -f public/audio/sfx/whoosh.wav ]] || python3 scripts/make_sfx.py
+[[ -f public/brand/grain.png ]] || python3 scripts/make_textures.py
 
 echo
 echo "Setup OK:  node $(node -v) | $(ffmpeg -version | head -1 | cut -d' ' -f1-3) | whisper.cpp $([[ -x whisper.cpp/build/bin/whisper-cli ]] && echo built || echo 'not built (WHISPER=1 npm run setup)')"

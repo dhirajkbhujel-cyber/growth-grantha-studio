@@ -13,7 +13,8 @@
   "music": {
     "file": "audio/music/gg-lofi-90bpm.mp3",
     "volume": 0.16,
-    "duckedVolume": 0.06
+    "duckedVolume": 0.06,
+    "bpm": 90
   },
   "brand": {
     "logo": null,
@@ -32,14 +33,15 @@
           "तर २० गतेमै सकिन्छ?"
         ],
         "highlight": "२० गतेमै",
-        "mascot": "worried"
+        "mascot": "worried",
+        "highlightOn": "बीस"
       }
     },
     {
       "id": "rule",
       "type": "donut",
       "narration": "पचास तीस बीस नियम: आवश्यकता, चाहना र बचत।",
-      "transition": "slide",
+      "transition": "whip",
       "data": {
         "heading": "५०-३०-२० नियम",
         "total": 50000,
@@ -70,7 +72,7 @@
       "id": "growth",
       "type": "growth",
       "narration": "महिनाको दस हजार बचत, दस वर्षमा बीस लाख!",
-      "transition": "wipe",
+      "transition": "whip-up",
       "data": {
         "monthly": 10000,
         "years": 10,
@@ -87,7 +89,7 @@
       "id": "cta",
       "type": "cta",
       "narration": "सेभ गर्नुहोस्, ग्रोथ ग्रन्थलाई फलो गर्नुहोस्!",
-      "transition": "fade",
+      "transition": "iris",
       "data": {
         "tagline": "व्यापार  •  वित्त  •  वृद्धि",
         "buttons": [

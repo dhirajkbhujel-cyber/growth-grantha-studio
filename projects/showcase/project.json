@@ -12,7 +12,8 @@
   "music": {
     "file": "audio/music/gg-lofi-90bpm.mp3",
     "volume": 0.16,
-    "duckedVolume": 0.06
+    "duckedVolume": 0.06,
+    "bpm": 90
   },
   "brand": {
     "logo": null,

@@ -4,6 +4,7 @@ import {BarChart, Coin, CoinFly} from '../components/charts';
 import {Logo} from '../components/Logo';
 import {Mascot} from '../components/Mascot';
 import {Card, Pill, PopIn, Sfx, Txt, usePunch} from '../components/ui';
+import {Burst, Glass, KineticText} from '../components/fx';
 import {useCue, useIsTalking, useLayout, useScene, useTimeline} from '../lib/context';
 import {C, color} from '../theme';
 
@@ -82,12 +83,12 @@ export const PointsScene: React.FC = () => {
       <div style={{position: 'absolute', top: V ? 560 : 260, left: V ? 80 : 120, width: V ? 820 : 1100, display: 'flex', flexDirection: 'column', gap: V ? 30 : 26}}>
         {pts.map((p: any, i: number) => (
           <PopIn key={i} at={p.at} from="left">
-            <Card style={{padding: V ? '26px 34px' : '22px 34px', display: 'flex', gap: 24, alignItems: 'center', borderLeft: `14px solid ${color(p.color ?? 'green')}`}}>
+            <Glass shineAt={p.at + 4} style={{padding: V ? '26px 34px' : '22px 34px', display: 'flex', gap: 24, alignItems: 'center', borderLeft: `14px solid ${color(p.color ?? 'green')}`}}>
               <Coin size={V ? 64 : 56} />
               <Txt size={V ? 56 : 52} weight={700}>
                 {p.text}
               </Txt>
-            </Card>
+            </Glass>
           </PopIn>
         ))}
       </div>
@@ -118,7 +119,7 @@ export const TransferScene: React.FC = () => {
   const b = V ? {x: 540, y: 1150} : {x: 1400, y: 470};
   const box = (side: any, pos: {x: number; y: number}, highlight: boolean, enter: number) => (
     <PopIn at={enter} style={{position: 'absolute', left: pos.x - 260, top: pos.y - 130, width: 520}}>
-      <Card style={{padding: 30, textAlign: 'center', border: `3px solid ${highlight ? C.gold : C.cardBorder}`}}>
+      <Glass shineAt={enter + 6} accent={highlight ? 'gold' : undefined} style={{padding: 30, textAlign: 'center'}}>
         <Txt size={52} weight={700}>
           {side.label}
         </Txt>
@@ -127,7 +128,7 @@ export const TransferScene: React.FC = () => {
             {side.amount}
           </Txt>
         )}
-      </Card>
+      </Glass>
     </PopIn>
   );
   return (
@@ -189,6 +190,20 @@ export const CtaScene: React.FC = () => {
         }}
       />
       <Logo size={logoSize} src={tl.brand?.logo} style={{position: 'relative'}} />
+      {/* light sweep across the logo */}
+      <div style={{position: 'absolute', inset: 0, borderRadius: '50%', overflow: 'hidden'}}>
+        <div
+          style={{
+            position: 'absolute',
+            top: 0,
+            bottom: 0,
+            width: '40%',
+            left: `${interpolate(frame, [10, 34], [-50, 130], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}%`,
+            transform: 'skewX(-20deg)',
+            background: 'linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,0.55), rgba(255,255,255,0))',
+          }}
+        />
+      </div>
     </div>
   );
   const btn = (t: string, i: number) => {
@@ -212,9 +227,7 @@ export const CtaScene: React.FC = () => {
         <>
           <div style={{position: 'absolute', top: 250, left: L.W / 2 - logoSize / 2}}>{logo}</div>
           <PopIn at={6} from="up" style={{position: 'absolute', top: 760, width: '100%', textAlign: 'center'}}>
-            <Txt size={104} stroke={9} c={C.gold}>
-              ग्रोथ ग्रन्थ
-            </Txt>
+            <KineticText text="ग्रोथ ग्रन्थ" size={108} at={6} stagger={5} c={C.gold} stroke={8} />
             <Txt size={50} weight={600} c="rgba(255,255,255,0.9)" style={{whiteSpace: 'pre'}}>
               {d.tagline}
             </Txt>
@@ -228,9 +241,7 @@ export const CtaScene: React.FC = () => {
         <>
           <div style={{position: 'absolute', top: 200, left: 220}}>{logo}</div>
           <PopIn at={6} from="right" style={{position: 'absolute', top: 200, left: 800}}>
-            <Txt size={120} stroke={10} c={C.gold}>
-              ग्रोथ ग्रन्थ
-            </Txt>
+            <KineticText text="ग्रोथ ग्रन्थ" size={124} at={6} stagger={5} c={C.gold} stroke={9} align="left" />
             <Txt size={52} weight={600} c="rgba(255,255,255,0.9)" style={{whiteSpace: 'pre'}}>
               {d.tagline}
             </Txt>
@@ -248,7 +259,9 @@ export const CtaScene: React.FC = () => {
           </Txt>
         </PopIn>
       )}
+      <Burst x={V ? L.W / 2 : 420} y={V ? 460 : 400} at={4} count={22} seed="cta" />
       <Sfx name="rise" at={0} volume={0.14} />
+      <Sfx name="ding" at={6} volume={0.18} />
       {buttons.map((_, i) => (
         <Sfx key={i} name="pop" at={btnAt(i)} volume={0.25} />
       ))}
