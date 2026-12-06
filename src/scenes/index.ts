@@ -10,6 +10,7 @@ import {MaBarrier, MaChoice, MaHook, MaRamesh} from './mental/Act1';
 import {MaConcept, MaReveal, MaSolution, MaXray} from './mental/Act2';
 import {MaEnding, MaLesson, MaSafety} from './mental/Act3';
 import {FILM_SCENES} from './film';
+import {CAR_SCENES} from './car';
 
 /**
  * Scene type registry: project.json `"type"` -> component.
@@ -49,4 +50,6 @@ export const SCENES: Record<string, React.FC> = {
   'ma-ending': MaEnding,
   // एक थोपा मह (cinematic film)
   ...FILM_SCENES,
+  // पहिलो गाडी vs पहिलो करोड
+  ...CAR_SCENES,
 };

@@ -1,0 +1,159 @@
+{
+  "fps": 30,
+  "theme": "light",
+  "timing": {
+    "leadSec": 0.3,
+    "endHoldSec": 3.0,
+    "transitionFrames": 12,
+    "cutBeforeWordSec": 0.3
+  },
+  "music": {
+    "file": "projects/car-vs-crore/score.mp3",
+    "volume": 1.0,
+    "duckedVolume": 1.0
+  },
+  "sfx": {
+    "level": 0.8,
+    "transition": 0.35
+  },
+  "brand": {
+    "logo": null,
+    "handle": "@growthgrantha"
+  },
+  "slug": "car-vs-crore",
+  "topic": "CarVsCrore",
+  "title": "तपाईंको पहिलो गाडीले तपाईंको पहिलो करोड खाइरहेको छ?",
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "cv-hook",
+      "narration": "कल्पना गर्नुहोस् त... तपाईंले आज किन्न लागेको ३० लाखको गाडीले तपाईंको भविष्यको एक करोडभन्दा बढी सम्पत्ति रोकिरहेको हुन सक्छ। कसरी?",
+      "transition": "none",
+      "data": {
+        "subDark": [
+          [
+            0,
+            9999
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "type": "cv-work",
+      "narration": "मानौँ, तपाईं ३० वर्षको हुनुहुन्छ। वर्षौँको मेहनतपछि तपाईंसँग ३० लाख रुपैयाँ जम्मा भएको छ।",
+      "transition": "whip",
+      "data": {
+        "subDark": [
+          [
+            0,
+            9999
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s03",
+      "type": "cv-options",
+      "narration": "अब तपाईंसँग दुईवटा विकल्प छन्। पहिलो, ३० लाखको आकर्षक गाडी किन्ने।",
+      "transition": "whip",
+      "data": {
+        "subDark": [
+          [
+            88,
+            9999
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s04",
+      "type": "cv-invest",
+      "narration": "दोस्रो, त्यो पैसा वार्षिक औसत १० प्रतिशत प्रतिफल प्राप्त हुने लगानीमा राख्ने।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s05",
+      "type": "cv-compound",
+      "narration": "यदि उक्त प्रतिफल हासिल भयो भने, १५ वर्षपछि तपाईंको ३० लाख रुपैयाँ करिब एक करोड २५ लाख पुग्न सक्छ।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s06",
+      "type": "cv-depreciate",
+      "narration": "तर गाडीको मूल्य भने समयसँगै सामान्यतः घट्दै जान्छ।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s07",
+      "type": "cv-split",
+      "narration": "अब अर्को व्यावहारिक विकल्प हेरौँ। ३० लाखको सट्टा १२ लाखको आफ्नो आवश्यकता पूरा गर्ने गाडी किन्नुभयो र बाँकी १८ लाख लगानी गर्नुभयो भने?",
+      "transition": "whip",
+      "data": {
+        "subDark": [
+          [
+            0,
+            60
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s08",
+      "type": "cv-growth18",
+      "narration": "त्यही काल्पनिक प्रतिफलमा १५ वर्षपछि तपाईंको लगानी करिब ७५ लाख रुपैयाँ पुग्न सक्छ।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s09",
+      "type": "cv-both",
+      "narration": "अर्थात्, तपाईंले गाडीको सुविधा पनि लिनुभयो र भविष्यका लागि सम्पत्ति पनि निर्माण गर्नुभयो।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s10",
+      "type": "cv-oc",
+      "narration": "यो हो Opportunity Cost!",
+      "transition": "whip",
+      "data": {
+        "subtitles": false
+      }
+    },
+    {
+      "id": "s11",
+      "type": "cv-notwrong",
+      "narration": "महँगो गाडी किन्नु गलत होइन। जीवनको आनन्द लिनु पनि गलत होइन।",
+      "transition": "whip",
+      "data": {}
+    },
+    {
+      "id": "s12",
+      "type": "cv-showoff",
+      "narration": "तर अरूलाई आफ्नो सफलता देखाउन आज यस्तो खर्च नगर्नुहोस्, जसले भोलिको आर्थिक स्वतन्त्रता खोस्न सक्छ।",
+      "transition": "whip",
+      "data": {
+        "subDark": [
+          [
+            0,
+            132
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s13",
+      "type": "cv-ending",
+      "narration": "याद राख्नुहोस्... धनी देखिनु र वास्तवमै धनी हुनु एउटै कुरा होइन।",
+      "transition": "fade",
+      "data": {
+        "subtitles": false,
+        "hideWatermark": true
+      }
+    }
+  ]
+}

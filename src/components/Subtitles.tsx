@@ -73,9 +73,12 @@ export const Subtitles: React.FC = () => {
   const y = (L.vertical ? scene.data?.subtitleY : scene.data?.subtitleYH) ?? L.subtitleY;
   const lineFrame = Math.round((line.startMs / 1000) * fps);
   const enter = spring({frame: frame - lineFrame + 2, fps, config: {damping: 14, stiffness: 220}});
-  const cinema = tl.theme === 'cinema';
-  const size = cinema ? (L.vertical ? 62 : 54) : L.vertical ? 76 : 64;
-  const light = tl.theme === 'light';
+  // data.subDark: [[fromFrame, toFrame], ...] (scene frames) = white captions for dark shots in a light-theme video
+  const sf = frame - scene.from;
+  const darkShot = Array.isArray(scene.data?.subDark) && scene.data.subDark.some(([a, b]: [number, number]) => sf >= a && sf < b);
+  const cinema = tl.theme === 'cinema' || darkShot;
+  const size = tl.theme === 'cinema' ? (L.vertical ? 62 : 54) : L.vertical ? 72 : 64;
+  const light = tl.theme === 'light' && !darkShot;
 
   return (
     <div
