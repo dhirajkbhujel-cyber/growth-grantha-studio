@@ -27,7 +27,27 @@ STRENGTH = {  # (mud cut dB, presence boost dB, comp ratio)
     "gentle": (-2.0, 2.0, 2.0),
     "normal": (-3.0, 3.0, 2.5),
     "strong": (-4.0, 4.5, 3.2),
+    "creator": (0, 0, 0),  # own chain below: warm, bold, close-mic "content creator" sound
 }
+TARGET = {"creator": (-14, 7)}  # (LUFS, LRA); others -16 / 11
+
+
+def creator_chain(denoise: bool) -> str:
+    """Keeps chest/body (no mud cut, which thins the voice), adds clarity + air, two-stage
+    compression (level, then peaks) so every word sits forward like a creator's mic."""
+    parts = ["highpass=f=70:p=2"]
+    if denoise:
+        parts.append("afftdn=nr=6:nf=-50:tn=1")
+    parts += [
+        "equalizer=f=120:t=q:w=0.9:g=2.5",
+        "equalizer=f=320:t=q:w=1.2:g=-1.5",
+        "equalizer=f=2800:t=q:w=1.3:g=2",
+        "equalizer=f=10500:t=q:w=1.4:g=2",
+        "deesser=i=0.3:m=0.5:f=0.5",
+        "acompressor=threshold=-22dB:ratio=2.5:attack=15:release=140:knee=6:makeup=2",
+        "acompressor=threshold=-12dB:ratio=4:attack=3:release=60:knee=3",
+    ]
+    return ",".join(parts)
 
 
 def run(*args, capture=False):
@@ -46,6 +66,8 @@ def noise_floor_db(src: Path) -> float:
 
 
 def chain(strength: str, denoise: bool) -> str:
+    if strength == "creator":
+        return creator_chain(denoise)
     mud, pres, ratio = STRENGTH[strength]
     parts = ["highpass=f=80:p=2"]
     if denoise:
@@ -63,14 +85,15 @@ def chain(strength: str, denoise: bool) -> str:
 def enhance(raw: Path, dst: Path, strength: str):
     nf = noise_floor_db(raw)
     base = chain(strength, denoise=nf > -60)
-    m = run("-i", str(raw), "-af", base + ",loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-", capture=True).stderr
+    I, LRA = TARGET.get(strength, (-16, 11))
+    m = run("-i", str(raw), "-af", base + f",loudnorm=I={I}:TP=-1.5:LRA={LRA}:print_format=json", "-f", "null", "-", capture=True).stderr
     j = json.loads(re.search(r"\{[^{}]*\"input_i\"[^{}]*\}", m, re.S).group(0))
-    ln = (f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:"
+    ln = (f"loudnorm=I={I}:TP=-1.5:LRA={LRA}:measured_I={j['input_i']}:measured_TP={j['input_tp']}:"
           f"measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true")
     tmp = dst.with_name(dst.stem + ".tmp.mp3")
     run("-loglevel", "error", "-i", str(raw), "-af", f"{base},{ln}", "-ar", "44100", "-ac", "1", "-c:a", "libmp3lame", "-q:a", "2", str(tmp))
     tmp.replace(dst)
-    print(f"  {dst.name}: noise floor {nf:.0f} dB{' (denoised)' if nf > -60 else ''}, {j['input_i']} -> -16 LUFS")
+    print(f"  {dst.name}: noise floor {nf:.0f} dB{' (denoised)' if nf > -60 else ''}, {j['input_i']} -> {I} LUFS")
 
 
 def main():
