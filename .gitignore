@@ -8,3 +8,6 @@ whisper.cpp/
 public/projects/
 __pycache__/
 *.pyc
+# your raw voice-over recordings (imported into public/projects/ by import-voice)
+projects/*/voiceover.*
+projects/*/recordings/
