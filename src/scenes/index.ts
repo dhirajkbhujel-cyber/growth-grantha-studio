@@ -11,6 +11,7 @@ import {MaConcept, MaReveal, MaSolution, MaXray} from './mental/Act2';
 import {MaEnding, MaLesson, MaSafety} from './mental/Act3';
 import {FILM_SCENES} from './film';
 import {UDHARO_SCENES} from './udharo/Scenes';
+import {TELOFFER_SCENES} from './teloffer/Scenes';
 
 /**
  * Scene type registry: project.json `"type"` -> component.
@@ -52,4 +53,6 @@ export const SCENES: Record<string, React.FC> = {
   ...FILM_SCENES,
   // ग्राहकलाई उधारो दिऊँ कि नदिऊँ? (chart explainer)
   ...UDHARO_SCENES,
+  // १०० बचाउन ९०० खर्च? (puzzle explainer)
+  ...TELOFFER_SCENES,
 };

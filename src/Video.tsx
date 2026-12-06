@@ -104,7 +104,7 @@ export const GrowthGranthaVideo: React.FC<VideoProps> = ({timeline}) => {
     series.push(
       <TransitionSeries.Sequence key={s.id} durationInFrames={dur}>
         <SceneProvider scene={s}>
-          {tl.theme === 'cinema' ? (
+          {tl.theme === 'cinema' || s.data?.noCamera ? (
             <Comp />
           ) : (
             <Camera duration={dur} seed={s.id}>
