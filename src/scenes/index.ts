@@ -12,6 +12,7 @@ import {MaEnding, MaLesson, MaSafety} from './mental/Act3';
 import {FILM_SCENES} from './film';
 import {UDHARO_SCENES} from './udharo/Scenes';
 import {TELOFFER_SCENES} from './teloffer/Scenes';
+import {EMI_SCENES} from './emi/Scenes';
 
 /**
  * Scene type registry: project.json `"type"` -> component.
@@ -55,4 +56,6 @@ export const SCENES: Record<string, React.FC> = {
   ...UDHARO_SCENES,
   // १०० बचाउन ९०० खर्च? (puzzle explainer)
   ...TELOFFER_SCENES,
+  // ०% EMI को नाममा १७% लागत?
+  ...EMI_SCENES,
 };
