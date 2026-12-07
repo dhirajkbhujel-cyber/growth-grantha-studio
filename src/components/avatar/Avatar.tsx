@@ -5,40 +5,66 @@ import {useMaybeTimeline} from '../../lib/context';
 import type {AvatarKey, AvatarMode, AvatarPos, Timeline} from '../../types';
 
 /**
- * The creator's own illustrated avatar (public/brand/avatar.png), lip-synced to the
- * recorded voice-over and placed per the video's needs.
+ * The creator's own illustrated avatar (two poses: brand/avatar-suit.png, brand/avatar-casual.png),
+ * ON in every video: the mouth moves with the loudness of the recorded voice-over and rests on pauses.
  *
  * Lip-sync: the lower lip + beard below the lip line is a second copy of the image that
  * drops a few pixels with the voice loudness at that frame (from the actual audio), and
  * the gap is filled with a mouth interior + a hint of teeth. Closed mouth = untouched art.
  *
  * Modes: hidden | small | quarter | half | full ; positions: tl tr bl br left right center bottom.
- * Driven by project.json "avatar": {"keys": [{"scene": "s01", "word"?: "आज", "mode": "quarter", "pos": "bl"}]}
+ * Driven by project.json "avatar": {"keys": [{"scene": "s01", "word"?: "आज", "mode": "quarter", "pos": "bl", "art"?: "suit"|"casual"}]}
+ * Without an "avatar" key, build-project.mjs adds a default track (set "avatar": false to opt out).
  */
 
-// ---- geometry of the source art (public/brand/avatar.png, 1086 x 1448)
-export const AVATAR_ART = {
-  src: 'brand/avatar.png',
-  w: 1086,
-  h: 1448,
-  // lip line from the left corner to the right corner (art pixels)
-  lipL: [445, 607] as const,
-  lipR: [600, 575] as const,
-  // region that drops with the jaw (below the lip line, above the hand)
-  jaw: [[430, 612], [452, 603], [520, 592], [600, 573], [622, 575], [630, 640], [612, 688], [440, 690], [424, 648]] as const,
-  maxDrop: 24,
+// ---- geometry of each source art (art pixels). Two arts = two poses; pick per key with `art`.
+export type ArtGeo = {
+  src: string;
+  w: number;
+  h: number;
+  lipL: readonly [number, number]; // left mouth corner
+  lipR: readonly [number, number]; // right mouth corner
+  jaw: readonly (readonly [number, number])[]; // region below the lip line that drops with the voice
+  maxDrop: number; // art px at full loudness
 };
-
-const ASPECT = AVATAR_ART.w / AVATAR_ART.h;
+export const AVATAR_ARTS: Record<string, ArtGeo> = {
+  // public/brand/avatar-suit.png (715 x 1441): navy blazer, arms crossed
+  suit: {
+    src: 'brand/avatar-suit.png', w: 715, h: 1441,
+    lipL: [289, 330], lipR: [387, 334],
+    jaw: [[284, 333], [300, 336], [340, 337], [388, 335], [402, 340], [412, 382], [398, 424], [340, 440], [284, 426], [270, 382]],
+    maxDrop: 15,
+  },
+  // public/brand/avatar-casual.png (554 x 1514): orange hoodie, thumbs up
+  casual: {
+    src: 'brand/avatar-casual.png', w: 554, h: 1514,
+    lipL: [261, 252], lipR: [338, 244],
+    jaw: [[256, 255], [275, 258], [300, 258], [338, 248], [350, 252], [360, 288], [342, 318], [300, 326], [262, 316], [250, 286]],
+    maxDrop: 12,
+  },
+  // older single portrait (public/brand/avatar.png)
+  classic: {
+    src: 'brand/avatar.png', w: 1086, h: 1448,
+    lipL: [445, 607], lipR: [600, 575],
+    jaw: [[430, 612], [452, 603], [520, 592], [600, 573], [622, 575], [630, 640], [612, 688], [440, 690], [424, 648]],
+    maxDrop: 24,
+  },
+};
+export const AVATAR_ART = AVATAR_ARTS.suit;
+const geo = (art?: string) => AVATAR_ARTS[art ?? 'suit'] ?? AVATAR_ARTS.suit;
 
 /** Box (px) for a mode + position in the current frame size. */
-export const avatarBox = (mode: AvatarMode, pos: AvatarPos, W: number, H: number) => {
+export const avatarBox = (mode: AvatarMode, pos: AvatarPos, W: number, H: number, art?: string) => {
+  const g = geo(art);
+  const ASPECT = g.w / g.h;
   const v = H > W;
   const hFrac: Record<AvatarMode, number> = v
     ? {hidden: 0.16, small: 0.17, quarter: 0.3, half: 0.5, full: 0.78}
     : {hidden: 0.3, small: 0.3, quarter: 0.5, half: 0.75, full: 1.0};
   const h = H * hFrac[mode];
-  const w = h * ASPECT;
+  // small = bust (head to chest) so the face and the talking mouth stay readable
+  const vf = mode === 'small' || mode === 'hidden' ? 0.4 : 1; // visible fraction of the art height
+  const w = (h / vf) * ASPECT;
   const m = v ? 40 : 30; // margin
   const top = v ? 200 : m; // keep clear of the top bar / watermark
   const bottom = v ? 1660 : H; // TikTok bottom UI
@@ -47,6 +73,7 @@ export const avatarBox = (mode: AvatarMode, pos: AvatarPos, W: number, H: number
   let y = bottom - h;
   if (pos.includes('l')) x = m;
   if (pos.includes('r') && pos !== 'center') x = right - w;
+  if (v && mode === 'small' && (pos === 'bl' || pos === 'br' || pos === 'bottom')) y = 1530 - h; // sit above the subtitle band
   if (pos === 'tl' || pos === 'tr') y = top;
   if (pos === 'left' || pos === 'right' || pos === 'center') y = (top + bottom - h) / 2;
   if (pos === 'left') x = m;
@@ -56,33 +83,37 @@ export const avatarBox = (mode: AvatarMode, pos: AvatarPos, W: number, H: number
     x = pos.includes('l') || pos === 'left' ? Math.min(m, x) : pos.includes('r') || pos === 'right' ? Math.max(right - w, W - w) : (W - w) / 2;
     y = (v ? H : H) - h; // stand on the bottom edge
   }
-  return {x, y, w, h};
+  return {x, y, w, h, vf};
 };
 
 /** Pure avatar renderer: box + talk level (0..1). */
-export const AvatarArt: React.FC<{x: number; y: number; w: number; talk: number; opacity?: number; src?: string; ring?: boolean}> = ({x, y, w, talk, opacity = 1, src = AVATAR_ART.src}) => {
+export const AvatarArt: React.FC<{x: number; y: number; w: number; talk: number; opacity?: number; art?: string; ring?: boolean; vis?: number}> = ({x, y, w, talk, opacity = 1, art, vis = 1}) => {
   const f = useCurrentFrame();
-  const s = w / AVATAR_ART.w; // art px -> screen px
-  const h = AVATAR_ART.h * s;
-  const drop = Math.max(0, Math.min(1, talk)) * AVATAR_ART.maxDrop;
-  const [lx, ly] = AVATAR_ART.lipL;
-  const [rx, ry] = AVATAR_ART.lipR;
+  const g = geo(art);
+  const src = g.src;
+  const s = w / g.w; // art px -> screen px
+  const h = g.h * s;
+  const drop = Math.max(0, Math.min(1, talk)) * g.maxDrop;
+  const mw = g.lipR[0] - g.lipL[0]; // mouth width (art px)
+  const [lx, ly] = g.lipL;
+  const [rx, ry] = g.lipR;
   const mx = (lx + rx) / 2;
   const my = (ly + ry) / 2;
   // mouth interior: lens between the corners, opening by `drop` at the centre
   const mouth = `M${lx} ${ly} Q${mx} ${my - drop * 0.25} ${rx} ${ry} Q${mx} ${my + drop * 2.3} ${lx} ${ly} Z`;
-  const teeth = `M${lx + 40} ${ly - 7} Q${mx} ${my - 4} ${rx - 40} ${ry} Q${mx} ${my + drop * 0.45} ${lx + 40} ${ly - 7} Z`;
+  const ti = mw * 0.26;
+  const teeth = `M${lx + ti} ${ly - 2} Q${mx} ${my - 3} ${rx - ti} ${ry - 2} Q${mx} ${my + drop * 0.5} ${lx + ti} ${ly - 2} Z`;
   const bob = Math.sin(f / 26) * 3 + talk * 2;
   const tilt = Math.sin(f / 41) * 0.6 + talk * 0.8;
   const imgStyle: React.CSSProperties = {position: 'absolute', left: 0, top: 0, width: w, height: h};
   return (
-    <div style={{position: 'absolute', left: x, top: y + bob, width: w, height: h, opacity, transform: `rotate(${tilt}deg)`, transformOrigin: '50% 90%', filter: 'drop-shadow(0 18px 30px rgba(19,36,26,0.22))'}}>
+    <div style={{position: 'absolute', left: x, top: y + bob, width: w, height: h * vis, overflow: 'hidden', opacity, ...(vis < 0.98 ? {WebkitMaskImage: 'linear-gradient(to bottom, #000 82%, transparent)', maskImage: 'linear-gradient(to bottom, #000 82%, transparent)'} : {}), transform: `rotate(${tilt}deg)`, transformOrigin: '50% 90%', filter: 'drop-shadow(0 18px 30px rgba(19,36,26,0.22))'}}>
       <Img src={staticFile(src)} style={imgStyle} />
       {drop > 0.4 && (
         <>
-          <svg viewBox={`0 0 ${AVATAR_ART.w} ${AVATAR_ART.h}`} width={w} height={h} style={{position: 'absolute', left: 0, top: 0}}>
+          <svg viewBox={`0 0 ${g.w} ${g.h}`} width={w} height={h} style={{position: 'absolute', left: 0, top: 0}}>
             <path d={mouth} fill="#3A0F12" />
-            {drop > 9 && <path d={teeth} fill="#F1E9E0" opacity={0.85} />}
+            {drop > g.maxDrop * 0.4 && <path d={teeth} fill="#F1E9E0" opacity={0.85} />}
           </svg>
           {/* jaw copy: lower lip + beard, shifted down with the voice */}
           <div
@@ -92,7 +123,7 @@ export const AvatarArt: React.FC<{x: number; y: number; w: number; talk: number;
               top: drop * s,
               width: w,
               height: h,
-              clipPath: `polygon(${AVATAR_ART.jaw.map(([px, py]) => `${(px * 100) / AVATAR_ART.w}% ${(py * 100) / AVATAR_ART.h}%`).join(', ')})`,
+              clipPath: `polygon(${g.jaw.map(([px, py]) => `${(px * 100) / g.w}% ${(py * 100) / g.h}%`).join(', ')})`,
             }}
           >
             <Img src={staticFile(src)} style={imgStyle} />
@@ -158,8 +189,10 @@ const AvatarTrackInner: React.FC<{tl: Timeline; talk: number}> = ({tl, talk}) =>
   const cur = keys[i];
   const prev = keys[Math.max(0, i - 1)];
   const t = i === 0 && frame < cur.at ? 0 : spring({frame: frame - cur.at, fps, config: {damping: 16, stiffness: 120}});
-  const A = avatarBox(prev.mode, prev.pos, W, H);
-  const B = avatarBox(cur.mode, cur.pos, W, H);
+  const artPrev = prev.art ?? tl?.avatar?.art;
+  const artCur = cur.art ?? tl?.avatar?.art;
+  const A = avatarBox(prev.mode, prev.pos, W, H, artPrev);
+  const B = avatarBox(cur.mode, cur.pos, W, H, artCur);
   const lerp = (a: number, b: number) => a + (b - a) * t;
   const visPrev = prev.mode === 'hidden' ? 0 : 1;
   const visCur = cur.mode === 'hidden' ? 0 : 1;
@@ -167,14 +200,22 @@ const AvatarTrackInner: React.FC<{tl: Timeline; talk: number}> = ({tl, talk}) =>
   if (opacity <= 0.01) return null;
   // hidden boxes slide down out of frame
   const yOff = (m: AvatarMode, b: {h: number}) => (m === 'hidden' ? b.h * 0.6 : 0);
-  return (
-    <AvatarArt
-      x={lerp(A.x, B.x)}
-      y={lerp(A.y + yOff(prev.mode, A), B.y + yOff(cur.mode, B))}
-      w={lerp(A.w, B.w)}
-      talk={interpolate(talk, [0, 1], [0, 1])}
-      opacity={opacity}
-      src={tl?.avatar?.src}
-    />
-  );
+  const props = {
+    x: lerp(A.x, B.x),
+    y: lerp(A.y + yOff(prev.mode, A), B.y + yOff(cur.mode, B)),
+    talk: interpolate(talk, [0, 1], [0, 1]),
+    vis: lerp(A.vf, B.vf),
+  };
+  // pose change (different art): cross-fade, each art keeps its own height
+  if (artPrev !== artCur && t < 0.999) {
+    const hh = lerp(A.h / A.vf, B.h / B.vf);
+    const wOf = (a?: string) => hh * (geo(a).w / geo(a).h);
+    return (
+      <>
+        {visPrev > 0 && <AvatarArt {...props} w={wOf(artPrev)} art={artPrev} opacity={opacity * (1 - t)} />}
+        <AvatarArt {...props} w={wOf(artCur)} art={artCur} opacity={opacity * t} />
+      </>
+    );
+  }
+  return <AvatarArt {...props} w={lerp(A.w, B.w)} art={artCur} opacity={opacity} />;
 };

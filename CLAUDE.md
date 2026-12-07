@@ -66,23 +66,25 @@ Reuse the film kit; write only the new scenes. Don't re-explore the codebase, it
 - Copy in `BRAND` (`src/theme.ts`): tagline "वित्तीय निर्णय, बुझेर गरौं।", "Finance • Business • Growth",
   footer "थप व्यावहारिक वित्तीय ज्ञानका लागि", Follow / Subscribe / Like / Share.
 
-## Creator avatar (the user's own illustrated portrait)
-- **OFF by default. Do not add the avatar or lip-sync to any video unless the user explicitly asks for it
-  for that video.** No `"avatar"` key in project.json otherwise. Don't suggest it unprompted either.
-- When the user does ask, follow the rules below.
-- Art: `public/brand/avatar.png` (original in `public/brand/reference/`). Component: `src/components/avatar/Avatar.tsx`.
-- **Lip-sync to the voice-over is mandatory** whenever the avatar is on screen: `AvatarTrack` opens the mouth from
-  the real audio loudness of the user's recording, frame by frame (jaw drop + mouth interior + teeth). Never show
-  the avatar "talking" with a static mouth, and never over a different voice.
-- **Show it per the video's need**, per scene or from a spoken word, in project.json:
-  `"avatar": {"keys": [{"scene": "s01", "mode": "quarter", "pos": "bl"}, {"scene": "s02", "word": "Finance", "mode": "hidden"}]}`
-  - modes: `hidden` | `small` (corner badge) | `quarter` | `half` | `full` (full screen, creator talking to camera)
-  - positions: `tl` `tr` `bl` `br` `left` `right` `center` `bottom`; changes animate smoothly (move/scale/slide).
-  - When asked, typical use: `full`/`half` for the hook, opinions and the CTA; `small`/`quarter` in a corner while charts or
-    character scenes explain; `hidden` when the visual needs the whole screen.
-- Keep it out of the TikTok right rail / bottom UI (the boxes already respect them) and don't cover the scene's
-  key number. With `half`/`full` at the bottom, move subtitles up for that scene (`data.subtitleY`, e.g. 420).
-- Before the full render, check a still with the avatar at a loud word and at a pause (mouth open vs closed).
+## Creator avatar (the user's own illustrated portrait): ON IN EVERY VIDEO
+- **Standing order from the user: every video shows the avatar talking. Never skip it.** The mouth moves while
+  the voice-over plays and stops on pauses. Accurate lip-sync is not required; it must never move over silence
+  or over any voice other than the user's recording.
+- Two poses (body position can change as the video needs):
+  `suit` = `public/brand/avatar-suit.png` (blazer, arms crossed; hook, opinions, CTA) and
+  `casual` = `public/brand/avatar-casual.png` (orange hoodie, pointing; explaining, tips). Originals in `public/brand/reference/`.
+  (`classic` = the older `public/brand/avatar.png`.)
+- Component: `src/components/avatar/Avatar.tsx` (`AVATAR_ARTS` holds each art's mouth corners + jaw polygon;
+  `AvatarTrack` opens the jaw from the real loudness of the recording, frame by frame).
+- If project.json has no `"avatar"` key, `scripts/build-project.mjs` adds a default track (suit `quarter` bl for the
+  first and last scene, `small` bust bl in between, pose switching every 3 scenes). Prefer writing explicit keys per video:
+  `"avatar": {"keys": [{"scene": "s01", "mode": "half", "pos": "bottom", "art": "suit"}, {"scene": "s02", "word": "तर", "mode": "small", "pos": "bl", "art": "casual"}]}`
+  - modes: `hidden` (use sparingly, only when a visual truly needs the whole screen) | `small` (head-to-chest bust, sits above
+    the subtitles) | `quarter` | `half` | `full`; positions `tl tr bl br left right center bottom`. Changes animate; pose changes cross-fade.
+  - Typical: `half`/`full`/`quarter` suit for the hook and the CTA, `small` bust in a corner while charts explain.
+- Keep it out of the TikTok right rail / bottom UI and don't cover the scene's key number. With `half`/`full` at the bottom,
+  move subtitles up for that scene (`data.subtitleY`, e.g. 420).
+- Before the full render, check stills at a loud word and at a pause (mouth open vs closed).
 
 ## Layout
 - `projects/<slug>/project.json`: the script and scene data (source of truth)

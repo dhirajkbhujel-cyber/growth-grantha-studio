@@ -93,22 +93,26 @@ Check frames quickly before a full render: `npm run stills -- <slug> 10,120,300,
 `out/stills/<slug>/sheet.png`. Render only the vertical version: `npm run render -- <slug> reels --no-thumbs`.
 `npx remotion still CastSheet out/cast.png` shows every character, pose and expression.
 
-## Creator avatar (lip-synced)
+## Creator avatar (talks with the voice-over)
 
-Off by default: only added to a video when the creator asks for it.
+ON in every video. Two poses: `art: "suit"` (`public/brand/avatar-suit.png`, blazer, arms crossed) and
+`art: "casual"` (`public/brand/avatar-casual.png`, orange hoodie, pointing). Without an `"avatar"` key,
+`build-project.mjs` adds a default track (suit `quarter` for the hook and the ending, a `small` bust in the
+bottom-left in between, pose switching every 3 scenes). `"avatar": false` opts out.
 
 `project.json`:
 ```json
 "avatar": {"keys": [
-  {"scene": "s01", "mode": "full", "pos": "bottom"},
-  {"scene": "s01", "word": "आज", "mode": "small", "pos": "br"},
+  {"scene": "s01", "mode": "full", "pos": "bottom", "art": "suit"},
+  {"scene": "s01", "word": "आज", "mode": "small", "pos": "bl", "art": "casual"},
   {"scene": "s05", "mode": "hidden"},
   {"scene": "s09", "mode": "half", "pos": "bottom"}
 ]}
 ```
 Modes `hidden | small | quarter | half | full`, positions `tl tr bl br left right center bottom`. A key starts at the
 scene start, or at `word` within it, or at an absolute `frame`; changes animate. The mouth moves with the loudness
-of your recorded voice (`src/components/avatar/Avatar.tsx`); the art is `public/brand/avatar.png`.
+of your recorded voice and rests on pauses (`src/components/avatar/Avatar.tsx`). `small` shows a head-to-chest bust;
+a pose change cross-fades. Originals are in `public/brand/reference/`.
 
 
 ```jsonc
