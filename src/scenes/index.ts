@@ -13,6 +13,7 @@ import {FILM_SCENES} from './film';
 import {UDHARO_SCENES} from './udharo/Scenes';
 import {TELOFFER_SCENES} from './teloffer/Scenes';
 import {EMI_SCENES} from './emi/Scenes';
+import {HABITS_SCENES} from './habits/Scenes';
 
 /**
  * Scene type registry: project.json `"type"` -> component.
@@ -58,4 +59,6 @@ export const SCENES: Record<string, React.FC> = {
   ...TELOFFER_SCENES,
   // ०% EMI को नाममा १७% लागत?
   ...EMI_SCENES,
+  // 5 Habits That Keep You Poor
+  ...HABITS_SCENES,
 };
