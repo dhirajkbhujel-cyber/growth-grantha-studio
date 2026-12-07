@@ -10,6 +10,11 @@ import {MaBarrier, MaChoice, MaHook, MaRamesh} from './mental/Act1';
 import {MaConcept, MaReveal, MaSolution, MaXray} from './mental/Act2';
 import {MaEnding, MaLesson, MaSafety} from './mental/Act3';
 import {FILM_SCENES} from './film';
+import {UDHARO_SCENES} from './udharo/Scenes';
+import {TELOFFER_SCENES} from './teloffer/Scenes';
+import {EMI_SCENES} from './emi/Scenes';
+import {HABITS_SCENES} from './habits/Scenes';
+import {TAX_SCENES} from './tax/Scenes';
 
 /**
  * Scene type registry: project.json `"type"` -> component.
@@ -49,4 +54,14 @@ export const SCENES: Record<string, React.FC> = {
   'ma-ending': MaEnding,
   // एक थोपा मह (cinematic film)
   ...FILM_SCENES,
+  // ग्राहकलाई उधारो दिऊँ कि नदिऊँ? (chart explainer)
+  ...UDHARO_SCENES,
+  // १०० बचाउन ९०० खर्च? (puzzle explainer)
+  ...TELOFFER_SCENES,
+  // ०% EMI को नाममा १७% लागत?
+  ...EMI_SCENES,
+  // 5 Habits That Keep You Poor
+  ...HABITS_SCENES,
+  // पुरानो कर बक्यौतामा छुट (आर्थिक ऐन, २०८३)
+  ...TAX_SCENES,
 };

@@ -1,0 +1,184 @@
+{
+ "slug": "tel-offer",
+ "topic": "Offer_Trap",
+ "title": "१०० बचाउन ९०० खर्च?",
+ "fps": 30,
+ "theme": "light",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 3.0,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.3
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "bpm": 84,
+  "volume": 0.07,
+  "duckedVolume": 0.018
+ },
+ "sfx": {
+  "level": 0.7,
+  "transition": 0.3
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "tl-puzzle",
+   "transition": "none",
+   "narration": "तपाईं पसलमा जानुभयो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s02",
+   "type": "tl-puzzle",
+   "transition": "none",
+   "narration": "एक लिटर तेलको मूल्य २५० रुपैयाँ छ। तर पाँच लिटर किन्नुभयो भने १०० रुपैयाँ छुट पाइन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s03",
+   "type": "tl-puzzle",
+   "transition": "none",
+   "narration": "तपाईं कुन किन्नुहुन्छ?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s04",
+   "type": "tl-puzzle",
+   "transition": "none",
+   "narration": "धेरैलाई पाँच लिटर किन्नु फाइदाजनक लाग्न सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s05",
+   "type": "tl-puzzle",
+   "transition": "none",
+   "narration": "तर अब एउटा अर्को जानकारी थपौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s06",
+   "type": "tl-puzzle",
+   "transition": "none",
+   "narration": "तपाईंको खातामा दुई हजार रुपैयाँ मात्रै बाँकी छ। तलब आउन अझै सात दिन बाँकी छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s07",
+   "type": "tl-puzzle",
+   "transition": "none",
+   "narration": "एक लिटर किन्नुभयो भने तपाईंसँग १७ सय ५० रुपैयाँ बाँकी रहन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s08",
+   "type": "tl-puzzle",
+   "transition": "none",
+   "narration": "तर पाँच लिटर किन्नुभयो भने जम्मा ८५० रुपैयाँ बाँकी रहन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s09",
+   "type": "tl-puzzle",
+   "transition": "none",
+   "narration": "तपाईंले १०० रुपैयाँ त बचाउनुभयो, तर आजै ९०० रुपैयाँ अतिरिक्त नगद सामानमा अड्काउनुभयो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s10",
+   "type": "tl-concept",
+   "transition": "slide",
+   "narration": "वित्तीय भाषामा यसलाई Liquidity र Cost Saving बीचको Trade-off भनिन्छ।",
+   "data": {}
+  },
+  {
+   "id": "s11",
+   "type": "tl-balanced",
+   "transition": "fade",
+   "narration": "यसको अर्थ धेरै सामान किन्नु गलत हो भन्ने होइन।",
+   "data": {}
+  },
+  {
+   "id": "s12",
+   "type": "tl-smart",
+   "transition": "slide",
+   "narration": "तपाईंलाई त्यो सामान नियमित चाहिन्छ, बिग्रिने जोखिम छैन र पर्याप्त नगद पनि छ भने धेरै परिमाणमा किन्नु राम्रो वित्तीय निर्णय हुन सक्छ।",
+   "data": {}
+  },
+  {
+   "id": "s13",
+   "type": "tl-test",
+   "transition": "slide",
+   "narration": "तर अफरमा सामान किन्नुअघि एउटा सानो हिसाब गर्नुहोस्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s14",
+   "type": "tl-test",
+   "transition": "none",
+   "narration": "पहिलो, वास्तवमा कति रुपैयाँ बचत हुँदैछ?",
+   "data": {}
+  },
+  {
+   "id": "s15",
+   "type": "tl-test",
+   "transition": "none",
+   "narration": "दोस्रो, आजै कति अतिरिक्त पैसा खर्च गर्नुपर्छ?",
+   "data": {}
+  },
+  {
+   "id": "s16",
+   "type": "tl-test",
+   "transition": "none",
+   "narration": "तेस्रो, त्यो पैसा खर्च गरेपछि आफ्ना अन्य आवश्यक खर्च धान्न सक्छु कि सक्दिनँ?",
+   "data": {}
+  },
+  {
+   "id": "s17",
+   "type": "tl-warn",
+   "transition": "slide",
+   "narration": "यदि १०० रुपैयाँ बचाउन खोज्दा भोलि पैसा सापटी लिनुपर्ने अवस्था आउँछ भने त्यो वित्तीय रूपमा राम्रो निर्णय होइन।",
+   "data": {}
+  },
+  {
+   "id": "s18",
+   "type": "tl-cards",
+   "transition": "slide",
+   "narration": "याद राख्नुहोस्, सस्तोमा सामान किन्नु र आफ्नो पैसा बुद्धिमानीपूर्वक व्यवस्थापन गर्नु फरक कुरा हो।",
+   "data": {}
+  },
+  {
+   "id": "s19",
+   "type": "tl-final",
+   "transition": "fade",
+   "narration": "राम्रो वित्तीय निर्णय त्यो हो, जसले खर्च पनि घटाउँछ र आर्थिक सुरक्षा पनि कायम राख्छ।",
+   "data": {
+    "hideWatermarkLast": 150
+   }
+  }
+ ]
+}

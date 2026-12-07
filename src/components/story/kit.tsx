@@ -33,7 +33,7 @@ export const useAt = () => {
 
 /** eased 0..1 between frames a and b */
 export const ramp = (f: number, a: number, b: number, easing: (t: number) => number = Easing.inOut(Easing.cubic)) =>
-  interpolate(f, [a, b], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing});
+  b <= a ? (f >= a ? 1 : 0) : interpolate(f, [a, b], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing});
 export const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 export const useSpring = (at: number, damping = 13, stiffness = 170) => {
   const f = useCurrentFrame();

@@ -1,0 +1,275 @@
+{
+ "slug": "emi-cost",
+ "topic": "Zero_EMI",
+ "title": "०% EMI को नाममा १७% लागत?",
+ "fps": 30,
+ "theme": "light",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 3.0,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.3
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "bpm": 84,
+  "volume": 0.09,
+  "duckedVolume": 0.026
+ },
+ "sfx": {
+  "level": 0.7,
+  "transition": 0.3
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "em-hook",
+   "transition": "none",
+   "narration": "पसलले तपाईंलाई शून्य प्रतिशत ब्याजमा मोबाइल दिइरहेको छ। तर तपाईंले थाहै नपाई झन्डै १७ प्रतिशत वार्षिक लागत बराबरको ऋण लिइरहनुभएको हुन सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s02",
+   "type": "em-hook",
+   "transition": "none",
+   "narration": "पत्याउनुभएन?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s03",
+   "type": "em-invoice",
+   "transition": "slide",
+   "narration": "एउटा ५० हजार रुपैयाँको मोबाइलको हिसाब गरौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s04",
+   "type": "em-invoice",
+   "transition": "none",
+   "narration": "मानौँ, नगदमा किन्दा तपाईंले तीन हजार रुपैयाँ छुट पाउनुहुन्छ। अर्थात् मोबाइलको वास्तविक नगद मूल्य ४७ हजार रुपैयाँ हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s05",
+   "type": "em-invoice",
+   "transition": "none",
+   "narration": "तर किस्तामा किन्दा त्यो छुट पाउनुहुन्न। पूरा ५० हजार रुपैयाँ तिर्नुपर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s06",
+   "type": "em-invoice",
+   "transition": "none",
+   "narration": "त्यसमाथि दुई प्रतिशत Processing Fee लाग्छ भने अर्को एक हजार रुपैयाँ थपिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s07",
+   "type": "em-invoice",
+   "transition": "none",
+   "narration": "अब हिसाब गर्नुहोस्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s08",
+   "type": "em-invoice",
+   "transition": "none",
+   "narration": "नगदमा किन्दा ४७ हजार रुपैयाँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s09",
+   "type": "em-invoice",
+   "transition": "none",
+   "narration": "शून्य प्रतिशत ब्याजको किस्तामा किन्दा कुल ५१ हजार रुपैयाँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s10",
+   "type": "em-invoice",
+   "transition": "none",
+   "narration": "अर्थात् ब्याज शून्य भए पनि तपाईंले चार हजार रुपैयाँ अतिरिक्त तिरिरहनुभएको छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s11",
+   "type": "em-cost",
+   "transition": "slide",
+   "narration": "झट्ट हेर्दा यो लागत साढे आठ प्रतिशत जस्तो देखिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s12",
+   "type": "em-cost",
+   "transition": "none",
+   "narration": "तर वित्तीय हिसाब यतिमै सकिँदैन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s13",
+   "type": "em-cost",
+   "transition": "none",
+   "narration": "किनकि तपाईंले प्रत्येक महिना किस्ता तिरिरहनुभएको हुन्छ। तपाईंले उपयोग गरिरहेको ऋण रकम पनि हरेक महिना घटिरहेको हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s14",
+   "type": "em-cost",
+   "transition": "none",
+   "narration": "सुरुमै Processing Fee तिरेर १२ महिनामा समान मासिक किस्ता तिर्ने हो भने यसको प्रभावकारी वार्षिक वित्तीय लागत झन्डै १७ प्रतिशत पुग्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s15",
+   "type": "em-cost",
+   "transition": "none",
+   "narration": "वित्तीय भाषामा यसलाई Effective Annual Financing Cost भनिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s16",
+   "type": "em-liq",
+   "transition": "slide",
+   "narration": "तर के यसको अर्थ नगदमा सामान किन्नु सधैँ राम्रो हो त?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s17",
+   "type": "em-liq",
+   "transition": "none",
+   "narration": "होइन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s18",
+   "type": "em-liq",
+   "transition": "none",
+   "narration": "मानौँ, तपाईंको बैंक खातामा जम्मा ६० हजार रुपैयाँ छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s19",
+   "type": "em-liq",
+   "transition": "none",
+   "narration": "नगदमा मोबाइल किन्नुभयो भने तपाईंसँग १३ हजार रुपैयाँ मात्रै बाँकी रहन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s20",
+   "type": "em-liq",
+   "transition": "none",
+   "narration": "तर किस्तामा किन्नुभयो भने तत्काल आफ्नो नगद सुरक्षित राख्न सक्नुहुन्छ। यद्यपि हरेक महिना करिब चार हजार १६७ रुपैयाँ तिर्नुपर्ने दायित्व रहन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s21",
+   "type": "em-test",
+   "transition": "slide",
+   "narration": "त्यसैले किस्तामा कुनै पनि सामान किन्नुअघि तीनवटा वित्तीय हिसाब गर्नुहोस्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s22",
+   "type": "em-test",
+   "transition": "none",
+   "narration": "पहिलो, नगदमा किन्दाको वास्तविक मूल्य कति हो?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s23",
+   "type": "em-test",
+   "transition": "none",
+   "narration": "दोस्रो, सबै शुल्कसहित किस्तामा कुल कति रुपैयाँ तिर्नुपर्छ?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s24",
+   "type": "em-test",
+   "transition": "none",
+   "narration": "तेस्रो, नगद आफूसँग सुरक्षित राख्नुको फाइदा अतिरिक्त वित्तीय लागतभन्दा बढी छ कि छैन? अनि मासिक किस्ता धान्ने क्षमता छ कि छैन?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s25",
+   "type": "em-genuine",
+   "transition": "slide",
+   "narration": "यदि अतिरिक्त लागत पनि छैन र नगद छुट पनि गुमाउनु पर्दैन भने शून्य प्रतिशत ब्याजको किस्ता साँच्चिकै फाइदाजनक हुन सक्छ।",
+   "data": {}
+  },
+  {
+   "id": "s26",
+   "type": "em-trap",
+   "transition": "slide",
+   "narration": "तर किस्ता सानो देखिएकै कारण आफ्नो आवश्यकताभन्दा महँगो सामान किन्नु राम्रो वित्तीय निर्णय होइन।",
+   "data": {}
+  },
+  {
+   "id": "s27",
+   "type": "em-lesson",
+   "transition": "slide",
+   "narration": "याद राख्नुहोस्, शून्य प्रतिशत ब्याज र शून्य वित्तीय लागत एउटै कुरा होइनन्।",
+   "data": {}
+  },
+  {
+   "id": "s28",
+   "type": "em-close",
+   "transition": "slide",
+   "narration": "बुद्धिमानी उपभोक्ताले मासिक किस्ता कति छ भनेर मात्रै हेर्दैन, त्यो किस्ताको वास्तविक लागत कति छ भनेर पनि हिसाब गर्छ।",
+   "data": {
+    "hideWatermarkLast": 150
+   }
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "slug": "tax-relief",
+ "topic": "Tax_Relief_2083",
+ "title": "पुरानो कर बक्यौतामा छुट",
+ "fps": 30,
+ "theme": "light",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.0,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.3
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "bpm": 84,
+  "volume": 0.08,
+  "duckedVolume": 0.022
+ },
+ "sfx": {
+  "level": 0.55,
+  "transition": 0.25
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "tx-intro",
+   "transition": "none",
+   "narration": "तपाईंको व्यवसायमा पुरानो कर बक्यौता छ? टीडीएस बुझाउन बाँकी छ? अथवा कर निर्धारणमा चित्त नबुझेर मुद्दा लडिरहनुभएको छ?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s02",
+   "type": "tx-intro",
+   "transition": "none",
+   "narration": "त्यसो भए यो जानकारीले तपाईंको लाखौँ रुपैयाँ बचाउन सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s03",
+   "type": "tx-scheme",
+   "transition": "slide",
+   "narration": "पहिला यसको प्रसङ्ग बुझौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s04",
+   "type": "tx-scheme",
+   "transition": "none",
+   "narration": "नेपाल सरकारले आर्थिक ऐन, २०८३ मार्फत पुरानो कर बक्यौता फरफारक गर्न विशेष सुविधा दिएको थियो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s05",
+   "type": "tx-scheme",
+   "transition": "none",
+   "narration": "जसअन्तर्गत मूल कर रकम र त्यसको एक प्रतिशत थप रकम बुझाएमा सम्बन्धित ब्याज, जरिवाना तथा शुल्क मिनाहा हुने व्यवस्था गरिएको छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s06",
+   "type": "tx-scheme",
+   "transition": "none",
+   "narration": "तर यो सुविधा सबै करदाताले स्वतः पाउने भने होइन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s07",
+   "type": "tx-scheme",
+   "transition": "none",
+   "narration": "मुख्यतः तीनवटा अवस्थामा यो सुविधा लिन सकिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s08",
+   "type": "tx-sections",
+   "transition": "slide",
+   "narration": "पहिलो, आर्थिक ऐनको दफा ४४ अनुसार भ्याट, आयकर वा अन्तःशुल्कको विवरण बुझाएको, तर २०८३ साल जेठ १५ गतेसम्म कर तिर्न बाँकी रहेको अवस्था।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s09",
+   "type": "tx-sections",
+   "transition": "none",
+   "narration": "दोस्रो, दफा ४५ अनुसार सम्बन्धित कर कार्यालयबाट २०८३ साल जेठ १५ गतेसम्म कर निर्धारण भएको, तर निर्धारित कर रकम बुझाउन बाँकी रहेको अवस्था।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s10",
+   "type": "tx-sections",
+   "transition": "none",
+   "narration": "तेस्रो, दफा ४६ अनुसार उक्त मितिसम्म भएको कर निर्धारणमा चित्त नबुझेर प्रशासनिक पुनरावलोकन वा न्यायिक निकायमा गएको र विचाराधीन विवाद फिर्ता लिने अवस्था।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s11",
+   "type": "tx-questions",
+   "transition": "slide",
+   "narration": "तर यी सुविधा कार्यान्वयन गर्ने क्रममा केही अन्योल देखिए।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s12",
+   "type": "tx-questions",
+   "transition": "none",
+   "narration": "टीडीएस काटेको तर सरकारलाई बुझाउन बाँकी रहेको रकममा पनि सुविधा पाइन्छ कि पाइँदैन?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s13",
+   "type": "tx-questions",
+   "transition": "none",
+   "narration": "अग्रिम कर बुझाउन बाँकी छ भने के हुन्छ?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s14",
+   "type": "tx-questions",
+   "transition": "none",
+   "narration": "राजस्व अनुसन्धान विभागले कर निर्धारण गरेको अवस्थामा पनि सुविधा पाइन्छ?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s15",
+   "type": "tx-clarify",
+   "transition": "slide",
+   "narration": "यिनै अन्योल हटाउन आन्तरिक राजस्व विभागले २०८३ साल भदौ २२ गते सार्वजनिक सूचनामार्फत सातवटा विषय स्पष्ट पारेको छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s16",
+   "type": "tx-clarify",
+   "transition": "none",
+   "narration": "यस सूचनाअनुसार, टीडीएस काटेको तर सरकारलाई बुझाउन बाँकी रहेको रकम आय विवरणमा दायित्वको रूपमा देखाइएको छ भने दफा ४४ का सर्तअनुसार सुविधा लिन सकिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s17",
+   "type": "tx-clarify",
+   "transition": "none",
+   "narration": "आयकर ऐनको दफा ९५ क अन्तर्गतको अग्रिम कर बक्यौतामा पनि सम्बन्धित सर्त पूरा गरेमा सुविधा लिन सकिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s18",
+   "type": "tx-clarify",
+   "transition": "none",
+   "narration": "टीडीएस नकाटेको वा काटेर नबुझाएको कारण कर कार्यालयले कर निर्धारण गरेको छ भने पनि अवस्थाअनुसार दफा ४५ वा ४६ अन्तर्गत सुविधा प्राप्त गर्न सकिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s19",
+   "type": "tx-clarify",
+   "transition": "none",
+   "narration": "राजस्व अनुसन्धान विभागले प्रत्यायोजित अधिकार प्रयोग गरी गरेको भ्याट तथा अन्तःशुल्क निर्धारणमा समेत सम्बन्धित सुविधा लागू हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s20",
+   "type": "tx-clarify",
+   "transition": "none",
+   "narration": "त्यस्तै, प्रारम्भिक वा अन्तिम जुनसुकै तहको कर निर्धारणमा चित्त नबुझेर पुनरावलोकन वा पुनरावेदनमा गएको भए पनि सम्बन्धित विवाद फिर्ता लिएर तोकिएका सर्तअनुसार सुविधा लिन सकिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s21",
+   "type": "tx-calc",
+   "transition": "slide",
+   "narration": "अब एउटा सरल हिसाब गरौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s22",
+   "type": "tx-calc",
+   "transition": "none",
+   "narration": "मानौँ, तपाईंको योग्य कर बक्यौता १० लाख रुपैयाँ छ। त्यसमा ब्याज, शुल्क र जरिवाना गरी थप ५ लाख रुपैयाँ लागेको छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s23",
+   "type": "tx-calc",
+   "transition": "none",
+   "narration": "सामान्य अवस्थामा तपाईंले १५ लाख रुपैयाँ तिर्नुपर्ने हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s24",
+   "type": "tx-calc",
+   "transition": "none",
+   "narration": "तर यो सुविधा लिन योग्य हुनुहुन्छ भने मूल कर १० लाख र त्यसको एक प्रतिशत अर्थात् १० हजार रुपैयाँ थप बुझाएर सम्बन्धित ब्याज, शुल्क तथा जरिवाना मिनाहा गराउन सक्नुहुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s25",
+   "type": "tx-calc",
+   "transition": "none",
+   "narration": "अर्थात्, १५ लाखको सट्टा १० लाख १० हजार रुपैयाँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s26",
+   "type": "tx-calc",
+   "transition": "none",
+   "narration": "तपाईंको खुद बचत ४ लाख ९० हजार रुपैयाँ हुन सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s27",
+   "type": "tx-deadline",
+   "transition": "slide",
+   "narration": "तर सबैभन्दा महत्त्वपूर्ण कुरा, दफा ४४, ४५ र ४६ अन्तर्गत यो सुविधा लिन आवश्यक सर्त पूरा गरी २०८३ साल पुस मसान्तभित्र रकम बुझाउनुपर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s28",
+   "type": "tx-deadline",
+   "transition": "none",
+   "narration": "यसका अतिरिक्त, सालबसाली आर्थिक ऐनअन्तर्गत निर्धारण भएका सम्बन्धित शुल्क, दस्तुर वा करमा दफा ४९ बमोजिम पनि विशेष सुविधा छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s29",
+   "type": "tx-deadline",
+   "transition": "none",
+   "narration": "त्यस्तो विषयमा विचाराधीन मुद्दा भए बक्यौता कायम भइसकेको वा नभइसकेको दुवै अवस्थामा मुद्दा फिर्ता लिएर सम्बन्धित सुविधा प्राप्त गर्न सकिन्छ। तर यसको समयसीमा भने २०८३ साल मंसिर मसान्त हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s30",
+   "type": "tx-check",
+   "transition": "slide",
+   "narration": "त्यसैले आफ्नो व्यवसायको पुरानो कर बक्यौता छ भने तीनवटा कुरा जाँच गर्नुहोस्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s31",
+   "type": "tx-check",
+   "transition": "none",
+   "narration": "पहिलो, तपाईंको कर बक्यौता कुन प्रकृतिको हो?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s32",
+   "type": "tx-check",
+   "transition": "none",
+   "narration": "दोस्रो, तपाईं कुन दफाअन्तर्गत सुविधा लिन योग्य हुनुहुन्छ?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s33",
+   "type": "tx-check",
+   "transition": "none",
+   "narration": "र तेस्रो, सुविधा लिने अन्तिम मिति कहिले हो?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s34",
+   "type": "tx-close",
+   "transition": "slide",
+   "narration": "मुद्दा फिर्ता लिनुपर्ने अवस्थामा भने त्यसको आर्थिक तथा कानुनी प्रभावसमेत मूल्याङ्कन गरेर निर्णय गर्नुहोस्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s35",
+   "type": "tx-close",
+   "transition": "none",
+   "narration": "सम्बन्धित कर कार्यालय वा कर विज्ञसँग समयमै परामर्श गर्नुहोस्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s36",
+   "type": "tx-close",
+   "transition": "none",
+   "narration": "किनकि व्यवसायमा पैसा कमाउनु मात्रै होइन, कानुनले दिएको सुविधा बुझेर अनावश्यक वित्तीय भार घटाउनु पनि उत्तिकै महत्त्वपूर्ण हुन्छ।",
+   "data": {
+    "noCamera": true,
+    "hideWatermarkLast": 150
+   }
+  }
+ ]
+}

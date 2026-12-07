@@ -1,0 +1,311 @@
+{
+ "slug": "habits",
+ "topic": "5_Habits",
+ "title": "५ बानी जसले गरिब बनाउँछ",
+ "fps": 30,
+ "theme": "light",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 3.0,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.3
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "bpm": 84,
+  "volume": 0.09,
+  "duckedVolume": 0.024
+ },
+ "sfx": {
+  "level": 0.6,
+  "transition": 0.25
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "bw-intro",
+   "transition": "none",
+   "narration": "तपाईंका यी पाँच सामान्य बानीले भविष्यको ७० लाखभन्दा बढी सम्पत्ति गुमाइरहेको हुन सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s02",
+   "type": "bw-intro",
+   "transition": "none",
+   "narration": "तपाईं दिनभरि मेहनत गर्नुहुन्छ, पैसा कमाउनुहुन्छ, परिवारको भविष्य राम्रो बनाउन चाहनुहुन्छ। तर वर्षौँ बितिसक्दा पनि आर्थिक अवस्थामा खासै परिवर्तन आएको छैन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s03",
+   "type": "bw-intro",
+   "transition": "none",
+   "narration": "कतै तपाईंमा पनि यी पाँच बानी त छैनन्?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s04",
+   "type": "bw-habits",
+   "transition": "slide",
+   "narration": "पहिलो बानी — छुट देख्नेबित्तिकै सामान किन्ने।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s05",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "पैसा बचाउने लोभमा हामी आवश्यक नै नभएको सामान किन्छौँ। तर याद गर्नुहोस्, आवश्यक नभएको सामान आधा मूल्यमा किन्नु पनि बचत होइन, खर्च हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s06",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "मानौँ, यसरी महिनाको दुई हजार रुपैयाँ अतिरिक्त खर्च हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s07",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "दोस्रो बानी — अरूलाई प्रभावित गर्न खर्च गर्ने।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s08",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "अरूले के भन्लान् भनेर महँगो मोबाइल, ब्रान्डेड कपडा र आफ्नो क्षमताभन्दा महँगो जीवनशैली अपनाउने।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s09",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "अरूलाई आफ्नो आर्थिक अवस्था राम्रो देखाउने प्रयासमा आफ्नै आर्थिक अवस्था कमजोर बनाइरहेका हुन्छौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s10",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "मानौँ, यसरी महिनाको तीन हजार रुपैयाँ अतिरिक्त खर्च हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s11",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "तेस्रो बानी — सामानको मूल्यभन्दा मासिक किस्ता हेर्ने।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s12",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "एक लाखको सामान महँगो लाग्छ, तर महिनाको पाँच हजार किस्ता तिर्नुपर्ने सुन्दा त्यही सामान सस्तो लाग्न थाल्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s13",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "यही सोचले अनावश्यक ऋण र अतिरिक्त वित्तीय खर्च बढाउँछ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s14",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "मानौँ, यसबाट महिनाको दुई हजार रुपैयाँ अतिरिक्त खर्च हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s15",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "चौथो बानी — आम्दानी बढ्नेबित्तिकै जीवनशैली महँगो बनाउने।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s16",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "तलब बढ्यो, खर्च बढ्यो। फेरि तलब बढ्यो, फेरि खर्च बढ्यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s17",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "आम्दानी बढिरहन्छ, तर बचत बढ्दैन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s18",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "यसरी पनि महिनाको दुई हजार रुपैयाँ अतिरिक्त खर्च भएको मानौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s19",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "पाँचौँ बानी — सानो खर्चलाई खर्च नै नसम्झने।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s20",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "सय रुपैयाँ त हो नि, दुई सय रुपैयाँ त हो नि भन्ने सोच राख्ने। तर महिनाभरिका यस्ता अनावश्यक खर्च जोडेर कहिल्यै नहेर्ने।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s21",
+   "type": "bw-habits",
+   "transition": "none",
+   "narration": "मानौँ, यसबाट महिनाको अर्को एक हजार रुपैयाँ खर्च हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s22",
+   "type": "bw-calc",
+   "transition": "slide",
+   "narration": "अब यी पाँचवटै बानीको वित्तीय हिसाब गरौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s23",
+   "type": "bw-calc",
+   "transition": "none",
+   "narration": "दुई हजार, तीन हजार, दुई हजार, दुई हजार र एक हजार।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s24",
+   "type": "bw-calc",
+   "transition": "none",
+   "narration": "जम्मा महिनाको दस हजार रुपैयाँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s25",
+   "type": "bw-calc",
+   "transition": "none",
+   "narration": "वर्षको एक लाख बीस हजार रुपैयाँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s26",
+   "type": "bw-calc",
+   "transition": "none",
+   "narration": "यदि यही दस हजार रुपैयाँ हरेक महिना बचत गरेर वार्षिक दस प्रतिशत प्रभावकारी प्रतिफल प्राप्त हुने गरी बीस वर्षसम्म लगानी गर्न सक्नुभयो भने?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s27",
+   "type": "bw-calc",
+   "transition": "none",
+   "narration": "तपाईंको आफ्नो कुल लगानी चौबीस लाख रुपैयाँ हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s28",
+   "type": "bw-calc",
+   "transition": "none",
+   "narration": "तर सम्भावित सम्पत्ति झन्डै बहत्तर लाख रुपैयाँ पुग्न सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s29",
+   "type": "bw-opp",
+   "transition": "slide",
+   "narration": "अर्थात् आजको सानो अनावश्यक खर्चले तपाईंको भविष्यको ठूलो सम्पत्ति निर्माण गर्ने अवसर खोसिरहेको हुन सक्छ।",
+   "data": {}
+  },
+  {
+   "id": "s30",
+   "type": "bw-classify",
+   "transition": "slide",
+   "narration": "त्यसैले खर्च गर्न छोड्नुहोस् भनेको होइन। आवश्यक खर्च, इच्छाको खर्च र देखावटी खर्चबीचको फरक बुझ्नुहोस्।",
+   "data": {}
+  },
+  {
+   "id": "s31",
+   "type": "bw-equation",
+   "transition": "slide",
+   "narration": "आर्थिक अवस्था सुधार्न आम्दानी बढाउनु जति महत्त्वपूर्ण छ, कमाएको पैसा सही ठाउँमा प्रयोग गर्नु पनि त्यत्तिकै महत्त्वपूर्ण छ।",
+   "data": {}
+  },
+  {
+   "id": "s32",
+   "type": "bw-final",
+   "transition": "slide",
+   "narration": "याद राख्नुहोस्, आज तपाईंले अनावश्यक रूपमा खर्च गरेको पैसा भनेको आजको पैसा मात्र होइन, भविष्यमा त्यो पैसाले निर्माण गर्न सक्ने सम्पत्ति पनि हो।",
+   "data": {
+    "hideWatermarkLast": 150
+   }
+  }
+ ]
+}
