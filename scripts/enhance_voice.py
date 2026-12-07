@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Make the recorded voice-over loud and clear while keeping it natural.
 
-  python3 scripts/enhance_voice.py <slug> [--strength gentle|normal|strong]
+  python3 scripts/enhance_voice.py <slug> [--strength gentle|normal|strong|creator|clear]
 
 For every public/projects/<slug>/voice/*.mp3 it keeps the untouched import as
 <name>.raw.mp3 (so it can always be redone) and writes an enhanced <name>.mp3:
@@ -28,8 +28,9 @@ STRENGTH = {  # (mud cut dB, presence boost dB, comp ratio)
     "normal": (-3.0, 3.0, 2.5),
     "strong": (-4.0, 4.5, 3.2),
     "creator": (0, 0, 0),  # own chain below: warm, bold, close-mic "content creator" sound
+    "clear": (0, 0, 0),  # own chain below: loud + clear for boomy phone recordings (mud cut, strong presence)
 }
-TARGET = {"creator": (-14, 7)}  # (LUFS, LRA); others -16 / 11
+TARGET = {"creator": (-14, 7), "clear": (-14, 6)}  # (LUFS, LRA); others -16 / 11
 
 
 def creator_chain(denoise: bool) -> str:
@@ -44,6 +45,24 @@ def creator_chain(denoise: bool) -> str:
         "equalizer=f=2800:t=q:w=1.3:g=2",
         "equalizer=f=10500:t=q:w=1.4:g=2",
         "deesser=i=0.3:m=0.5:f=0.5",
+        "acompressor=threshold=-22dB:ratio=2.5:attack=15:release=140:knee=6:makeup=2",
+        "acompressor=threshold=-12dB:ratio=4:attack=3:release=60:knee=3",
+    ]
+    return ",".join(parts)
+
+
+def clear_chain(denoise: bool) -> str:
+    """For recordings with heavy 100-300 Hz and weak 2-5 kHz (muddy, words blur): cut the boom,
+    lift presence so every consonant is heard, then two-stage compression for a loud, steady voice."""
+    parts = ["highpass=f=95:p=2"]
+    if denoise:
+        parts.append("afftdn=nr=6:nf=-50:tn=1")
+    parts += [
+        "equalizer=f=180:t=q:w=1.0:g=-3",
+        "equalizer=f=300:t=q:w=1.2:g=-3.5",
+        "equalizer=f=3200:t=q:w=1.2:g=4",
+        "equalizer=f=5500:t=q:w=1.5:g=1.5",
+        "deesser=i=0.35:m=0.5:f=0.5",
         "acompressor=threshold=-22dB:ratio=2.5:attack=15:release=140:knee=6:makeup=2",
         "acompressor=threshold=-12dB:ratio=4:attack=3:release=60:knee=3",
     ]
@@ -68,6 +87,8 @@ def noise_floor_db(src: Path) -> float:
 def chain(strength: str, denoise: bool) -> str:
     if strength == "creator":
         return creator_chain(denoise)
+    if strength == "clear":
+        return clear_chain(denoise)
     mud, pres, ratio = STRENGTH[strength]
     parts = ["highpass=f=80:p=2"]
     if denoise:

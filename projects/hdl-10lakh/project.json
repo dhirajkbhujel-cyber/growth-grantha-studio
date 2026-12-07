@@ -1,0 +1,369 @@
+{
+ "slug": "hdl-10lakh",
+ "topic": "HDL_10_Lakh",
+ "title": "HDL मा १० लाख, १० वर्षअघि",
+ "fps": 30,
+ "theme": "ink",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 2.5,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.3
+ },
+ "music": {
+  "file": "audio/music/gg-lofi-90bpm.mp3",
+  "bpm": 90,
+  "volume": 0.07,
+  "duckedVolume": 0.02
+ },
+ "sfx": {
+  "level": 0.5,
+  "transition": 0.2
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "avatar": {
+  "keys": [
+   {
+    "scene": "s01",
+    "mode": "half",
+    "pos": "left",
+    "art": "suit"
+   },
+   {
+    "scene": "s02",
+    "mode": "half",
+    "pos": "left",
+    "art": "casual"
+   },
+   {
+    "scene": "s03",
+    "mode": "small",
+    "pos": "bl",
+    "art": "casual"
+   },
+   {
+    "scene": "s04",
+    "mode": "half",
+    "pos": "left",
+    "art": "suit"
+   },
+   {
+    "scene": "s05",
+    "mode": "small",
+    "pos": "bl",
+    "art": "casual"
+   },
+   {
+    "scene": "s06",
+    "mode": "small",
+    "pos": "bl",
+    "art": "casual"
+   },
+   {
+    "scene": "s07",
+    "mode": "small",
+    "pos": "bl",
+    "art": "suit"
+   },
+   {
+    "scene": "s08",
+    "mode": "small",
+    "pos": "bl",
+    "art": "suit"
+   },
+   {
+    "scene": "s09",
+    "mode": "small",
+    "pos": "bl",
+    "art": "casual"
+   },
+   {
+    "scene": "s10",
+    "mode": "half",
+    "pos": "left",
+    "art": "suit"
+   },
+   {
+    "scene": "s11",
+    "mode": "small",
+    "pos": "bl",
+    "art": "casual"
+   },
+   {
+    "scene": "s12",
+    "mode": "small",
+    "pos": "bl",
+    "art": "suit"
+   },
+   {
+    "scene": "s13",
+    "mode": "small",
+    "pos": "bl",
+    "art": "suit"
+   },
+   {
+    "scene": "s14",
+    "mode": "half",
+    "pos": "left",
+    "art": "suit"
+   },
+   {
+    "scene": "s15",
+    "mode": "small",
+    "pos": "bl",
+    "art": "casual"
+   },
+   {
+    "scene": "s16",
+    "mode": "small",
+    "pos": "bl",
+    "art": "casual"
+   },
+   {
+    "scene": "s17",
+    "mode": "half",
+    "pos": "left",
+    "art": "suit"
+   },
+   {
+    "scene": "s18",
+    "mode": "small",
+    "pos": "bl",
+    "art": "casual"
+   },
+   {
+    "scene": "s19",
+    "mode": "small",
+    "pos": "bl",
+    "art": "casual"
+   },
+   {
+    "scene": "s20",
+    "mode": "small",
+    "pos": "bl",
+    "art": "suit"
+   },
+   {
+    "scene": "s21",
+    "mode": "half",
+    "pos": "left",
+    "art": "suit"
+   },
+   {
+    "scene": "s22",
+    "mode": "half",
+    "pos": "bottom",
+    "art": "suit"
+   },
+   {
+    "frame": 4962,
+    "mode": "hidden",
+    "pos": "bottom",
+    "art": "suit"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "hd-01",
+   "transition": "none",
+   "narration": "हिमालयन डिस्टिलरी, अर्थात् HDL ले भर्खरै २५ प्रतिशत लाभांश प्रस्ताव गरेको छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s02",
+   "type": "hd-02",
+   "transition": "fade",
+   "narration": "तर सोच्नुस् त, आजभन्दा करिब १० वर्षअघि तपाईंले यही कम्पनीमा १० लाख रुपैयाँ लगानी गर्नुभएको भए, आज तपाईंसँग कति पैसा हुन्थ्यो होला?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s03",
+   "type": "hd-03",
+   "transition": "none",
+   "narration": "२० लाख? ५० लाख? वा एक करोड?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s04",
+   "type": "hd-04",
+   "transition": "slide",
+   "narration": "आउनुहोस्, वास्तविक हिसाब हेरौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s05",
+   "type": "hd-05",
+   "transition": "fade",
+   "narration": "सन् २०१६ को ऐतिहासिक बजार मूल्य प्रतिकित्ता ४९५ रुपैयाँलाई आधार मान्दा, १० लाख रुपैयाँमा करिब २ हजार २० कित्ता शेयर किन्न सकिन्थ्यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s06",
+   "type": "hd-06",
+   "transition": "fade",
+   "narration": "त्यसपछि तपाईंले एक कित्ता पनि शेयर नबेची होल्ड गर्नुभयो भन्ने मानौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s07",
+   "type": "hd-07",
+   "transition": "fade",
+   "narration": "यस अवधिमा कम्पनीले कुनै वर्ष ५० प्रतिशत, कुनै वर्ष ७५ प्रतिशत त कुनै वर्ष ६० प्रतिशतसम्म बोनस शेयर वितरण गर्‍यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s08",
+   "type": "hd-08",
+   "transition": "fade",
+   "narration": "यसरी हरेक वर्ष प्राप्त बोनस थपिँदै जाँदा, तपाईंको २ हजार २० कित्ता शेयर आज करिब १९ हजार ३२० कित्ता पुग्ने थियो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s09",
+   "type": "hd-09",
+   "transition": "fade",
+   "narration": "अब प्रतिकित्ता १ हजार ३२५ रुपैयाँको बजार मूल्यमा हिसाब गर्दा, तपाईंसँग भएको शेयरको मूल्य मात्रै २ करोड ५६ लाख रुपैयाँ पुग्ने थियो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s10",
+   "type": "hd-10",
+   "transition": "fade",
+   "narration": "तर पर्खनुस्, यो हिसाब अझै सकिएको छैन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s11",
+   "type": "hd-11",
+   "transition": "fade",
+   "narration": "यस अवधिमा तपाईंले करिब ९ लाख ७३ हजार रुपैयाँ नगद लाभांश पनि प्राप्त गर्नुभएको हुन्थ्यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s12",
+   "type": "hd-12",
+   "transition": "fade",
+   "narration": "अर्थात्, तपाईंको सुरुको १० लाख लगानीको कुल मूल्य आज करिब २ करोड ६६ लाख रुपैयाँ पुग्ने थियो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s13",
+   "type": "hd-13",
+   "transition": "fade",
+   "narration": "झन्डै २६ दशमलव ६ गुणा! १० वर्ष मानेर हिसाब गर्दा, वार्षिक चक्रवृद्धि प्रतिफल करिब ३९ प्रतिशत।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s14",
+   "type": "hd-14",
+   "transition": "slide",
+   "narration": "अब कुरा गरौँ भर्खरै प्रस्ताव भएको लाभांशको। कम्पनीले २० प्रतिशत बोनस शेयर र ५ प्रतिशत नगद लाभांश प्रस्ताव गरेको छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s15",
+   "type": "hd-15",
+   "transition": "fade",
+   "narration": "यो स्वीकृत भएमा तपाईंले थप ३ हजार ८६४ कित्ता बोनस शेयर र ९६ हजार ६ सय रुपैयाँ नगद लाभांश प्राप्त गर्नुहुन्थ्यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s16",
+   "type": "hd-16",
+   "transition": "fade",
+   "narration": "अर्थात्, नगद लाभांशबाट मात्रै तपाईंको सुरुको १० लाख रुपैयाँभन्दा बढी रकम उठिसक्ने थियो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s17",
+   "type": "hd-17",
+   "transition": "slide",
+   "narration": "तर के आज १० लाख लगानी गर्नेले पनि त्यस्तै प्रतिफल पाउँछ?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s18",
+   "type": "hd-18",
+   "transition": "fade",
+   "narration": "आजको सन्दर्भ मूल्यमा १० लाख लगानी गर्दा तपाईंले करिब ७५४ कित्ता शेयर किन्न सक्नुहुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s19",
+   "type": "hd-19",
+   "transition": "fade",
+   "narration": "त्यसबाट प्रस्तावित नगद लाभांश जम्मा ३ हजार ७७० रुपैयाँ हुन्छ, र बोनस शेयर करिब १५१ कित्ता।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s20",
+   "type": "hd-20",
+   "transition": "fade",
+   "narration": "किनकि २५ प्रतिशत लाभांश भनेको तपाईंको लगानी रकमको २५ प्रतिशत होइन। यो शेयरको अंकित मूल्यमा गणना हुन्छ। बोनसपछि बजार मूल्य पनि समायोजन हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s21",
+   "type": "hd-21",
+   "transition": "fade",
+   "narration": "त्यसैले याद राख्नुस्, विगतमा कुनै कम्पनीले असाधारण प्रतिफल दिएको छ भन्दैमा भविष्यमा पनि त्यस्तै प्रतिफल दिन्छ भन्ने हुँदैन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s22",
+   "type": "hd-22",
+   "transition": "fade",
+   "narration": "शेयर बजारमा कुन कम्पनी किन्नुहुन्छ भन्ने जति महत्त्वपूर्ण छ, कुन मूल्यमा किन्नुहुन्छ भन्ने कुरा पनि त्यत्तिकै महत्त्वपूर्ण छ।",
+   "data": {
+    "noCamera": true
+   }
+  }
+ ]
+}

@@ -74,8 +74,9 @@ export const Subtitles: React.FC = () => {
   const lineFrame = Math.round((line.startMs / 1000) * fps);
   const enter = spring({frame: frame - lineFrame + 2, fps, config: {damping: 14, stiffness: 220}});
   const cinema = tl.theme === 'cinema';
-  const size = cinema ? (L.vertical ? 62 : 54) : L.vertical ? 76 : 64;
+  const size = cinema ? (L.vertical ? 62 : 54) : tl.theme === 'ink' ? (L.vertical ? 62 : 54) : L.vertical ? 76 : 64;
   const light = tl.theme === 'light';
+  const ink = tl.theme === 'ink';
 
   return (
     <div
@@ -100,15 +101,15 @@ export const Subtitles: React.FC = () => {
           <span
             key={i}
             style={{
-              fontFamily: FONT,
+              fontFamily: ink ? "'Noto Sans Devanagari', 'Inter', sans-serif" : FONT,
               fontSize: size,
               lineHeight: 1.35,
-              color: cinema ? (active ? '#F3CF7A' : '#FFFFFF') : light ? (active ? LC.emerald : LC.ink) : active ? C.gold : C.white,
+              color: ink ? (active ? '#F4C95D' : /[0-9०-९%]/.test(w.text) ? '#22C55E' : '#FFFFFF') : cinema ? (active ? '#F3CF7A' : '#FFFFFF') : light ? (active ? LC.emerald : LC.ink) : active ? C.gold : C.white,
 
               display: 'inline-block',
               transform: `scale(${popS})`,
-              fontWeight: cinema ? 700 : 800,
-              textShadow: cinema ? '0 2px 4px rgba(0,0,0,0.9), 0 0 18px rgba(0,0,0,0.75), 0 0 2px rgba(0,0,0,1)' : light ? outline(size * 0.09, '#FFFFFF', '0 6px 18px rgba(19,36,26,0.18)') : outline(size * 0.085, C.stroke, '0 6px 16px rgba(0,0,0,0.55)'),
+              fontWeight: cinema || ink ? 700 : 800,
+              textShadow: ink ? outline(size * 0.07, '#0A0B0E', '0 4px 14px rgba(0,0,0,0.6)') : cinema ? '0 2px 4px rgba(0,0,0,0.9), 0 0 18px rgba(0,0,0,0.75), 0 0 2px rgba(0,0,0,1)' : light ? outline(size * 0.09, '#FFFFFF', '0 6px 18px rgba(19,36,26,0.18)') : outline(size * 0.085, C.stroke, '0 6px 16px rgba(0,0,0,0.55)'),
               margin: active ? `0 ${size * 0.06}px` : 0,
             }}
           >
