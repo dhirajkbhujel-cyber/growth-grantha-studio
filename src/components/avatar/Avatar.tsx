@@ -35,7 +35,7 @@ export const AVATAR_ARTS: Record<string, ArtGeo> = {
     lipL: [289, 330], lipR: [387, 334],
     jaw: [[284, 333], [300, 336], [340, 337], [388, 335], [402, 340], [412, 382], [398, 424], [340, 440], [284, 426], [270, 382]],
     maxDrop: 15,
-    bust: 0.455, // crossed arms start at y ~ 690
+    bust: 0.4, // head, neck and shoulder tops (crossed arms start at y ~ 690)
   },
   // public/brand/avatar-casual.png (554 x 1514): orange hoodie, thumbs up
   casual: {
@@ -58,7 +58,7 @@ export const AVATAR_ART = AVATAR_ARTS.suit;
 const geo = (art?: string) => AVATAR_ARTS[art ?? 'suit'] ?? AVATAR_ARTS.suit;
 
 /** Box (px) for a mode + position in the current frame size. */
-/** User's current choice: show the avatar only above the hands (head, shoulders, chest). */
+/** User's current choice: show the avatar only from the shoulders up (head, neck, shoulders). */
 export const HANDS_HIDDEN = true;
 
 export const avatarBox = (mode: AvatarMode, pos: AvatarPos, W: number, H: number, art?: string) => {
@@ -66,7 +66,7 @@ export const avatarBox = (mode: AvatarMode, pos: AvatarPos, W: number, H: number
   const ASPECT = g.w / g.h;
   const v = H > W;
   const hFrac: Record<AvatarMode, number> = HANDS_HIDDEN && v
-    ? {hidden: 0.17, small: 0.17, quarter: 0.24, half: 0.33, full: 0.42}
+    ? {hidden: 0.15, small: 0.15, quarter: 0.2, half: 0.26, full: 0.32}
     : v
     ? {hidden: 0.16, small: 0.17, quarter: 0.3, half: 0.5, full: 0.78}
     : {hidden: 0.3, small: 0.3, quarter: 0.5, half: 0.75, full: 1.0};
@@ -90,7 +90,7 @@ export const avatarBox = (mode: AvatarMode, pos: AvatarPos, W: number, H: number
   if (pos === 'center') x = (W - w) / 2;
   if (mode === 'full' || mode === 'half') {
     x = pos.includes('l') || pos === 'left' ? Math.min(m, x) : pos.includes('r') || pos === 'right' ? Math.max(right - w, W - w) : (W - w) / 2;
-    y = (v ? H : H) - h; // stand on the bottom edge
+    y = H - h - (v && HANDS_HIDDEN ? 140 : 0); // stand on the bottom edge (shoulder bust: lifted clear of the TikTok bottom UI)
   }
   return {x, y, w, h, vf};
 };

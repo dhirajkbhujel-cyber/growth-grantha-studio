@@ -74,7 +74,7 @@ Reuse the film kit; write only the new scenes. Don't re-explore the codebase, it
   `suit` = `public/brand/avatar-suit.png` (blazer, arms crossed; hook, opinions, CTA) and
   `casual` = `public/brand/avatar-casual.png` (orange hoodie, pointing; explaining, tips). Originals in `public/brand/reference/`.
   (`classic` = the older `public/brand/avatar.png`.)
-- **Current user choice: show the avatar only ABOVE THE HANDS** (head, shoulders, chest; `HANDS_HIDDEN = true` in
+- **Current user choice: show the avatar only FROM THE SHOULDERS UP** (head, neck, shoulders; never hands; `HANDS_HIDDEN = true` in
   Avatar.tsx crops each art at its `bust` line). Use the `suit` art: in `casual` the pointing hand is beside the face,
   so its crop is only a head. `half`/`full` busts stand on the bottom edge: set `data.subtitleY: 1180` for those scenes
   and keep scene content above y ~1150. The user may send more pose images later (then add them to `AVATAR_ARTS`).
