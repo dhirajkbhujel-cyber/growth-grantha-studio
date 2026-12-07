@@ -36,13 +36,13 @@
     "scene": "s02",
     "mode": "half",
     "pos": "left",
-    "art": "casual"
+    "art": "suit"
    },
    {
     "scene": "s03",
     "mode": "small",
     "pos": "bl",
-    "art": "casual"
+    "art": "suit"
    },
    {
     "scene": "s04",
@@ -54,13 +54,13 @@
     "scene": "s05",
     "mode": "small",
     "pos": "bl",
-    "art": "casual"
+    "art": "suit"
    },
    {
     "scene": "s06",
     "mode": "small",
     "pos": "bl",
-    "art": "casual"
+    "art": "suit"
    },
    {
     "scene": "s07",
@@ -78,7 +78,7 @@
     "scene": "s09",
     "mode": "small",
     "pos": "bl",
-    "art": "casual"
+    "art": "suit"
    },
    {
     "scene": "s10",
@@ -90,7 +90,7 @@
     "scene": "s11",
     "mode": "small",
     "pos": "bl",
-    "art": "casual"
+    "art": "suit"
    },
    {
     "scene": "s12",
@@ -114,13 +114,13 @@
     "scene": "s15",
     "mode": "small",
     "pos": "bl",
-    "art": "casual"
+    "art": "suit"
    },
    {
     "scene": "s16",
     "mode": "small",
     "pos": "bl",
-    "art": "casual"
+    "art": "suit"
    },
    {
     "scene": "s17",
@@ -132,13 +132,13 @@
     "scene": "s18",
     "mode": "small",
     "pos": "bl",
-    "art": "casual"
+    "art": "suit"
    },
    {
     "scene": "s19",
     "mode": "small",
     "pos": "bl",
-    "art": "casual"
+    "art": "suit"
    },
    {
     "scene": "s20",
@@ -173,7 +173,8 @@
    "transition": "none",
    "narration": "हिमालयन डिस्टिलरी, अर्थात् HDL ले भर्खरै २५ प्रतिशत लाभांश प्रस्ताव गरेको छ।",
    "data": {
-    "noCamera": true
+    "noCamera": true,
+    "subtitleY": 1180
    }
   },
   {
@@ -182,7 +183,8 @@
    "transition": "fade",
    "narration": "तर सोच्नुस् त, आजभन्दा करिब १० वर्षअघि तपाईंले यही कम्पनीमा १० लाख रुपैयाँ लगानी गर्नुभएको भए, आज तपाईंसँग कति पैसा हुन्थ्यो होला?",
    "data": {
-    "noCamera": true
+    "noCamera": true,
+    "subtitleY": 1180
    }
   },
   {
@@ -200,7 +202,8 @@
    "transition": "slide",
    "narration": "आउनुहोस्, वास्तविक हिसाब हेरौँ।",
    "data": {
-    "noCamera": true
+    "noCamera": true,
+    "subtitleY": 1180
    }
   },
   {
@@ -254,7 +257,8 @@
    "transition": "fade",
    "narration": "तर पर्खनुस्, यो हिसाब अझै सकिएको छैन।",
    "data": {
-    "noCamera": true
+    "noCamera": true,
+    "subtitleY": 1180
    }
   },
   {
@@ -290,7 +294,8 @@
    "transition": "slide",
    "narration": "अब कुरा गरौँ भर्खरै प्रस्ताव भएको लाभांशको। कम्पनीले २० प्रतिशत बोनस शेयर र ५ प्रतिशत नगद लाभांश प्रस्ताव गरेको छ।",
    "data": {
-    "noCamera": true
+    "noCamera": true,
+    "subtitleY": 1180
    }
   },
   {
@@ -317,7 +322,8 @@
    "transition": "slide",
    "narration": "तर के आज १० लाख लगानी गर्नेले पनि त्यस्तै प्रतिफल पाउँछ?",
    "data": {
-    "noCamera": true
+    "noCamera": true,
+    "subtitleY": 1180
    }
   },
   {
@@ -353,7 +359,8 @@
    "transition": "fade",
    "narration": "त्यसैले याद राख्नुस्, विगतमा कुनै कम्पनीले असाधारण प्रतिफल दिएको छ भन्दैमा भविष्यमा पनि त्यस्तै प्रतिफल दिन्छ भन्ने हुँदैन।",
    "data": {
-    "noCamera": true
+    "noCamera": true,
+    "subtitleY": 1180
    }
   },
   {
@@ -362,7 +369,8 @@
    "transition": "fade",
    "narration": "शेयर बजारमा कुन कम्पनी किन्नुहुन्छ भन्ने जति महत्त्वपूर्ण छ, कुन मूल्यमा किन्नुहुन्छ भन्ने कुरा पनि त्यत्तिकै महत्त्वपूर्ण छ।",
    "data": {
-    "noCamera": true
+    "noCamera": true,
+    "subtitleY": 1180
    }
   }
  ]

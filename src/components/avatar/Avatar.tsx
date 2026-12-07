@@ -26,6 +26,7 @@ export type ArtGeo = {
   lipR: readonly [number, number]; // right mouth corner
   jaw: readonly (readonly [number, number])[]; // region below the lip line that drops with the voice
   maxDrop: number; // art px at full loudness
+  bust: number; // fraction of the art height above the hands (crop line when hands are hidden)
 };
 export const AVATAR_ARTS: Record<string, ArtGeo> = {
   // public/brand/avatar-suit.png (715 x 1441): navy blazer, arms crossed
@@ -34,6 +35,7 @@ export const AVATAR_ARTS: Record<string, ArtGeo> = {
     lipL: [289, 330], lipR: [387, 334],
     jaw: [[284, 333], [300, 336], [340, 337], [388, 335], [402, 340], [412, 382], [398, 424], [340, 440], [284, 426], [270, 382]],
     maxDrop: 15,
+    bust: 0.455, // crossed arms start at y ~ 690
   },
   // public/brand/avatar-casual.png (554 x 1514): orange hoodie, thumbs up
   casual: {
@@ -41,6 +43,7 @@ export const AVATAR_ARTS: Record<string, ArtGeo> = {
     lipL: [261, 252], lipR: [338, 244],
     jaw: [[256, 255], [275, 258], [300, 258], [338, 248], [350, 252], [360, 288], [342, 318], [300, 326], [262, 316], [250, 286]],
     maxDrop: 12,
+    bust: 0.215, // pointing hand is beside the face (y 330-480): above it only the head remains
   },
   // older single portrait (public/brand/avatar.png)
   classic: {
@@ -48,22 +51,28 @@ export const AVATAR_ARTS: Record<string, ArtGeo> = {
     lipL: [445, 607], lipR: [600, 575],
     jaw: [[430, 612], [452, 603], [520, 592], [600, 573], [622, 575], [630, 640], [612, 688], [440, 690], [424, 648]],
     maxDrop: 24,
+    bust: 0.42,
   },
 };
 export const AVATAR_ART = AVATAR_ARTS.suit;
 const geo = (art?: string) => AVATAR_ARTS[art ?? 'suit'] ?? AVATAR_ARTS.suit;
 
 /** Box (px) for a mode + position in the current frame size. */
+/** User's current choice: show the avatar only above the hands (head, shoulders, chest). */
+export const HANDS_HIDDEN = true;
+
 export const avatarBox = (mode: AvatarMode, pos: AvatarPos, W: number, H: number, art?: string) => {
   const g = geo(art);
   const ASPECT = g.w / g.h;
   const v = H > W;
-  const hFrac: Record<AvatarMode, number> = v
+  const hFrac: Record<AvatarMode, number> = HANDS_HIDDEN && v
+    ? {hidden: 0.17, small: 0.17, quarter: 0.24, half: 0.33, full: 0.42}
+    : v
     ? {hidden: 0.16, small: 0.17, quarter: 0.3, half: 0.5, full: 0.78}
     : {hidden: 0.3, small: 0.3, quarter: 0.5, half: 0.75, full: 1.0};
   const h = H * hFrac[mode];
   // small = bust (head to chest) so the face and the talking mouth stay readable
-  const vf = mode === 'small' || mode === 'hidden' ? 0.4 : 1; // visible fraction of the art height
+  const vf = HANDS_HIDDEN ? g.bust : mode === 'small' || mode === 'hidden' ? Math.min(0.4, g.bust + 0.1) : 1; // visible fraction of the art height
   const w = (h / vf) * ASPECT;
   const m = v ? 40 : 30; // margin
   const top = v ? 200 : m; // keep clear of the top bar / watermark
@@ -73,7 +82,7 @@ export const avatarBox = (mode: AvatarMode, pos: AvatarPos, W: number, H: number
   let y = bottom - h;
   if (pos.includes('l')) x = m;
   if (pos.includes('r') && pos !== 'center') x = right - w;
-  if (v && mode === 'small' && (pos === 'bl' || pos === 'br' || pos === 'bottom')) y = 1530 - h; // sit above the subtitle band
+  if (v && (mode === 'small' || (HANDS_HIDDEN && mode === 'quarter')) && (pos === 'bl' || pos === 'br' || pos === 'bottom')) y = 1530 - h; // sit above the subtitle band
   if (pos === 'tl' || pos === 'tr') y = top;
   if (pos === 'left' || pos === 'right' || pos === 'center') y = (top + bottom - h) / 2;
   if (pos === 'left') x = m;

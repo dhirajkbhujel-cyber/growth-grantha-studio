@@ -806,7 +806,6 @@ const S16: React.FC = () => {
 // ============ s17: 2016 vs 2026 investor ============
 const S17: React.FC = () => {
   const at = useAt();
-  const tQ = at('पाउँछ');
   const col = (t: string, c: string, a: number, q?: boolean) => (
     <In at={a} x={0} y={0} w={420} style={{position: 'relative'}}>
       <Card accent={c} pad="24px 26px" style={{textAlign: 'center'}}>
@@ -829,7 +828,7 @@ const S17: React.FC = () => {
       <Head k="Reality Check" t="आज लगानी गर्नेले पनि?" />
       <div style={{position: 'absolute', left: 60, top: 360, width: 890, display: 'flex', justifyContent: 'space-between'}}>
         {col('Investor in 2016', G, 6)}
-        {col('Investor in 2026', GOLD, at('आज') - 4, useCurrentFrame() >= tQ - 30)}
+        {col('Investor in 2026', GOLD, at('आज') - 4, true)}
       </div>
     </>
   );
