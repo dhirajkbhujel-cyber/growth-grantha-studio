@@ -85,6 +85,10 @@ Reuse the film kit; write only the new scenes. Don't re-explore the codebase, it
 - Keep it out of the TikTok right rail / bottom UI and don't cover the scene's key number. With `half`/`full` at the bottom,
   move subtitles up for that scene (`data.subtitleY`, e.g. 420).
 - Before the full render, check stills at a loud word and at a pause (mouth open vs closed).
+- **For every new video, plan explicit avatar keys scene by scene (user's order); don't ship the default track.**
+  Vary size (`small`/`quarter`/`half`/`full`), position and pose (`suit`/`casual`) to suit each scene: big when the
+  creator speaks to the viewer, small in a free corner when a chart or number needs the space. Videos made before
+  this rule (udharo, tel-offer, emi-cost, habits, tax-relief) stay as they are; don't re-render them.
 
 ## Layout
 - `projects/<slug>/project.json`: the script and scene data (source of truth)
