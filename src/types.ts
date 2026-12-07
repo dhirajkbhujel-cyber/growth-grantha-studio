@@ -41,4 +41,4 @@ export type VideoProps = {slug: string; timeline?: Timeline; variant?: number};
 export type AvatarMode = 'hidden' | 'small' | 'quarter' | 'half' | 'full';
 export type AvatarPos = 'tl' | 'tr' | 'bl' | 'br' | 'left' | 'right' | 'center' | 'bottom';
 /** from this scene (optionally from the moment `word` is spoken, or an absolute `frame`) use mode/pos */
-export type AvatarKey = {scene?: string; word?: string; frame?: number; mode: AvatarMode; pos?: AvatarPos; art?: 'suit' | 'casual' | 'classic'};
+export type AvatarKey = {scene?: string; word?: string; frame?: number; mode: AvatarMode; pos?: AvatarPos; art?: 'head' | 'present' | 'idea' | 'open' | 'crossed' | 'walk' | 'kneel'; face?: 'wow'};

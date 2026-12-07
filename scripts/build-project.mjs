@@ -192,15 +192,13 @@ const out = scenesIn.map((s, i) => {
 });
 
 // Creator avatar is ON in every video. Default track when project.json has no "avatar":
-// suit pose for the hook and the ending, casual pose in a small corner badge in between
-// (pose switches every 3 scenes). Write explicit keys per video for better placement.
+// presenting pose (half) for the hook and the ending, a talking head close-up in the corner in between.
+// Write explicit keys per video for better placement and varied poses.
 function defaultAvatar(scenes) {
   if (!scenes.length) return null;
-  const keys = [{scene: scenes[0].id, mode: 'quarter', pos: 'bl', art: 'suit'}];
-  for (let i = 1; i < scenes.length - 1; i++) {
-    keys.push({scene: scenes[i].id, mode: 'small', pos: 'bl', art: Math.floor((i - 1) / 3) % 2 ? 'suit' : 'casual'});
-  }
-  if (scenes.length > 1) keys.push({scene: scenes.at(-1).id, mode: 'quarter', pos: 'bl', art: 'suit'});
+  const keys = [{scene: scenes[0].id, mode: 'half', pos: 'left', art: 'present'}];
+  for (let i = 1; i < scenes.length - 1; i++) keys.push({scene: scenes[i].id, mode: 'small', pos: 'bl', art: 'head'});
+  if (scenes.length > 1) keys.push({scene: scenes.at(-1).id, mode: 'half', pos: 'left', art: 'open'});
   return {keys};
 }
 

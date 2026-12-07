@@ -66,33 +66,31 @@ Reuse the film kit; write only the new scenes. Don't re-explore the codebase, it
 - Copy in `BRAND` (`src/theme.ts`): tagline "वित्तीय निर्णय, बुझेर गरौं।", "Finance • Business • Growth",
   footer "थप व्यावहारिक वित्तीय ज्ञानका लागि", Follow / Subscribe / Like / Share.
 
-## Creator avatar (the user's own illustrated portrait): ON IN EVERY VIDEO
+## Creator avatar (the user's cartoon avatar): ON IN EVERY VIDEO
 - **Standing order from the user: every video shows the avatar talking. Never skip it.** The mouth moves while
   the voice-over plays and stops on pauses. Accurate lip-sync is not required; it must never move over silence
   or over any voice other than the user's recording.
-- Two poses (body position can change as the video needs):
-  `suit` = `public/brand/avatar-suit.png` (blazer, arms crossed; hook, opinions, CTA) and
-  `casual` = `public/brand/avatar-casual.png` (orange hoodie, pointing; explaining, tips). Originals in `public/brand/reference/`.
-  (`classic` = the older `public/brand/avatar.png`.)
-- **Current user choice: show the avatar only FROM THE SHOULDERS UP** (head, neck, shoulders; never hands; `HANDS_HIDDEN = true` in
-  Avatar.tsx crops each art at its `bust` line). Use the `suit` art: in `casual` the pointing hand is beside the face,
-  so its crop is only a head. `half`/`full` busts stand on the bottom edge: set `data.subtitleY: 1180` for those scenes
-  and keep scene content above y ~1150. The user may send more pose images later (then add them to `AVATAR_ARTS`).
-- Component: `src/components/avatar/Avatar.tsx` (`AVATAR_ARTS` holds each art's mouth corners + jaw polygon;
-  `AvatarTrack` opens the jaw from the real loudness of the recording, frame by frame).
-- If project.json has no `"avatar"` key, `scripts/build-project.mjs` adds a default track (suit `quarter` bl for the
-  first and last scene, `small` bust bl in between, pose switching every 3 scenes). Prefer writing explicit keys per video:
-  `"avatar": {"keys": [{"scene": "s01", "mode": "half", "pos": "bottom", "art": "suit"}, {"scene": "s02", "word": "तर", "mode": "small", "pos": "bl", "art": "casual"}]}`
-  - modes: `hidden` (use sparingly, only when a visual truly needs the whole screen) | `small` (head-to-chest bust, sits above
-    the subtitles) | `quarter` | `half` | `full`; positions `tl tr bl br left right center bottom`. Changes animate; pose changes cross-fade.
-  - Typical: `half`/`full`/`quarter` suit for the hook and the CTA, `small` bust in a corner while charts explain.
-- Keep it out of the TikTok right rail / bottom UI and don't cover the scene's key number. With `half`/`full` at the bottom,
-  move subtitles up for that scene (`data.subtitleY`, e.g. 420).
+- **Only the current avatar sheet is used** (old suit/casual/portrait avatars were deleted at the user's request):
+  original `public/brand/reference/avatar-sheet-original.jpg`, cut-outs in `public/brand/avatar/*.png`
+  (body-present, body-idea, body-open, body-crossed, body-walk, body-kneel; head-smile, head-smile-teeth, head-laugh,
+  head-wow, head-blink, head-look, head-34-left, head-34-right; hand-thumbs, hand-point, hand-palm, hand-fist, hand-peace).
+- Component `src/components/avatar/Avatar.tsx`. `art` per key:
+  - `head`: head + neck close-up; the whole head sprite swaps closed (head-smile) / mid (head-smile-teeth) / open (head-laugh)
+    by the recording's loudness, every 3rd frame (cartoon timing).
+  - `present` (presenting, palm out) | `idea` (finger up: "wait", tips, key point) | `open` (both arms open: explaining, conclusion)
+    | `crossed` (arms crossed: thinking, reality check) | `walk` (transition, "let's go") | `kneel` (presenting low, casual).
+    A feathered mouth patch from the head sprites is laid over the body's face (registration in `BODIES[*].m`).
+  - `face: "wow"` on a key: surprised "O" mouth while talking (big reveals).
+- Sizes: `small`/`quarter` (corner, above the subtitles), `half`/`full` (presenter). Bodies in `half` stand on the
+  y=1660 line (subtitles over the legs are fine); keep scene content above ~y 870 on the presenter side.
+- **For every new video, plan explicit avatar keys scene by scene**: a gesture pose that fits the line (`half`) when the
+  creator talks to the viewer (hook, "but wait", reality check, conclusion, CTA), the `head` close-up `small` in a corner
+  while charts and numbers explain, `wow` on reveals. Vary poses; don't keep one pose for the whole video.
+- If project.json has no `"avatar"` key, build-project adds a default track (present/open half for first/last scene, head small between).
 - Before the full render, check stills at a loud word and at a pause (mouth open vs closed).
-- **For every new video, plan explicit avatar keys scene by scene (user's order); don't ship the default track.**
-  Vary size (`small`/`quarter`/`half`/`full`), position and pose (`suit`/`casual`) to suit each scene: big when the
-  creator speaks to the viewer, small in a free corner when a chart or number needs the space. Videos made before
-  this rule (udharo, tel-offer, emi-cost, habits, tax-relief) stay as they are; don't re-render them.
+- Hand sprites (`hand-*`) are cut out but not wired in yet; the sheet is 1200x896, so sprites are upscaled 3x (ask the
+  user for a higher-resolution sheet if sharper art is needed).
+- Videos made before the avatar rule (udharo, tel-offer, emi-cost, habits, tax-relief) stay as they are; don't re-render them.
 
 ## Layout
 - `projects/<slug>/project.json`: the script and scene data (source of truth)

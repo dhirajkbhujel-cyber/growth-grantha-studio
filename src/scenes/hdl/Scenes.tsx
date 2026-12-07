@@ -67,7 +67,7 @@ const S01: React.FC = () => {
           </div>
         </Card>
       </div>
-      <Foot y={890}>{DISCLAIMER}</Foot>
+      <Foot y={760}>{DISCLAIMER}</Foot>
     </>
   );
 };
@@ -1058,7 +1058,7 @@ const S22: React.FC = () => {
           </Card>
         </In>
       </div>
-      <In at={tL} y={590} center>
+      <In at={tL} y={560} center>
         <div style={{display: 'flex', alignItems: 'center', gap: 22}}>
           <Img src={staticFile('brand/logo.png')} style={{width: 110, height: 110}} />
           <div>
@@ -1071,7 +1071,7 @@ const S22: React.FC = () => {
           </div>
         </div>
       </In>
-      <Foot y={790} at={tL}>
+      <Foot y={740} at={tL}>
         {DISCLAIMER} Sources: Himalayan Distillery annual reports, historical dividend records, Dec 7, 2026 dividend announcement. Actual results vary with purchase date, fractional shares, dividend eligibility, taxes and fees.
       </Foot>
       <div style={{position: 'absolute', inset: 0, background: INK.bg, opacity: fade}} />

@@ -95,24 +95,22 @@ Check frames quickly before a full render: `npm run stills -- <slug> 10,120,300,
 
 ## Creator avatar (talks with the voice-over)
 
-ON in every video. Two poses: `art: "suit"` (`public/brand/avatar-suit.png`, blazer, arms crossed) and
-`art: "casual"` (`public/brand/avatar-casual.png`, orange hoodie, pointing). Without an `"avatar"` key,
-`build-project.mjs` adds a default track (suit `quarter` for the hook and the ending, a `small` bust in the
-bottom-left in between, pose switching every 3 scenes). `"avatar": false` opts out.
+ON in every video. Cartoon avatar sheet cut into `public/brand/avatar/*.png`. `art`: `head` (close-up whose
+mouth swaps closed / teeth / open with the loudness of your recording) or a full-body gesture pose
+`present | idea | open | crossed | walk | kneel` (mouth patch over the face). `face: "wow"` = surprised mouth.
 
 `project.json`:
 ```json
 "avatar": {"keys": [
-  {"scene": "s01", "mode": "full", "pos": "bottom", "art": "suit"},
-  {"scene": "s01", "word": "आज", "mode": "small", "pos": "bl", "art": "casual"},
-  {"scene": "s05", "mode": "hidden"},
-  {"scene": "s09", "mode": "half", "pos": "bottom"}
+  {"scene": "s01", "mode": "half", "pos": "left", "art": "present"},
+  {"scene": "s02", "mode": "small", "pos": "bl", "art": "head"},
+  {"scene": "s05", "word": "करोड", "mode": "small", "pos": "bl", "art": "head", "face": "wow"},
+  {"scene": "s09", "mode": "half", "pos": "left", "art": "idea"}
 ]}
 ```
 Modes `hidden | small | quarter | half | full`, positions `tl tr bl br left right center bottom`. A key starts at the
-scene start, or at `word` within it, or at an absolute `frame`; changes animate. The mouth moves with the loudness
-of your recorded voice and rests on pauses (`src/components/avatar/Avatar.tsx`). `small` shows a head-to-chest bust;
-a pose change cross-fades. Originals are in `public/brand/reference/`.
+scene start, or at `word` within it, or at an absolute `frame`; changes animate, pose changes cross-fade.
+Without an `"avatar"` key a default track is added (`"avatar": false` opts out).
 
 
 ```jsonc
