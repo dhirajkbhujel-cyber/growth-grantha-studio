@@ -16,6 +16,7 @@ import {EMI_SCENES} from './emi/Scenes';
 import {HABITS_SCENES} from './habits/Scenes';
 import {TAX_SCENES} from './tax/Scenes';
 import {HDL_SCENES} from './hdl/Scenes';
+import {COST_SCENES} from './cost/Scenes';
 
 /**
  * Scene type registry: project.json `"type"` -> component.
@@ -67,4 +68,6 @@ export const SCENES: Record<string, React.FC> = {
   ...TAX_SCENES,
   // HDL: 10 lakh 10 years ago (theme ink)
   ...HDL_SCENES,
+  // काठमाडौंमा ३० हजारको जागिर (paper explainer)
+  ...COST_SCENES,
 };

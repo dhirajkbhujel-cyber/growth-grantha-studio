@@ -1,0 +1,1153 @@
+{
+  "slug": "ktm-30k",
+  "topic": "KTM_30K_Salary",
+  "title": "काठमाडौंमा ३० हजारको जागिर",
+  "fps": 30,
+  "theme": "paper",
+  "timing": {
+    "leadSec": 0.3,
+    "endHoldSec": 3.0,
+    "transitionFrames": 8,
+    "cutBeforeWordSec": 0.25
+  },
+  "music": {
+    "file": "audio/music/gg-lofi-90bpm.mp3",
+    "bpm": 90,
+    "volume": 0.07,
+    "duckedVolume": 0.02
+  },
+  "sfx": {
+    "level": 0.5,
+    "transition": 0.15
+  },
+  "brand": {
+    "logo": "brand/logo.png",
+    "handle": "@growthgrantha"
+  },
+  "avatar": {
+    "keys": [
+      {
+        "scene": "s01",
+        "mode": "half",
+        "pos": "left",
+        "art": "present"
+      },
+      {
+        "scene": "s02",
+        "mode": "half",
+        "pos": "left",
+        "art": "crossed"
+      },
+      {
+        "scene": "s03",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head",
+        "face": "wow"
+      },
+      {
+        "scene": "s04",
+        "mode": "half",
+        "pos": "left",
+        "art": "walk"
+      },
+      {
+        "scene": "s05",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s06",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s07",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head",
+        "face": "wow"
+      },
+      {
+        "scene": "s08",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s09",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s10",
+        "mode": "half",
+        "pos": "left",
+        "art": "idea"
+      },
+      {
+        "scene": "s11",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s12",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s13",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s14",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s15",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s16",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s17",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s18",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s19",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s20",
+        "mode": "half",
+        "pos": "left",
+        "art": "idea"
+      },
+      {
+        "scene": "s21",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s22",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head",
+        "face": "wow"
+      },
+      {
+        "scene": "s23",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s24",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head",
+        "face": "wow"
+      },
+      {
+        "scene": "s25",
+        "mode": "half",
+        "pos": "left",
+        "art": "crossed"
+      },
+      {
+        "scene": "s26",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s27",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s28",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s29",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s30",
+        "mode": "half",
+        "pos": "left",
+        "art": "walk"
+      },
+      {
+        "scene": "s31",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s32",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s33",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s34",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head",
+        "face": "wow"
+      },
+      {
+        "scene": "s35",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s36",
+        "mode": "half",
+        "pos": "left",
+        "art": "open"
+      },
+      {
+        "scene": "s37",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s38",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s39",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s40",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s41",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s42",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s43",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s44",
+        "mode": "half",
+        "pos": "left",
+        "art": "crossed"
+      },
+      {
+        "scene": "s45",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s46",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s47",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head",
+        "face": "wow"
+      },
+      {
+        "scene": "s48",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s49",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s50",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s51",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s52",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s53",
+        "mode": "half",
+        "pos": "left",
+        "art": "crossed"
+      },
+      {
+        "scene": "s54",
+        "mode": "half",
+        "pos": "left",
+        "art": "crossed"
+      },
+      {
+        "scene": "s55",
+        "mode": "half",
+        "pos": "left",
+        "art": "present"
+      },
+      {
+        "scene": "s56",
+        "mode": "half",
+        "pos": "left",
+        "art": "open"
+      },
+      {
+        "scene": "s57",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s58",
+        "mode": "half",
+        "pos": "left",
+        "art": "idea"
+      },
+      {
+        "scene": "s59",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s60",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s61",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s62",
+        "mode": "half",
+        "pos": "left",
+        "art": "open"
+      },
+      {
+        "scene": "s63",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s64",
+        "mode": "half",
+        "pos": "left",
+        "art": "present"
+      },
+      {
+        "scene": "s65",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s66",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s67",
+        "mode": "half",
+        "pos": "left",
+        "art": "idea"
+      },
+      {
+        "scene": "s68",
+        "mode": "half",
+        "pos": "left",
+        "art": "present"
+      },
+      {
+        "scene": "s69",
+        "mode": "half",
+        "pos": "left",
+        "art": "open"
+      },
+      {
+        "frame": 7320,
+        "mode": "hidden",
+        "pos": "left",
+        "art": "open"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "cl-hook",
+      "transition": "none",
+      "narration": "काठमाडौंमा महिनाको ३० हजार कमाउने मान्छेले पाँच वर्षमा १८ लाख रुपैयाँ कमाउँछ।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s02",
+      "type": "cl-hook",
+      "transition": "none",
+      "narration": "तर अचम्मको कुरा, पाँच वर्षपछि उसको Bank Account मा एक लाख रुपैयाँ पनि नहुन सक्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s03",
+      "type": "cl-deficit",
+      "transition": "fade",
+      "narration": "अझ Inflation अर्थात् महँगीलाई हिसाब गर्ने हो भने, उल्टै एक लाखभन्दा बढी Financial Deficit हुन सक्छ!",
+      "data": {
+        "noCamera": true,
+        "step": 1,
+        "dark": true
+      }
+    },
+    {
+      "id": "s04",
+      "type": "cl-how",
+      "transition": "fade",
+      "narration": "कसरी? आउनुस्, वास्तविक तथ्यांक र Calculation सहित बुझौं।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s05",
+      "type": "cl-gov",
+      "transition": "fade",
+      "narration": "नेपाल सरकारको Nepal Living Standards Survey 2022/23 अनुसार नेपालमा एक व्यक्तिको औसत वार्षिक उपभोग खर्च, अर्थात् Annual Consumption Expenditure, करिब एक लाख ३१ हजार रुपैयाँ थियो।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s06",
+      "type": "cl-gov",
+      "transition": "none",
+      "narration": "तर काठमाडौं उपत्यकामा?",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s07",
+      "type": "cl-gov",
+      "transition": "none",
+      "narration": "दुई लाख ६३ हजार रुपैयाँ!",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s08",
+      "type": "cl-gov",
+      "transition": "none",
+      "narration": "अर्थात्, National Average भन्दा झन्डै दोब्बर।",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s09",
+      "type": "cl-timeline",
+      "transition": "fade",
+      "narration": "त्यो पनि केही वर्षअघिको तथ्यांक हो।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s10",
+      "type": "cl-intro",
+      "transition": "fade",
+      "narration": "अब गाउँबाट काठमाडौं आएर एक्लै कोठा लिएर जागिर गर्ने एउटा युवाको आजको अनुमानित Cost of Living हेरौं।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s11",
+      "type": "cl-budget",
+      "transition": "fade",
+      "narration": "Room Rent — ८ हजार।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s12",
+      "type": "cl-budget",
+      "transition": "none",
+      "narration": "बिहान र बेलुकाको खाना — ७ हजार ५ सय।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s13",
+      "type": "cl-budget",
+      "transition": "none",
+      "narration": "अफिसको खाजा — ३ हजार ९ सय।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s14",
+      "type": "cl-budget",
+      "transition": "none",
+      "narration": "Transportation — झन्डै १७ सय।",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s15",
+      "type": "cl-budget",
+      "transition": "none",
+      "narration": "Utility Expenses, अर्थात् ग्यास, बिजुली र पानी — १५ सय।",
+      "data": {
+        "noCamera": true,
+        "step": 5
+      }
+    },
+    {
+      "id": "s16",
+      "type": "cl-budget",
+      "transition": "none",
+      "narration": "इन्टरनेट र मोबाइल — एक हजार।",
+      "data": {
+        "noCamera": true,
+        "step": 6
+      }
+    },
+    {
+      "id": "s17",
+      "type": "cl-budget",
+      "transition": "none",
+      "narration": "Health, Clothing र Personal Care — २ हजार ८ सय।",
+      "data": {
+        "noCamera": true,
+        "step": 7
+      }
+    },
+    {
+      "id": "s18",
+      "type": "cl-budget",
+      "transition": "none",
+      "narration": "Social Expenses र भैपरी आउने खर्च — २ हजार ५ सय।",
+      "data": {
+        "noCamera": true,
+        "step": 8
+      }
+    },
+    {
+      "id": "s19",
+      "type": "cl-total",
+      "transition": "fade",
+      "narration": "सबै जोड्दा उसको Total Monthly Expenses पुग्छ २८ हजार ९ सय १६ रुपैयाँ।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s20",
+      "type": "cl-reality",
+      "transition": "fade",
+      "narration": "अब यहाँ एउटा निकै Interesting Financial Reality छ।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s21",
+      "type": "cl-wage",
+      "transition": "fade",
+      "narration": "नेपाल सरकारले २०८२ सालमा तोकेको Minimum Wage कति हो?",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s22",
+      "type": "cl-wage",
+      "transition": "none",
+      "narration": "१९ हजार ५ सय ५० रुपैयाँ।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s23",
+      "type": "cl-wage",
+      "transition": "none",
+      "narration": "तर हाम्रो हिसाबमा Room Rent र Food Expenses मात्रै १९ हजार ४ सय रुपैयाँ पुग्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s24",
+      "type": "cl-wage",
+      "transition": "none",
+      "narration": "अर्थात्, तलबबाट कुनै Deduction हुनुअघि नै खाना र कोठा भाडा तिरेपछि बाँकी जम्मा १५० रुपैयाँ!",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s25",
+      "type": "cl-wage",
+      "transition": "none",
+      "narration": "अब त्यो पैसाले अफिस जाने कि मोबाइल रिचार्ज गर्ने? औषधि किन्ने कि बिजुलीको बिल तिर्ने?",
+      "data": {
+        "noCamera": true,
+        "step": 5
+      }
+    },
+    {
+      "id": "s26",
+      "type": "cl-salary",
+      "transition": "fade",
+      "narration": "ल, मानौं उसको Monthly Take-home Salary ३० हजार रुपैयाँ छ।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s27",
+      "type": "cl-salary",
+      "transition": "none",
+      "narration": "महिनाभरि काम गरेर कमाएको पैसाको ९६ प्रतिशत त काठमाडौंमा बस्न र बाँच्नमै सकिन्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s28",
+      "type": "cl-salary",
+      "transition": "none",
+      "narration": "उसको Monthly Saving जम्मा एक हजार ८४ रुपैयाँ।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s29",
+      "type": "cl-salary",
+      "transition": "none",
+      "narration": "अर्थात्, Saving Rate जम्मा ३.६ प्रतिशत!",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s30",
+      "type": "cl-five",
+      "transition": "fade",
+      "narration": "अब यसको Long-term Impact हेरौं।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s31",
+      "type": "cl-five",
+      "transition": "none",
+      "narration": "तलब र खर्च पाँच वर्षसम्म उस्तै रहे भने उसको Total Earnings हुन्छ १८ लाख रुपैयाँ।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s32",
+      "type": "cl-five",
+      "transition": "none",
+      "narration": "तर Total Expenses हुन्छ १७ लाख ३५ हजार जति।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s33",
+      "type": "cl-five",
+      "transition": "none",
+      "narration": "अनि Net Savings?",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s34",
+      "type": "cl-five",
+      "transition": "none",
+      "narration": "जम्मा ६५ हजार रुपैयाँ!",
+      "data": {
+        "noCamera": true,
+        "step": 5
+      }
+    },
+    {
+      "id": "s35",
+      "type": "cl-five",
+      "transition": "none",
+      "narration": "अर्थात्, पाँच वर्ष जागिर गरेर पनि उसले तीन महिनाको Emergency Fund बराबरको पैसा जम्मा गर्न सक्दैन।",
+      "data": {
+        "noCamera": true,
+        "step": 6
+      }
+    },
+    {
+      "id": "s36",
+      "type": "cl-infl",
+      "transition": "fade",
+      "narration": "तर वास्तविक जीवनमा Cost of Living कहाँ उस्तै रहन्छ र?",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s37",
+      "type": "cl-infl",
+      "transition": "none",
+      "narration": "अब Inflation को Impact हेरौं।",
+      "data": {
+        "noCamera": true,
+        "step": 2,
+        "dark": true
+      }
+    },
+    {
+      "id": "s38",
+      "type": "cl-infl",
+      "transition": "none",
+      "narration": "मानौं, उसको Salary Growth शून्य छ, तर जीवनयापन खर्च हरेक वर्ष ५ प्रतिशतले बढ्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s39",
+      "type": "cl-infl",
+      "transition": "none",
+      "narration": "पहिलो वर्ष महिनाको खर्च झन्डै २९ हजार।",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s40",
+      "type": "cl-infl",
+      "transition": "none",
+      "narration": "दोस्रो वर्ष ३० हजारभन्दा बढी।",
+      "data": {
+        "noCamera": true,
+        "step": 5
+      }
+    },
+    {
+      "id": "s41",
+      "type": "cl-infl",
+      "transition": "none",
+      "narration": "तेस्रो वर्ष झन्डै ३२ हजार।",
+      "data": {
+        "noCamera": true,
+        "step": 6
+      }
+    },
+    {
+      "id": "s42",
+      "type": "cl-infl",
+      "transition": "none",
+      "narration": "चौथो वर्ष साढे ३३ हजार।",
+      "data": {
+        "noCamera": true,
+        "step": 7
+      }
+    },
+    {
+      "id": "s43",
+      "type": "cl-infl",
+      "transition": "none",
+      "narration": "अनि पाँचौं वर्ष पुग्दा त्यही Lifestyle Maintain गर्न महिनाको ३५ हजारभन्दा बढी चाहिन्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 8
+      }
+    },
+    {
+      "id": "s44",
+      "type": "cl-infl",
+      "transition": "none",
+      "narration": "उसको Lifestyle Upgrade भएको छैन।",
+      "data": {
+        "noCamera": true,
+        "step": 9
+      }
+    },
+    {
+      "id": "s45",
+      "type": "cl-infl",
+      "transition": "none",
+      "narration": "तर Purchasing Power भने घटिरहेको छ।",
+      "data": {
+        "noCamera": true,
+        "step": 10
+      }
+    },
+    {
+      "id": "s46",
+      "type": "cl-cash",
+      "transition": "fade",
+      "narration": "अब पाँच वर्षको Cash Flow Analysis गर्दा?",
+      "data": {
+        "noCamera": true,
+        "step": 1,
+        "dark": true
+      }
+    },
+    {
+      "id": "s47",
+      "type": "cl-cash",
+      "transition": "none",
+      "narration": "१८ लाख रुपैयाँ कमाएर पनि बचत हुनु त परको कुरा, उल्टै एक लाख १७ हजारभन्दा बढी रकम अपुग हुन्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 2,
+        "dark": true
+      }
+    },
+    {
+      "id": "s48",
+      "type": "cl-life",
+      "transition": "fade",
+      "narration": "अझ यो हिसाबमा उसले घरमा पैसा पठाएको छैन।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s49",
+      "type": "cl-life",
+      "transition": "none",
+      "narration": "बाइक किनेको छैन।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s50",
+      "type": "cl-life",
+      "transition": "none",
+      "narration": "उच्च शिक्षा पढेको छैन।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s51",
+      "type": "cl-life",
+      "transition": "none",
+      "narration": "बुबाआमाको उपचार गरेको छैन।",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s52",
+      "type": "cl-life",
+      "transition": "none",
+      "narration": "बिहे गरेको छैन।",
+      "data": {
+        "noCamera": true,
+        "step": 5
+      }
+    },
+    {
+      "id": "s53",
+      "type": "cl-society",
+      "transition": "fade",
+      "narration": "अनि पाँच वर्षपछि समाजले सोध्छ...",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s54",
+      "type": "cl-society",
+      "transition": "none",
+      "narration": "यत्रो वर्ष काठमाडौं बसेर के कमाइस्?",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s55",
+      "type": "cl-lesson",
+      "transition": "fade",
+      "narration": "हामी प्रायः भन्छौं, Financial Discipline हुनुपर्छ। पैसा बचाउन सिक्नुपर्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s56",
+      "type": "cl-lesson",
+      "transition": "none",
+      "narration": "हो, Financial Discipline अत्यन्तै महत्त्वपूर्ण छ।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s57",
+      "type": "cl-lesson",
+      "transition": "none",
+      "narration": "तर कहिलेकाहीँ समस्या Spending Habit मा होइन, Earning Capacity मा हुन्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s58",
+      "type": "cl-need",
+      "transition": "fade",
+      "narration": "अब प्रश्न उठ्छ, काठमाडौंमा कति कमाउँदा आर्थिक रूपमा अगाडि बढ्न सकिन्छ?",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s59",
+      "type": "cl-need",
+      "transition": "none",
+      "narration": "हाम्रो यो Budget अनुसार नियमित जीवन चलाउन झन्डै २९ हजार चाहिन्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s60",
+      "type": "cl-need",
+      "transition": "none",
+      "narration": "२० प्रतिशत Saving Rate कायम गर्न मासिक ३६ हजारभन्दा बढी Take-home Income चाहिन्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s61",
+      "type": "cl-need",
+      "transition": "none",
+      "narration": "अनि Emergency Fund, Investment र Future Financial Goals का लागि ४० देखि ५० हजारको आम्दानी अझ सहज हुन सक्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s62",
+      "type": "cl-end",
+      "transition": "fade",
+      "narration": "त्यसैले Personal Finance भनेको खर्च घटाउनु मात्रै होइन।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s63",
+      "type": "cl-end",
+      "transition": "none",
+      "narration": "Income Growth, Skill Development, Career Growth र Financial Planning पनि उत्तिकै महत्त्वपूर्ण छन्।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s64",
+      "type": "cl-end",
+      "transition": "none",
+      "narration": "किनकि जागिरले तपाईंको आज चलाउन सक्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s65",
+      "type": "cl-end",
+      "transition": "none",
+      "narration": "तर Income र Expenses बीचको अन्तरले तपाईंको भविष्य बनाउँछ।",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s66",
+      "type": "cl-end",
+      "transition": "none",
+      "narration": "काठमाडौंमा बाँच्न कमाउनु र भविष्य बनाउन कमाउनु, दुई बिल्कुलै फरक कुरा हुन्।",
+      "data": {
+        "noCamera": true,
+        "step": 5
+      }
+    },
+    {
+      "id": "s67",
+      "type": "cl-end",
+      "transition": "none",
+      "narration": "Survival र Financial Growth एउटै कुरा होइनन्।",
+      "data": {
+        "noCamera": true,
+        "step": 6
+      }
+    },
+    {
+      "id": "s68",
+      "type": "cl-poll",
+      "transition": "fade",
+      "narration": "अनि तपाईंको विचारमा काठमाडौंमा सामान्य जीवन बिताएर भविष्यका लागि केही बचत गर्न महिनाको कति कमाउनुपर्छ?",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s69",
+      "type": "cl-poll",
+      "transition": "none",
+      "narration": "Comment मा आफ्नो वास्तविक अनुभव लेख्नुहोस्।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    }
+  ]
+}
