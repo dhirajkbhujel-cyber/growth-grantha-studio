@@ -227,6 +227,7 @@ const Rule: React.FC = () => {
   const x = (d: number) => X0 + ((X1 - X0) * d) / 180;
   const head = Math.max(...NODES.map((n, i) => (f >= cues[i] ? n.d : 0)));
   const prog = ramp(f, cues[0], cues[4] + 10);
+  const p5 = useIn(cues[4]);
   if (st === 2) {
     const tL = at('त्यसको');
     return (
@@ -319,7 +320,7 @@ const Rule: React.FC = () => {
             </T>
           </div>
           {f >= cues[4] && (
-            <div style={{display: 'flex', gap: 14, alignItems: 'center', marginTop: 8, opacity: useIn(cues[4])}}>
+            <div style={{display: 'flex', gap: 14, alignItems: 'center', marginTop: 8, opacity: p5}}>
               <Ico n="alert" s={44} c={R} sw={5} />
               <T en s={30} w={800} style={{whiteSpace: 'normal'}}>
                 Credit already taken: adjust in the next return
