@@ -1,0 +1,709 @@
+{
+  "slug": "vat-2083",
+  "topic": "VAT_Amendment_2083",
+  "title": "VAT संशोधन २०८३: १८० दिनको नियम",
+  "fps": 30,
+  "theme": "vat",
+  "timing": {
+    "leadSec": 0.3,
+    "endHoldSec": 3.0,
+    "transitionFrames": 8,
+    "cutBeforeWordSec": 0.25
+  },
+  "music": {
+    "file": "audio/music/gg-lofi-90bpm.mp3",
+    "bpm": 90,
+    "volume": 0.06,
+    "duckedVolume": 0.018
+  },
+  "sfx": {
+    "level": 0.45,
+    "transition": 0.12
+  },
+  "brand": {
+    "logo": "brand/logo.png",
+    "handle": "@growthgrantha"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "vt-hook",
+      "transition": "none",
+      "narration": "कल्पना गर्नुस्, तपाईंले दस लाख रुपैयाँको सामान उधारोमा खरिद गर्नुभयो।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s02",
+      "type": "vt-hook",
+      "transition": "none",
+      "narration": "एक लाख तीस हजार रुपैयाँको VAT Credit पनि लिनुभयो।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s03",
+      "type": "vt-hook",
+      "transition": "none",
+      "narration": "तर अब आपूर्तिकर्तालाई समयमै भुक्तानी नगर्दा यही VAT Credit समायोजन गर्नुपर्ने अवस्था आउन सक्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s04",
+      "type": "vt-hook",
+      "transition": "none",
+      "narration": "नेपालमा हालै भएको VAT संशोधनले व्यवसायको वित्तीय व्यवस्थापनमा कस्तो प्रभाव पार्छ? आउनुहोस्, व्यावहारिक उदाहरणसहित बुझौँ।",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s05",
+      "type": "vt-change",
+      "transition": "fade",
+      "narration": "२०८३ मंसिर २३ गते प्रकाशित अध्यादेशमार्फत मूल्य अभिवृद्धि कर ऐनमा संशोधन गरिएको छ।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s06",
+      "type": "vt-change",
+      "transition": "none",
+      "narration": "यसमा आपूर्तिकर्तालाई भुक्तानी गर्ने समयसीमा, सेवा निर्यातमा शून्य दरको VAT र विद्युतीय बिलिङसम्बन्धी व्यवस्था समेटिएका छन्।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s07",
+      "type": "vt-change",
+      "transition": "none",
+      "narration": "व्यवसायको Cash Flow मा प्रत्यक्ष प्रभाव पार्न सक्ने महत्त्वपूर्ण विषय भनेको एक सय असी दिनको भुक्तानीसम्बन्धी व्यवस्था हो।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s08",
+      "type": "vt-rule",
+      "transition": "fade",
+      "narration": "नयाँ व्यवस्थाअनुसार, तोकिएको एक सय असी दिनभित्र आपूर्तिकर्तालाई भुक्तानी नगरेमा Input VAT Credit लिन नपाइने वा लिइसकेको VAT Credit समायोजन गर्नुपर्ने अवस्था आउँछ।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s09",
+      "type": "vt-rule",
+      "transition": "none",
+      "narration": "यसको अर्थ, अब VAT व्यवस्थापनका लागि खरिद बिल मात्रै होइन, त्यसको भुक्तानीको अवस्था पनि महत्त्वपूर्ण हुन्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s10",
+      "type": "vt-example",
+      "transition": "fade",
+      "narration": "मानौँ, कुनै कम्पनीले दस लाख रुपैयाँको सामान खरिद गर्‍यो।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s11",
+      "type": "vt-example",
+      "transition": "none",
+      "narration": "तेह्र प्रतिशत VAT सहित कुल भुक्तानी दायित्व एघार लाख तीस हजार रुपैयाँ भयो।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s12",
+      "type": "vt-example",
+      "transition": "none",
+      "narration": "कम्पनीले एक लाख तीस हजार रुपैयाँ Input VAT Credit लियो।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s13",
+      "type": "vt-example",
+      "transition": "none",
+      "narration": "तर एक सय असी दिनभित्र कुनै पनि भुक्तानी गर्न सकेन भने, एक लाख तीस हजार रुपैयाँको VAT Credit समायोजन गर्नुपर्ने अवस्था आउन सक्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s14",
+      "type": "vt-example",
+      "transition": "none",
+      "narration": "यसबाट वास्तविक खरिद भएको अवस्थामा समेत व्यवसायलाई थप कर भुक्तानीको दबाब पर्न सक्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 5
+      }
+    },
+    {
+      "id": "s15",
+      "type": "vt-wc",
+      "transition": "fade",
+      "narration": "अब यसको सबैभन्दा ठूलो व्यावहारिक चुनौती बुझौँ।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s16",
+      "type": "vt-wc",
+      "transition": "none",
+      "narration": "यदि तपाईंको ग्राहकले दुई सय चालीस दिनपछि मात्रै पैसा तिर्छ, तर Supplier लाई एक सय असी दिनभित्र भुक्तानी गर्नुपर्ने अवस्था छ भने, बीचमा साठी दिनको Funding Gap सिर्जना हुन्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s17",
+      "type": "vt-wc",
+      "transition": "none",
+      "narration": "यदि एघार लाख तीस हजार रुपैयाँको यो रकम वार्षिक दस प्रतिशत ब्याजदरमा बैंकबाट व्यवस्थापन गर्नुपर्‍यो भने, साठी दिनको अतिरिक्त ब्याज खर्च मात्रै करिब अठार हजार पाँच सय पचहत्तर रुपैयाँ हुन सक्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s18",
+      "type": "vt-wc",
+      "transition": "none",
+      "narration": "यसरी VAT Compliance ले व्यवसायको Cost of Funds मा पनि प्रभाव पार्न सक्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s19",
+      "type": "vt-partial",
+      "transition": "fade",
+      "narration": "यदि व्यवसायले एक सय असी दिनभित्र कुल रकमको पचास प्रतिशत भुक्तानी गरेको छ भने के हुन्छ?",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s20",
+      "type": "vt-partial",
+      "transition": "none",
+      "narration": "बाँकी रकमको अनुपातमा पैँसट्ठी हजार रुपैयाँ VAT समायोजन गर्ने कि पूरै एक लाख तीस हजार रुपैयाँ?",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s21",
+      "type": "vt-partial",
+      "transition": "none",
+      "narration": "त्यसैगरी, एक सय असी दिनपछि VAT समायोजन गरियो र दुई सयौँ दिनमा Supplier लाई भुक्तानी गरियो भने, पहिले समायोजन गरिएको VAT पुनः लिन पाइन्छ कि पाइँदैन?",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s22",
+      "type": "vt-partial",
+      "transition": "none",
+      "narration": "यी विषयमा आधिकारिक कानुनी व्यवस्था र कार्यान्वयन प्रक्रियाको स्पष्टता आवश्यक छ।",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s23",
+      "type": "vt-legacy",
+      "transition": "fade",
+      "narration": "अर्को महत्त्वपूर्ण प्रश्न हो, पुराना Invoice को व्यवस्थापन।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s24",
+      "type": "vt-legacy",
+      "transition": "none",
+      "narration": "नयाँ व्यवस्था लागू हुनुअघि नै जारी भएका र एक सय असी दिन नाघिसकेका Invoice मा यो व्यवस्था कसरी लागू हुन्छ?",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s25",
+      "type": "vt-legacy",
+      "transition": "none",
+      "narration": "त्यसैगरी, निर्माण व्यवसायमा एक करोड रुपैयाँको सम्झौतामा पाँच प्रतिशत अर्थात् पाँच लाख रुपैयाँ Retention Money का रूपमा एक वर्षसम्म रोकिएको हुन सक्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s26",
+      "type": "vt-legacy",
+      "transition": "none",
+      "narration": "सम्झौताअनुसार रोकिएको यस्तो रकममा पनि VAT Credit समायोजन गर्नुपर्ने हो?",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s27",
+      "type": "vt-legacy",
+      "transition": "none",
+      "narration": "यस्ता वास्तविक व्यावसायिक अवस्थालाई कार्यान्वयन प्रक्रियाले कसरी सम्बोधन गर्छ भन्ने महत्त्वपूर्ण हुन्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 5
+      }
+    },
+    {
+      "id": "s28",
+      "type": "vt-cases",
+      "transition": "fade",
+      "narration": "सामानको गुणस्तर वा सेवासम्बन्धी विवादका कारण भुक्तानी रोकिएको छ भने के गर्ने?",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s29",
+      "type": "vt-cases",
+      "transition": "none",
+      "narration": "दुई कम्पनीबीच दस लाख रुपैयाँ लिनुपर्ने र दस लाख रुपैयाँ तिर्नुपर्ने हिसाब आपसमा मिलान गरियो भने, त्यसलाई भुक्तानी मानिन्छ कि मानिँदैन?",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s30",
+      "type": "vt-cases",
+      "transition": "none",
+      "narration": "कानुनअनुसार कट्टी गरिएको TDS रकमलाई भुक्तानीमा कसरी गणना गर्ने?",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s31",
+      "type": "vt-cases",
+      "transition": "none",
+      "narration": "अनि दुई सय सत्तरी दिनको वैध Credit Agreement भएको अवस्थामा VAT Credit को व्यवस्थापन कसरी गर्ने?",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s32",
+      "type": "vt-cases",
+      "transition": "none",
+      "narration": "यी सबै विषय व्यावहारिक कार्यान्वयनका दृष्टिकोणबाट महत्त्वपूर्ण छन्।",
+      "data": {
+        "noCamera": true,
+        "step": 5
+      }
+    },
+    {
+      "id": "s33",
+      "type": "vt-export",
+      "transition": "fade",
+      "narration": "यस संशोधनमा सेवा निर्यातसम्बन्धी VAT व्यवस्थामा पनि परिवर्तन गरिएको छ।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s34",
+      "type": "vt-export",
+      "transition": "none",
+      "narration": "विदेशी ग्राहकको नेपालमा प्रतिनिधि भएको अवस्थामा समेत तोकिएका कानुनी सर्त पूरा गरी सेवा निर्यात गर्दा शून्य दरको VAT सुविधा प्राप्त गर्न सकिने व्यवस्था गरिएको छ।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s35",
+      "type": "vt-export",
+      "transition": "none",
+      "narration": "यसले Software Export, IT Outsourcing र अन्य सेवा निर्यात गर्ने कम्पनीहरूलाई प्रभाव पार्न सक्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s36",
+      "type": "vt-export",
+      "transition": "none",
+      "narration": "विद्युतीय बिलिङसम्बन्धी कानुनी व्यवस्थामा पनि संशोधन गरिएको छ।",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s37",
+      "type": "vt-balance",
+      "transition": "fade",
+      "narration": "सरकारको दृष्टिकोणबाट हेर्दा, यस व्यवस्थाले वास्तविक कारोबारको पारदर्शिता बढाउन, अनुचित VAT Credit नियन्त्रण गर्न र आपूर्तिकर्तालाई समयमै भुक्तानी गर्ने संस्कार विकास गर्न सहयोग गर्न सक्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s38",
+      "type": "vt-balance",
+      "transition": "none",
+      "narration": "विशेषगरी साना तथा मझौला आपूर्तिकर्ताको रकम समयमै उठ्न सक्ने सम्भावना हुन्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s39",
+      "type": "vt-balance",
+      "transition": "none",
+      "narration": "तर लामो Credit Cycle भएका व्यवसायमा Working Capital Requirement, बैंक ऋणको लागत र Compliance सम्बन्धी काम बढ्न सक्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s40",
+      "type": "vt-actions",
+      "transition": "fade",
+      "narration": "त्यसो भए व्यवसायले अब के तयारी गर्ने?",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s41",
+      "type": "vt-actions",
+      "transition": "none",
+      "narration": "पहिलो, प्रत्येक खरिद बिलअनुसार Accounts Payable Ageing तयार गर्ने।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s42",
+      "type": "vt-actions",
+      "transition": "none",
+      "narration": "दोस्रो, एक सय बीस र एक सय पचास दिन पुगेका Invoice का लागि Early Warning System बनाउने।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s43",
+      "type": "vt-actions",
+      "transition": "none",
+      "narration": "तेस्रो, आगामी भुक्तानीको Cash Flow Forecast तयार गर्ने।",
+      "data": {
+        "noCamera": true,
+        "step": 4
+      }
+    },
+    {
+      "id": "s44",
+      "type": "vt-actions",
+      "transition": "none",
+      "narration": "चौथो, Supplier सँगको Credit Agreement पुनरावलोकन गर्ने।",
+      "data": {
+        "noCamera": true,
+        "step": 5
+      }
+    },
+    {
+      "id": "s45",
+      "type": "vt-actions",
+      "transition": "none",
+      "narration": "पाँचौँ, VAT Credit र Supplier Payment बीच नियमित Reconciliation गर्ने।",
+      "data": {
+        "noCamera": true,
+        "step": 6
+      }
+    },
+    {
+      "id": "s46",
+      "type": "vt-actions",
+      "transition": "none",
+      "narration": "छैटौँ, ERP वा Accounting Software मा Invoice-wise Payment Tracking र VAT Adjustment सम्बन्धी व्यवस्था मिलाउने।",
+      "data": {
+        "noCamera": true,
+        "step": 7
+      }
+    },
+    {
+      "id": "s47",
+      "type": "vt-actions",
+      "transition": "none",
+      "narration": "र सातौँ, पुराना Payables को छुट्टै समीक्षा गर्ने।",
+      "data": {
+        "noCamera": true,
+        "step": 8
+      }
+    },
+    {
+      "id": "s48",
+      "type": "vt-actions",
+      "transition": "none",
+      "narration": "यी उपायले सम्भावित कर जोखिम र अचानक सिर्जना हुने Cash Flow Pressure व्यवस्थापन गर्न सहयोग पुर्‍याउन सक्छन्।",
+      "data": {
+        "noCamera": true,
+        "step": 9
+      }
+    },
+    {
+      "id": "s49",
+      "type": "vt-concl",
+      "transition": "fade",
+      "narration": "समग्रमा, यो संशोधनले VAT Compliance लाई Working Capital र Cash Flow Management सँग प्रत्यक्ष रूपमा जोडेको छ।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s50",
+      "type": "vt-concl",
+      "transition": "none",
+      "narration": "अब Finance Team ले करको हिसाब मात्रै होइन, खरिददेखि भुक्तानीसम्मको सम्पूर्ण प्रक्रियालाई प्रभावकारी रूपमा व्यवस्थापन गर्नुपर्ने हुन्छ।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s51",
+      "type": "vt-concl",
+      "transition": "none",
+      "narration": "कर अनुपालन सुनिश्चित गर्दै वास्तविक व्यावसायिक कारोबारमा अनावश्यक वित्तीय दबाब नपर्ने गरी कार्यान्वयनमा स्पष्टता हुनु पनि उत्तिकै महत्त्वपूर्ण छ।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    },
+    {
+      "id": "s52",
+      "type": "vt-cta",
+      "transition": "fade",
+      "narration": "यो सामग्री शैक्षिक तथा व्यावसायिक विश्लेषणका लागि तयार गरिएको हो।",
+      "data": {
+        "noCamera": true,
+        "step": 1
+      }
+    },
+    {
+      "id": "s53",
+      "type": "vt-cta",
+      "transition": "none",
+      "narration": "उल्लेखित व्यावहारिक प्रश्नहरू अन्तिम कानुनी व्याख्या होइनन्। करसम्बन्धी निर्णय गर्नुअघि आधिकारिक कानुनी व्यवस्था तथा आन्तरिक राजस्व विभागको स्पष्टीकरण हेर्नुहोस्।",
+      "data": {
+        "noCamera": true,
+        "step": 2
+      }
+    },
+    {
+      "id": "s54",
+      "type": "vt-cta",
+      "transition": "none",
+      "narration": "यस्तै व्यावहारिक वित्तीय जानकारीका लागि Growth Grantha लाई Follow गर्नुहोस्।",
+      "data": {
+        "noCamera": true,
+        "step": 3
+      }
+    }
+  ],
+  "avatar": {
+    "keys": [
+      {
+        "scene": "s01",
+        "mode": "half",
+        "pos": "left",
+        "art": "present"
+      },
+      {
+        "scene": "s02",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s04",
+        "mode": "half",
+        "pos": "left",
+        "art": "open"
+      },
+      {
+        "scene": "s05",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s13",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head",
+        "face": "wow",
+        "word": "समायोजन"
+      },
+      {
+        "scene": "s14",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s15",
+        "mode": "half",
+        "pos": "left",
+        "art": "idea"
+      },
+      {
+        "scene": "s16",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s17",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head",
+        "face": "wow",
+        "word": "अठार"
+      },
+      {
+        "scene": "s18",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s22",
+        "mode": "half",
+        "pos": "left",
+        "art": "crossed"
+      },
+      {
+        "scene": "s23",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s29",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s33",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s40",
+        "mode": "half",
+        "pos": "left",
+        "art": "idea"
+      },
+      {
+        "scene": "s41",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s49",
+        "mode": "half",
+        "pos": "left",
+        "art": "open"
+      },
+      {
+        "scene": "s50",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s51",
+        "mode": "half",
+        "pos": "left",
+        "art": "present"
+      },
+      {
+        "scene": "s52",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s54",
+        "mode": "half",
+        "pos": "left",
+        "art": "present"
+      },
+      {
+        "frame": 6709,
+        "mode": "hidden",
+        "pos": "left",
+        "art": "present"
+      }
+    ]
+  }
+}

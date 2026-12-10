@@ -17,6 +17,7 @@ import {HABITS_SCENES} from './habits/Scenes';
 import {TAX_SCENES} from './tax/Scenes';
 import {HDL_SCENES} from './hdl/Scenes';
 import {COST_SCENES} from './cost/Scenes';
+import {VAT_SCENES} from './vat/Scenes';
 
 /**
  * Scene type registry: project.json `"type"` -> component.
@@ -70,4 +71,6 @@ export const SCENES: Record<string, React.FC> = {
   ...HDL_SCENES,
   // काठमाडौंमा ३० हजारको जागिर (paper explainer)
   ...COST_SCENES,
+  // VAT संशोधन २०८३ (navy corporate explainer)
+  ...VAT_SCENES,
 };

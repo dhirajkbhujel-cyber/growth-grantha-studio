@@ -30,7 +30,7 @@ export type Timeline = {
   sfx?: {level?: number; transition?: number} | null;
   /** creator avatar track (see src/components/avatar/Avatar.tsx) */
   avatar?: {art?: string; keys: AvatarKey[]} | null;
-  theme?: 'dark' | 'light' | 'cinema' | 'ink' | 'paper';
+  theme?: 'dark' | 'light' | 'cinema' | 'ink' | 'paper' | 'vat';
   brand: {logo?: string | null; handle?: string};
   thumbnail?: Record<string, any>;
   scenes: TimelineScene[];
