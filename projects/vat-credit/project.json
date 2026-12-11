@@ -1,0 +1,137 @@
+{
+ "slug": "vat-credit",
+ "topic": "VAT_Credit_Economics",
+ "title": "The Economics Behind VAT Credit",
+ "fps": 30,
+ "theme": "light",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 3.0,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.018
+ },
+ "sfx": {
+  "level": 0,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "vt-hook",
+   "transition": "none",
+   "narration": "कार खरिद गर्दा VAT को ४० प्रतिशत मात्र कर कट्टी गर्न पाइने, तर सामान ढुवानी गर्ने ट्रकमा शतप्रतिशतसम्म पाइने व्यवस्था छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s02",
+   "type": "vt-hook",
+   "transition": "none",
+   "narration": "आखिर यो भिन्नता किन?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s03",
+   "type": "vt-econ",
+   "transition": "fade",
+   "narration": "यसलाई बुझ्न VAT को आर्थिक सिद्धान्त बुझ्नुपर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s04",
+   "type": "vt-chain",
+   "transition": "fade",
+   "narration": "VAT अन्तिम उपभोगमा लाग्ने कर हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s05",
+   "type": "vt-chain",
+   "transition": "none",
+   "narration": "व्यावसायिक उत्पादन तथा आपूर्ति प्रक्रियामा करको अतिरिक्त भार नपरोस् भनेर Input Tax Credit को व्यवस्था गरिएको हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s06",
+   "type": "vt-policy",
+   "transition": "fade",
+   "narration": "तर यात्रुवाहक कारमा व्यावसायिक र व्यक्तिगत उपभोग छुट्याउन कठिन हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s07",
+   "type": "vt-policy",
+   "transition": "none",
+   "narration": "त्यसैले कर दुरुपयोगको जोखिम र कर प्रशासनको व्यावहारिकतालाई सम्बोधन गर्ने उपायका रूपमा ४० प्रतिशतको सीमालाई बुझ्न सकिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s08",
+   "type": "vt-impact",
+   "transition": "fade",
+   "narration": "यद्यपि, पूर्णतः व्यावसायिक प्रयोजनमा प्रयोग हुने कारमा पनि यही सीमा लागू हुँदा कर कट्टी गर्न नपाइने रकम व्यवसायको पूँजीगत लागत बन्न पुग्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s09",
+   "type": "vt-trade",
+   "transition": "fade",
+   "narration": "अर्थात्, कर प्रशासनलाई सरल बनाउने नीतिले वास्तविक व्यावसायिक लगानीको लागत पनि बढाउन सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s10",
+   "type": "vt-trade",
+   "transition": "none",
+   "narration": "यो Tax Neutrality, Revenue Protection र Administrative Simplicity बीचको सन्तुलनको विषय हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s11",
+   "type": "vt-biz",
+   "transition": "fade",
+   "narration": "व्यावसायिक दृष्टिकोणबाट हेर्दा, VAT Credit खरिद निर्णयको एउटा आधार हो, सम्पूर्ण आधार होइन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s12",
+   "type": "vt-close",
+   "transition": "fade",
+   "narration": "किनकि कर बचतले लगानीको लागत घटाउन सक्छ, तर लगानीको औचित्य त्यसले सिर्जना गर्ने आर्थिक मूल्यले निर्धारण गर्छ।",
+   "data": {
+    "noCamera": true,
+    "hideWatermarkLast": 90
+   }
+  }
+ ]
+}

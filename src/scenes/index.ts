@@ -17,6 +17,7 @@ import {HABITS_SCENES} from './habits/Scenes';
 import {TAX_SCENES} from './tax/Scenes';
 import {IMPORT_SCENES} from './import/Scenes';
 import {LEADERSHIP_SCENES} from './leadership/Scenes';
+import {VAT_SCENES} from './vat/Scenes';
 
 /**
  * Scene type registry: project.json `"type"` -> component.
@@ -70,4 +71,6 @@ export const SCENES: Record<string, React.FC> = {
   ...IMPORT_SCENES,
   // Finance Leadership: Beyond Accounting & Taxation
   ...LEADERSHIP_SCENES,
+  // The Economics Behind VAT Credit
+  ...VAT_SCENES,
 };
