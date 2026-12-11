@@ -16,6 +16,7 @@ import {EMI_SCENES} from './emi/Scenes';
 import {HABITS_SCENES} from './habits/Scenes';
 import {TAX_SCENES} from './tax/Scenes';
 import {IMPORT_SCENES} from './import/Scenes';
+import {LEADERSHIP_SCENES} from './leadership/Scenes';
 
 /**
  * Scene type registry: project.json `"type"` -> component.
@@ -67,4 +68,6 @@ export const SCENES: Record<string, React.FC> = {
   ...TAX_SCENES,
   // Import Business in Nepal
   ...IMPORT_SCENES,
+  // Finance Leadership: Beyond Accounting & Taxation
+  ...LEADERSHIP_SCENES,
 };

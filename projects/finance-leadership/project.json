@@ -1,0 +1,130 @@
+{
+ "slug": "finance-leadership",
+ "topic": "Finance_Leadership",
+ "title": "Finance Leadership: Beyond Accounting & Taxation",
+ "fps": 30,
+ "theme": "light",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 3.2,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "bpm": 84,
+  "volume": 0.08,
+  "duckedVolume": 0.022
+ },
+ "sfx": {
+  "level": 0.5,
+  "transition": 0.3
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "fl-deadline",
+   "transition": "none",
+   "narration": "अहिले मंसिर महिना चलिरहेको छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s02",
+   "type": "fl-deadline",
+   "transition": "none",
+   "narration": "गत आर्थिक वर्षको Audit र Tax Compliance समयमै सम्पन्न गर्नुपर्ने बेला हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s03",
+   "type": "fl-cost",
+   "transition": "slide",
+   "narration": "ढिलाइका कारण तिर्नुपर्ने जरिवाना, अतिरिक्त शुल्क र ब्याज त्यस्ता खर्च हुन्, जसले व्यवसायमा कुनै मूल्य थप्दैनन्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s04",
+   "type": "fl-opp",
+   "transition": "slide",
+   "narration": "तर यसको अर्को ठूलो लागत पनि छ, Opportunity Cost।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s05",
+   "type": "fl-leader",
+   "transition": "slide",
+   "narration": "यदि Finance Leader आफ्नो अधिकांश समय पुरानो हिसाब मिलाउन, Audit गर्न र Taxation का प्रक्रियामै खर्च गरिरहेको छ भने, व्यवसायको भविष्यका लागि उसले कहिले काम गर्ने?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s06",
+   "type": "fl-split",
+   "transition": "slide",
+   "narration": "Accounting ले विगत देखाउँछ, तर Strategic Finance ले भविष्यको दिशा तय गर्न सहयोग गर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s07",
+   "type": "fl-system",
+   "transition": "slide",
+   "narration": "त्यसैले नियमित Accounting र Compliance लाई व्यक्ति केन्द्रित होइन, System Driven बनाउनुपर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s08",
+   "type": "fl-kpi",
+   "transition": "slide",
+   "narration": "एउटा Finance Leader को सफलता Audit सम्पन्न गरेको आधारमा मात्रै होइन, कति लागत घटायो, कति Cash Flow सुधार्‍यो, कति जोखिम न्यूनीकरण गर्‍यो र व्यवसायको वृद्धिमा कति योगदान दियो भन्ने आधारमा पनि मापन हुनुपर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s09",
+   "type": "fl-quote",
+   "transition": "slide",
+   "narration": "याद राख्नुहोस्,",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s10",
+   "type": "fl-quote",
+   "transition": "none",
+   "narration": "Finance is the second business of a company, but business must be the first priority of finance.",
+   "data": {
+    "noCamera": true,
+    "subtitles": false
+   }
+  },
+  {
+   "id": "s11",
+   "type": "fl-close",
+   "transition": "slide",
+   "narration": "Finance को भूमिका व्यवसायको नतिजा देखाउने मात्र होइन, नतिजा सुधार्ने पनि हो।",
+   "data": {
+    "noCamera": true,
+    "hideWatermarkLast": 110
+   }
+  }
+ ]
+}
