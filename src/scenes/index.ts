@@ -15,6 +15,7 @@ import {TELOFFER_SCENES} from './teloffer/Scenes';
 import {EMI_SCENES} from './emi/Scenes';
 import {HABITS_SCENES} from './habits/Scenes';
 import {TAX_SCENES} from './tax/Scenes';
+import {IMPORT_SCENES} from './import/Scenes';
 
 /**
  * Scene type registry: project.json `"type"` -> component.
@@ -64,4 +65,6 @@ export const SCENES: Record<string, React.FC> = {
   ...HABITS_SCENES,
   // पुरानो कर बक्यौतामा छुट (आर्थिक ऐन, २०८३)
   ...TAX_SCENES,
+  // Import Business in Nepal
+  ...IMPORT_SCENES,
 };

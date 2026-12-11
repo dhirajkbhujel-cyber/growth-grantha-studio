@@ -1,0 +1,318 @@
+{
+ "slug": "import-business",
+ "topic": "Import_Business_Nepal",
+ "title": "Import Business in Nepal",
+ "fps": 30,
+ "theme": "light",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.0,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.3
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "bpm": 84,
+  "volume": 0.07,
+  "duckedVolume": 0.02
+ },
+ "sfx": {
+  "level": 0.5,
+  "transition": 0.25
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "ib-hook",
+   "transition": "none",
+   "narration": "विदेशबाट दस लाखको सामान ल्याएर अठार लाखमा बेच्दा आठ लाख नाफा हुन्छ?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s02",
+   "type": "ib-hook",
+   "transition": "none",
+   "narration": "त्यसो भए सबै Importer धनी हुनुपर्ने होइन र?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s03",
+   "type": "ib-hook",
+   "transition": "none",
+   "narration": "आज बुझौँ, नेपालमा Import Business कसरी चल्छ, कति लगानी चाहिन्छ, वास्तविक नाफा कति हुन्छ र जोखिम कति छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s04",
+   "type": "ib-invest",
+   "transition": "slide",
+   "narration": "मानौँ, तपाईंले पच्चीस लाख रुपैयाँको पूँजीबाट एउटा Import Company सुरु गर्नुभयो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s05",
+   "type": "ib-invest",
+   "transition": "none",
+   "narration": "व्यवसायको सुरुवात हुन्छ बजारको माग, प्रतिस्पर्धा, सही सामान र भरपर्दो Supplier को छनोटबाट।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s06",
+   "type": "ib-legal",
+   "transition": "slide",
+   "narration": "व्यवसाय दर्ता, प्यान, भ्याट, एक्जिम कोड र आवश्यक अनुमति लिएपछि एलसी वा टीटीमार्फत विदेशी कारोबार गरिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s07",
+   "type": "ib-legal",
+   "transition": "none",
+   "narration": "त्यसपछि ढुवानी, बीमा, विदेशी विनिमय दर र भन्सार प्रक्रिया आउँछन्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s08",
+   "type": "ib-landed",
+   "transition": "slide",
+   "narration": "अब वास्तविक गणित हेरौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s09",
+   "type": "ib-landed",
+   "transition": "none",
+   "narration": "दस लाखमा एक हजार थान सामान खरिद गरियो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s10",
+   "type": "ib-landed",
+   "transition": "none",
+   "narration": "ढुवानी र बीमामा एक लाख दस हजार, भन्सारमा एक लाख छयसट्ठी हजार पाँच सय र अन्य खर्चमा पचपन्न हजार लाग्यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s11",
+   "type": "ib-landed",
+   "transition": "none",
+   "narration": "सामानको वास्तविक Landed Cost पुग्यो तेह्र लाख एकतीस हजार पाँच सय।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s12",
+   "type": "ib-landed",
+   "transition": "none",
+   "narration": "आयातको भ्याटसमेत तिर्दा तत्काल चाहिने नगद झन्डै पन्ध्र लाख पुग्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s13",
+   "type": "ib-landed",
+   "transition": "none",
+   "narration": "दाबी गर्न मिल्ने भ्याट खर्च होइन, तर त्यसका लागि पनि नगद चाहिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s14",
+   "type": "ib-price",
+   "transition": "slide",
+   "narration": "अब प्रतिथान अठार सयमा बिक्री गर्दा कुल बिक्री अठार लाख र Gross Profit चार लाख अठसट्ठी हजार पाँच सय हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s15",
+   "type": "ib-price",
+   "transition": "none",
+   "narration": "अर्थात् Gross Margin करिब छब्बीस प्रतिशत।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s16",
+   "type": "ib-cycle",
+   "transition": "slide",
+   "narration": "तर व्यापारको सबैभन्दा ठूलो चुनौती अझै बाँकी छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s17",
+   "type": "ib-cycle",
+   "transition": "none",
+   "narration": "सामान तयार गर्न पन्ध्र दिन, ढुवानी र भन्सारमा बीस दिन, बिक्री गर्न तीस दिन र उधारो उठाउन पैँतालीस दिन लाग्यो भने, अग्रिम लगानी गरिएको पूँजी एक सय दस दिनसम्म अड्किन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s18",
+   "type": "ib-pnl",
+   "transition": "slide",
+   "narration": "वर्षमा तीनवटा पूर्ण कारोबार चक्र पूरा गर्दा वार्षिक बिक्री चौवन्न लाख र Gross Profit करिब चौध लाख हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s19",
+   "type": "ib-pnl",
+   "transition": "none",
+   "narration": "तर कर्मचारी, गोदाम, मार्केटिङ, प्रशासनिक खर्च, नउठ्ने उधारो र स्टकको नोक्सानी कटाउँदा, करअघिको नाफा पाँच लाख बत्तीस हजार जति मात्र रहन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s20",
+   "type": "ib-roi",
+   "transition": "slide",
+   "narration": "उदाहरणका लागि पच्चीस प्रतिशत आयकर मान्दा खुद नाफा करिब चार लाख हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s21",
+   "type": "ib-roi",
+   "transition": "none",
+   "narration": "अर्थात् छब्बीस प्रतिशत Gross Margin भएको व्यवसायमा पनि पच्चीस लाखको लगानीमा वास्तविक वार्षिक Return करिब सोह्र प्रतिशत मात्र!",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s22",
+   "type": "ib-risk",
+   "transition": "slide",
+   "narration": "अब जोखिम हेरौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s23",
+   "type": "ib-risk",
+   "transition": "none",
+   "narration": "बिक्री मूल्य पाँच प्रतिशत घट्दा नाफा दुई लाख सतसट्ठी हजारले घट्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s24",
+   "type": "ib-risk",
+   "transition": "none",
+   "narration": "नउठ्ने उधारो एक प्रतिशतबाट पाँच प्रतिशत पुग्दा थप दुई लाख सोह्र हजारको नोक्सानी हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s25",
+   "type": "ib-risk",
+   "transition": "none",
+   "narration": "अनि वर्षमा तीनपटक घुम्ने पूँजी दुईपटक मात्र घुम्यो भने नाफा चार लाख सैँतीस हजारले घट्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s26",
+   "type": "ib-scen",
+   "transition": "slide",
+   "narration": "विभिन्न जोखिम एकसाथ आएमा नौ प्रतिशत नोक्सानी हुन सक्छ भने अनुकूल अवस्थामा सैँतीस प्रतिशतसम्म प्रतिफल प्राप्त हुन सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s27",
+   "type": "ib-close",
+   "transition": "slide",
+   "narration": "त्यसैले Supplier Management, Inventory Control, Pricing, Dealer Credit, Accounting, ERP, Tax Compliance र Cash Flow Management सबै महत्वपूर्ण हुन्छन्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s28",
+   "type": "ib-close",
+   "transition": "none",
+   "narration": "याद राख्नुहोस्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s29",
+   "type": "ib-close",
+   "transition": "none",
+   "narration": "धेरै बिक्री हुनु र धेरै नाफा कमाउनु फरक कुरा हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s30",
+   "type": "ib-close",
+   "transition": "none",
+   "narration": "नाफा कमाउनु र नगद प्राप्त गर्नु पनि फरक कुरा हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s31",
+   "type": "ib-close",
+   "transition": "none",
+   "narration": "Import Business को वास्तविक सफलता भनेको जोखिम नियन्त्रण गर्दै आफ्नो पूँजी कति छिटो, सुरक्षित र नाफासहित घुमाउन सकिन्छ भन्ने हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s32",
+   "type": "ib-close",
+   "transition": "none",
+   "narration": "Growth Grantha — व्यापार र वित्त, तथ्य र तर्कसहित।",
+   "data": {
+    "noCamera": true,
+    "hideWatermarkLast": 150
+   }
+  }
+ ]
+}
