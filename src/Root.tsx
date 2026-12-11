@@ -6,6 +6,7 @@ import {Thumbnail} from './Thumbnail';
 import {CastSheet} from './dev/CastSheet';
 import {LifestyleThumb} from './thumbs/LifestyleThumb';
 import {VatThumb} from './thumbs/VatThumb';
+import {BizFinThumb} from './thumbs/BizFinThumb';
 import type {Timeline, VideoProps} from './types';
 import {GrowthGranthaVideo} from './Video';
 
@@ -56,6 +57,7 @@ export const RemotionRoot: React.FC = () => (
     <Still id="StoryThumbYouTube" component={LifestyleThumb} width={1280} height={720} defaultProps={{variant: 0}} />
     <Composition id="FilmLab" component={FilmLab} width={1080} height={1920} fps={30} durationInFrames={600} />
     <Still id="ThumbVat" component={VatThumb} width={1080} height={1920} />
+    <Still id="ThumbBizFin" component={BizFinThumb} width={1080} height={1920} />
     <Still id="CastSheet" component={CastSheet} width={1080} height={1920} />
     <Still id="ThumbTikTok" component={Thumbnail} width={1080} height={1920} defaultProps={defaultProps} calculateMetadata={loadTimeline} />
   </>
