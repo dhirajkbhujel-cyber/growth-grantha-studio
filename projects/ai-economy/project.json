@@ -1,0 +1,503 @@
+{
+ "slug": "ai-economy",
+ "topic": "AI_Economy_Future_of_Money",
+ "title": "AI ले संसार चलाउँदा मानिसले पैसा कसरी कमाउँछ?",
+ "fps": 30,
+ "theme": "vat",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 3.0,
+  "transitionFrames": 8,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/ai-economy/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 0.0,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "ai-hook",
+   "transition": "none",
+   "narration": "कल्पना गर्नुस्।",
+   "data": {
+    "noCamera": true,
+    "step": 1
+   }
+  },
+  {
+   "id": "s02",
+   "type": "ai-hook",
+   "transition": "none",
+   "narration": "एउटा यस्तो संसार, जहाँ Artificial Intelligence ले औषधि बनाउँछ, मेसिनले उत्पादन गर्छ, Robot ले सेवा दिन्छ र कम्पनीहरू न्यून मानव श्रमबाट सञ्चालन हुन्छन्।",
+   "data": {
+    "noCamera": true,
+    "step": 2
+   }
+  },
+  {
+   "id": "s03",
+   "type": "ai-hook",
+   "transition": "none",
+   "narration": "तर प्रश्न उठ्छ— यदि मानिसले काम गर्नुपर्दैन भने पैसा कसरी कमाउँछ?",
+   "data": {
+    "noCamera": true,
+    "step": 3
+   }
+  },
+  {
+   "id": "s04",
+   "type": "ai-rev",
+   "transition": "fade",
+   "narration": "मानव सभ्यताको सबैभन्दा ठूलो आर्थिक शक्ति उसको बुद्धिमत्ता थियो।",
+   "data": {
+    "noCamera": true,
+    "step": 1
+   }
+  },
+  {
+   "id": "s05",
+   "type": "ai-rev",
+   "transition": "none",
+   "narration": "औद्योगिक क्रान्तिले मानिसको शारीरिक श्रमको विकल्प निर्माण गर्‍यो।",
+   "data": {
+    "noCamera": true,
+    "step": 2
+   }
+  },
+  {
+   "id": "s06",
+   "type": "ai-rev",
+   "transition": "none",
+   "narration": "अब AI क्रान्तिले मानिसको बौद्धिक श्रमलाई चुनौती दिँदैछ।",
+   "data": {
+    "noCamera": true,
+    "step": 3
+   }
+  },
+  {
+   "id": "s07",
+   "type": "ai-rev",
+   "transition": "none",
+   "narration": "भविष्यमा Intelligence सस्तो र सर्वसुलभ हुन सक्छ। तर त्यसबाट सिर्जना हुने Wealth कसको हुन्छ?",
+   "data": {
+    "noCamera": true,
+    "step": 4
+   }
+  },
+  {
+   "id": "s08",
+   "type": "ai-auto",
+   "transition": "fade",
+   "narration": "एउटा उदाहरण हेरौँ। मानौँ, एउटा कम्पनीमा एक सय कर्मचारी छन्। मासिक Payroll Cost पचास लाख रुपैयाँ छ।",
+   "data": {
+    "noCamera": true,
+    "step": 1
+   }
+  },
+  {
+   "id": "s09",
+   "type": "ai-auto",
+   "transition": "none",
+   "narration": "AI लागू गरेपछि तीस कर्मचारी र दस लाख रुपैयाँको AI Operating Cost बाट उही काम सम्पन्न हुन्छ।",
+   "data": {
+    "noCamera": true,
+    "step": 2
+   }
+  },
+  {
+   "id": "s10",
+   "type": "ai-auto",
+   "transition": "none",
+   "narration": "कम्पनीको मासिक लागत पच्चीस लाखले घट्छ।",
+   "data": {
+    "noCamera": true,
+    "step": 3
+   }
+  },
+  {
+   "id": "s11",
+   "type": "ai-auto",
+   "transition": "none",
+   "narration": "तर सत्तरी कर्मचारीको पैंतीस लाख रुपैयाँ बराबरको मासिक आम्दानी विस्थापित हुन्छ।",
+   "data": {
+    "noCamera": true,
+    "step": 4
+   }
+  },
+  {
+   "id": "s12",
+   "type": "ai-persp",
+   "transition": "fade",
+   "narration": "कम्पनीका लागि यो Operational Efficiency हो। कर्मचारीका लागि Income Displacement हो। र अर्थतन्त्रका लागि Wealth Distribution को चुनौती हो।",
+   "data": {
+    "noCamera": true,
+    "step": 1
+   }
+  },
+  {
+   "id": "s13",
+   "type": "ai-paradox",
+   "transition": "fade",
+   "narration": "किनकि Business ले उत्पादन गर्छ, रोजगारीले आम्दानी सिर्जना गर्छ र आम्दानीले Consumption बढाउँछ।",
+   "data": {
+    "noCamera": true,
+    "step": 1
+   }
+  },
+  {
+   "id": "s14",
+   "type": "ai-paradox",
+   "transition": "none",
+   "narration": "यदि AI ले उत्पादन बढायो, तर मानिसको Purchasing Power घट्यो भने त्यो उत्पादन कसले किन्छ?",
+   "data": {
+    "noCamera": true,
+    "step": 2
+   }
+  },
+  {
+   "id": "s15",
+   "type": "ai-paradox",
+   "transition": "none",
+   "narration": "Supply को समस्या समाधान गर्ने प्रविधिले Demand को समस्या स्वतः समाधान गर्दैन।",
+   "data": {
+    "noCamera": true,
+    "step": 3
+   }
+  },
+  {
+   "id": "s16",
+   "type": "ai-wealth",
+   "transition": "fade",
+   "narration": "अर्कोतर्फ, AI ले नयाँ रोजगारी सिर्जना गर्न सक्छ। उत्पादन लागत घटाउन सक्छ। वैज्ञानिक अनुसन्धानलाई तीव्र बनाउन सक्छ।",
+   "data": {
+    "noCamera": true,
+    "step": 1
+   }
+  },
+  {
+   "id": "s17",
+   "type": "ai-wealth",
+   "transition": "none",
+   "narration": "तर त्यसको आर्थिक लाभ कसरी वितरण हुन्छ भन्ने प्रश्न अझै बाँकी रहन्छ।",
+   "data": {
+    "noCamera": true,
+    "step": 2
+   }
+  },
+  {
+   "id": "s18",
+   "type": "ai-wealth",
+   "transition": "none",
+   "narration": "आज अधिकांश मानिस Labour Income मा निर्भर छन्।",
+   "data": {
+    "noCamera": true,
+    "step": 3
+   }
+  },
+  {
+   "id": "s19",
+   "type": "ai-wealth",
+   "transition": "none",
+   "narration": "भविष्यमा AI, Technology र Productive Assets को Ownership बाट प्राप्त हुने Capital Income अझ महत्त्वपूर्ण बन्न सक्छ।",
+   "data": {
+    "noCamera": true,
+    "step": 4
+   }
+  },
+  {
+   "id": "s20",
+   "type": "ai-policy",
+   "transition": "fade",
+   "narration": "त्यसैले Universal Basic Income, Profit Sharing र Capital-based Taxation जस्ता अवधारणाको बहस बढ्न सक्छ।",
+   "data": {
+    "noCamera": true,
+    "step": 1
+   }
+  },
+  {
+   "id": "s21",
+   "type": "ai-nepal",
+   "transition": "fade",
+   "narration": "नेपालका लागि यो प्रश्न अझ गम्भीर छ।",
+   "data": {
+    "noCamera": true,
+    "step": 1
+   }
+  },
+  {
+   "id": "s22",
+   "type": "ai-nepal",
+   "transition": "none",
+   "narration": "श्रम र Remittance मा निर्भर हाम्रो अर्थतन्त्रले AI युगमा आफ्नो Competitive Advantage कसरी कायम राख्छ?",
+   "data": {
+    "noCamera": true,
+    "step": 2
+   }
+  },
+  {
+   "id": "s23",
+   "type": "ai-nepal",
+   "transition": "none",
+   "narration": "हामीले श्रम निर्यात गर्ने अर्थतन्त्रबाट ज्ञान, प्रविधि र उच्च मूल्य सिर्जना गर्ने अर्थतन्त्रतर्फ अघि बढ्नुपर्ने हुन सक्छ।",
+   "data": {
+    "noCamera": true,
+    "step": 3
+   }
+  },
+  {
+   "id": "s24",
+   "type": "ai-phil",
+   "transition": "fade",
+   "narration": "तर आर्थिक प्रश्नभन्दा पनि ठूलो एउटा दार्शनिक प्रश्न छ।",
+   "data": {
+    "noCamera": true,
+    "step": 1
+   }
+  },
+  {
+   "id": "s25",
+   "type": "ai-phil",
+   "transition": "none",
+   "narration": "यदि AI ले मानिसभन्दा राम्रो गणना गर्छ, राम्रो विश्लेषण गर्छ र धेरै काम गर्न सक्छ भने मानव जीवनको उद्देश्य के हुन्छ?",
+   "data": {
+    "noCamera": true,
+    "step": 2
+   }
+  },
+  {
+   "id": "s26",
+   "type": "ai-phil",
+   "transition": "none",
+   "narration": "मानिसको मूल्य उसको Productivity ले मात्र निर्धारण गर्छ?",
+   "data": {
+    "noCamera": true,
+    "step": 3
+   }
+  },
+  {
+   "id": "s27",
+   "type": "ai-phil",
+   "transition": "none",
+   "narration": "Intelligence र Wisdom एउटै कुरा हुन्?",
+   "data": {
+    "noCamera": true,
+    "step": 4
+   }
+  },
+  {
+   "id": "s28",
+   "type": "ai-own",
+   "transition": "fade",
+   "narration": "AI ले मानिसलाई कामबाट मुक्त गर्न सक्छ।",
+   "data": {
+    "noCamera": true,
+    "step": 1
+   }
+  },
+  {
+   "id": "s29",
+   "type": "ai-own",
+   "transition": "none",
+   "narration": "तर आर्थिक बाध्यताबाट मुक्त गर्न सक्छ कि सक्दैन भन्ने कुरा हाम्रो आर्थिक संरचनामा निर्भर हुनेछ।",
+   "data": {
+    "noCamera": true,
+    "step": 2
+   }
+  },
+  {
+   "id": "s30",
+   "type": "ai-own",
+   "transition": "none",
+   "narration": "भविष्यको सबैभन्दा ठूलो प्रश्न AI कति बुद्धिमान हुन्छ भन्ने होइन।",
+   "data": {
+    "noCamera": true,
+    "step": 3
+   }
+  },
+  {
+   "id": "s31",
+   "type": "ai-own",
+   "transition": "none",
+   "narration": "त्यो बुद्धिमत्ताको स्वामित्व कसको हुन्छ, त्यसबाट सिर्जना हुने सम्पत्ति कसले प्राप्त गर्छ र त्यो समृद्धि कसरी वितरण हुन्छ भन्ने हो।",
+   "data": {
+    "noCamera": true,
+    "step": 4
+   }
+  },
+  {
+   "id": "s32",
+   "type": "ai-end",
+   "transition": "fade",
+   "narration": "AI ले संसार परिवर्तन गर्न सक्छ।",
+   "data": {
+    "noCamera": true,
+    "step": 1
+   }
+  },
+  {
+   "id": "s33",
+   "type": "ai-end",
+   "transition": "none",
+   "narration": "तर त्यो परिवर्तन समृद्धिको स्वर्णिम युग बन्छ कि असमानताको नयाँ साम्राज्य—",
+   "data": {
+    "noCamera": true,
+    "step": 2
+   }
+  },
+  {
+   "id": "s34",
+   "type": "ai-end",
+   "transition": "none",
+   "narration": "त्यसको निर्णयमा मानव विवेकको भूमिका निर्णायक हुनेछ।",
+   "data": {
+    "noCamera": true,
+    "step": 3
+   }
+  },
+  {
+   "id": "s35",
+   "type": "ai-end",
+   "transition": "none",
+   "narration": "Growth Grantha. Beyond the Numbers.",
+   "data": {
+    "noCamera": true,
+    "step": 4
+   }
+  }
+ ],
+ "avatar": {
+  "keys": [
+   {
+    "scene": "s01",
+    "mode": "half",
+    "pos": "left",
+    "art": "present"
+   },
+   {
+    "scene": "s02",
+    "mode": "small",
+    "pos": "bl",
+    "art": "head"
+   },
+   {
+    "scene": "s03",
+    "mode": "half",
+    "pos": "left",
+    "art": "crossed"
+   },
+   {
+    "scene": "s04",
+    "mode": "small",
+    "pos": "bl",
+    "art": "head"
+   },
+   {
+    "scene": "s07",
+    "mode": "half",
+    "pos": "left",
+    "art": "open"
+   },
+   {
+    "scene": "s08",
+    "mode": "small",
+    "pos": "bl",
+    "art": "head"
+   },
+   {
+    "scene": "s11",
+    "mode": "small",
+    "pos": "bl",
+    "art": "head",
+    "face": "wow"
+   },
+   {
+    "scene": "s12",
+    "mode": "small",
+    "pos": "bl",
+    "art": "head"
+   },
+   {
+    "scene": "s21",
+    "mode": "half",
+    "pos": "left",
+    "art": "present"
+   },
+   {
+    "scene": "s22",
+    "mode": "small",
+    "pos": "bl",
+    "art": "head"
+   },
+   {
+    "scene": "s24",
+    "mode": "half",
+    "pos": "left",
+    "art": "crossed"
+   },
+   {
+    "scene": "s25",
+    "mode": "small",
+    "pos": "bl",
+    "art": "head"
+   },
+   {
+    "scene": "s28",
+    "mode": "half",
+    "pos": "left",
+    "art": "walk"
+   },
+   {
+    "scene": "s29",
+    "mode": "small",
+    "pos": "bl",
+    "art": "head"
+   },
+   {
+    "scene": "s30",
+    "mode": "half",
+    "pos": "left",
+    "art": "idea"
+   },
+   {
+    "scene": "s31",
+    "mode": "small",
+    "pos": "bl",
+    "art": "head"
+   },
+   {
+    "scene": "s32",
+    "mode": "small",
+    "pos": "bl",
+    "art": "head"
+   },
+   {
+    "scene": "s34",
+    "mode": "half",
+    "pos": "left",
+    "art": "open"
+   },
+   {
+    "scene": "s35",
+    "mode": "half",
+    "pos": "left",
+    "art": "present"
+   },
+   {
+    "frame": 5697,
+    "mode": "hidden",
+    "pos": "left",
+    "art": "present"
+   }
+  ]
+ }
+}
