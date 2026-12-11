@@ -3,7 +3,7 @@
  "topic": "Finance_Leadership",
  "title": "Finance Leadership: Beyond Accounting & Taxation",
  "fps": 30,
- "theme": "light",
+ "theme": "dark",
  "timing": {
   "leadSec": 0.25,
   "endHoldSec": 3.2,

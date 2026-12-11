@@ -6,8 +6,8 @@ import type {Look} from '../../components/people/Person';
 import {At, ramp} from '../../components/story/kit';
 import {Sfx} from '../../components/ui';
 import {useScene} from '../../lib/context';
-import {FONT, LC} from '../../theme';
-import {AMBER, Arrow, Banner, Box, GREEN, GREEN_D, Ico, NAVY, RED, SLATE, T} from '../udharo/kit';
+import {FONT} from '../../theme';
+import {Arrow, Ico} from '../udharo/kit';
 import {Icon2} from '../teloffer/Scenes';
 import {useBoard} from '../emi/parts';
 
@@ -16,21 +16,44 @@ import {useBoard} from '../emi/parts';
  * Mangsir 2083 = audit & tax season for FY 2082/83. No invented figures: draining/meters are illustrative.
  */
 const CX = 515;
-const NAVY2 = '#2B4C86';
-const SOFT = '#E8EEF8';
+// premium dark palette: near-black navy, white ink, gold accent, emerald = value, red = waste
+const NAVY = '#F4F6FB'; // primary ink on dark
+const SLATE = '#94A3B8';
+const GREEN = '#10B981';
+const GREEN_D = '#34D399';
+const RED = '#F05252';
+const AMBER = '#F59E0B';
+const GOLD = '#E2B54A';
+const DEEP = '#1B2A4A';
+const CARD = '#0F1729';
+const SOFT = DEEP;
+const DSH = '0 18px 40px rgba(0,0,0,0.55), 0 0 0 1px rgba(255,255,255,0.07)';
+const LC = {shadow: DSH};
+const T: React.FC<{s?: number; c?: string; w?: number; style?: React.CSSProperties; children: React.ReactNode}> = ({s = 44, c = NAVY, w = 800, style, children}) => (
+  <div style={{fontFamily: FONT, fontSize: s, color: c, fontWeight: w, lineHeight: 1.2, whiteSpace: 'nowrap', ...style}}>{children}</div>
+);
+const Box: React.FC<{w: number; h?: number; accent?: string; pad?: string; glow?: number; style?: React.CSSProperties; children: React.ReactNode}> = ({w, h, accent, pad = '26px 34px 20px', glow = 0, style, children}) => (
+  <div style={{width: w, height: h, boxSizing: 'border-box', background: CARD, borderRadius: 28, padding: pad, boxShadow: `${DSH}${glow > 0 ? `, 0 0 0 ${6 * glow}px ${accent ?? GREEN}55, 0 0 40px ${accent ?? GREEN}33` : ''}`, border: `2px solid ${accent ? `${accent}55` : 'rgba(255,255,255,0.08)'}`, fontFamily: FONT, ...style}}>
+    {children}
+  </div>
+);
+const Banner: React.FC<{c?: string; bg?: string; s?: number; children: React.ReactNode}> = ({c = '#FFF', bg = DEEP, s = 54, children}) => (
+  <div style={{background: bg, color: c, fontFamily: FONT, fontWeight: 800, fontSize: s, padding: `${s * 0.3}px ${s * 0.7}px ${s * 0.16}px`, borderRadius: s * 0.5, boxShadow: DSH, border: bg === DEEP ? `2px solid ${GOLD}88` : undefined, whiteSpace: 'nowrap', lineHeight: 1.25}}>{children}</div>
+);
 const CFO: Look = {skin: '#C48A5E', hair: '#17110D', hairStyle: 'short', shirt: '#1F3B6E', collar: '#FFFFFF', pants: '#14213D', shoes: '#1B1B1B', tie: '#0E9F6E'};
 
 const Bg: React.FC = () => (
-  <AbsoluteFill style={{background: '#FFFFFF'}}>
-    <AbsoluteFill style={{backgroundImage: 'radial-gradient(rgba(20,33,61,0.06) 1.5px, transparent 1.5px)', backgroundSize: '48px 48px', maskImage: 'linear-gradient(180deg, black 0%, transparent 35%, transparent 75%, black 100%)', WebkitMaskImage: 'linear-gradient(180deg, black 0%, transparent 35%, transparent 75%, black 100%)'}} />
+  <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 30%, #0E1830 0%, #070B14 55%, #030509 100%)'}}>
+    <AbsoluteFill style={{background: 'radial-gradient(circle at 88% 6%, rgba(226,181,74,0.16) 0%, rgba(0,0,0,0) 38%), radial-gradient(circle at 8% 96%, rgba(16,185,129,0.10) 0%, rgba(0,0,0,0) 40%)'}} />
+    <AbsoluteFill style={{backgroundImage: 'radial-gradient(rgba(255,255,255,0.05) 1.5px, transparent 1.5px)', backgroundSize: '48px 48px', maskImage: 'linear-gradient(180deg, black 0%, transparent 35%, transparent 75%, black 100%)', WebkitMaskImage: 'linear-gradient(180deg, black 0%, transparent 35%, transparent 75%, black 100%)'}} />
   </AbsoluteFill>
 );
 
 const Kick: React.FC<{children: React.ReactNode; title: React.ReactNode; p?: number}> = ({children, title, p = 1}) => (
   <div style={{position: 'absolute', left: 80, top: 225, width: 830, opacity: p, transform: `translateY(${(1 - p) * 24}px)`}}>
-    <div style={{display: 'inline-block', fontFamily: FONT, fontWeight: 800, fontSize: 28, color: '#FFF', background: NAVY, borderRadius: 10, padding: '6px 16px 0'}}>{children}</div>
+    <div style={{display: 'inline-block', fontFamily: FONT, fontWeight: 800, fontSize: 28, color: '#0B0F19', background: GOLD, borderRadius: 10, padding: '6px 16px 0'}}>{children}</div>
     <div style={{fontFamily: FONT, fontWeight: 800, fontSize: 64, color: NAVY, lineHeight: 1.15, marginTop: 8}}>{title}</div>
-    <div style={{width: 120, height: 7, borderRadius: 4, background: GREEN, marginTop: 8}} />
+    <div style={{width: 120, height: 7, borderRadius: 4, background: GOLD, marginTop: 8}} />
   </div>
 );
 
@@ -69,8 +92,8 @@ const Ico3: React.FC<{name: 'down' | 'up' | 'shield' | 'chart' | 'gear' | 'flag'
 const Calendar: React.FC<{w?: number; today?: number}> = ({w = 560, today = 25}) => {
   const f = useCurrentFrame();
   return (
-    <div style={{width: w, borderRadius: 30, overflow: 'hidden', background: '#FFF', boxShadow: LC.shadow, border: `2px solid ${NAVY}22`}}>
-      <div style={{background: NAVY, padding: '14px 0 6px', textAlign: 'center'}}>
+    <div style={{width: w, borderRadius: 30, overflow: 'hidden', background: CARD, boxShadow: LC.shadow, border: `2px solid ${NAVY}22`}}>
+      <div style={{background: DEEP, borderBottom: `3px solid ${GOLD}`, padding: '14px 0 6px', textAlign: 'center'}}>
         <T s={48} c="#FFF">
           मंसिर २०८३
         </T>
@@ -81,7 +104,7 @@ const Calendar: React.FC<{w?: number; today?: number}> = ({w = 560, today = 25})
           const past = i < today;
           const isToday = i === today;
           return (
-            <div key={i} style={{height: 44, borderRadius: 8, background: last ? RED : isToday ? GREEN : past ? '#CBD5E1' : '#EEF1F6', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: isToday ? `0 0 0 ${3 + 3 * Math.abs(Math.sin(f / 8))}px ${GREEN}55` : undefined}}>
+            <div key={i} style={{height: 44, borderRadius: 8, background: last ? RED : isToday ? GREEN : past ? '#334155' : '#1E293B', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: isToday ? `0 0 0 ${3 + 3 * Math.abs(Math.sin(f / 8))}px ${GREEN}55` : undefined}}>
               <span style={{fontFamily: FONT, fontWeight: 700, fontSize: 20, color: last || isToday ? '#FFF' : SLATE, paddingTop: 4}}>{i + 1}</span>
             </div>
           );
@@ -143,7 +166,7 @@ export const FlDeadline: React.FC = () => {
                 <Ico name="clock" s={30} c={RED} /> समयमै
               </T>
             </div>
-            <div style={{height: 26, borderRadius: 13, background: '#EEF1F6', overflow: 'hidden'}}>
+            <div style={{height: 26, borderRadius: 13, background: '#1E293B', overflow: 'hidden'}}>
               <div style={{width: `${60 + 32 * dl}%`, height: '100%', background: `linear-gradient(90deg, ${AMBER}, ${RED})`, borderRadius: 13}} />
             </div>
           </div>
@@ -185,8 +208,8 @@ export const FlCost: React.FC = () => {
               </T>
             </div>
           </div>
-          <div style={{marginTop: 16, height: 56, borderRadius: 14, background: '#EEF1F6', overflow: 'hidden'}}>
-            <div style={{width: `${level * 100}%`, height: '100%', background: `linear-gradient(90deg, ${NAVY}, ${NAVY2})`, borderRadius: 14}} />
+          <div style={{marginTop: 16, height: 56, borderRadius: 14, background: '#1E293B', overflow: 'hidden'}}>
+            <div style={{width: `${level * 100}%`, height: '100%', background: `linear-gradient(90deg, ${GOLD}, #B8862B)`, borderRadius: 14}} />
           </div>
         </Box>
       </At>
@@ -201,7 +224,7 @@ export const FlCost: React.FC = () => {
       )}
       {tags.map((t, i) => (
         <At key={t.l} at={ts[i]} x={230 + i * 285} y={1010} from="down">
-          <div style={{width: 260, textAlign: 'center', background: '#FFF', border: `3px solid ${RED}`, borderRadius: 22, padding: '16px 0 10px', boxShadow: LC.shadow}}>
+          <div style={{width: 260, textAlign: 'center', background: CARD, border: `3px solid ${RED}`, borderRadius: 22, padding: '16px 0 10px', boxShadow: LC.shadow}}>
             <T s={44} c={RED}>
               {t.l}
             </T>
@@ -230,7 +253,7 @@ const Clock: React.FC<{r?: number}> = ({r = 170}) => {
   const m = (f / 30) * 60;
   return (
     <svg width={r * 2 + 20} height={r * 2 + 20} viewBox={`${-r - 10} ${-r - 10} ${r * 2 + 20} ${r * 2 + 20}`}>
-      <circle r={r} fill="#FFF" stroke={NAVY} strokeWidth={12} />
+      <circle r={r} fill={CARD} stroke={GOLD} strokeWidth={12} />
       {new Array(12).fill(0).map((_, i) => {
         const a = (i / 12) * Math.PI * 2;
         return <line key={i} x1={Math.sin(a) * (r - 18)} y1={-Math.cos(a) * (r - 18)} x2={Math.sin(a) * (r - 36)} y2={-Math.cos(a) * (r - 36)} stroke={NAVY} strokeWidth={i % 3 ? 4 : 8} strokeLinecap="round" />;
@@ -261,7 +284,7 @@ export const FlOpp: React.FC = () => {
         const fade = ramp(f, 14 + i * 12, 40 + i * 12);
         return (
           <At key={o.l} at={2 + i * 3} x={o.x + (o.x < CX ? -40 : 40) * fade} y={o.y - 30 * fade} style={{opacity: 1 - 0.75 * fade}}>
-            <div style={{width: 280, textAlign: 'center', background: '#FFF', borderRadius: 22, padding: '16px 0 10px', border: `3px ${fade > 0.5 ? 'dashed' : 'solid'} ${fade > 0.5 ? '#CBD5E1' : GREEN}`, boxShadow: LC.shadow, filter: `grayscale(${fade})`}}>
+            <div style={{width: 280, textAlign: 'center', background: CARD, borderRadius: 22, padding: '16px 0 10px', border: `3px ${fade > 0.5 ? 'dashed' : 'solid'} ${fade > 0.5 ? '#334155' : GREEN}`, boxShadow: LC.shadow, filter: `grayscale(${fade})`}}>
               <Ico3 name="up" s={50} c={GREEN_D} />
               <T s={34} c={fade > 0.5 ? SLATE : NAVY}>
                 {o.l}
@@ -277,7 +300,7 @@ export const FlOpp: React.FC = () => {
       </At>
       <At at={tO} x={CX} y={1240} from="up">
         <div style={{textAlign: 'center'}}>
-          <T s={110} c={NAVY} style={{letterSpacing: 1}}>
+          <T s={110} c={GOLD} style={{letterSpacing: 1}}>
             OPPORTUNITY
           </T>
           <T s={110} c={RED} style={{letterSpacing: 1, marginTop: -10}}>
@@ -314,12 +337,12 @@ export const FlLeader: React.FC = () => {
       {/* paper stacks piling up around the leader */}
       {[0, 1, 2, 3, 4, 5].map((i) => {
         const p = ramp(f, at('पुरानो') + i * 10, at('पुरानो') + i * 10 + 10);
-        return <div key={i} style={{position: 'absolute', left: i % 2 ? 470 : 70, top: 1230 - Math.floor(i / 2) * 34 - 20 * (1 - p), width: 170, height: 30, borderRadius: 4, background: '#FFF', border: `2px solid ${NAVY}30`, boxShadow: '0 3px 6px rgba(20,33,61,0.12)', opacity: p, transform: `rotate(${(i % 3) - 1}deg)`}} />;
+        return <div key={i} style={{position: 'absolute', left: i % 2 ? 470 : 70, top: 1230 - Math.floor(i / 2) * 34 - 20 * (1 - p), width: 170, height: 30, borderRadius: 4, background: CARD, border: `2px solid ${NAVY}30`, boxShadow: '0 3px 6px rgba(20,33,61,0.12)', opacity: p, transform: `rotate(${(i % 3) - 1}deg)`}} />;
       })}
       <Person look={CFO} x={320} y={1300} size={600} seed={3} poses={[{at: 0, pose: 'typing'}, {at: tQ, pose: 'thinking'}]} exprs={[{at: 0, expr: 'neutral'}, {at: at('Audit'), expr: 'sad'}, {at: tQ, expr: 'thinking'}]} />
       {papers.map((p) => (
         <At key={p.l} at={at(p.w) - 4} x={p.x} y={p.y + Math.sin((f + p.x) / 14) * 6}>
-          <div style={{display: 'flex', alignItems: 'center', gap: 8, background: '#FFF', border: `2px solid ${NAVY}30`, borderRadius: 14, padding: '8px 14px 4px', boxShadow: LC.shadow}}>
+          <div style={{display: 'flex', alignItems: 'center', gap: 8, background: CARD, border: `2px solid ${NAVY}30`, borderRadius: 14, padding: '8px 14px 4px', boxShadow: LC.shadow}}>
             <Ico name="doc" s={36} c={NAVY} />
             <T s={28}>{p.l}</T>
           </div>
@@ -332,7 +355,7 @@ export const FlLeader: React.FC = () => {
       </At>
       {fut.map((c, i) => (
         <At key={c.l} at={at('भविष्यका') - 4 + i * 5} x={800} y={620 + i * 170}>
-          <div style={{width: 280, background: '#FFF', borderRadius: 20, border: `3px dashed #CBD5E1`, padding: '14px 10px 8px', textAlign: 'center'}}>
+          <div style={{width: 280, background: CARD, borderRadius: 20, border: `3px dashed #334155`, padding: '14px 10px 8px', textAlign: 'center'}}>
             <Ico3 name={c.i} s={46} c="#94A3B8" />
             <T s={28} c={SLATE} style={{whiteSpace: 'normal'}}>
               {c.l}
@@ -346,7 +369,7 @@ export const FlLeader: React.FC = () => {
         </Chip>
       </At>
       <At at={tQ} x={CX} y={1400}>
-        <Banner bg={NAVY} s={52}>
+        <Banner bg={DEEP} s={52}>
           भविष्यका लागि काम कहिले?
         </Banner>
       </At>
@@ -392,7 +415,7 @@ export const FlSplit: React.FC = () => {
               <T s={26} c={SLATE} w={700}>
                 {m}
               </T>
-              <div style={{width: 120, height: 12, borderRadius: 6, background: '#CBD5E1', marginTop: 10}} />
+              <div style={{width: 120, height: 12, borderRadius: 6, background: '#334155', marginTop: 10}} />
             </div>
           ))}
           <div style={{marginTop: 12, textAlign: 'center'}}>
@@ -419,7 +442,7 @@ export const FlSplit: React.FC = () => {
       {ms.map((m, i) => (
         <At key={m.l} at={at('दिशा') - 6 + i * 8} x={m.x} y={m.y}>
           <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
-            <div style={{width: 34, height: 34, borderRadius: 17, background: GREEN, border: '6px solid #FFF', boxShadow: LC.shadow}} />
+            <div style={{width: 34, height: 34, borderRadius: 17, background: GREEN, border: `6px solid ${CARD}`, boxShadow: LC.shadow}} />
             <T s={30} c={GREEN_D}>
               {m.l}
             </T>
@@ -430,7 +453,7 @@ export const FlSplit: React.FC = () => {
         <Ico3 name="flag" s={70} c={GREEN_D} />
       </At>
       <At at={at('सहयोग')} x={CX} y={1380}>
-        <Banner bg={NAVY} s={46}>
+        <Banner bg={DEEP} s={46}>
           विगत देखाउने → दिशा तय गर्ने
         </Banner>
       </At>
@@ -475,7 +498,7 @@ export const FlSystem: React.FC = () => {
       <Arrow x1={CX} y1={640} x2={CX} y2={740} p={ramp(f, tX + 4, tS)} c={GREEN} w={9} />
       {flow.map((n, i) => (
         <At key={n.l} at={tS + i * 6} x={210 + i * 305} y={850}>
-          <div style={{width: 270, textAlign: 'center', background: '#FFF', borderRadius: 22, padding: '16px 8px 10px', boxShadow: LC.shadow, borderTop: `8px solid ${i === 2 ? GREEN : NAVY}`}}>
+          <div style={{width: 270, textAlign: 'center', background: CARD, borderRadius: 22, padding: '16px 8px 10px', boxShadow: LC.shadow, borderTop: `8px solid ${i === 2 ? GREEN : NAVY}`}}>
             {n.i}
             <T s={30} style={{whiteSpace: 'normal'}}>
               {n.l}
@@ -574,7 +597,7 @@ export const FlKpi: React.FC = () => {
         );
       })}
       <At at={at('मापन') - 6} x={CX} y={1370}>
-        <Banner bg={NAVY} s={46}>
+        <Banner bg={DEEP} s={46}>
           Compliance + Value Creation
         </Banner>
       </At>
@@ -605,7 +628,7 @@ export const FlQuote: React.FC = () => {
       <Bg />
       {st === 1 && (
         <At at={2} x={CX} y={760}>
-          <Banner bg={NAVY} s={80}>
+          <Banner bg={DEEP} s={80}>
             याद राख्नुहोस्
           </Banner>
         </At>
@@ -632,7 +655,7 @@ export const FlQuote: React.FC = () => {
             </div>
           ))}
           <At at={end - 2} x={CX} y={1160}>
-            <div style={{fontFamily: FONT, fontWeight: 800, fontSize: 84, color: '#FFF', background: GREEN_D, borderRadius: 26, padding: '18px 48px 6px', boxShadow: LC.shadow, letterSpacing: 2, whiteSpace: 'nowrap'}}>BUSINESS FIRST</div>
+            <div style={{fontFamily: FONT, fontWeight: 800, fontSize: 84, color: '#0B0F19', background: GOLD, borderRadius: 26, padding: '18px 48px 6px', boxShadow: LC.shadow, letterSpacing: 2, whiteSpace: 'nowrap'}}>BUSINESS FIRST</div>
           </At>
           <Sfx name="impact" at={end - 2} volume={0.16} />
         </>
