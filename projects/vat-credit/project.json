@@ -3,7 +3,7 @@
  "topic": "VAT_Credit_Economics",
  "title": "The Economics Behind VAT Credit",
  "fps": 30,
- "theme": "light",
+ "theme": "dark",
  "timing": {
   "leadSec": 0.25,
   "endHoldSec": 3.0,

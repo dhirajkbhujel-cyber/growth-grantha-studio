@@ -3,26 +3,45 @@ import {AbsoluteFill, Easing, interpolate, useCurrentFrame} from 'remotion';
 import {EndCard} from '../../components/EndCard';
 import {Logo} from '../../components/Logo';
 import {ramp} from '../../components/story/kit';
-import {FONT, LC} from '../../theme';
-import {Box, GREEN, GREEN_D, Ico, inr, NAVY, RED, SLATE, T} from '../udharo/kit';
+import {FONT} from '../../theme';
+import {Ico, inr} from '../udharo/kit';
 import {useBoard} from '../emi/parts';
 
 /**
- * The Economics Behind VAT Credit - vt-* (8 boards). Documentary tone: white, navy type, slow fades, no SFX.
+ * The Economics Behind VAT Credit - vt-* (8 boards). Documentary tone: Growth Grantha dark navy + gold, white type, slow fades, no SFX.
  * Example: car Rs. 50,00,000 + VAT 13% = 6,50,000; 40% creditable = 2,60,000; 60% not = 3,90,000 -> asset cost 53,90,000.
  * The 40% cap rationale is presented as an economic interpretation only.
  */
 const CX = 515;
-const GOLD = '#B8862B';
-const INK2 = '#33425E';
-const LINE = 'rgba(20,33,61,0.10)';
+// Growth Grantha theme: deep navy background, gold accents, white type; emerald = benefit, red = cost
+const NAVY = '#F4F6FB'; // primary ink on navy
+const GOLD = '#E2B54A';
+const INK2 = '#C9D3E3';
+const SLATE = '#93A3BC';
+const GREEN = '#10B981';
+const GREEN_D = '#34D399';
+const RED = '#F05252';
+const CARD = '#0E1D38';
+const DARK = '#0A1224';
+const LINE = 'rgba(255,255,255,0.10)';
+const DSH = '0 18px 40px rgba(0,0,0,0.45), 0 0 0 1px rgba(255,255,255,0.06)';
+const LC = {shadow: DSH};
+const T: React.FC<{s?: number; c?: string; w?: number; style?: React.CSSProperties; children: React.ReactNode}> = ({s = 44, c = NAVY, w = 800, style, children}) => (
+  <div style={{fontFamily: FONT, fontSize: s, color: c, fontWeight: w, lineHeight: 1.2, whiteSpace: 'nowrap', ...style}}>{children}</div>
+);
+const Box: React.FC<{w: number; h?: number; accent?: string; pad?: string; style?: React.CSSProperties; children: React.ReactNode}> = ({w, h, accent, pad = '26px 34px 20px', style, children}) => (
+  <div style={{width: w, height: h, boxSizing: 'border-box', background: CARD, borderRadius: 22, padding: pad, boxShadow: DSH, border: `1.5px solid ${accent ? `${accent}66` : 'rgba(226,181,74,0.22)'}`, fontFamily: FONT, ...style}}>
+    {children}
+  </div>
+);
 const BASE = 5000000;
 const VAT = BASE * 0.13;
 const REC = VAT * 0.4;
 const NREC = VAT - REC;
 
 const Bg: React.FC = () => (
-  <AbsoluteFill style={{background: 'linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%)'}}>
+  <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 28%, #12305E 0%, #0A1B3A 50%, #050D1E 100%)'}}>
+    <AbsoluteFill style={{background: 'radial-gradient(circle at 90% 5%, rgba(226,181,74,0.14) 0%, rgba(0,0,0,0) 36%)'}} />
     <AbsoluteFill style={{backgroundImage: `linear-gradient(${LINE} 1px, transparent 1px), linear-gradient(90deg, ${LINE} 1px, transparent 1px)`, backgroundSize: '96px 96px', opacity: 0.35, maskImage: 'radial-gradient(ellipse at 50% 45%, transparent 40%, black 100%)', WebkitMaskImage: 'radial-gradient(ellipse at 50% 45%, transparent 40%, black 100%)'}} />
   </AbsoluteFill>
 );
@@ -42,12 +61,12 @@ const Kicker: React.FC<{children: React.ReactNode; title?: React.ReactNode; p?: 
   <div style={{position: 'absolute', left: 80, top: y, width: 840, opacity: p}}>
     <div style={{fontFamily: FONT, fontWeight: 700, fontSize: 26, color: GOLD, letterSpacing: 3}}>{children}</div>
     {title && <div style={{fontFamily: FONT, fontWeight: 800, fontSize: 58, color: NAVY, lineHeight: 1.15, marginTop: 6}}>{title}</div>}
-    <div style={{width: 90 * p, height: 4, background: NAVY, marginTop: 12}} />
+    <div style={{width: 90 * p, height: 4, background: GOLD, marginTop: 12}} />
   </div>
 );
 
 const Tag: React.FC<{c?: string; s?: number; solid?: boolean; children: React.ReactNode}> = ({c = NAVY, s = 28, solid, children}) => (
-  <div style={{display: 'inline-block', fontFamily: FONT, fontWeight: 700, fontSize: s, color: solid ? '#FFF' : c, background: solid ? c : `${c}0F`, border: `1.5px solid ${c}40`, borderRadius: 8, padding: `${s * 0.22}px ${s * 0.5}px ${s * 0.08}px`, whiteSpace: 'nowrap'}}>{children}</div>
+  <div style={{display: 'inline-block', fontFamily: FONT, fontWeight: 700, fontSize: s, color: solid ? DARK : c, background: solid ? c : `${c}0F`, border: `1.5px solid ${c}40`, borderRadius: 8, padding: `${s * 0.22}px ${s * 0.5}px ${s * 0.08}px`, whiteSpace: 'nowrap'}}>{children}</div>
 );
 
 // ------------------------------------------------------------ vehicles (side view, flat-realistic)
@@ -65,13 +84,13 @@ const Wheel: React.FC<{x: number; y: number; r: number}> = ({x, y, r}) => (
 const Defs: React.FC = () => (
   <defs>
     <linearGradient id="carBody" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stopColor="#3B5683" />
-      <stop offset="0.55" stopColor="#233A62" />
-      <stop offset="1" stopColor="#15243F" />
+      <stop offset="0" stopColor="#F1F3F6" />
+      <stop offset="0.55" stopColor="#C3CBD7" />
+      <stop offset="1" stopColor="#8D98AA" />
     </linearGradient>
     <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stopColor="#E3EEF8" />
-      <stop offset="1" stopColor="#97AFC9" />
+      <stop offset="0" stopColor="#3A5078" />
+      <stop offset="1" stopColor="#142545" />
     </linearGradient>
     <radialGradient id="rim">
       <stop offset="0" stopColor="#E7EBF0" />
@@ -86,14 +105,14 @@ const Defs: React.FC = () => (
 export const Car: React.FC<{w?: number}> = ({w = 460}) => (
   <svg width={w} height={w * 0.38} viewBox="0 0 520 196">
     <Defs />
-    <ellipse cx={262} cy={178} rx={240} ry={10} fill="rgba(20,33,61,0.16)" />
+    <ellipse cx={262} cy={178} rx={240} ry={10} fill="rgba(0,0,0,0.35)" />
     <path d="M24 146 L24 116 Q26 100 54 94 L138 84 Q176 46 232 40 L332 40 Q374 42 404 82 L470 92 Q500 98 504 120 L506 144 Q506 154 494 154 L36 154 Q24 154 24 146 Z" fill="url(#carBody)" />
     <path d="M150 86 Q184 54 234 50 L264 50 L264 86 Z" fill="url(#glass)" />
     <path d="M274 50 L328 50 Q360 52 386 84 L274 86 Z" fill="url(#glass)" />
-    <path d="M60 104 L490 112" stroke="rgba(255,255,255,0.22)" strokeWidth={3} />
+    <path d="M60 104 L490 112" stroke="rgba(255,255,255,0.5)" strokeWidth={3} />
     <path d="M268 50 L268 150 M150 90 L150 148" stroke="rgba(0,0,0,0.25)" strokeWidth={2} />
-    <rect x={220} y={100} width={26} height={5} rx={2} fill="#B9C3D1" />
-    <rect x={330} y={100} width={26} height={5} rx={2} fill="#B9C3D1" />
+    <rect x={220} y={100} width={26} height={5} rx={2} fill="#6B7688" />
+    <rect x={330} y={100} width={26} height={5} rx={2} fill="#6B7688" />
     <path d="M478 104 L502 110 L502 122 L480 118 Z" fill="#F7E7B0" />
     <rect x={24} y={108} width={14} height={14} rx={3} fill="#C9413E" />
     <Wheel x={124} y={152} r={34} />
@@ -103,12 +122,12 @@ export const Car: React.FC<{w?: number}> = ({w = 460}) => (
 export const Truck: React.FC<{w?: number}> = ({w = 520}) => (
   <svg width={w} height={w * 0.43} viewBox="0 0 560 240">
     <Defs />
-    <ellipse cx={280} cy={226} rx={262} ry={10} fill="rgba(20,33,61,0.16)" />
+    <ellipse cx={280} cy={226} rx={262} ry={10} fill="rgba(0,0,0,0.35)" />
     <rect x={20} y={28} width={340} height={156} rx={6} fill="url(#box)" stroke="#B5BFCC" strokeWidth={2} />
     {[0, 1, 2, 3, 4, 5].map((i) => (
       <line key={i} x1={20 + 57 * (i + 1)} y1={32} x2={20 + 57 * (i + 1)} y2={180} stroke="#C9D1DC" strokeWidth={2} />
     ))}
-    <rect x={20} y={150} width={340} height={10} fill={GREEN} opacity={0.85} />
+    <rect x={20} y={150} width={340} height={10} fill={GOLD} opacity={0.9} />
     <path d="M368 64 L468 64 Q490 66 502 96 L524 140 L524 184 L368 184 Z" fill="url(#carBody)" />
     <path d="M384 78 L462 78 Q476 80 486 102 L498 128 L384 128 Z" fill="url(#glass)" />
     <rect x={506} y={150} width={18} height={10} rx={2} fill="#F7E7B0" />
@@ -155,7 +174,7 @@ export const VtHook: React.FC = () => {
                 </T>
               </div>
             </div>
-            <div style={{position: 'absolute', left: 90, top: r.y + 110, width: 840, height: 14, borderRadius: 7, background: '#E8ECF2', overflow: 'hidden'}}>
+            <div style={{position: 'absolute', left: 90, top: r.y + 110, width: 840, height: 14, borderRadius: 7, background: '#1E2F50', overflow: 'hidden'}}>
               <div style={{width: `${r.p * 100 * p}%`, height: '100%', background: r.c, borderRadius: 7}} />
             </div>
           </React.Fragment>
@@ -196,7 +215,7 @@ export const VtEcon: React.FC = () => {
         <Box w={300} h={380} pad="30px 26px" style={{borderLeft: `16px solid ${NAVY}`}}>
           <T s={34}>VAT Rules</T>
           {[0, 1, 2, 3, 4, 5].map((i) => (
-            <div key={i} style={{height: 10, borderRadius: 5, background: '#E2E8F0', width: `${92 - (i % 3) * 18}%`, marginTop: 24}} />
+            <div key={i} style={{height: 10, borderRadius: 5, background: '#22355A', width: `${92 - (i % 3) * 18}%`, marginTop: 24}} />
           ))}
         </Box>
       </div>
@@ -245,7 +264,7 @@ export const VtChain: React.FC = () => {
         <React.Fragment key={c.l}>
           <F at={st > 1 ? -60 : 4 + i * 6} x={110} y={ys[i]} anchor="left">
             <div style={{display: 'flex', alignItems: 'center', gap: 20}}>
-              <div style={{width: 60, height: 60, borderRadius: 30, background: NAVY, border: '5px solid #FFF', boxShadow: LC.shadow}} />
+              <div style={{width: 60, height: 60, borderRadius: 30, background: NAVY, border: `5px solid ${CARD}`, boxShadow: LC.shadow}} />
               <div>
                 <T s={38}>{c.l}</T>
                 <T s={24} c={SLATE} w={600}>
@@ -266,7 +285,7 @@ export const VtChain: React.FC = () => {
       ))}
       <F at={st > 1 ? -60 : tC} x={110} y={ys[3]} anchor="left">
         <div style={{display: 'flex', alignItems: 'center', gap: 20}}>
-          <div style={{width: 60, height: 60, borderRadius: 30, background: GOLD, border: '5px solid #FFF', boxShadow: LC.shadow}} />
+          <div style={{width: 60, height: 60, borderRadius: 30, background: GOLD, border: `5px solid ${CARD}`, boxShadow: LC.shadow}} />
           <div>
             <T s={38} c={GOLD}>
               Consumer
@@ -319,7 +338,7 @@ export const VtPolicy: React.FC = () => {
       </F>
       <F at={tL} x={170} y={560}>
         <div style={{textAlign: 'center', width: 200}}>
-          <div style={{width: 96, height: 96, borderRadius: 48, margin: '0 auto', background: '#FFF', border: `2px solid ${NAVY}30`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+          <div style={{width: 96, height: 96, borderRadius: 48, margin: '0 auto', background: CARD, border: `2px solid ${NAVY}30`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
             <Ico name="bank" s={52} c={NAVY} />
           </div>
           <T s={26} w={700} style={{whiteSpace: 'normal', marginTop: 8}}>
@@ -329,7 +348,7 @@ export const VtPolicy: React.FC = () => {
       </F>
       <F at={tR} x={860} y={560}>
         <div style={{textAlign: 'center', width: 180}}>
-          <div style={{width: 96, height: 96, borderRadius: 48, margin: '0 auto', background: '#FFF', border: `2px solid ${GOLD}55`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+          <div style={{width: 96, height: 96, borderRadius: 48, margin: '0 auto', background: CARD, border: `2px solid ${GOLD}55`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
             <Ico name="user" s={52} c={GOLD} />
           </div>
           <T s={26} c={GOLD} w={700} style={{whiteSpace: 'normal', marginTop: 8}}>
@@ -366,7 +385,7 @@ export const VtPolicy: React.FC = () => {
           <T s={34} c={SLATE} w={700}>
             Policy response:
           </T>
-          <Tag c={NAVY} s={36} solid>
+          <Tag c={GOLD} s={36} solid>
             40% credit cap
           </Tag>
         </div>
@@ -411,7 +430,7 @@ export const VtImpact: React.FC = () => {
             </div>
           );
         })}
-        <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', padding: '20px 6px 10px', borderTop: `4px solid ${NAVY}`, marginTop: 6, opacity: ramp(f, tA, tA + 16)}}>
+        <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', padding: '20px 6px 10px', borderTop: `4px solid ${GOLD}`, marginTop: 6, opacity: ramp(f, tA, tA + 16)}}>
           <T s={38}>Effective Asset Cost</T>
           <T s={56} c={NAVY} style={{fontVariantNumeric: 'tabular-nums'}}>
             Rs. {inr(BASE + NREC)}
@@ -421,7 +440,7 @@ export const VtImpact: React.FC = () => {
       {/* capitalised cost bar: base + non-recoverable VAT */}
       <div style={{position: 'absolute', left: 90, top: 1050, width: 840, opacity: bar}}>
         <div style={{display: 'flex', height: 46, borderRadius: 8, overflow: 'hidden'}}>
-          <div style={{width: `${(BASE / (BASE + NREC)) * 100}%`, background: NAVY}} />
+          <div style={{width: `${(BASE / (BASE + NREC)) * 100}%`, background: GOLD}} />
           <div style={{width: `${(NREC / (BASE + NREC)) * 100 * bar}%`, background: RED}} />
         </div>
         <div style={{display: 'flex', justifyContent: 'space-between', marginTop: 10}}>
@@ -500,7 +519,7 @@ export const VtTrade: React.FC = () => {
           </svg>
           {P.map((p, i) => (
             <F key={p.l} at={ts[i]} x={p.x} y={p.y}>
-              <div style={{width: 300, textAlign: 'center', background: '#FFF', borderRadius: 16, padding: '14px 10px 8px', border: `2px solid ${NAVY}`, boxShadow: LC.shadow}}>
+              <div style={{width: 300, textAlign: 'center', background: CARD, borderRadius: 16, padding: '14px 10px 8px', border: `2px solid ${GOLD}`, boxShadow: LC.shadow}}>
                 <T s={30} style={{whiteSpace: 'normal', lineHeight: 1.1}}>
                   {p.l}
                 </T>
@@ -522,9 +541,9 @@ export const VtTrade: React.FC = () => {
 export const VtBiz: React.FC = () => {
   const {f, at} = useBoard(11);
   const cards = [
-    {l: 'Capital Cost', s: 'Price + non-recoverable VAT', i: <Ico name="cash" s={44} c={NAVY} />},
-    {l: 'Operating Cost', s: 'Fuel • maintenance • insurance', i: <Ico name="clock" s={44} c={NAVY} />},
-    {l: 'Business Utility', s: 'Usage • productivity', i: <Ico name="box" s={44} c={NAVY} />},
+    {l: 'Capital Cost', s: 'Price + non-recoverable VAT', i: <Ico name="cash" s={44} c={GOLD} />},
+    {l: 'Operating Cost', s: 'Fuel • maintenance • insurance', i: <Ico name="clock" s={44} c={GOLD} />},
+    {l: 'Business Utility', s: 'Usage • productivity', i: <Ico name="box" s={44} c={GOLD} />},
     {l: 'Expected Returns', s: 'Cash flow • payback', i: <Ico name="check" s={44} c={GREEN_D} />},
   ];
   const t0 = at('खरिद') - 6;
@@ -546,8 +565,8 @@ export const VtBiz: React.FC = () => {
                 {c.i}
                 <T s={32}>{c.l}</T>
               </div>
-              <div style={{height: 8, borderRadius: 4, background: '#E8ECF2', marginTop: 16}}>
-                <div style={{width: `${[78, 55, 64, 70][i] * p}%`, height: '100%', borderRadius: 4, background: i === 3 ? GREEN : NAVY}} />
+              <div style={{height: 8, borderRadius: 4, background: '#1E2F50', marginTop: 16}}>
+                <div style={{width: `${[78, 55, 64, 70][i] * p}%`, height: '100%', borderRadius: 4, background: i === 3 ? GREEN : GOLD}} />
               </div>
               <T s={22} c={SLATE} w={600} style={{marginTop: 10}}>
                 {c.s}
