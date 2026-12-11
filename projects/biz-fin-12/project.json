@@ -29,7 +29,7 @@
       "id": "s01",
       "type": "bf-hook",
       "transition": "none",
-      "narration": "करोडौँको कारोबार गर्दैमा तपाईं सफल व्यवसायी हुनुहुन्न।",
+      "narration": "Business मा सफल हुन Finance Expert नै हुनुपर्छ भन्ने छैन।",
       "data": {
         "noCamera": true,
         "step": 1
@@ -39,7 +39,7 @@
       "id": "s02",
       "type": "bf-hook",
       "transition": "none",
-      "narration": "किनकि ठूलो Turnover, राम्रो Profit र पर्याप्त Cash Flow तीनवटा फरक कुरा हुन्।",
+      "narration": "तर एउटा Business Owner ले यति Financial Knowledge चाहिँ राख्नैपर्छ।",
       "data": {
         "noCamera": true,
         "step": 2
@@ -47,26 +47,6 @@
     },
     {
       "id": "s03",
-      "type": "bf-hook",
-      "transition": "none",
-      "narration": "Business मा सफल हुन Finance Expert नै हुनुपर्छ भन्ने छैन।",
-      "data": {
-        "noCamera": true,
-        "step": 3
-      }
-    },
-    {
-      "id": "s04",
-      "type": "bf-hook",
-      "transition": "none",
-      "narration": "तर एउटा Business Owner ले यी बाह्र Financial Concepts चाहिँ बुझ्नैपर्छ।",
-      "data": {
-        "noCamera": true,
-        "step": 4
-      }
-    },
-    {
-      "id": "s05",
       "type": "bf-rev",
       "transition": "fade",
       "narration": "पहिलो, Revenue and Profitability.",
@@ -76,57 +56,27 @@
       }
     },
     {
-      "id": "s06",
+      "id": "s04",
       "type": "bf-rev",
       "transition": "none",
-      "narration": "तपाईंको Business ले कति बिक्री गर्‍यो भन्ने मात्र होइन, त्यो बिक्रीबाट वास्तवमा कति कमायो भन्ने बुझ्नुपर्छ।",
+      "narration": "कति बिक्री भयो भन्ने मात्र होइन, कति नाफा भयो भन्ने थाहा हुनुपर्छ।",
       "data": {
         "noCamera": true,
         "step": 2
       }
     },
     {
-      "id": "s07",
+      "id": "s05",
       "type": "bf-rev",
       "transition": "none",
-      "narration": "मानौँ, तपाईंको मासिक Revenue दस लाख रुपैयाँ छ।",
+      "narration": "Gross Profit, Operating Profit र Net Profit बीचको फरक बुझ्नुपर्छ।",
       "data": {
         "noCamera": true,
         "step": 3
       }
     },
     {
-      "id": "s08",
-      "type": "bf-rev",
-      "transition": "none",
-      "narration": "सामानको लागत सात लाख छ भने Gross Profit तीन लाख हुन्छ।",
-      "data": {
-        "noCamera": true,
-        "step": 4
-      }
-    },
-    {
-      "id": "s09",
-      "type": "bf-rev",
-      "transition": "none",
-      "narration": "अन्य सञ्चालन खर्च दुई लाख छ भने Operating Profit एक लाख मात्र बाँकी रहन्छ।",
-      "data": {
-        "noCamera": true,
-        "step": 5
-      }
-    },
-    {
-      "id": "s10",
-      "type": "bf-rev",
-      "transition": "none",
-      "narration": "त्यसैले Revenue बढाउनु मात्र होइन, Profitability कायम राख्नु महत्त्वपूर्ण हुन्छ।",
-      "data": {
-        "noCamera": true,
-        "step": 6
-      }
-    },
-    {
-      "id": "s11",
+      "id": "s06",
       "type": "bf-margin",
       "transition": "fade",
       "narration": "दोस्रो, Margin and Markup.",
@@ -136,37 +86,27 @@
       }
     },
     {
-      "id": "s12",
+      "id": "s07",
       "type": "bf-margin",
       "transition": "none",
-      "narration": "एक सय रुपैयाँ लागतको सामानमा बीस प्रतिशत Markup राखेर बेच्दा Selling Price एक सय बीस रुपैयाँ हुन्छ।",
+      "narration": "सामानको मूल्य निर्धारण गर्दा आफ्नो वास्तविक Profit Margin कति हुन्छ भन्ने बुझ्नुपर्छ।",
       "data": {
         "noCamera": true,
         "step": 2
       }
     },
     {
-      "id": "s13",
+      "id": "s08",
       "type": "bf-margin",
       "transition": "none",
-      "narration": "तर तपाईंको Gross Profit Margin बीस प्रतिशत होइन, सोह्र दशमलव सात प्रतिशत मात्र हुन्छ।",
+      "narration": "गलत Pricing Strategy ले बिक्री बढाए पनि व्यवसाय घाटामा जान सक्छ।",
       "data": {
         "noCamera": true,
         "step": 3
       }
     },
     {
-      "id": "s14",
-      "type": "bf-margin",
-      "transition": "none",
-      "narration": "Margin र Markup बीचको फरक नबुझ्दा Pricing Strategy नै गलत हुन सक्छ।",
-      "data": {
-        "noCamera": true,
-        "step": 4
-      }
-    },
-    {
-      "id": "s15",
+      "id": "s09",
       "type": "bf-cash",
       "transition": "fade",
       "narration": "तेस्रो, Cash Flow Management.",
@@ -176,7 +116,7 @@
       }
     },
     {
-      "id": "s16",
+      "id": "s10",
       "type": "bf-cash",
       "transition": "none",
       "narration": "Profit is not Cash.",
@@ -186,47 +126,17 @@
       }
     },
     {
-      "id": "s17",
+      "id": "s11",
       "type": "bf-cash",
       "transition": "none",
-      "narration": "मानौँ, तपाईंले दस लाखको बिक्री गर्नुभयो र एक लाख Operating Profit कमाउनुभयो।",
+      "narration": "नाफामा रहेको व्यवसाय पनि Cash Flow व्यवस्थापन गर्न नसक्दा बन्द हुन सक्छ।",
       "data": {
         "noCamera": true,
         "step": 3
       }
     },
     {
-      "id": "s18",
-      "type": "bf-cash",
-      "transition": "none",
-      "narration": "तर ग्राहकबाट चार लाख मात्र उठेको छ र नौ लाख खर्च नगदमा भुक्तानी गर्नुपरेको छ।",
-      "data": {
-        "noCamera": true,
-        "step": 4
-      }
-    },
-    {
-      "id": "s19",
-      "type": "bf-cash",
-      "transition": "none",
-      "narration": "Business नाफामा छ, तर यो अवधिको नगद प्रवाह पाँच लाखले ऋणात्मक छ।",
-      "data": {
-        "noCamera": true,
-        "step": 5
-      }
-    },
-    {
-      "id": "s20",
-      "type": "bf-cash",
-      "transition": "none",
-      "narration": "यही कारण नाफामा रहेको Business पनि Cash Flow व्यवस्थापन गर्न नसक्दा संकटमा पर्न सक्छ।",
-      "data": {
-        "noCamera": true,
-        "step": 6
-      }
-    },
-    {
-      "id": "s21",
+      "id": "s12",
       "type": "bf-wc",
       "transition": "fade",
       "narration": "चौथो, Working Capital Management.",
@@ -236,57 +146,47 @@
       }
     },
     {
-      "id": "s22",
+      "id": "s13",
       "type": "bf-wc",
       "transition": "none",
-      "narration": "तपाईंको पैसा Inventory मा कति अड्किएको छ?",
+      "narration": "व्यवसाय सञ्चालन गर्न कति पैसा आवश्यक पर्छ?",
       "data": {
         "noCamera": true,
         "step": 2
       }
     },
     {
-      "id": "s23",
+      "id": "s14",
       "type": "bf-wc",
       "transition": "none",
-      "narration": "ग्राहकबाट कति Receivable उठाउन बाँकी छ?",
+      "narration": "Receivable र Inventory मा कति पैसा अड्किएको छ?",
       "data": {
         "noCamera": true,
         "step": 3
       }
     },
     {
-      "id": "s24",
+      "id": "s15",
       "type": "bf-wc",
       "transition": "none",
-      "narration": "Supplier लाई कति Payable तिर्न बाँकी छ?",
+      "narration": "Payable कहिले तिर्नुपर्छ?",
       "data": {
         "noCamera": true,
         "step": 4
       }
     },
     {
-      "id": "s25",
+      "id": "s16",
       "type": "bf-wc",
       "transition": "none",
-      "narration": "यो उदाहरणमा Inventory र Receivable बाट Payable घटाउँदा दस लाख रुपैयाँ Net Operating Working Capital मा अड्किएको छ।",
+      "narration": "यी कुराको स्पष्ट हिसाब हुनुपर्छ।",
       "data": {
         "noCamera": true,
         "step": 5
       }
     },
     {
-      "id": "s26",
-      "type": "bf-wc",
-      "transition": "none",
-      "narration": "Working Capital को सही व्यवस्थापनले Business को Liquidity र सञ्चालन क्षमता बलियो बनाउँछ।",
-      "data": {
-        "noCamera": true,
-        "step": 6
-      }
-    },
-    {
-      "id": "s27",
+      "id": "s17",
       "type": "bf-cost",
       "transition": "fade",
       "narration": "पाँचौँ, Cost Structure.",
@@ -296,87 +196,57 @@
       }
     },
     {
-      "id": "s28",
+      "id": "s18",
       "type": "bf-cost",
       "transition": "none",
-      "narration": "तपाईंको Fixed Cost कति छ र Variable Cost कति छ भन्ने स्पष्ट हुनुपर्छ।",
+      "narration": "आफ्नो व्यवसायको Fixed Cost, Variable Cost र Contribution Margin बुझ्नुपर्छ।",
       "data": {
         "noCamera": true,
         "step": 2
       }
     },
     {
-      "id": "s29",
+      "id": "s19",
       "type": "bf-cost",
       "transition": "none",
-      "narration": "Fixed Cost निश्चित सञ्चालन क्षमताभित्र बिक्रीसँगै तुरुन्तै परिवर्तन हुँदैन। Variable Cost भने कारोबारको मात्रासँगै परिवर्तन हुन्छ।",
+      "narration": "खर्च कहाँ भइरहेको छ भन्ने थाहा नभई Cost Optimization गर्न सकिँदैन।",
       "data": {
         "noCamera": true,
         "step": 3
       }
     },
     {
-      "id": "s30",
-      "type": "bf-cost",
-      "transition": "none",
-      "narration": "Cost Structure नबुझी प्रभावकारी Cost Optimization गर्न सकिँदैन।",
-      "data": {
-        "noCamera": true,
-        "step": 4
-      }
-    },
-    {
-      "id": "s31",
+      "id": "s20",
       "type": "bf-be",
       "transition": "fade",
-      "narration": "छैटौँ, Break-even Analysis.",
+      "narration": "छैटौँ, Break-even Point.",
       "data": {
         "noCamera": true,
         "step": 1
       }
     },
     {
-      "id": "s32",
+      "id": "s21",
       "type": "bf-be",
       "transition": "none",
-      "narration": "तपाईंको Business ले घाटा नबेहोर्न मासिक न्यूनतम कति बिक्री गर्नुपर्छ?",
+      "narration": "घाटा नहुन मासिक न्यूनतम कति बिक्री गर्नुपर्छ भन्ने थाहा हुनुपर्छ।",
       "data": {
         "noCamera": true,
         "step": 2
       }
     },
     {
-      "id": "s33",
+      "id": "s22",
       "type": "bf-be",
       "transition": "none",
-      "narration": "मानौँ, मासिक Fixed Cost तीन लाख रुपैयाँ छ र Contribution Margin तीस प्रतिशत छ।",
+      "narration": "Break-even नबुझी Sales Target बनाउनु वित्तीय आधारबिनाको निर्णय हो।",
       "data": {
         "noCamera": true,
         "step": 3
       }
     },
     {
-      "id": "s34",
-      "type": "bf-be",
-      "transition": "none",
-      "narration": "त्यसो भए Operating Break-even पुग्न मासिक दस लाख रुपैयाँको बिक्री आवश्यक हुन्छ।",
-      "data": {
-        "noCamera": true,
-        "step": 4
-      }
-    },
-    {
-      "id": "s35",
-      "type": "bf-be",
-      "transition": "none",
-      "narration": "यो स्तरभन्दा कम बिक्रीमा Operating Loss हुन्छ र योभन्दा बढी बिक्रीमा Operating Profit सिर्जना हुन थाल्छ, अन्य अवस्था समान रहेमा।",
-      "data": {
-        "noCamera": true,
-        "step": 5
-      }
-    },
-    {
-      "id": "s36",
+      "id": "s23",
       "type": "bf-debt",
       "transition": "fade",
       "narration": "सातौँ, Debt Management and Cost of Capital.",
@@ -386,47 +256,17 @@
       }
     },
     {
-      "id": "s37",
+      "id": "s24",
       "type": "bf-debt",
       "transition": "none",
-      "narration": "ऋण लिन सक्नु वित्तीय पहुँच हो। तर ऋणको सही उपयोग गर्न सक्नु वित्तीय दक्षता हो।",
+      "narration": "ऋण कति छ भन्ने मात्र होइन, त्यसको वास्तविक लागत कति छ र ऋण तिर्न सक्ने क्षमता कति छ भन्ने बुझ्नुपर्छ।",
       "data": {
         "noCamera": true,
         "step": 2
       }
     },
     {
-      "id": "s38",
-      "type": "bf-debt",
-      "transition": "none",
-      "narration": "मानौँ, तपाईंले पचास लाख रुपैयाँ दस प्रतिशत वार्षिक ब्याजदरमा ऋण लिनुभयो।",
-      "data": {
-        "noCamera": true,
-        "step": 3
-      }
-    },
-    {
-      "id": "s39",
-      "type": "bf-debt",
-      "transition": "none",
-      "narration": "ऋणको रकम वर्षभरि समान रहेमा वार्षिक ब्याज खर्च मात्रै पाँच लाख रुपैयाँ हुन्छ।",
-      "data": {
-        "noCamera": true,
-        "step": 4
-      }
-    },
-    {
-      "id": "s40",
-      "type": "bf-debt",
-      "transition": "none",
-      "narration": "ऋणबाट सिर्जना हुने प्रतिफल त्यसको लागतभन्दा बढी हुनुपर्छ। साथै, ब्याज र साँवा तिर्न पर्याप्त Cash Flow पनि हुनुपर्छ।",
-      "data": {
-        "noCamera": true,
-        "step": 5
-      }
-    },
-    {
-      "id": "s41",
+      "id": "s25",
       "type": "bf-roi",
       "transition": "fade",
       "narration": "आठौँ, Return on Investment.",
@@ -436,37 +276,27 @@
       }
     },
     {
-      "id": "s42",
+      "id": "s26",
       "type": "bf-roi",
       "transition": "none",
-      "narration": "पचास लाख लगानी गरेर पाँच लाख कमाउनु र बीस लाख लगानी गरेर पाँच लाख कमाउनु एउटै उपलब्धि होइन।",
+      "narration": "व्यवसायमा लगानी गरिएको प्रत्येक रुपैयाँले कति प्रतिफल सिर्जना गरिरहेको छ?",
       "data": {
         "noCamera": true,
         "step": 2
       }
     },
     {
-      "id": "s43",
+      "id": "s27",
       "type": "bf-roi",
       "transition": "none",
-      "narration": "दुवैको नाफा समान भए पनि दोस्रो Business को Capital Efficiency बढी छ।",
+      "narration": "नाफासँगै Capital Efficiency पनि मापन गर्नुपर्छ।",
       "data": {
         "noCamera": true,
         "step": 3
       }
     },
     {
-      "id": "s44",
-      "type": "bf-roi",
-      "transition": "none",
-      "narration": "नाफाको रकम मात्र होइन, लगानीको प्रतिफल पनि मापन गर्नुपर्छ।",
-      "data": {
-        "noCamera": true,
-        "step": 4
-      }
-    },
-    {
-      "id": "s45",
+      "id": "s28",
       "type": "bf-budget",
       "transition": "fade",
       "narration": "नवौँ, Budgeting and Financial Forecasting.",
@@ -476,37 +306,17 @@
       }
     },
     {
-      "id": "s46",
+      "id": "s29",
       "type": "bf-budget",
       "transition": "none",
-      "narration": "विगतमा कति कमाइयो भन्ने थाहा पाउनु पर्याप्त छैन।",
+      "narration": "विगतमा कति कमाइयो भन्ने मात्र होइन, भविष्यमा कति आम्दानी, खर्च र Cash Flow हुन्छ भन्ने अनुमान गर्न सक्नुपर्छ।",
       "data": {
         "noCamera": true,
         "step": 2
       }
     },
     {
-      "id": "s47",
-      "type": "bf-budget",
-      "transition": "none",
-      "narration": "आगामी महिनामा कति बिक्री हुन्छ, कति खर्च हुन्छ र कति Cash आवश्यक पर्छ भन्ने अनुमान गर्न सक्नुपर्छ।",
-      "data": {
-        "noCamera": true,
-        "step": 3
-      }
-    },
-    {
-      "id": "s48",
-      "type": "bf-budget",
-      "transition": "none",
-      "narration": "Budget ले लक्ष्य निर्धारण गर्छ। Forecast ले बदलिँदो परिस्थितिअनुसार भविष्यको सम्भावित अवस्था देखाउँछ।",
-      "data": {
-        "noCamera": true,
-        "step": 4
-      }
-    },
-    {
-      "id": "s49",
+      "id": "s30",
       "type": "bf-fs",
       "transition": "fade",
       "narration": "दसौँ, Financial Statements.",
@@ -516,47 +326,27 @@
       }
     },
     {
-      "id": "s50",
+      "id": "s31",
       "type": "bf-fs",
       "transition": "none",
-      "narration": "Profit and Loss Statement ले Business को वित्तीय Performance देखाउँछ।",
+      "narration": "Profit and Loss Statement, Balance Sheet र Cash Flow Statement पढ्न र बुझ्न सक्नुपर्छ।",
       "data": {
         "noCamera": true,
         "step": 2
       }
     },
     {
-      "id": "s51",
+      "id": "s32",
       "type": "bf-fs",
       "transition": "none",
-      "narration": "Balance Sheet ले Assets, Liabilities र Equity सहित Business को Financial Position देखाउँछ।",
+      "narration": "यी व्यवसायको Financial Health मापन गर्ने आधार हुन्।",
       "data": {
         "noCamera": true,
         "step": 3
       }
     },
     {
-      "id": "s52",
-      "type": "bf-fs",
-      "transition": "none",
-      "narration": "Cash Flow Statement ले पैसा कहाँबाट आयो र कहाँ गयो भन्ने देखाउँछ।",
-      "data": {
-        "noCamera": true,
-        "step": 4
-      }
-    },
-    {
-      "id": "s53",
-      "type": "bf-fs",
-      "transition": "none",
-      "narration": "यी तीनवटै Financial Statements बुझ्न नसकेसम्म Business को समग्र Financial Health मूल्याङ्कन गर्न कठिन हुन्छ।",
-      "data": {
-        "noCamera": true,
-        "step": 5
-      }
-    },
-    {
-      "id": "s54",
+      "id": "s33",
       "type": "bf-tax",
       "transition": "fade",
       "narration": "एघारौँ, Tax and Regulatory Compliance.",
@@ -566,47 +356,27 @@
       }
     },
     {
-      "id": "s55",
+      "id": "s34",
       "type": "bf-tax",
       "transition": "none",
-      "narration": "VAT, TDS, Income Tax र अन्य कानुनी दायित्व Accountant को मात्र सरोकारका विषय होइनन्।",
+      "narration": "VAT, TDS, Income Tax र अन्य कानुनी दायित्वबारे आधारभूत ज्ञान हुनुपर्छ।",
       "data": {
         "noCamera": true,
         "step": 2
       }
     },
     {
-      "id": "s56",
+      "id": "s35",
       "type": "bf-tax",
       "transition": "none",
-      "narration": "ग्राहकबाट उठाएको VAT तपाईंको स्वतन्त्र Business Income होइन।",
+      "narration": "Tax Compliance Accountant को काम हुन सक्छ, तर त्यसको अन्तिम जिम्मेवारी व्यवसायीको पनि हो।",
       "data": {
         "noCamera": true,
         "step": 3
       }
     },
     {
-      "id": "s57",
-      "type": "bf-tax",
-      "transition": "none",
-      "narration": "कमजोर Compliance ले वर्षौँको नाफालाई जरिवाना, ब्याज र अतिरिक्त कर दायित्वमा समाप्त गर्न सक्छ।",
-      "data": {
-        "noCamera": true,
-        "step": 4
-      }
-    },
-    {
-      "id": "s58",
-      "type": "bf-tax",
-      "transition": "none",
-      "narration": "त्यसैले Tax Planning र Compliance लाई Business Strategy कै एउटा हिस्सा बनाउनुपर्छ।",
-      "data": {
-        "noCamera": true,
-        "step": 5
-      }
-    },
-    {
-      "id": "s59",
+      "id": "s36",
       "type": "bf-risk",
       "transition": "fade",
       "narration": "बाह्रौँ, Financial Risk Management.",
@@ -616,57 +386,37 @@
       }
     },
     {
-      "id": "s60",
+      "id": "s37",
       "type": "bf-risk",
       "transition": "none",
-      "narration": "तपाईंको सबैभन्दा ठूलो ग्राहकले पैसा नतिरे के हुन्छ?",
+      "narration": "बिक्री घट्दा, ग्राहकले पैसा नतिर्दा वा ब्याजदर बढ्दा व्यवसाय कति सुरक्षित छ?",
       "data": {
         "noCamera": true,
         "step": 2
       }
     },
     {
-      "id": "s61",
+      "id": "s38",
       "type": "bf-risk",
       "transition": "none",
-      "narration": "बिक्री तीस प्रतिशतले घटे के हुन्छ?",
+      "narration": "पर्याप्त Cash Reserve र Financial Buffer छ कि छैन?",
       "data": {
         "noCamera": true,
         "step": 3
       }
     },
     {
-      "id": "s62",
+      "id": "s39",
       "type": "bf-risk",
       "transition": "none",
-      "narration": "बैंकको ब्याजदर बढे के हुन्छ?",
+      "narration": "यो बुझ्नुपर्छ।",
       "data": {
         "noCamera": true,
         "step": 4
       }
     },
     {
-      "id": "s63",
-      "type": "bf-risk",
-      "transition": "none",
-      "narration": "तपाईंको Business सँग पर्याप्त Cash Reserve, Financial Buffer र जोखिम सामना गर्ने क्षमता छ?",
-      "data": {
-        "noCamera": true,
-        "step": 5
-      }
-    },
-    {
-      "id": "s64",
-      "type": "bf-risk",
-      "transition": "none",
-      "narration": "Financial Risk Management भनेको समस्या आएपछि समाधान खोज्नु मात्र होइन, समस्या आउनुअघि नै तयारी गर्नु हो।",
-      "data": {
-        "noCamera": true,
-        "step": 6
-      }
-    },
-    {
-      "id": "s65",
+      "id": "s40",
       "type": "bf-end",
       "transition": "fade",
       "narration": "याद राख्नुहोस्।",
@@ -676,17 +426,17 @@
       }
     },
     {
-      "id": "s66",
+      "id": "s41",
       "type": "bf-end",
       "transition": "none",
-      "narration": "Turnover ठूलो हुनु मात्र सफलता होइन।",
+      "narration": "Turnover ठूलो हुनु सफलता होइन।",
       "data": {
         "noCamera": true,
         "step": 2
       }
     },
     {
-      "id": "s67",
+      "id": "s42",
       "type": "bf-end",
       "transition": "none",
       "narration": "Profit कमाउनु मात्र पर्याप्त होइन।",
@@ -696,84 +446,173 @@
       }
     },
     {
-      "id": "s68",
+      "id": "s43",
       "type": "bf-end",
       "transition": "none",
-      "narration": "Business लाई दिगो बनाउन Profitability, Liquidity, Solvency र Capital Efficiency बीच सन्तुलन कायम गर्नुपर्छ।",
+      "narration": "Cash Flow, Profitability, Liquidity, Solvency र Capital Efficiency बीच सन्तुलन कायम गर्न सक्नु वित्तीय रूपमा सफल व्यवसायको आधार हो।",
       "data": {
         "noCamera": true,
         "step": 4
       }
     },
     {
-      "id": "s69",
+      "id": "s44",
       "type": "bf-end",
       "transition": "none",
-      "narration": "Accounting गर्न Accountant राख्न सकिन्छ।",
+      "narration": "Accounting अरूलाई जिम्मा दिन सकिन्छ।",
       "data": {
         "noCamera": true,
         "step": 5
       }
     },
     {
-      "id": "s70",
+      "id": "s45",
       "type": "bf-end",
       "transition": "none",
-      "narration": "Tax Compliance का लागि Consultant राख्न सकिन्छ।",
+      "narration": "तर Financial Understanding र Decision Making अरूलाई जिम्मा दिएर मात्र हुँदैन।",
       "data": {
         "noCamera": true,
         "step": 6
       }
     },
     {
-      "id": "s71",
+      "id": "s46",
       "type": "bf-end",
       "transition": "none",
-      "narration": "तर Financial Decision को जिम्मेवारी Business Owner स्वयंले लिनुपर्छ।",
+      "narration": "Business Ownership demands Financial Intelligence.",
       "data": {
         "noCamera": true,
         "step": 7
       }
     },
     {
-      "id": "s72",
+      "id": "s47",
       "type": "bf-end",
       "transition": "none",
-      "narration": "व्यवसाय सुरु गर्न Capital चाहिन्छ।",
+      "narration": "Growth Grantha — Beyond the Numbers.",
       "data": {
         "noCamera": true,
         "step": 8
       }
-    },
-    {
-      "id": "s73",
-      "type": "bf-end",
-      "transition": "none",
-      "narration": "व्यवसाय टिकाउन Cash Flow चाहिन्छ।",
-      "data": {
-        "noCamera": true,
-        "step": 9
-      }
-    },
-    {
-      "id": "s74",
-      "type": "bf-end",
-      "transition": "none",
-      "narration": "र व्यवसायलाई दिगो रूपमा विस्तार गर्न Financial Intelligence चाहिन्छ।",
-      "data": {
-        "noCamera": true,
-        "step": 10
-      }
-    },
-    {
-      "id": "s75",
-      "type": "bf-end",
-      "transition": "none",
-      "narration": "Growth Grantha. Beyond the Numbers.",
-      "data": {
-        "noCamera": true,
-        "step": 11
-      }
     }
-  ]
+  ],
+  "avatar": {
+    "keys": [
+      {
+        "scene": "s01",
+        "mode": "half",
+        "pos": "left",
+        "art": "present"
+      },
+      {
+        "scene": "s02",
+        "mode": "half",
+        "pos": "left",
+        "art": "open"
+      },
+      {
+        "scene": "s03",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s10",
+        "mode": "half",
+        "pos": "left",
+        "art": "idea"
+      },
+      {
+        "scene": "s11",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s12",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s22",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s23",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s35",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s36",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s39",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s40",
+        "mode": "half",
+        "pos": "left",
+        "art": "idea"
+      },
+      {
+        "scene": "s41",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head",
+        "face": "wow"
+      },
+      {
+        "scene": "s43",
+        "mode": "small",
+        "pos": "bl",
+        "art": "head"
+      },
+      {
+        "scene": "s44",
+        "mode": "half",
+        "pos": "left",
+        "art": "present"
+      },
+      {
+        "scene": "s45",
+        "mode": "half",
+        "pos": "left",
+        "art": "crossed"
+      },
+      {
+        "scene": "s46",
+        "mode": "half",
+        "pos": "left",
+        "art": "open"
+      },
+      {
+        "scene": "s47",
+        "mode": "half",
+        "pos": "left",
+        "art": "present"
+      },
+      {
+        "frame": 5459,
+        "mode": "hidden",
+        "pos": "left",
+        "art": "present"
+      }
+    ]
+  }
 }

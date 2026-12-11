@@ -18,6 +18,7 @@ import {TAX_SCENES} from './tax/Scenes';
 import {HDL_SCENES} from './hdl/Scenes';
 import {COST_SCENES} from './cost/Scenes';
 import {VAT_SCENES} from './vat/Scenes';
+import {BIZFIN_SCENES} from './bizfin/Scenes';
 
 /**
  * Scene type registry: project.json `"type"` -> component.
@@ -73,4 +74,6 @@ export const SCENES: Record<string, React.FC> = {
   ...COST_SCENES,
   // VAT संशोधन २०८३ (navy corporate explainer)
   ...VAT_SCENES,
+  // Business मा सफल हुन यति Financial Knowledge (12 concepts)
+  ...BIZFIN_SCENES,
 };
