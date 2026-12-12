@@ -13,39 +13,39 @@ import {useBoard} from '../emi/parts';
  * Accuracy: 40:60 is an illustrative Indian HAM structure, 10%/15 yrs hypothetical, nominal != present value,
  * no debt/equity ratio, the 58.33 difference is not labelled a loss, no claim that Nepal has implemented HAM.
  */
-const CX = 515;
-const BG1 = '#082D24';
-const BG2 = '#124C3B';
-const GOLD = '#D4AF37';
-const CHAMP = '#F2D68A';
-const IVORY = '#F5F3E9';
-const SAGE = '#A9BFB3';
-const MUTED = '#7E9A8D';
-const POS = '#5FD3A0'; // benefit
-const NEG = '#E08A74'; // cost / risk (muted)
-const CARD = 'rgba(6,34,27,0.78)';
+export const CX = 515;
+export const BG1 = '#082D24';
+export const BG2 = '#124C3B';
+export const GOLD = '#D4AF37';
+export const CHAMP = '#F2D68A';
+export const IVORY = '#F5F3E9';
+export const SAGE = '#A9BFB3';
+export const MUTED = '#7E9A8D';
+export const POS = '#5FD3A0'; // benefit
+export const NEG = '#E08A74'; // cost / risk (muted)
+export const CARD = 'rgba(6,34,27,0.78)';
 const LINE = 'rgba(245,243,233,0.07)';
-const SH = '0 18px 40px rgba(0,0,0,0.35)';
+export const SH = '0 18px 40px rgba(0,0,0,0.35)';
 const PMT = (60 * 0.1) / (1 - Math.pow(1.1, -15)); // 7.888
 const TOT = 40 + PMT * 15; // 158.33
 
-const T: React.FC<{s?: number; c?: string; w?: number; style?: React.CSSProperties; children: React.ReactNode}> = ({s = 44, c = IVORY, w = 700, style, children}) => (
+export const T: React.FC<{s?: number; c?: string; w?: number; style?: React.CSSProperties; children: React.ReactNode}> = ({s = 44, c = IVORY, w = 700, style, children}) => (
   <div style={{fontFamily: FONT, fontSize: s, color: c, fontWeight: w, lineHeight: 1.22, whiteSpace: 'nowrap', ...style}}>{children}</div>
 );
-const Box: React.FC<{w: number; h?: number; gold?: boolean; pad?: string; style?: React.CSSProperties; children: React.ReactNode}> = ({w, h, gold, pad = '24px 32px 18px', style, children}) => (
+export const Box: React.FC<{w: number; h?: number; gold?: boolean; pad?: string; style?: React.CSSProperties; children: React.ReactNode}> = ({w, h, gold, pad = '24px 32px 18px', style, children}) => (
   <div style={{width: w, height: h, boxSizing: 'border-box', background: CARD, borderRadius: 14, padding: pad, boxShadow: SH, border: `1.5px solid ${gold ? 'rgba(212,175,55,0.65)' : 'rgba(245,243,233,0.14)'}`, fontFamily: FONT, ...style}}>
     {children}
   </div>
 );
 
-const Bg: React.FC = () => (
+export const Bg: React.FC = () => (
   <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 30%, ${BG2} 0%, ${BG1} 62%, #05201A 100%)`}}>
     <AbsoluteFill style={{backgroundImage: `linear-gradient(${LINE} 1px, transparent 1px), linear-gradient(90deg, ${LINE} 1px, transparent 1px)`, backgroundSize: '108px 108px', maskImage: 'radial-gradient(ellipse at 50% 45%, transparent 35%, black 100%)', WebkitMaskImage: 'radial-gradient(ellipse at 50% 45%, transparent 35%, black 100%)'}} />
   </AbsoluteFill>
 );
 
 /** calm reveal: fade + 16px rise */
-const F: React.FC<{at: number | null; x: number; y: number; out?: number; dur?: number; anchor?: 'center' | 'left'; style?: React.CSSProperties; children: React.ReactNode}> = ({at, x, y, out, dur = 18, anchor = 'center', style, children}) => {
+export const F: React.FC<{at: number | null; x: number; y: number; out?: number; dur?: number; anchor?: 'center' | 'left'; style?: React.CSSProperties; children: React.ReactNode}> = ({at, x, y, out, dur = 18, anchor = 'center', style, children}) => {
   const f = useCurrentFrame();
   const p = at === null ? 1 : interpolate(f, [at, at + dur], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   const o = out !== undefined ? 1 - ramp(f, out, out + 14) : 1;
@@ -53,7 +53,7 @@ const F: React.FC<{at: number | null; x: number; y: number; out?: number; dur?: 
   return <div style={{position: 'absolute', left: x, top: y, transform: `${anchor === 'left' ? 'translate(0, -50%)' : 'translate(-50%, -50%)'} translateY(${(1 - p) * 16}px)`, opacity: p * o, ...style}}>{children}</div>;
 };
 
-const Kicker: React.FC<{children: React.ReactNode; title?: React.ReactNode; y?: number; still?: boolean}> = ({children, title, y = 210, still}) => {
+export const Kicker: React.FC<{children: React.ReactNode; title?: React.ReactNode; y?: number; still?: boolean}> = ({children, title, y = 210, still}) => {
   const f = useCurrentFrame();
   const p = still ? 1 : ramp(f, 0, 20);
   return (
@@ -66,18 +66,18 @@ const Kicker: React.FC<{children: React.ReactNode; title?: React.ReactNode; y?: 
 };
 
 /** small italic-style disclaimer line */
-const Note: React.FC<{at: number; y?: number; wrap?: boolean; children: React.ReactNode}> = ({at, y = 1440, wrap, children}) => (
+export const Note: React.FC<{at: number; y?: number; wrap?: boolean; children: React.ReactNode}> = ({at, y = 1440, wrap, children}) => (
   <F at={at} x={CX} y={y} dur={24}>
     <div style={{fontFamily: FONT, fontSize: 24, fontWeight: 600, color: SAGE, border: '1px solid rgba(212,175,55,0.35)', borderRadius: 6, padding: '8px 18px 4px', whiteSpace: wrap ? 'normal' : 'nowrap', width: wrap ? 760 : undefined, lineHeight: 1.35, textAlign: 'center'}}>* {children}</div>
   </F>
 );
 
-const Pill: React.FC<{c?: string; s?: number; children: React.ReactNode}> = ({c = GOLD, s = 28, children}) => (
+export const Pill: React.FC<{c?: string; s?: number; children: React.ReactNode}> = ({c = GOLD, s = 28, children}) => (
   <div style={{display: 'inline-block', fontFamily: FONT, fontWeight: 700, fontSize: s, color: c, border: `1.5px solid ${c}88`, borderRadius: 8, padding: `${s * 0.24}px ${s * 0.5}px ${s * 0.1}px`, whiteSpace: 'nowrap'}}>{children}</div>
 );
 
 /** horizontal arrow (svg) drawn left->right by p */
-const Arrow: React.FC<{x1: number; y1: number; x2: number; y2: number; p: number; c?: string; w?: number; dash?: boolean}> = ({x1, y1, x2, y2, p, c = GOLD, w = 4, dash}) => {
+export const Arrow: React.FC<{x1: number; y1: number; x2: number; y2: number; p: number; c?: string; w?: number; dash?: boolean}> = ({x1, y1, x2, y2, p, c = GOLD, w = 4, dash}) => {
   if (p <= 0) return null;
   const x = x1 + (x2 - x1) * p;
   const y = y1 + (y2 - y1) * p;
@@ -90,14 +90,14 @@ const Arrow: React.FC<{x1: number; y1: number; x2: number; y2: number; p: number
     </g>
   );
 };
-const Svg: React.FC<{children: React.ReactNode}> = ({children}) => (
+export const Svg: React.FC<{children: React.ReactNode}> = ({children}) => (
   <svg width={1080} height={1920} style={{position: 'absolute', left: 0, top: 0}}>
     {children}
   </svg>
 );
 
 // ------------------------------------------------------------ icons (line style)
-const Icon: React.FC<{k: 'gov' | 'pvt' | 'bank' | 'road' | 'toll' | 'shield' | 'scale'; s?: number; c?: string}> = ({k, s = 64, c = IVORY}) => {
+export const Icon: React.FC<{k: 'gov' | 'pvt' | 'bank' | 'road' | 'toll' | 'shield' | 'scale'; s?: number; c?: string}> = ({k, s = 64, c = IVORY}) => {
   const sw = 3.2;
   const p = {fill: 'none', stroke: c, strokeWidth: sw, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const};
   return (

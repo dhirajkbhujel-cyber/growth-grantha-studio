@@ -1,0 +1,228 @@
+{
+ "slug": "poverty-premium",
+ "topic": "Poverty_Premium",
+ "title": "Poverty Premium: पैसा नहुनु पनि महँगो पर्छ",
+ "fps": 30,
+ "theme": "dark",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 2.5,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.018
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0.35
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "pp-hook",
+   "transition": "none",
+   "narration": "पैसा नहुनु पनि महँगो पर्छ भन्ने कुरा तपाईंलाई थाहा छ?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s02",
+   "type": "pp-paradox",
+   "transition": "fade",
+   "narration": "कतिपय अवस्थामा कम पैसा हुने मानिसले धनी मानिसभन्दा बढी मूल्य तिर्नुपर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s03",
+   "type": "pp-term",
+   "transition": "fade",
+   "narration": "अर्थशास्त्रमा यसलाई Poverty Premium भनिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s04",
+   "type": "pp-shoes",
+   "transition": "fade",
+   "narration": "एउटा सामान्य उदाहरण हेरौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s05",
+   "type": "pp-shoes",
+   "transition": "none",
+   "narration": "एक व्यक्तिसँग एक हजार रुपैयाँ छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s06",
+   "type": "pp-shoes",
+   "transition": "none",
+   "narration": "उसले 6 महिना टिक्ने जुत्ता किन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s07",
+   "type": "pp-shoes",
+   "transition": "none",
+   "narration": "अर्को व्यक्तिले चार हजार रुपैयाँमा पाँच वर्ष टिक्ने जुत्ता किन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s08",
+   "type": "pp-reveal",
+   "transition": "fade",
+   "narration": "पाँच वर्षमा पहिलो व्यक्तिको खर्च 10 हजार हुन्छ भने दोस्रो व्यक्तिको खर्च चार हजार मात्र हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s09",
+   "type": "pp-reason",
+   "transition": "fade",
+   "narration": "पहिलो व्यक्तिले पैसा व्यवस्थापन गर्न नजानेको होइन, ऊसँग सुरुमा राम्रो विकल्प रोज्न पर्याप्त पैसा थिएन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s10",
+   "type": "pp-research",
+   "transition": "fade",
+   "narration": "सन् 2019 मा Journal of Marketing Research मा प्रकाशित एक अनुसन्धानले पनि सीमित नगद भएका परिवारले Bulk Purchase र Discount बाट पैसा बचाउने अवसर गुमाउने गरेको देखाएको छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s11",
+   "type": "pp-rice",
+   "transition": "fade",
+   "narration": "हाम्रो दैनिक जीवनमा पनि यही हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s12",
+   "type": "pp-rice",
+   "transition": "none",
+   "narration": "एकैपटक सामान किन्न पैसा नहुँदा प्रतिकिलो बढी मूल्य तिर्नुपर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s13",
+   "type": "pp-loan",
+   "transition": "fade",
+   "narration": "आकस्मिक खर्चका लागि बचत नहुँदा महँगो ब्याजमा ऋण लिनुपर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s14",
+   "type": "pp-trap",
+   "transition": "fade",
+   "narration": "अनि यही अतिरिक्त खर्चले भविष्यमा बचत गर्न झन् कठिन बनाउँछ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s15",
+   "type": "pp-trap",
+   "transition": "none",
+   "narration": "यसरी आर्थिक समस्याको एउटा चक्र निर्माण हुन सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s16",
+   "type": "pp-fund",
+   "transition": "fade",
+   "narration": "त्यसैले सम्भव भएसम्म Emergency Fund बनाउनुहोस्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s17",
+   "type": "pp-tco",
+   "transition": "fade",
+   "narration": "सामान किन्दा मूल्य मात्र होइन, कति समय टिक्छ भन्ने पनि हेर्नुहोस्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s18",
+   "type": "pp-plan",
+   "transition": "fade",
+   "narration": "ठूला खर्चको योजना पहिल्यै बनाउनुहोस्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s19",
+   "type": "pp-pillars",
+   "transition": "fade",
+   "narration": "तर याद गर्नुहोस्, यो समस्या व्यक्तिगत बानीले मात्र समाधान हुँदैन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s20",
+   "type": "pp-pillars",
+   "transition": "none",
+   "narration": "पर्याप्त आम्दानी र सुलभ वित्तीय सेवामा पहुँच पनि आवश्यक हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s21",
+   "type": "pp-power",
+   "transition": "fade",
+   "narration": "पैसाको वास्तविक शक्ति महँगो सामान किन्न सक्नुमा होइन, महँगो निर्णय गर्नुपर्ने बाध्यताबाट आफूलाई मुक्त गर्न सक्नुमा छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s22",
+   "type": "pp-outro",
+   "transition": "fade",
+   "narration": "Growth Grantha, Beyond the Numbers.",
+   "data": {
+    "noCamera": true,
+    "subtitles": false,
+    "hideWatermarkLast": 400
+   }
+  }
+ ]
+}
