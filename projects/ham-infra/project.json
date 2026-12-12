@@ -1,0 +1,309 @@
+{
+ "slug": "ham-infra",
+ "topic": "HAM_Infrastructure_Financing",
+ "title": "Hybrid Annuity Model: The Economics of Infrastructure Financing",
+ "fps": 30,
+ "theme": "dark",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 3.0,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.018
+ },
+ "sfx": {
+  "level": 0,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "hm-gap",
+   "transition": "none",
+   "narration": "सरकारसँग ४० करोडको Budget छ, तर १०० करोडको सडक निर्माण गर्नुपर्ने छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s02",
+   "type": "hm-gap",
+   "transition": "none",
+   "narration": "यस्तो अवस्थामा बाँकी ६० करोडको Funding Gap कसरी पूरा गर्ने?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s03",
+   "type": "hm-intro",
+   "transition": "fade",
+   "narration": "नेपालमा सडक पूर्वाधार निर्माणका लागि पनि चर्चामा आएको एउटा विकल्प हो, Hybrid Annuity Model, अर्थात् HAM।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s04",
+   "type": "hm-models",
+   "transition": "fade",
+   "narration": "यसलाई बुझ्न पहिले तीनवटा Infrastructure Development Model बुझौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s05",
+   "type": "hm-epc",
+   "transition": "fade",
+   "narration": "Traditional EPC Model मा सरकारले सम्पूर्ण Construction Cost व्यहोर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s06",
+   "type": "hm-bot",
+   "transition": "fade",
+   "narration": "BOT Toll Model मा Private Sector ले लगानी गर्छ र निश्चित अवधिसम्म Toll Revenue बाट आफ्नो Investment र Return प्राप्त गर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s07",
+   "type": "hm-bot",
+   "transition": "none",
+   "narration": "यसमा Traffic Risk पनि Private Sector ले नै व्यहोर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s08",
+   "type": "hm-hybrid",
+   "transition": "fade",
+   "narration": "तर Hybrid Annuity Model यी दुई मोडलको मिश्रित स्वरूप हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s09",
+   "type": "hm-struct",
+   "transition": "fade",
+   "narration": "भारतमा प्रचलित HAM संरचनालाई उदाहरण मान्दा, १०० करोडको Project मा सरकारले Construction Period मा ४० करोड भुक्तानी गर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s10",
+   "type": "hm-struct",
+   "transition": "none",
+   "narration": "बाँकी ६० करोड Private Developer ले Debt र Equity मार्फत जुटाउँछ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s11",
+   "type": "hm-annuity",
+   "transition": "fade",
+   "narration": "Project सम्पन्न भएपछि सरकारले Private Developer लाई निश्चित अवधिसम्म Principal र Interest किस्ताबन्दीमा भुक्तानी गर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s12",
+   "type": "hm-annuity",
+   "transition": "none",
+   "narration": "यसलाई Annuity Payment भनिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s13",
+   "type": "hm-annuity",
+   "transition": "none",
+   "narration": "Operation and Maintenance Cost को भुक्तानी पनि सम्झौताअनुसार हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s14",
+   "type": "hm-risk",
+   "transition": "fade",
+   "narration": "Toll Revenue सामान्यतः सरकारको हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s15",
+   "type": "hm-risk",
+   "transition": "none",
+   "narration": "त्यसैले Traffic Risk सरकारसँग रहन्छ भने Construction, Financing र Maintenance सम्बन्धी जोखिम सम्झौताअनुसार Private Sector ले व्यहोर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s16",
+   "type": "hm-calc",
+   "transition": "fade",
+   "narration": "अब यसको Financial Implication हेरौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s17",
+   "type": "hm-calc",
+   "transition": "none",
+   "narration": "मानौँ, Private Sector ले लगानी गरेको ६० करोडलाई १० प्रतिशत वार्षिक Interest Rate मा १५ वर्षसम्म समान वार्षिक किस्तामा भुक्तानी गरिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s18",
+   "type": "hm-calc",
+   "transition": "none",
+   "narration": "यस अवस्थामा Annual Payment करिब ७ करोड ८९ लाख हुन्छ र सरकारको Total Nominal Payment करिब १५८ करोड पुग्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s19",
+   "type": "hm-calc",
+   "transition": "none",
+   "narration": "यसमा Maintenance Cost र अन्य Cost Adjustments समावेश छैनन्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s20",
+   "type": "hm-cash",
+   "transition": "fade",
+   "narration": "यसले सरकारको Immediate Cash Outflow घटाउँछ, तर Long-term Fiscal Liability सिर्जना गर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s21",
+   "type": "hm-bank",
+   "transition": "fade",
+   "narration": "अर्कोतर्फ, Private Sector का लागि Predictable Cash Flow र बैंकहरूका लागि Infrastructure Financing को अवसर सिर्जना हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s22",
+   "type": "hm-bank",
+   "transition": "none",
+   "narration": "तर Project को Bankability सरकारको Payment Capacity, Contractual Security र Risk Allocation मा निर्भर हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s23",
+   "type": "hm-question",
+   "transition": "fade",
+   "narration": "त्यसो भए, १०० करोडको Project का लागि १५८ करोड भुक्तानी गर्नु आर्थिक रूपमा उचित हो त?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s24",
+   "type": "hm-eval",
+   "transition": "fade",
+   "narration": "यसको उत्तर Total Payment बाट मात्र आउँदैन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s25",
+   "type": "hm-eval",
+   "transition": "none",
+   "narration": "Net Present Value, Cost of Capital, Lifecycle Cost, Economic Return र Value for Money को तुलनात्मक विश्लेषण गर्नुपर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s26",
+   "type": "hm-value",
+   "transition": "fade",
+   "narration": "यदि समयमै सडक निर्माण हुँदा Transportation Cost घट्छ, Economic Activity बढ्छ र पर्याप्त आर्थिक लाभ सिर्जना हुन्छ भने यस्तो Financing Model आर्थिक रूपमा उचित हुन सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s27",
+   "type": "hm-fiscal",
+   "transition": "fade",
+   "narration": "तर कमजोर Project Selection र अत्यधिक Future Payment Commitment ले सरकारको Fiscal Sustainability मा थप दबाब पनि सिर्जना गर्न सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s28",
+   "type": "hm-strategy",
+   "transition": "fade",
+   "narration": "त्यसैले Hybrid Annuity Model भनेको सरकारको खर्च घटाउने माध्यम मात्र होइन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s29",
+   "type": "hm-strategy",
+   "transition": "none",
+   "narration": "यो Capital Mobilization, Risk Allocation र Long-term Financial Commitment व्यवस्थापन गर्ने एउटा रणनीति हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s30",
+   "type": "hm-close",
+   "transition": "fade",
+   "narration": "अन्ततः, Infrastructure Financing को सफलता कति पैसा जुटाइयो भन्नेमा होइन, परिचालित पूँजीबाट कति Economic Value सिर्जना भयो भन्नेमा निर्भर हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s31",
+   "type": "hm-close",
+   "transition": "none",
+   "narration": "Growth Grantha, Beyond the Numbers.",
+   "data": {
+    "noCamera": true,
+    "hideWatermarkLast": 400,
+    "subtitles": false
+   }
+  }
+ ]
+}
