@@ -1,0 +1,210 @@
+{
+ "slug": "economic-profit",
+ "topic": "Economic_Profit_CFO",
+ "title": "तपाईंको व्यवसाय साँच्चै नाफामा छ? Accounting vs Economic Profit",
+ "fps": 30,
+ "theme": "dark",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 2.5,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.04,
+  "duckedVolume": 0.016
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0.3
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "ep-shock",
+   "transition": "none",
+   "narration": "तपाईंको व्यवसायले वर्षमा 15 लाख नाफा कमाउँछ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s02",
+   "type": "ep-shock",
+   "transition": "none",
+   "narration": "तर वास्तवमा तपाईंलाई 3 लाख आर्थिक घाटा भइरहेको हुन सक्छ भन्दा पत्याउनुहुन्छ?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s03",
+   "type": "ep-hidden",
+   "transition": "fade",
+   "narration": "धेरै Business Owner ले नाफा गणना गर्दा दुईवटा महत्वपूर्ण कुरा छुटाउँछन्, आफ्नो समयको मूल्य र आफ्नो पैसाको मूल्य।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s04",
+   "type": "ep-capital",
+   "transition": "fade",
+   "narration": "मानौँ, तपाईंले 1 करोड रुपैयाँ लगानी गरेर व्यवसाय सञ्चालन गर्नुभएको छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s05",
+   "type": "ep-time",
+   "transition": "fade",
+   "narration": "दैनिक 8 देखि 10 घण्टा आफैँ काम गर्नुहुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s06",
+   "type": "ep-profit",
+   "transition": "fade",
+   "narration": "वर्षको अन्त्यमा 15 लाख नाफा देखिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s07",
+   "type": "ep-labour",
+   "transition": "fade",
+   "narration": "तर तपाईंले यही काम अर्को कम्पनीमा गर्दा मासिक 1 लाख रुपैयाँ पारिश्रमिक पाउन सक्नुहुन्थ्यो भने, तपाईंको वार्षिक मेहनतको मूल्य 12 लाख भयो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s08",
+   "type": "ep-split",
+   "transition": "fade",
+   "narration": "यदि आफ्नो पारिश्रमिक व्यवसायको खर्चमा समावेश गर्नुभएको छैन भने, 15 लाख नाफामध्ये 12 लाख तपाईंको मेहनतको मूल्य हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s09",
+   "type": "ep-split",
+   "transition": "none",
+   "narration": "लगानीको प्रतिफल 3 लाख मात्र भयो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s10",
+   "type": "ep-alt",
+   "transition": "fade",
+   "narration": "अब अर्को कुरा सोच्नुहोस्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s11",
+   "type": "ep-alt",
+   "transition": "none",
+   "narration": "तपाईंले व्यवसायमा लगाएको 1 करोड रुपैयाँ अन्यत्र लगानी गर्दा वार्षिक 6 प्रतिशत प्रतिफल पाउन सक्नुहुन्थ्यो भने, तपाईंको पूँजीको Opportunity Cost 6 लाख भयो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s12",
+   "type": "ep-waterfall",
+   "transition": "fade",
+   "narration": "यसरी 15 लाख नाफाबाट आफ्नो समयको मूल्य 12 लाख र पूँजीको लागत 6 लाख घटाउँदा 3 लाख Economic Loss देखिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s13",
+   "type": "ep-context",
+   "transition": "fade",
+   "narration": "यसको अर्थ व्यवसाय बन्द गर्नुपर्छ भन्ने होइन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s14",
+   "type": "ep-context",
+   "transition": "none",
+   "narration": "व्यवसायको भविष्यको वृद्धि, जोखिम र सम्भावना पनि हेर्नुपर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s15",
+   "type": "ep-questions",
+   "transition": "fade",
+   "narration": "तर प्रत्येक Business Owner ले तीनवटा प्रश्नको जवाफ खोज्नुपर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s16",
+   "type": "ep-questions",
+   "transition": "none",
+   "narration": "के मेरो व्यवसायले मेरो मेहनतको उचित मूल्य दिइरहेको छ?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s17",
+   "type": "ep-questions",
+   "transition": "none",
+   "narration": "के मेरो लगानीले जोखिमअनुसार पर्याप्त प्रतिफल दिइरहेको छ?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s18",
+   "type": "ep-questions",
+   "transition": "none",
+   "narration": "र यी दुवैको मूल्य कटाएर पनि मेरो व्यवसायले अतिरिक्त सम्पत्ति सिर्जना गरिरहेको छ?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s19",
+   "type": "ep-lesson",
+   "transition": "fade",
+   "narration": "किनकि व्यवसाय गर्नुको उद्देश्य आफ्नो लागि एउटा रोजगारी सिर्जना गर्नु मात्र होइन, दीर्घकालीन आर्थिक मूल्य निर्माण गर्नु पनि हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s20",
+   "type": "ep-outro",
+   "transition": "fade",
+   "narration": "Growth Grantha, Beyond the Numbers.",
+   "data": {
+    "noCamera": true,
+    "subtitles": false,
+    "hideWatermarkLast": 400
+   }
+  }
+ ]
+}
