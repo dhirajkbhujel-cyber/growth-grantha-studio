@@ -59,6 +59,12 @@ Reuse the film kit; write only the new scenes. Don't re-explore the codebase, it
   (`node scripts/stills.mjs <slug> f1,f2,...`), one short sample render, then the full render
   (`bash scripts/render.sh <slug> reels --no-thumbs`, ~15 min) and `bash scripts/verify.sh <slug>`.
 
+## Default look for new explainers (user preference)
+- Wherever possible use the Growth Grantha theme: **dark navy background with gold accents**, white type,
+  emerald = benefit/positive, red = cost/risk. Set `"theme": "dark"` (white subtitles, gold active word) and give
+  scenes their own navy `Bg`. Reference: `src/scenes/vat/Scenes.tsx` (palette at the top: navy bg, `GOLD`, dark `Box`/`T`).
+- Use a white background only when the user asks for it for that video.
+
 ## Brand (official, from the user's reference designs)
 - `public/brand/logo.png` (circular, transparent corners) is the default for `<Logo>` (watermark, outros, thumbnails).
 - `public/brand/endcard-9x16.png` + `<EndCard p>` (`src/components/EndCard.tsx`): end screen for every video
