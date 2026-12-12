@@ -65,6 +65,14 @@ Reuse the film kit; write only the new scenes. Don't re-explore the codebase, it
   scenes their own navy `Bg`. Reference: `src/scenes/vat/Scenes.tsx` (palette at the top: navy bg, `GOLD`, dark `Box`/`T`).
 - Use a white background only when the user asks for it for that video.
 
+## Cartoon asset library (user's own art, reuse it)
+- `public/art/lib/{characters,icons,scenes}/*.png`: transparent cut-outs of the user's 3D cartoon sheets (box-head owner,
+  Customer A in navy suit, Customer B in green apron, finance icons, small scenes). List: `public/art/lib/README.md`.
+- Use with `<Art name="characters/owner_thinking" h={300} float={3} />` (`src/components/Art.tsx`). Don't redraw these.
+- New sheets: `scripts/extract_assets.py` (auto cut-out + contact sheet) and named boxes in `scripts/build_asset_library.py`.
+- Green/gold documentary kit (palette, `F`, `Kicker`, `Box`, `Note`, `Pill`, `Icon`): exported from `src/scenes/ham/Scenes.tsx`;
+  examples: `src/scenes/{poverty,econprofit,custprofit}/Scenes.tsx`.
+
 ## Brand (official, from the user's reference designs)
 - `public/brand/logo.png` (circular, transparent corners) is the default for `<Logo>` (watermark, outros, thumbnails).
 - `public/brand/endcard-9x16.png` + `<EndCard p>` (`src/components/EndCard.tsx`): end screen for every video

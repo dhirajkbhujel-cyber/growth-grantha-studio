@@ -1,0 +1,294 @@
+{
+ "characters/owner_full_arms_crossed": [
+  400,
+  874
+ ],
+ "characters/custA_full_briefcase": [
+  444,
+  896
+ ],
+ "characters/custB_full_arms_crossed": [
+  374,
+  852
+ ],
+ "characters/owner_presenting": [
+  608,
+  452
+ ],
+ "characters/owner_thinking": [
+  410,
+  448
+ ],
+ "characters/owner_celebrate": [
+  524,
+  462
+ ],
+ "characters/owner_shocked": [
+  482,
+  456
+ ],
+ "characters/owner_laptop": [
+  596,
+  430
+ ],
+ "characters/owner_two_customers": [
+  676,
+  426
+ ],
+ "characters/owner_handshake_custA": [
+  798,
+  506
+ ],
+ "characters/owner_laptop_cheer": [
+  698,
+  512
+ ],
+ "characters/custA_arms_crossed": [
+  408,
+  502
+ ],
+ "characters/custA_thumbsup_vip": [
+  446,
+  502
+ ],
+ "characters/custA_looking_up": [
+  400,
+  502
+ ],
+ "characters/custA_thinking": [
+  422,
+  496
+ ],
+ "characters/custB_presenting": [
+  526,
+  520
+ ],
+ "characters/custB_thumbsup": [
+  382,
+  532
+ ],
+ "characters/custB_clipboard": [
+  422,
+  526
+ ],
+ "characters/custB_cheer": [
+  442,
+  532
+ ],
+ "icons/checklist": [
+  406,
+  472
+ ],
+ "icons/boxes_pallet": [
+  504,
+  430
+ ],
+ "icons/bar_chart": [
+  382,
+  414
+ ],
+ "icons/calculator": [
+  334,
+  404
+ ],
+ "icons/document_table": [
+  342,
+  424
+ ],
+ "icons/bank": [
+  446,
+  428
+ ],
+ "icons/invoice_unpaid": [
+  346,
+  418
+ ],
+ "icons/invoice_paid": [
+  348,
+  422
+ ],
+ "icons/calendar": [
+  388,
+  386
+ ],
+ "icons/clock": [
+  388,
+  410
+ ],
+ "icons/cash_cycle": [
+  398,
+  374
+ ],
+ "icons/truck": [
+  502,
+  318
+ ],
+ "icons/fuel_pump": [
+  316,
+  346
+ ],
+ "icons/headset": [
+  342,
+  328
+ ],
+ "icons/folder_docs": [
+  336,
+  344
+ ],
+ "icons/vip_badge": [
+  350,
+  422
+ ],
+ "icons/question": [
+  272,
+  384
+ ],
+ "icons/open_box": [
+  506,
+  338
+ ],
+ "icons/arrow_cash_in": [
+  632,
+  192
+ ],
+ "icons/arrow_cash_out": [
+  630,
+  194
+ ],
+ "icons/dashboard": [
+  948,
+  402
+ ],
+ "icons/table_blank": [
+  1040,
+  398
+ ],
+ "icons/waterfall_chart": [
+  940,
+  404
+ ],
+ "icons/scale": [
+  472,
+  406
+ ],
+ "icons/price_tag": [
+  550,
+  380
+ ],
+ "icons/checklist_doc": [
+  316,
+  368
+ ],
+ "icons/chart_up": [
+  344,
+  332
+ ],
+ "icons/chart_down": [
+  366,
+  330
+ ],
+ "icons/calendar_clock": [
+  368,
+  364
+ ],
+ "icons/tick": [
+  248,
+  262
+ ],
+ "icons/cross": [
+  256,
+  268
+ ],
+ "icons/divider_brand": [
+  1966,
+  218
+ ],
+ "scenes/custA_clipboard_thumbsup": [
+  452,
+  574
+ ],
+ "scenes/warehouse": [
+  880,
+  574
+ ],
+ "scenes/delivery_truck_open": [
+  602,
+  574
+ ],
+ "scenes/invoice_pending": [
+  320,
+  406
+ ],
+ "scenes/calendar_due": [
+  260,
+  406
+ ],
+ "scenes/clock_coins": [
+  294,
+  406
+ ],
+ "scenes/bank_building": [
+  400,
+  406
+ ],
+ "scenes/money_bag_cash": [
+  374,
+  406
+ ],
+ "scenes/fuel_nozzle": [
+  354,
+  352
+ ],
+ "scenes/support_agent": [
+  604,
+  490
+ ],
+ "scenes/custB_handshake_custA": [
+  804,
+  502
+ ],
+ "scenes/custB_warehouse": [
+  472,
+  466
+ ],
+ "scenes/custB_clipboard_warehouse": [
+  562,
+  448
+ ],
+ "scenes/invoice_paid_phone": [
+  432,
+  418
+ ],
+ "scenes/cash_return": [
+  396,
+  380
+ ],
+ "scenes/delivery_truck": [
+  482,
+  332
+ ],
+ "scenes/meeting_three": [
+  1140,
+  454
+ ],
+ "scenes/terms_icons": [
+  766,
+  290
+ ],
+ "scenes/owner_dashboard_review": [
+  888,
+  520
+ ],
+ "scenes/owner_scale": [
+  904,
+  520
+ ],
+ "scenes/volume_leak": [
+  882,
+  514
+ ],
+ "scenes/custB_growth": [
+  950,
+  486
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "slug": "customer-profit",
+ "topic": "Customer_Profitability",
+ "title": "तपाईंको सबैभन्दा ठूलो ग्राहक नै घाटाको ग्राहक?",
+ "fps": 30,
+ "theme": "dark",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 3.0,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.04,
+  "duckedVolume": 0.016
+ },
+ "sfx": {
+  "level": 0,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "cp-hook",
+   "transition": "none",
+   "narration": "तपाईंको सबैभन्दा ठूलो ग्राहकले नै तपाईंको व्यवसायलाई घाटामा लगिरहेको हुन सक्छ भन्दा पत्याउनुहुन्छ?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s02",
+   "type": "cp-vip",
+   "transition": "fade",
+   "narration": "धेरै व्यवसायमा सबैभन्दा धेरै सामान किन्ने ग्राहकलाई सबैभन्दा राम्रो ग्राहक मानिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s03",
+   "type": "cp-challenge",
+   "transition": "fade",
+   "narration": "तर Finance को दृष्टिकोणबाट यो सधैँ सही हुँदैन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s04",
+   "type": "cp-a",
+   "transition": "fade",
+   "narration": "एउटा उदाहरण हेरौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s05",
+   "type": "cp-a",
+   "transition": "none",
+   "narration": "ग्राहक A ले तपाईंको व्यवसायबाट वर्षमा 1 करोड रुपैयाँको सामान किन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s06",
+   "type": "cp-a",
+   "transition": "none",
+   "narration": "10 प्रतिशत Gross Margin हुँदा तपाईंले 10 लाख Gross Profit कमाउनुहुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s07",
+   "type": "cp-acost",
+   "transition": "fade",
+   "narration": "तर उसलाई लामो समय उधारो दिँदा 4 लाख Financing Cost, सामान पुर्‍याउन र सेवा दिन 3 लाख तथा अन्य सम्बन्धित खर्च 4 लाख लाग्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s08",
+   "type": "cp-awater",
+   "transition": "fade",
+   "narration": "यसरी 1 करोडको कारोबार गर्ने ग्राहकबाट उल्टै 1 लाख घाटा हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s09",
+   "type": "cp-b",
+   "transition": "fade",
+   "narration": "अर्कोतर्फ, ग्राहक B ले वर्षमा 30 लाखको मात्र सामान किन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s10",
+   "type": "cp-b",
+   "transition": "none",
+   "narration": "तर 20 प्रतिशत Gross Margin हुँदा 6 लाख Gross Profit हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s11",
+   "type": "cp-bcalc",
+   "transition": "fade",
+   "narration": "उसले समयमा पैसा तिर्छ र उसलाई सेवा दिने खर्च पनि कम छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s12",
+   "type": "cp-bcalc",
+   "transition": "none",
+   "narration": "सम्पूर्ण सम्बन्धित खर्च 2 लाख घटाउँदा 4 लाख नाफा बाँकी रहन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s13",
+   "type": "cp-compare",
+   "transition": "fade",
+   "narration": "अब भन्नुहोस्, तपाईंको व्यवसायका लागि कुन ग्राहक बढी मूल्यवान् हो?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s14",
+   "type": "cp-dash",
+   "transition": "fade",
+   "narration": "त्यसैले प्रत्येक Business Owner ले Customer-wise Profitability Analysis गर्नुपर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s15",
+   "type": "cp-four",
+   "transition": "fade",
+   "narration": "ग्राहकबाट कति बिक्री भयो भन्ने मात्र होइन, कति Margin प्राप्त भयो, कति समय पैसा रोकियो र उसलाई सेवा दिन कति खर्च भयो भन्ने पनि हेर्नुपर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s16",
+   "type": "cp-actions",
+   "transition": "fade",
+   "narration": "कम नाफा दिने ग्राहकको Pricing, Credit Period र Service Terms पुनरावलोकन गर्नुहोस्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s17",
+   "type": "cp-strategy",
+   "transition": "fade",
+   "narration": "तर घाटा देखिनेबित्तिकै ग्राहक नछोड्नुहोस्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s18",
+   "type": "cp-strategy",
+   "transition": "none",
+   "narration": "भविष्यको व्यावसायिक सम्भावना र रणनीतिक महत्व पनि मूल्याङ्कन गर्नुहोस्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s19",
+   "type": "cp-lesson",
+   "transition": "fade",
+   "narration": "याद गर्नुहोस्, ठूलो कारोबारले व्यवसायको आकार बढाउँछ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s20",
+   "type": "cp-lesson",
+   "transition": "none",
+   "narration": "तर नाफामूलक कारोबारले व्यवसायको आर्थिक शक्ति बढाउँछ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s21",
+   "type": "cp-outro",
+   "transition": "fade",
+   "narration": "Growth Grantha, Beyond the Numbers.",
+   "data": {
+    "noCamera": true,
+    "subtitles": false,
+    "hideWatermarkLast": 400
+   }
+  }
+ ]
+}
