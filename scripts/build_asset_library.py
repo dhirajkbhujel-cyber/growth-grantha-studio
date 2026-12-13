@@ -89,12 +89,44 @@ RE_SCENE = {
     'sector_icons': (244, 847, 556, 1005), 'arrows_gold': (543, 869, 748, 992), 'waterfall_blocks': (734, 844, 1046, 1017),
     'land_compare': (1052, 829, 1529, 1019),
 }
+# "From Financial Survival to Wealth Creation" sheets: Ramesh = box-head in everyday clothes (green shirt).
+WL_CHAR = {
+    'ramesh_bills_stress': (5, 5, 335, 282), 'ramesh_calculator_worried': (318, 18, 548, 268), 'ramesh_training': (553, 5, 868, 272),
+    'ramesh_job_offer': (882, 5, 1196, 272), 'ramesh_savings_12months': (8, 283, 398, 518), 'ramesh_customer_payment': (18, 518, 342, 718),
+    'ramesh_family': (888, 518, 1196, 718), 'ramesh_staircase': (8, 982, 362, 1302),
+}
+WL_ICON = {
+    'emergency_fund': (418, 283, 712, 522), 'equipment_set': (736, 288, 1178, 512), 'reinvest_cycle': (643, 538, 887, 702),
+    'tile_house_rent': (16, 726, 162, 840), 'tile_food': (163, 726, 294, 840), 'tile_education': (295, 726, 424, 840),
+    'tile_transport': (425, 726, 552, 840), 'tile_health': (553, 726, 670, 840),
+    'tile_edu_training': (698, 726, 817, 842), 'tile_employment': (822, 726, 947, 842), 'tile_market_demand': (950, 726, 1062, 842),
+    'tile_fin_discipline': (1067, 726, 1192, 842), 'income_expense_scale': (18, 848, 322, 988), 'calculator_green': (352, 852, 468, 982),
+    'pie_chart': (468, 866, 588, 982), 'coins_stack': (588, 878, 708, 982), 'bars_growth': (708, 848, 838, 982),
+    'banner_surplus_creation': (398, 1182, 772, 1302), 'banner_opportunity': (808, 1182, 1172, 1302),
+}
+WL_SCENE = {'workshop_shop': (368, 532, 642, 718)}
+WS_CHAR = {
+    'ramesh_family_worried': (153, 8, 528, 206), 'ramesh_class_training': (148, 213, 462, 407), 'ramesh_worker_cap': (868, 213, 1002, 402),
+    'ramesh_counter_customer': (886, 612, 1192, 728), 'ramesh_customers_queue': (393, 820, 668, 968),
+    'ramesh_climb_steps': (506, 983, 872, 1178), 'ramesh_family_shop': (872, 983, 1196, 1182),
+}
+WS_ICON = {
+    'bills_list': (528, 8, 702, 198), 'wallet_empty': (700, 18, 818, 192), 'calculator_orange': (818, 48, 918, 192),
+    'training_certificate': (463, 248, 577, 397), 'tools_laptop': (578, 226, 778, 318), 'apprenticeship_badge': (616, 313, 748, 402),
+    'job_contract': (768, 258, 872, 402), 'annual_savings_calendar': (583, 422, 752, 582), 'savings_jar': (758, 428, 872, 582),
+    'coins_growth': (883, 422, 1032, 578), 'monitor_dashboard': (1033, 443, 1188, 582), 'emergency_shield': (158, 612, 322, 788),
+    'safe_cash_medkit': (322, 622, 503, 788), 'equipment_receipt': (513, 618, 662, 772), 'equipment_tools': (660, 618, 888, 772),
+    'reinvest_cycle_arrows': (668, 828, 832, 962),
+}
+WS_SCENE = {'repair_shop': (163, 798, 397, 972)}
 SHEETS = {
     'characters.png': [('characters', CHAR)],
     'icons.png': [('icons', ICON)],
     'scenes.png': [('scenes', SCENE)],
     're_characters.png': [('characters', RE_CHAR)],
     're_icons.png': [('icons', RE_ICON), ('scenes', RE_SCENE)],
+    'wealth_icons.png': [('characters', WL_CHAR), ('icons', WL_ICON), ('scenes', WL_SCENE)],
+    'wealth_story.png': [('characters', WS_CHAR), ('icons', WS_ICON), ('scenes', WS_SCENE)],
 }
 
 

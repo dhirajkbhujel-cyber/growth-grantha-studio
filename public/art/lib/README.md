@@ -10,7 +10,7 @@ The art has a light 3D style; it sits well on the dark green Growth Grantha back
 
 ## characters
 
-Cast: `owner_*` = business owner (cardboard-box head, dark green suit, gold tie); `custA_*` = Customer A / corporate buyer (navy suit, glasses); `custB_*` = Customer B / small shopkeeper (green cap and apron). Real-estate set: `landowner_*` (Nepali topi, daura), `engineer`, `banker`, `shopkeeper`, `investor`, `family`, and owner interaction scenes (`owner_pay_landowner`, `owner_magnify_land`, ...).
+Cast: `owner_*` = business owner (cardboard-box head, dark green suit, gold tie); `custA_*` = Customer A / corporate buyer (navy suit, glasses); `custB_*` = Customer B / small shopkeeper (green cap and apron). Real-estate set: `landowner_*` (Nepali topi, daura), `engineer`, `banker`, `shopkeeper`, `investor`, `family`, and owner interaction scenes (`owner_pay_landowner`, `owner_magnify_land`, ...). Wealth-creation set: `ramesh_*` = Ramesh, box-head in everyday clothes (green shirt), from struggling with bills to a small repair shop with his family.
 
 - `characters/owner_full_arms_crossed`
 - `characters/custA_full_briefcase`
@@ -67,6 +67,21 @@ Cast: `owner_*` = business owner (cardboard-box head, dark green suit, gold tie)
 - `characters/owner_growth_arrow`
 - `characters/owner_apartment`
 - `characters/owner_house_vs_apartment`
+- `characters/ramesh_bills_stress`
+- `characters/ramesh_calculator_worried`
+- `characters/ramesh_training`
+- `characters/ramesh_job_offer`
+- `characters/ramesh_savings_12months`
+- `characters/ramesh_customer_payment`
+- `characters/ramesh_family`
+- `characters/ramesh_staircase`
+- `characters/ramesh_family_worried`
+- `characters/ramesh_class_training`
+- `characters/ramesh_worker_cap`
+- `characters/ramesh_counter_customer`
+- `characters/ramesh_customers_queue`
+- `characters/ramesh_climb_steps`
+- `characters/ramesh_family_shop`
 
 
 ## icons
@@ -118,6 +133,41 @@ Finance and business icons (3D, gold/green).
 - `icons/timeline_5`
 - `icons/chart_up_gold`
 - `icons/map_pin`
+- `icons/emergency_fund`
+- `icons/equipment_set`
+- `icons/reinvest_cycle`
+- `icons/tile_house_rent`
+- `icons/tile_food`
+- `icons/tile_education`
+- `icons/tile_transport`
+- `icons/tile_health`
+- `icons/tile_edu_training`
+- `icons/tile_employment`
+- `icons/tile_market_demand`
+- `icons/tile_fin_discipline`
+- `icons/income_expense_scale`
+- `icons/calculator_green`
+- `icons/pie_chart`
+- `icons/coins_stack`
+- `icons/bars_growth`
+- `icons/banner_surplus_creation`
+- `icons/banner_opportunity`
+- `icons/bills_list`
+- `icons/wallet_empty`
+- `icons/calculator_orange`
+- `icons/training_certificate`
+- `icons/tools_laptop`
+- `icons/apprenticeship_badge`
+- `icons/job_contract`
+- `icons/annual_savings_calendar`
+- `icons/savings_jar`
+- `icons/coins_growth`
+- `icons/monitor_dashboard`
+- `icons/emergency_shield`
+- `icons/safe_cash_medkit`
+- `icons/equipment_receipt`
+- `icons/equipment_tools`
+- `icons/reinvest_cycle_arrows`
 
 
 ## scenes
@@ -165,3 +215,5 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
 - `scenes/arrows_gold`
 - `scenes/waterfall_blocks`
 - `scenes/land_compare`
+- `scenes/workshop_shop`
+- `scenes/repair_shop`

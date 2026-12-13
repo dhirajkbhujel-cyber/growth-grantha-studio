@@ -498,5 +498,213 @@
  "scenes/land_compare": [
   954,
   380
+ ],
+ "characters/ramesh_bills_stress": [
+  660,
+  554
+ ],
+ "characters/ramesh_calculator_worried": [
+  460,
+  500
+ ],
+ "characters/ramesh_training": [
+  630,
+  534
+ ],
+ "characters/ramesh_job_offer": [
+  628,
+  534
+ ],
+ "characters/ramesh_savings_12months": [
+  780,
+  470
+ ],
+ "characters/ramesh_customer_payment": [
+  648,
+  400
+ ],
+ "characters/ramesh_family": [
+  616,
+  400
+ ],
+ "characters/ramesh_staircase": [
+  708,
+  640
+ ],
+ "icons/emergency_fund": [
+  588,
+  478
+ ],
+ "icons/equipment_set": [
+  884,
+  448
+ ],
+ "icons/reinvest_cycle": [
+  488,
+  328
+ ],
+ "icons/tile_house_rent": [
+  292,
+  228
+ ],
+ "icons/tile_food": [
+  262,
+  228
+ ],
+ "icons/tile_education": [
+  258,
+  228
+ ],
+ "icons/tile_transport": [
+  254,
+  228
+ ],
+ "icons/tile_health": [
+  234,
+  228
+ ],
+ "icons/tile_edu_training": [
+  238,
+  232
+ ],
+ "icons/tile_employment": [
+  250,
+  232
+ ],
+ "icons/tile_market_demand": [
+  224,
+  232
+ ],
+ "icons/tile_fin_discipline": [
+  250,
+  232
+ ],
+ "icons/income_expense_scale": [
+  608,
+  280
+ ],
+ "icons/calculator_green": [
+  232,
+  260
+ ],
+ "icons/pie_chart": [
+  240,
+  232
+ ],
+ "icons/coins_stack": [
+  240,
+  208
+ ],
+ "icons/bars_growth": [
+  260,
+  268
+ ],
+ "icons/banner_surplus_creation": [
+  748,
+  240
+ ],
+ "icons/banner_opportunity": [
+  728,
+  240
+ ],
+ "scenes/workshop_shop": [
+  548,
+  372
+ ],
+ "characters/ramesh_family_worried": [
+  750,
+  396
+ ],
+ "characters/ramesh_class_training": [
+  628,
+  388
+ ],
+ "characters/ramesh_worker_cap": [
+  268,
+  378
+ ],
+ "characters/ramesh_counter_customer": [
+  612,
+  232
+ ],
+ "characters/ramesh_customers_queue": [
+  550,
+  296
+ ],
+ "characters/ramesh_climb_steps": [
+  732,
+  390
+ ],
+ "characters/ramesh_family_shop": [
+  648,
+  398
+ ],
+ "icons/bills_list": [
+  348,
+  380
+ ],
+ "icons/wallet_empty": [
+  236,
+  348
+ ],
+ "icons/calculator_orange": [
+  200,
+  288
+ ],
+ "icons/training_certificate": [
+  228,
+  298
+ ],
+ "icons/tools_laptop": [
+  400,
+  184
+ ],
+ "icons/apprenticeship_badge": [
+  264,
+  178
+ ],
+ "icons/job_contract": [
+  208,
+  288
+ ],
+ "icons/annual_savings_calendar": [
+  338,
+  320
+ ],
+ "icons/savings_jar": [
+  228,
+  308
+ ],
+ "icons/coins_growth": [
+  298,
+  312
+ ],
+ "icons/monitor_dashboard": [
+  310,
+  278
+ ],
+ "icons/emergency_shield": [
+  328,
+  352
+ ],
+ "icons/safe_cash_medkit": [
+  362,
+  332
+ ],
+ "icons/equipment_receipt": [
+  298,
+  308
+ ],
+ "icons/equipment_tools": [
+  456,
+  308
+ ],
+ "icons/reinvest_cycle_arrows": [
+  328,
+  268
+ ],
+ "scenes/repair_shop": [
+  468,
+  348
  ]
 }
