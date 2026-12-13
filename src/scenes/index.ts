@@ -23,6 +23,7 @@ import {POVERTY_SCENES} from './poverty/Scenes';
 import {ECONPROFIT_SCENES} from './econprofit/Scenes';
 import {CUSTPROFIT_SCENES} from './custprofit/Scenes';
 import {REALESTATE_SCENES} from './realestate/Scenes';
+import {WEALTH_SCENES} from './wealth/Scenes';
 
 /**
  * Scene type registry: project.json `"type"` -> component.
@@ -87,4 +88,5 @@ export const SCENES: Record<string, React.FC> = {
   // Customer Profitability (CFO Perspective)
   ...CUSTPROFIT_SCENES,
   ...REALESTATE_SCENES,
+  ...WEALTH_SCENES,
 };

@@ -1,0 +1,282 @@
+{
+ "slug": "wealth-creation",
+ "topic": "Wealth_Creation",
+ "title": "From Financial Survival to Wealth Creation",
+ "fps": 30,
+ "theme": "dark",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 3.0,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.016
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "wc-hook",
+   "transition": "none",
+   "narration": "मासिक 30 हजार कमाउने एउटा सामान्य मानिसले कसरी सम्पत्ति निर्माण गर्न सक्छ, जबकि उसलाई दैनिक जीवन चलाउनै पैसा पुग्दैन?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s02",
+   "type": "wc-case",
+   "transition": "fade",
+   "narration": "एउटा काल्पनिक Case Study हेरौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s03",
+   "type": "wc-deficit",
+   "transition": "fade",
+   "narration": "रमेशको मासिक आम्दानी 30 हजार थियो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s04",
+   "type": "wc-deficit",
+   "transition": "none",
+   "narration": "परिवारको न्यूनतम खर्च 32 हजार थियो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s05",
+   "type": "wc-deficit",
+   "transition": "none",
+   "narration": "अर्थात् हरेक महिना उसको सम्पत्ति बढ्नुको सट्टा दुई हजार रुपैयाँको आर्थिक दायित्व थपिँदै थियो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s06",
+   "type": "wc-problem",
+   "transition": "fade",
+   "narration": "उसको समस्या बचत गर्ने बानीको मात्र थिएन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s07",
+   "type": "wc-problem",
+   "transition": "none",
+   "narration": "समस्या थियो Income Insufficiency।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s08",
+   "type": "wc-skill",
+   "transition": "fade",
+   "narration": "रमेशले आफ्नो कामसँगै निःशुल्क प्राविधिक तालिम लियो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s09",
+   "type": "wc-income",
+   "transition": "fade",
+   "narration": "नयाँ सीप र राम्रो रोजगारीको अवसरबाट उसको आम्दानी 45 हजार पुग्यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s10",
+   "type": "wc-income",
+   "transition": "none",
+   "narration": "Finance को भाषामा यो Human Capital Development थियो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s11",
+   "type": "wc-surplus",
+   "transition": "fade",
+   "narration": "उसको पारिवारिक खर्च पनि बढेर 35 हजार पुग्यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s12",
+   "type": "wc-surplus",
+   "transition": "none",
+   "narration": "तर अब मासिक 10 हजार बचत हुन थाल्यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s13",
+   "type": "wc-annual",
+   "transition": "fade",
+   "narration": "अर्थात् वार्षिक 24 हजारको आर्थिक घाटाबाट ऊ एक लाख बीस हजारको बचत गर्ने अवस्थामा पुग्यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s14",
+   "type": "wc-annual",
+   "transition": "none",
+   "narration": "यो थियो Capital Formation।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s15",
+   "type": "wc-accum",
+   "transition": "fade",
+   "narration": "दुई वर्षमा उसले दुई लाख चालीस हजार जम्मा गर्‍यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s16",
+   "type": "wc-alloc",
+   "transition": "fade",
+   "narration": "एक लाख आकस्मिक खर्चको सुरक्षाका लागि राख्यो र बाँकी एक लाख चालीस हजार व्यावसायिक उपकरणमा लगानी गर्‍यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s17",
+   "type": "wc-extra",
+   "transition": "fade",
+   "narration": "त्यसबाट मासिक आठ हजार अतिरिक्त खुद आम्दानी हुन थाल्यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s18",
+   "type": "wc-own",
+   "transition": "fade",
+   "narration": "अब उसको श्रमले मात्र होइन, उसले स्वामित्व लिएको सम्पत्तिले पनि पैसा कमाउन थाल्यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s19",
+   "type": "wc-own",
+   "transition": "none",
+   "narration": "यो थियो Productive Asset Ownership।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s20",
+   "type": "wc-compound",
+   "transition": "fade",
+   "narration": "उसले अतिरिक्त आम्दानीको केही हिस्सा पुनः लगानी गर्दै आफ्नो आर्थिक क्षमता विस्तार गर्‍यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s21",
+   "type": "wc-compound",
+   "transition": "none",
+   "narration": "यो थियो Compounding।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s22",
+   "type": "wc-opportunity",
+   "transition": "fade",
+   "narration": "तर रमेशको सफलता आर्थिक अनुशासनले मात्र सम्भव भएको थिएन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s23",
+   "type": "wc-opportunity",
+   "transition": "none",
+   "narration": "सीप सिक्ने अवसर, रोजगारी र बजारको उपलब्धता पनि उत्तिकै महत्वपूर्ण थिए।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s24",
+   "type": "wc-reveal",
+   "transition": "fade",
+   "narration": "यो Case Study ले एउटा गहिरो आर्थिक सत्य देखाउँछ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s25",
+   "type": "wc-reveal",
+   "transition": "none",
+   "narration": "गरिबीबाट समृद्धितर्फको यात्रा Compounding बाट सुरु हुँदैन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s26",
+   "type": "wc-reveal",
+   "transition": "none",
+   "narration": "Surplus Creation बाट सुरु हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s27",
+   "type": "wc-journey",
+   "transition": "fade",
+   "narration": "र आर्थिक स्वतन्त्रताको आधार पैसा कमाउने क्षमता मात्र होइन, कमाएको पैसालाई थप आम्दानी सिर्जना गर्ने पूँजीमा परिवर्तन गर्ने क्षमता हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s28",
+   "type": "wc-outro",
+   "transition": "fade",
+   "narration": "Growth Grantha, Beyond the Numbers.",
+   "data": {
+    "noCamera": true,
+    "subtitles": false,
+    "hideWatermarkLast": 400
+   }
+  }
+ ]
+}

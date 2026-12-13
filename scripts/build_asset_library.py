@@ -91,7 +91,7 @@ RE_SCENE = {
 }
 # "From Financial Survival to Wealth Creation" sheets: Ramesh = box-head in everyday clothes (green shirt).
 WL_CHAR = {
-    'ramesh_bills_stress': (5, 5, 335, 282), 'ramesh_calculator_worried': (318, 18, 548, 268), 'ramesh_training': (553, 5, 868, 272),
+    'ramesh_bills_stress': (5, 5, 324, 282), 'ramesh_calculator_worried': (318, 18, 548, 268), 'ramesh_training': (553, 5, 868, 272),
     'ramesh_job_offer': (882, 5, 1196, 272), 'ramesh_savings_12months': (8, 283, 398, 518), 'ramesh_customer_payment': (18, 518, 342, 718),
     'ramesh_family': (888, 518, 1196, 718), 'ramesh_staircase': (8, 982, 362, 1302),
 }
@@ -119,6 +119,9 @@ WS_ICON = {
     'reinvest_cycle_arrows': (668, 828, 832, 962),
 }
 WS_SCENE = {'repair_shop': (163, 798, 397, 972)}
+# areas (output px) to clear: stray bits of a neighbouring object that the box cannot exclude
+ERASE = {'ramesh_bills_stress': [(590, 0, 638, 300)]}
+
 SHEETS = {
     'characters.png': [('characters', CHAR)],
     'icons.png': [('icons', ICON)],
@@ -138,6 +141,8 @@ def main():
             (OUT / kind).mkdir(parents=True, exist_ok=True)
             for name, b in boxes.items():
                 im = cutout(src.crop(b), 2)
+                for e in ERASE.get(name, []):
+                    im.paste((0, 0, 0, 0), e)
                 im.save(OUT / kind / f'{name}.png', optimize=True)
                 manifest[f'{kind}/{name}'] = [im.width, im.height]
     (OUT / 'manifest.json').write_text(json.dumps(manifest, indent=1))
