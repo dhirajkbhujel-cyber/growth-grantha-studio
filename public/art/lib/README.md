@@ -10,7 +10,7 @@ The art has a light 3D style; it sits well on the dark green Growth Grantha back
 
 ## characters
 
-Cast: `owner_*` = business owner (cardboard-box head, dark green suit, gold tie); `custA_*` = Customer A / corporate buyer (navy suit, glasses); `custB_*` = Customer B / small shopkeeper (green cap and apron). Real-estate set: `landowner_*` (Nepali topi, daura), `engineer`, `banker`, `shopkeeper`, `investor`, `family`, and owner interaction scenes (`owner_pay_landowner`, `owner_magnify_land`, ...). Wealth-creation set: `ramesh_*` = Ramesh, box-head in everyday clothes (green shirt), from struggling with bills to a small repair shop with his family.
+Cast: `owner_*` = business owner (cardboard-box head, dark green suit, gold tie); `custA_*` = Customer A / corporate buyer (navy suit, glasses); `custB_*` = Customer B / small shopkeeper (green cap and apron). Real-estate set: `landowner_*` (Nepali topi, daura), `engineer`, `banker`, `shopkeeper`, `investor`, `family`, and owner interaction scenes (`owner_pay_landowner`, `owner_magnify_land`, ...). Wealth-creation set: `ramesh_*` = Ramesh, box-head in everyday clothes (green shirt), from struggling with bills to a small repair shop with his family. Digital-lending set: `owner_phone_tap`, `owner_question`, `owner_follow` ..., `ramesh_loan_*` (office worker, tie and backpack), `suresh_*` (brown sweater), `banker_desk`, `doctor`, `family_hospital`; `scenes/*` from loan_panels.png are whole rounded panels.
 
 - `characters/owner_full_arms_crossed`
 - `characters/custA_full_briefcase`
@@ -82,6 +82,22 @@ Cast: `owner_*` = business owner (cardboard-box head, dark green suit, gold tie)
 - `characters/ramesh_customers_queue`
 - `characters/ramesh_climb_steps`
 - `characters/ramesh_family_shop`
+- `characters/owner_open_hand`
+- `characters/owner_phone_tap`
+- `characters/owner_question`
+- `characters/owner_phone_approved`
+- `characters/owner_follow`
+- `characters/ramesh_loan_stress`
+- `characters/ramesh_loan_reading_bill`
+- `characters/ramesh_loan_phone_happy`
+- `characters/banker_desk`
+- `characters/doctor`
+- `characters/suresh_tired`
+- `characters/suresh_wallet`
+- `characters/suresh_cash_cycle`
+- `characters/suresh_head_hands`
+- `characters/suresh_phone`
+- `characters/family_hospital`
 
 
 ## icons
@@ -168,6 +184,47 @@ Finance and business icons (3D, gold/green).
 - `icons/equipment_receipt`
 - `icons/equipment_tools`
 - `icons/reinvest_cycle_arrows`
+- `icons/phone_loan_hand`
+- `icons/bank_green`
+- `icons/house_green`
+- `icons/land_deed_plot`
+- `icons/phone_transfer`
+- `icons/bank_passbook`
+- `icons/laptop_analytics`
+- `icons/banker_moneybag`
+- `icons/transfer_arrows`
+- `icons/scale_green`
+- `icons/loan_contract_chain`
+- `icons/calendar_checks`
+- `icons/check_badge`
+- `icons/nepal_map`
+- `icons/phone_approved_cash`
+- `icons/calendar_due`
+- `icons/calendar_checklist_coins`
+- `icons/cart_boxes`
+- `icons/hospital_icon`
+- `icons/medical_bill`
+- `icons/calculator_slim`
+- `icons/receipt_percent`
+- `icons/coins_percent`
+- `icons/coins_gear`
+- `icons/warning_notice`
+- `icons/credit_gauge`
+- `icons/debt_cycle`
+- `icons/liquidity_bridge`
+- `icons/follow_button`
+- `icons/comment_bubble`
+- `icons/phone_bank_coins`
+- `icons/cash_bundle`
+- `icons/calendar_plain`
+- `icons/calculator_plain`
+- `icons/bars_up`
+- `icons/bank_temple`
+- `icons/house_two`
+- `icons/land_fence`
+- `icons/cart_empty`
+- `icons/laptop`
+- `icons/checklist_magnifier`
 
 
 ## scenes
@@ -217,3 +274,13 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
 - `scenes/land_compare`
 - `scenes/workshop_shop`
 - `scenes/repair_shop`
+- `scenes/owner_no_collateral_phone`
+- `scenes/bank_network_phone`
+- `scenes/ramesh_loan_hospital_bill`
+- `scenes/bridge_to_payday`
+- `scenes/suresh_deficit_cycle`
+- `scenes/calculator_bill_desk`
+- `scenes/fast_vs_decision`
+- `scenes/phone_to_schedule`
+- `scenes/future_to_present`
+- `scenes/owner_balancing`

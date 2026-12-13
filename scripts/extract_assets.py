@@ -23,9 +23,22 @@ def bg_mask(a: np.ndarray, thr: int = 236) -> np.ndarray:
     return (mn >= thr) & (mx - mn <= 18)
 
 
-def cutout(rgb: Image.Image, scale: int) -> Image.Image:
+def bg_near(a: np.ndarray, tol: int = 26) -> np.ndarray:
+    """pixels close to the crop's own border colour (for cream / off-white sheets)"""
+    edge = np.concatenate([a[0], a[-1], a[:, 0], a[:, -1]]).astype(int)
+    ref = np.median(edge, axis=0)
+    return np.abs(a.astype(int) - ref).max(axis=2) <= tol
+
+
+def cutout(rgb: Image.Image, scale: int, mode: str = 'white') -> Image.Image:
     a = np.asarray(rgb)
-    bg = bg_mask(a)
+    if mode == 'rect':  # keep the whole panel, just round its corners
+        im = rgb.convert('RGBA')
+        m = Image.new('L', im.size, 0)
+        ImageDraw.Draw(m).rounded_rectangle((0, 0, im.width - 1, im.height - 1), radius=14, fill=255)
+        im.putalpha(m)
+        return im.resize((im.width * scale, im.height * scale), Image.LANCZOS) if scale > 1 else im
+    bg = bg_near(a) if mode == 'near' else bg_mask(a)
     lab, _ = ndi.label(bg)
     border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
     outside = np.isin(lab, list(border))

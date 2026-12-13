@@ -1,0 +1,435 @@
+{
+ "slug": "foneloan",
+ "topic": "foneLoan_Digital_Borrowing",
+ "title": "foneLoan: Is Digital Borrowing Financially Wise?",
+ "fps": 30,
+ "theme": "dark",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 3.0,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.016
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "fl-hook",
+   "transition": "none",
+   "narration": "न घरजग्गा धितो राख्नुपर्ने, न बैंकको शाखामा जानुपर्ने, न लामो कागजी प्रक्रिया।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s02",
+   "type": "fl-instant",
+   "transition": "fade",
+   "narration": "मोबाइलबाटै केही मिनेटमा ऋण!",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s03",
+   "type": "fl-question",
+   "transition": "fade",
+   "narration": "तर ऋण लिन सजिलो हुँदैमा ऋण लिनु आर्थिक रूपमा उचित हुन्छ त?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s04",
+   "type": "fl-question",
+   "transition": "none",
+   "narration": "आज बुझौँ foneLoan को वास्तविक अर्थशास्त्र।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s05",
+   "type": "fl-what",
+   "transition": "fade",
+   "narration": "foneLoan भनेको बैंक तथा वित्तीय संस्थाले मोबाइल बैंकिङमार्फत उपलब्ध गराउने Digital Lending सुविधा हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s06",
+   "type": "fl-analytics",
+   "transition": "fade",
+   "narration": "यसमा बैंकले तपाईंको नियमित आम्दानी, बैंक खाताको कारोबार, औसत ब्यालेन्स, विद्यमान ऋण र विगतको भुक्तानी व्यवहारजस्ता आर्थिक सूचकहरूको विश्लेषण गर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s07",
+   "type": "fl-analytics",
+   "transition": "none",
+   "narration": "यसलाई Decision Analytics भनिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s08",
+   "type": "fl-eligible",
+   "transition": "fade",
+   "narration": "बैंकले निर्धारण गरेको मापदण्ड पूरा गरेपछि तपाईंको मोबाइल बैंकिङमा foneLoan को सुविधा उपलब्ध हुन सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s09",
+   "type": "fl-banks",
+   "transition": "fade",
+   "narration": "नेपालमा नबिल, एनआईसी एसिया, कुमारी, सिटिजन्स, लक्ष्मी सनराइज, नेपाल इन्भेस्टमेन्ट मेगा, माछापुच्छ्रे, प्रभु, कृषि विकास बैंक, एभरेष्ट, राष्ट्रिय वाणिज्य बैंक र नेपाल बैंक लगायतमा यो सुविधा विस्तार भएको छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s10",
+   "type": "fl-amount",
+   "transition": "fade",
+   "narration": "बैंक र ग्राहकको योग्यताअनुसार पाँच लाख रुपैयाँसम्म ऋण उपलब्ध हुन सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s11",
+   "type": "fl-types",
+   "transition": "fade",
+   "narration": "छोटो अवधिको Payday Loan, किस्ताबन्दीमा तिर्न सकिने EMI Loan र Buy Now Pay Later जस्ता सुविधा पनि छन्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s12",
+   "type": "fl-ramesh",
+   "transition": "fade",
+   "narration": "तर यसको आर्थिक फाइदा के हो?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s13",
+   "type": "fl-ramesh",
+   "transition": "none",
+   "narration": "मानौँ, रमेशको तलब आउन अझै 20 दिन बाँकी छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s14",
+   "type": "fl-ramesh",
+   "transition": "none",
+   "narration": "तर आजै परिवारको उपचारका लागि 30 हजार रुपैयाँ आवश्यक पर्‍यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s15",
+   "type": "fl-gap",
+   "transition": "fade",
+   "narration": "यस्तो अवस्थामा Digital Loan ले तत्काल आर्थिक आवश्यकता र भविष्यमा प्राप्त हुने आम्दानीबीचको अन्तर व्यवस्थापन गर्न सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s16",
+   "type": "fl-gap",
+   "transition": "none",
+   "narration": "Finance को भाषामा यसलाई Liquidity Gap Management भनिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s17",
+   "type": "fl-suresh",
+   "transition": "fade",
+   "narration": "तर अर्को उदाहरण हेरौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s18",
+   "type": "fl-suresh",
+   "transition": "none",
+   "narration": "सुरेशको मासिक आम्दानी 30 हजार छ, नियमित खर्च 35 हजार छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s19",
+   "type": "fl-suresh",
+   "transition": "none",
+   "narration": "उसले हरेक महिना पाँच हजारको अभाव ऋणबाट पूरा गर्न थाल्यो भने के हुन्छ?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s20",
+   "type": "fl-trap",
+   "transition": "fade",
+   "narration": "उसको आम्दानी बढ्दैन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s21",
+   "type": "fl-trap",
+   "transition": "none",
+   "narration": "तर साँवा, ब्याज र शुल्कको दायित्व बढ्दै जान्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s22",
+   "type": "fl-trap",
+   "transition": "none",
+   "narration": "यो Liquidity Management होइन, Debt Trap तर्फको यात्रा हुन सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s23",
+   "type": "fl-late",
+   "transition": "fade",
+   "narration": "समयमै ऋण भुक्तानी गर्न नसके थप ब्याज, जरिवाना र भविष्यको ऋणयोग्यतामा समेत नकारात्मक असर पर्न सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s24",
+   "type": "fl-cost",
+   "transition": "fade",
+   "narration": "अब ऋणको वास्तविक लागत हेरौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s25",
+   "type": "fl-cost",
+   "transition": "none",
+   "narration": "30 हजार रुपैयाँको ऋण, वार्षिक 12 प्रतिशत ब्याजदर र 30 दिनको अवधि मानौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s26",
+   "type": "fl-interest",
+   "transition": "fade",
+   "narration": "ब्याज लगभग 296 रुपैयाँ हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s27",
+   "type": "fl-interest",
+   "transition": "none",
+   "narration": "तर Processing Fee पाँच सय रुपैयाँ छ भने कुल ऋण लागत लगभग 796 रुपैयाँ पुग्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s28",
+   "type": "fl-effective",
+   "transition": "fade",
+   "narration": "अर्थात् वार्षिक ब्याजदर 12 प्रतिशत भए पनि 30 दिनको कुल ऋण लागत करिब 2.65 प्रतिशत हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s29",
+   "type": "fl-effective",
+   "transition": "none",
+   "narration": "यी ब्याजदर र शुल्क गणना बुझाउनका लागि मात्र मानिएका हुन्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s30",
+   "type": "fl-effective",
+   "transition": "none",
+   "narration": "वास्तविक दर र शुल्क बैंकअनुसार फरक हुन सक्छन्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s31",
+   "type": "fl-tcob",
+   "transition": "fade",
+   "narration": "त्यसैले ऋणको मूल्याङ्कन ब्याजदरबाट मात्र होइन, Total Cost of Borrowing बाट गर्नुपर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s32",
+   "type": "fl-benefits",
+   "transition": "fade",
+   "narration": "foneLoan को सबैभन्दा ठूलो फाइदा वित्तीय पहुँच, गति र सुविधा हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s33",
+   "type": "fl-paradox",
+   "transition": "fade",
+   "narration": "तर सबैभन्दा ठूलो जोखिम पनि यही सुविधा हुन सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s34",
+   "type": "fl-paradox",
+   "transition": "none",
+   "narration": "किनकि ऋण लिन लाग्ने समय घट्दै जाँदा ऋण लिनुअघि सोच्ने समय पनि घट्न सक्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s35",
+   "type": "fl-questions",
+   "transition": "fade",
+   "narration": "foneLoan लिनु कत्तिको उचित छ भन्ने कुरा तीनवटा आर्थिक प्रश्नमा निर्भर हुन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s36",
+   "type": "fl-questions",
+   "transition": "none",
+   "narration": "पहिलो, ऋण लिनुको उद्देश्य के हो?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s37",
+   "type": "fl-questions",
+   "transition": "none",
+   "narration": "दोस्रो, ऋणको कुल लागत कति हो?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s38",
+   "type": "fl-questions",
+   "transition": "none",
+   "narration": "र तेस्रो, ऋण तिर्ने भरपर्दो स्रोत के हो?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s39",
+   "type": "fl-limit",
+   "transition": "fade",
+   "narration": "याद गर्नुहोस्, मोबाइल बैंकिङमा देखिएको Loan Limit तपाईंको सम्पत्ति होइन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s40",
+   "type": "fl-limit",
+   "transition": "none",
+   "narration": "त्यो भविष्यमा तिर्नुपर्ने सम्भावित दायित्व हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s41",
+   "type": "fl-future",
+   "transition": "fade",
+   "narration": "Digital Lending ले तपाईंको भविष्यको क्रयशक्तिलाई वर्तमानमा ल्याउँछ, नयाँ आम्दानी सिर्जना गर्दैन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s42",
+   "type": "fl-final",
+   "transition": "fade",
+   "narration": "त्यसैले ऋणको आर्थिक मूल्य त्यसको उपलब्धताले होइन, त्यसको उपयोग र भुक्तानी क्षमताले निर्धारण गर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s43",
+   "type": "fl-cta",
+   "transition": "fade",
+   "narration": "पैसा, व्यवसाय र लगानीको वास्तविक अर्थशास्त्र बुझ्न Growth Grantha लाई Follow गर्नुहोस्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s44",
+   "type": "fl-cta",
+   "transition": "none",
+   "narration": "foneLoan सम्बन्धी कुनै जिज्ञासा वा अनुभव छ भने Comment मा राख्नुहोस्।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s45",
+   "type": "fl-outro",
+   "transition": "fade",
+   "narration": "Growth Grantha, Finance Beyond the Numbers.",
+   "data": {
+    "noCamera": true,
+    "subtitles": false,
+    "hideWatermarkLast": 400
+   }
+  }
+ ]
+}

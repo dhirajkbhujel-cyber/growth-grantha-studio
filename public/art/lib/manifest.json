@@ -706,5 +706,273 @@
  "scenes/repair_shop": [
   468,
   348
+ ],
+ "icons/phone_loan_hand": [
+  544,
+  554
+ ],
+ "icons/bank_green": [
+  448,
+  408
+ ],
+ "icons/house_green": [
+  500,
+  368
+ ],
+ "icons/land_deed_plot": [
+  480,
+  468
+ ],
+ "icons/phone_transfer": [
+  540,
+  408
+ ],
+ "icons/bank_passbook": [
+  468,
+  348
+ ],
+ "icons/laptop_analytics": [
+  540,
+  388
+ ],
+ "icons/banker_moneybag": [
+  400,
+  348
+ ],
+ "icons/transfer_arrows": [
+  338,
+  308
+ ],
+ "icons/scale_green": [
+  428,
+  378
+ ],
+ "icons/loan_contract_chain": [
+  348,
+  398
+ ],
+ "icons/calendar_checks": [
+  420,
+  388
+ ],
+ "icons/check_badge": [
+  348,
+  348
+ ],
+ "icons/nepal_map": [
+  524,
+  268
+ ],
+ "icons/phone_approved_cash": [
+  310,
+  458
+ ],
+ "icons/calendar_due": [
+  408,
+  378
+ ],
+ "icons/calendar_checklist_coins": [
+  438,
+  408
+ ],
+ "icons/cart_boxes": [
+  400,
+  348
+ ],
+ "icons/hospital_icon": [
+  418,
+  328
+ ],
+ "icons/medical_bill": [
+  338,
+  348
+ ],
+ "icons/calculator_slim": [
+  358,
+  308
+ ],
+ "icons/receipt_percent": [
+  358,
+  338
+ ],
+ "icons/coins_percent": [
+  298,
+  318
+ ],
+ "icons/coins_gear": [
+  308,
+  308
+ ],
+ "icons/warning_notice": [
+  388,
+  338
+ ],
+ "icons/credit_gauge": [
+  378,
+  288
+ ],
+ "icons/debt_cycle": [
+  438,
+  448
+ ],
+ "icons/liquidity_bridge": [
+  708,
+  328
+ ],
+ "icons/follow_button": [
+  348,
+  308
+ ],
+ "icons/comment_bubble": [
+  288,
+  258
+ ],
+ "scenes/owner_no_collateral_phone": [
+  600,
+  1004
+ ],
+ "scenes/bank_network_phone": [
+  604,
+  1004
+ ],
+ "scenes/ramesh_loan_hospital_bill": [
+  600,
+  1004
+ ],
+ "scenes/bridge_to_payday": [
+  600,
+  1004
+ ],
+ "scenes/suresh_deficit_cycle": [
+  608,
+  1004
+ ],
+ "scenes/calculator_bill_desk": [
+  600,
+  1010
+ ],
+ "scenes/fast_vs_decision": [
+  604,
+  1010
+ ],
+ "scenes/phone_to_schedule": [
+  600,
+  1010
+ ],
+ "scenes/future_to_present": [
+  600,
+  1010
+ ],
+ "scenes/owner_balancing": [
+  608,
+  1010
+ ],
+ "characters/owner_open_hand": [
+  494,
+  588
+ ],
+ "characters/owner_phone_tap": [
+  438,
+  578
+ ],
+ "characters/owner_question": [
+  488,
+  604
+ ],
+ "characters/owner_phone_approved": [
+  488,
+  558
+ ],
+ "characters/owner_follow": [
+  476,
+  578
+ ],
+ "characters/ramesh_loan_stress": [
+  404,
+  518
+ ],
+ "characters/ramesh_loan_reading_bill": [
+  498,
+  508
+ ],
+ "characters/ramesh_loan_phone_happy": [
+  508,
+  518
+ ],
+ "characters/banker_desk": [
+  558,
+  518
+ ],
+ "characters/doctor": [
+  426,
+  518
+ ],
+ "characters/suresh_tired": [
+  398,
+  518
+ ],
+ "characters/suresh_wallet": [
+  418,
+  518
+ ],
+ "characters/suresh_cash_cycle": [
+  578,
+  508
+ ],
+ "characters/suresh_head_hands": [
+  468,
+  518
+ ],
+ "characters/suresh_phone": [
+  496,
+  508
+ ],
+ "characters/family_hospital": [
+  818,
+  468
+ ],
+ "icons/phone_bank_coins": [
+  328,
+  458
+ ],
+ "icons/cash_bundle": [
+  268,
+  188
+ ],
+ "icons/calendar_plain": [
+  308,
+  338
+ ],
+ "icons/calculator_plain": [
+  298,
+  328
+ ],
+ "icons/bars_up": [
+  328,
+  308
+ ],
+ "icons/bank_temple": [
+  428,
+  398
+ ],
+ "icons/house_two": [
+  458,
+  358
+ ],
+ "icons/land_fence": [
+  408,
+  308
+ ],
+ "icons/cart_empty": [
+  358,
+  348
+ ],
+ "icons/laptop": [
+  348,
+  308
+ ],
+ "icons/checklist_magnifier": [
+  386,
+  428
  ]
 }

@@ -122,6 +122,39 @@ WS_SCENE = {'repair_shop': (163, 798, 397, 972)}
 # areas (output px) to clear: stray bits of a neighbouring object that the box cannot exclude
 ERASE = {'ramesh_bills_stress': [(590, 0, 638, 300)]}
 
+# foneLoan / digital-lending sheets: owner_* = the narrator mascot; ramesh_loan_* and suresh_* = cartoon employees.
+LN_ICON = {
+    'phone_loan_hand': (0, 15, 272, 292), 'bank_green': (288, 28, 512, 232), 'house_green': (518, 38, 768, 222),
+    'land_deed_plot': (778, 28, 1018, 262), 'phone_transfer': (1028, 38, 1298, 242), 'bank_passbook': (18, 328, 252, 502),
+    'laptop_analytics': (248, 313, 518, 507), 'banker_moneybag': (518, 318, 718, 492), 'transfer_arrows': (723, 328, 892, 482),
+    'scale_green': (898, 313, 1112, 502), 'loan_contract_chain': (1118, 303, 1292, 502), 'calendar_checks': (8, 553, 218, 747),
+    'check_badge': (228, 558, 402, 732), 'nepal_map': (400, 558, 662, 692), 'phone_approved_cash': (673, 528, 828, 757),
+    'calendar_due': (868, 553, 1072, 742), 'calendar_checklist_coins': (1083, 548, 1302, 752), 'cart_boxes': (8, 778, 208, 952),
+    'hospital_icon': (208, 778, 417, 942), 'medical_bill': (413, 773, 582, 947), 'calculator_slim': (588, 778, 767, 932),
+    'receipt_percent': (773, 778, 952, 947), 'coins_percent': (968, 788, 1117, 947), 'coins_gear': (1143, 793, 1297, 947),
+    'warning_notice': (8, 993, 202, 1162), 'credit_gauge': (193, 1008, 382, 1152), 'debt_cycle': (393, 973, 612, 1197),
+    'liquidity_bridge': (613, 988, 967, 1152), 'follow_button': (978, 1018, 1152, 1172), 'comment_bubble': (1158, 1023, 1302, 1152),
+}
+LN_PANEL = {
+    'owner_no_collateral_phone': (5, 5, 305, 507), 'bank_network_phone': (310, 5, 612, 507), 'ramesh_loan_hospital_bill': (617, 5, 917, 507),
+    'bridge_to_payday': (922, 5, 1222, 507), 'suresh_deficit_cycle': (1227, 5, 1531, 507), 'calculator_bill_desk': (5, 513, 305, 1018),
+    'fast_vs_decision': (310, 513, 612, 1018), 'phone_to_schedule': (617, 513, 917, 1018), 'future_to_present': (922, 513, 1222, 1018),
+    'owner_balancing': (1227, 513, 1531, 1018),
+}
+LN_CHAR = {
+    'owner_open_hand': (5, 8, 252, 302), 'owner_phone_tap': (253, 13, 472, 302), 'owner_question': (473, 0, 717, 302),
+    'owner_phone_approved': (713, 23, 957, 302), 'owner_follow': (958, 13, 1196, 302), 'ramesh_loan_stress': (5, 318, 207, 577),
+    'ramesh_loan_reading_bill': (208, 323, 457, 577), 'ramesh_loan_phone_happy': (458, 318, 712, 577), 'banker_desk': (708, 318, 987, 577),
+    'doctor': (983, 318, 1196, 577), 'suresh_tired': (18, 583, 217, 842), 'suresh_wallet': (218, 583, 427, 842),
+    'suresh_cash_cycle': (423, 583, 712, 837), 'suresh_head_hands': (713, 583, 947, 842), 'suresh_phone': (948, 588, 1196, 842),
+    'family_hospital': (3, 848, 412, 1082),
+}
+LN_ICON2 = {
+    'phone_bank_coins': (428, 848, 592, 1077), 'cash_bundle': (583, 908, 717, 1002), 'calendar_plain': (718, 878, 872, 1047),
+    'calculator_plain': (878, 883, 1027, 1047), 'bars_up': (1018, 888, 1182, 1042), 'bank_temple': (3, 1098, 217, 1297),
+    'house_two': (223, 1108, 452, 1287), 'land_fence': (453, 1138, 657, 1292), 'cart_empty': (653, 1108, 832, 1282),
+    'laptop': (828, 1133, 1002, 1287), 'checklist_magnifier': (1003, 1093, 1196, 1307),
+}
 SHEETS = {
     'characters.png': [('characters', CHAR)],
     'icons.png': [('icons', ICON)],
@@ -130,6 +163,14 @@ SHEETS = {
     're_icons.png': [('icons', RE_ICON), ('scenes', RE_SCENE)],
     'wealth_icons.png': [('characters', WL_CHAR), ('icons', WL_ICON), ('scenes', WL_SCENE)],
     'wealth_story.png': [('characters', WS_CHAR), ('icons', WS_ICON), ('scenes', WS_SCENE)],
+    'loan_icons.png': [('icons', LN_ICON)],
+    'loan_panels.png': [('scenes', LN_PANEL)],
+    'loan_characters.png': [('characters', LN_CHAR), ('icons', LN_ICON2)],
+}
+# cut-out mode per sheet (default 'white'): 'near' = match the sheet's cream background, 'rect' = keep whole panel
+# per-asset override (cream objects that 'near' would eat)
+AMODE = {n: 'white' for n in ['receipt_percent', 'warning_notice', 'calendar_plain', 'phone_transfer', 'scale_green']}
+MODE = {'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
 }
 
 
@@ -140,7 +181,7 @@ def main():
         for kind, boxes in groups:
             (OUT / kind).mkdir(parents=True, exist_ok=True)
             for name, b in boxes.items():
-                im = cutout(src.crop(b), 2)
+                im = cutout(src.crop(b), 2, AMODE.get(name, MODE.get(sheet, 'white')))
                 for e in ERASE.get(name, []):
                     im.paste((0, 0, 0, 0), e)
                 im.save(OUT / kind / f'{name}.png', optimize=True)
