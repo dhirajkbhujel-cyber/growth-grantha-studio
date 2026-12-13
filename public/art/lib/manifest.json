@@ -290,5 +290,213 @@
  "scenes/custB_growth": [
   950,
   486
+ ],
+ "characters/owner_full_welcome": [
+  500,
+  586
+ ],
+ "characters/owner_full_point_up": [
+  380,
+  586
+ ],
+ "characters/owner_full_presenting": [
+  406,
+  576
+ ],
+ "characters/owner_full_clipboard": [
+  386,
+  570
+ ],
+ "characters/owner_full_thinking": [
+  358,
+  598
+ ],
+ "characters/owner_full_surprised": [
+  352,
+  598
+ ],
+ "characters/owner_full_cheer": [
+  360,
+  582
+ ],
+ "characters/owner_full_laptop": [
+  362,
+  582
+ ],
+ "characters/landowner_thumbsup": [
+  450,
+  590
+ ],
+ "characters/landowner_deed": [
+  436,
+  590
+ ],
+ "characters/engineer": [
+  364,
+  590
+ ],
+ "characters/banker": [
+  372,
+  540
+ ],
+ "characters/shopkeeper": [
+  386,
+  582
+ ],
+ "characters/investor": [
+  368,
+  582
+ ],
+ "characters/family": [
+  692,
+  582
+ ],
+ "characters/owner_handshake_landowner": [
+  548,
+  448
+ ],
+ "characters/owner_pay_landowner": [
+  524,
+  436
+ ],
+ "characters/owner_calculator_desk": [
+  654,
+  428
+ ],
+ "characters/owner_magnify_land": [
+  536,
+  438
+ ],
+ "characters/owner_map": [
+  684,
+  400
+ ],
+ "characters/owner_chart_board": [
+  598,
+  442
+ ],
+ "characters/owner_laptop_alarm": [
+  520,
+  434
+ ],
+ "characters/owner_growth_arrow": [
+  570,
+  434
+ ],
+ "characters/owner_apartment": [
+  678,
+  430
+ ],
+ "characters/owner_house_vs_apartment": [
+  722,
+  440
+ ],
+ "icons/land_plot": [
+  640,
+  424
+ ],
+ "icons/land_deed": [
+  390,
+  394
+ ],
+ "icons/cash_coins": [
+  426,
+  398
+ ],
+ "icons/calculator_dark": [
+  368,
+  386
+ ],
+ "icons/bank_classic": [
+  414,
+  398
+ ],
+ "icons/loan_document": [
+  422,
+  412
+ ],
+ "icons/interest_growth": [
+  460,
+  374
+ ],
+ "icons/price_tags_property": [
+  506,
+  384
+ ],
+ "icons/ledger_book": [
+  396,
+  390
+ ],
+ "icons/ledger_open": [
+  478,
+  358
+ ],
+ "icons/timeline_5": [
+  816,
+  274
+ ],
+ "icons/chart_up_gold": [
+  362,
+  344
+ ],
+ "icons/map_pin": [
+  488,
+  360
+ ],
+ "scenes/excavator": [
+  592,
+  384
+ ],
+ "scenes/road_roller": [
+  632,
+  380
+ ],
+ "scenes/hospital": [
+  600,
+  350
+ ],
+ "scenes/school": [
+  530,
+  350
+ ],
+ "scenes/shops": [
+  672,
+  350
+ ],
+ "scenes/neighborhood": [
+  1004,
+  500
+ ],
+ "scenes/house_single_storey": [
+  878,
+  390
+ ],
+ "scenes/apartment_tower": [
+  572,
+  554
+ ],
+ "scenes/blueprint_regulation": [
+  612,
+  514
+ ],
+ "scenes/dashboard_people": [
+  452,
+  356
+ ],
+ "scenes/sector_icons": [
+  624,
+  316
+ ],
+ "scenes/arrows_gold": [
+  410,
+  246
+ ],
+ "scenes/waterfall_blocks": [
+  624,
+  346
+ ],
+ "scenes/land_compare": [
+  954,
+  380
  ]
 }

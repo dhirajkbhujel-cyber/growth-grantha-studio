@@ -1,0 +1,264 @@
+{
+ "slug": "real-estate",
+ "topic": "Real_Estate_Economics",
+ "title": "माटोमा हालेको पैसा कहिल्यै डुब्दैन?",
+ "fps": 30,
+ "theme": "dark",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 3.0,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.016
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "re-belief",
+   "transition": "none",
+   "narration": "माटोमा हालेको पैसा कहिल्यै डुब्दैन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s02",
+   "type": "re-belief",
+   "transition": "none",
+   "narration": "हाम्रो समाजमा पुस्तौँदेखि सुनिँदै आएको भनाइ हो यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s03",
+   "type": "re-question",
+   "transition": "fade",
+   "narration": "तर के अर्थशास्त्रले पनि यही भन्छ?",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s04",
+   "type": "re-develop",
+   "transition": "fade",
+   "narration": "मानौँ, तपाईंले कुनै ठाउँमा 10 लाखको जग्गा किन्नुभयो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s05",
+   "type": "re-develop",
+   "transition": "none",
+   "narration": "केही वर्षपछि सरकारले सडक बनायो, कसैले अस्पताल खोल्यो, कसैले विद्यालय बनायो र व्यवसायहरू विस्तार भए।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s06",
+   "type": "re-develop",
+   "transition": "none",
+   "narration": "तपाईंले आफ्नो जग्गामा केही गर्नुभएको छैन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s07",
+   "type": "re-develop",
+   "transition": "none",
+   "narration": "तर त्यसको मूल्य 50 लाख पुग्यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s08",
+   "type": "re-capture",
+   "transition": "fade",
+   "narration": "अर्थात् अरूले सिर्जना गरेको आर्थिक गतिविधिबाट पनि तपाईंको सम्पत्ति बढ्यो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s09",
+   "type": "re-driver",
+   "transition": "fade",
+   "narration": "Real Estate बाट धनी बन्न सकिने एउटा Fundamental कारण यही हो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s10",
+   "type": "re-twist",
+   "transition": "fade",
+   "narration": "तर यहाँ एउटा Twist छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s11",
+   "type": "re-space",
+   "transition": "fade",
+   "narration": "जग्गा थप बनाउन नसकिए पनि प्रयोगयोग्य Real Estate Space थप बनाउन सकिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s12",
+   "type": "re-space",
+   "transition": "none",
+   "narration": "5,000 वर्गफिट जग्गामा 3,000 वर्गफिटको एकतले भवन बनाउन सकिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s13",
+   "type": "re-space",
+   "transition": "none",
+   "narration": "निर्माण मापदण्डले अनुमति दिए त्यही जग्गामा दशतले भवन बनाएर 30,000 वर्गफिट Floor Space सिर्जना गर्न सकिन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s14",
+   "type": "re-space",
+   "transition": "none",
+   "narration": "जग्गा उति नै, तर Space दश गुणा!",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s15",
+   "type": "re-gain",
+   "transition": "fade",
+   "narration": "अब अर्को हिसाब हेरौँ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s16",
+   "type": "re-gain",
+   "transition": "none",
+   "narration": "तपाईंले 50 लाखको जग्गा किन्नुभयो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s17",
+   "type": "re-gain",
+   "transition": "none",
+   "narration": "5 वर्षपछि 1 करोडमा बेच्नुभयो।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s18",
+   "type": "re-gain",
+   "transition": "none",
+   "narration": "सुन्दा 50 लाख नाफा!",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s19",
+   "type": "re-water",
+   "transition": "fade",
+   "narration": "तर 30 लाख ऋणमा वार्षिक 10 प्रतिशत ब्याज तिर्नुभएको छ भने 5 वर्षमा 15 लाख ब्याजमै जान्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s20",
+   "type": "re-water",
+   "transition": "none",
+   "narration": "अन्य कारोबार खर्च 5 लाख मान्दा करअघिको खुद नाफा 30 लाख मात्र रहन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s21",
+   "type": "re-twist2",
+   "transition": "fade",
+   "narration": "त्यसैले जग्गाको मूल्य बढ्नु र लगानीबाट राम्रो प्रतिफल प्राप्त हुनु एउटै कुरा होइन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s22",
+   "type": "re-demand",
+   "transition": "fade",
+   "narration": "सबै जग्गा सीमित छन्, तर सबै जग्गाको माग बढ्दैन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s23",
+   "type": "re-four",
+   "transition": "fade",
+   "narration": "Real Estate मा धनी बन्न माटो मात्र होइन, Location, Future Demand, Purchase Price र Cost of Capital बुझ्नुपर्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s24",
+   "type": "re-final",
+   "transition": "fade",
+   "narration": "किनकि पैसा माटोमा हाल्दैमा सम्पत्ति बन्दैन।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s25",
+   "type": "re-final",
+   "transition": "none",
+   "narration": "सही आर्थिक अवसरमा लगानी गर्दा सम्पत्ति बन्छ।",
+   "data": {
+    "noCamera": true
+   }
+  },
+  {
+   "id": "s26",
+   "type": "re-outro",
+   "transition": "fade",
+   "narration": "Growth Grantha, Beyond the Numbers.",
+   "data": {
+    "noCamera": true,
+    "subtitles": false,
+    "hideWatermarkLast": 400
+   }
+  }
+ ]
+}

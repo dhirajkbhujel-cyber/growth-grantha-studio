@@ -2,12 +2,12 @@
 """Build the reusable cartoon asset library (public/art/lib) from the user's own asset sheets
 (white background). Each object is cut out to a transparent PNG at 2x.
 
-  python3 scripts/build_asset_library.py <characters.png> <icons.png> <scenes.png>
+  python3 scripts/build_asset_library.py
 
-Originals are kept in public/art/lib/_sheets. Boxes are (x0, y0, x1, y1) in sheet pixels.
+Reads the original sheets from public/art/lib/_sheets (copy a new sheet there first, then add its boxes to SHEETS).
+Boxes are (x0, y0, x1, y1) in sheet pixels.
 """
 import json
-import shutil
 import sys
 from pathlib import Path
 
@@ -64,21 +64,50 @@ SCENE = {
     'volume_leak': (0, 1415, 441, 1672), 'custB_growth': (446, 1424, 921, 1667),
 }
 
+# real-estate set (sheet A: characters, sheet B: property / finance art)
+RE_CHAR = {
+    'owner_full_welcome': (0, 5, 250, 298), 'owner_full_point_up': (250, 5, 440, 298), 'owner_full_presenting': (437, 10, 640, 298),
+    'owner_full_clipboard': (639, 14, 832, 299), 'owner_full_thinking': (827, 0, 1006, 299), 'owner_full_surprised': (1004, 0, 1180, 299),
+    'owner_full_cheer': (1180, 8, 1360, 299), 'owner_full_laptop': (1355, 8, 1536, 299),
+    'landowner_thumbsup': (0, 300, 225, 595), 'landowner_deed': (222, 300, 440, 595), 'engineer': (440, 300, 622, 595),
+    'banker': (622, 323, 808, 593), 'shopkeeper': (820, 308, 1013, 599), 'investor': (1006, 304, 1190, 595), 'family': (1190, 304, 1536, 595),
+    'owner_handshake_landowner': (29, 584, 303, 808), 'owner_pay_landowner': (323, 583, 585, 801), 'owner_calculator_desk': (590, 591, 917, 805),
+    'owner_magnify_land': (926, 591, 1194, 810), 'owner_map': (1194, 600, 1536, 800), 'owner_chart_board': (10, 803, 309, 1024),
+    'owner_laptop_alarm': (292, 807, 552, 1024), 'owner_growth_arrow': (555, 805, 840, 1022), 'owner_apartment': (848, 805, 1187, 1020),
+    'owner_house_vs_apartment': (1175, 801, 1536, 1021),
+}
+RE_ICON = {
+    'land_plot': (0, 4, 320, 216), 'land_deed': (324, 7, 519, 204), 'cash_coins': (502, 1, 715, 200), 'calculator_dark': (708, 7, 892, 200),
+    'bank_classic': (893, 1, 1100, 200), 'loan_document': (1100, 1, 1311, 207), 'interest_growth': (1300, 16, 1530, 203),
+    'price_tags_property': (9, 203, 262, 395), 'ledger_book': (264, 202, 462, 397), 'ledger_open': (462, 211, 701, 390),
+    'timeline_5': (707, 219, 1115, 356), 'chart_up_gold': (1114, 216, 1295, 388), 'map_pin': (1290, 208, 1534, 388),
+}
+RE_SCENE = {
+    'excavator': (4, 385, 300, 577), 'road_roller': (304, 385, 620, 575), 'hospital': (625, 385, 925, 560), 'school': (930, 385, 1195, 560),
+    'shops': (1200, 385, 1536, 560), 'neighborhood': (0, 579, 502, 829), 'house_single_storey': (495, 622, 934, 817),
+    'apartment_tower': (943, 548, 1229, 825), 'blueprint_regulation': (1229, 562, 1535, 819), 'dashboard_people': (5, 832, 231, 1010),
+    'sector_icons': (244, 847, 556, 1005), 'arrows_gold': (543, 869, 748, 992), 'waterfall_blocks': (734, 844, 1046, 1017),
+    'land_compare': (1052, 829, 1529, 1019),
+}
+SHEETS = {
+    'characters.png': [('characters', CHAR)],
+    'icons.png': [('icons', ICON)],
+    'scenes.png': [('scenes', SCENE)],
+    're_characters.png': [('characters', RE_CHAR)],
+    're_icons.png': [('icons', RE_ICON), ('scenes', RE_SCENE)],
+}
+
 
 def main():
-    if len(sys.argv) != 4:
-        sys.exit(__doc__)
-    sheets = dict(zip(['characters', 'icons', 'scenes'], sys.argv[1:]))
-    (OUT / '_sheets').mkdir(parents=True, exist_ok=True)
     manifest = {}
-    for kind, boxes in [('characters', CHAR), ('icons', ICON), ('scenes', SCENE)]:
-        src = Image.open(sheets[kind]).convert('RGB')
-        shutil.copy(sheets[kind], OUT / '_sheets' / f'{kind}.png')
-        (OUT / kind).mkdir(exist_ok=True)
-        for name, b in boxes.items():
-            im = cutout(src.crop(b), 2)
-            im.save(OUT / kind / f'{name}.png', optimize=True)
-            manifest[f'{kind}/{name}'] = [im.width, im.height]
+    for sheet, groups in SHEETS.items():
+        src = Image.open(OUT / '_sheets' / sheet).convert('RGB')
+        for kind, boxes in groups:
+            (OUT / kind).mkdir(parents=True, exist_ok=True)
+            for name, b in boxes.items():
+                im = cutout(src.crop(b), 2)
+                im.save(OUT / kind / f'{name}.png', optimize=True)
+                manifest[f'{kind}/{name}'] = [im.width, im.height]
     (OUT / 'manifest.json').write_text(json.dumps(manifest, indent=1))
     print(f'{len(manifest)} assets -> {OUT}')
 

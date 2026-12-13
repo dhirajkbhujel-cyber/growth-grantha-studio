@@ -1,7 +1,7 @@
 # Growth Grantha cartoon asset library
 
 The user's own 3D cartoon assets (characters, icons, scenes), cut out to transparent PNG at 2x. Reuse them in any video;
-do not redraw them. Originals: `_sheets/`. Rebuild: `python3 scripts/build_asset_library.py <characters.png> <icons.png> <scenes.png>`.
+do not redraw them. Originals: `_sheets/`. Rebuild (all sheets in `_sheets/`): `python3 scripts/build_asset_library.py`.
 New sheet on a white background: `python3 scripts/extract_assets.py <sheet> <out_dir>` makes numbered cut-outs + a contact sheet,
 then add named boxes to `scripts/build_asset_library.py`.
 
@@ -10,7 +10,7 @@ The art has a light 3D style; it sits well on the dark green Growth Grantha back
 
 ## characters
 
-Cast: `owner_*` = business owner (cardboard-box head, dark green suit, gold tie); `custA_*` = Customer A / corporate buyer (navy suit, glasses); `custB_*` = Customer B / small shopkeeper (green cap and apron).
+Cast: `owner_*` = business owner (cardboard-box head, dark green suit, gold tie); `custA_*` = Customer A / corporate buyer (navy suit, glasses); `custB_*` = Customer B / small shopkeeper (green cap and apron). Real-estate set: `landowner_*` (Nepali topi, daura), `engineer`, `banker`, `shopkeeper`, `investor`, `family`, and owner interaction scenes (`owner_pay_landowner`, `owner_magnify_land`, ...).
 
 - `characters/owner_full_arms_crossed`
 - `characters/custA_full_briefcase`
@@ -31,6 +31,43 @@ Cast: `owner_*` = business owner (cardboard-box head, dark green suit, gold tie)
 - `characters/custB_thumbsup`
 - `characters/custB_clipboard`
 - `characters/custB_cheer`
+- `characters/custA_full_briefcase`
+- `characters/custB_full_arms_crossed`
+- `characters/owner_handshake_custA`
+- `characters/custA_arms_crossed`
+- `characters/custA_thumbsup_vip`
+- `characters/custA_looking_up`
+- `characters/custA_thinking`
+- `characters/custB_presenting`
+- `characters/custB_thumbsup`
+- `characters/custB_clipboard`
+- `characters/custB_cheer`
+- `characters/owner_full_welcome`
+- `characters/owner_full_point_up`
+- `characters/owner_full_presenting`
+- `characters/owner_full_clipboard`
+- `characters/owner_full_thinking`
+- `characters/owner_full_surprised`
+- `characters/owner_full_cheer`
+- `characters/owner_full_laptop`
+- `characters/landowner_thumbsup`
+- `characters/landowner_deed`
+- `characters/engineer`
+- `characters/banker`
+- `characters/shopkeeper`
+- `characters/investor`
+- `characters/family`
+- `characters/owner_handshake_landowner`
+- `characters/owner_pay_landowner`
+- `characters/owner_calculator_desk`
+- `characters/owner_magnify_land`
+- `characters/owner_map`
+- `characters/owner_chart_board`
+- `characters/owner_laptop_alarm`
+- `characters/owner_growth_arrow`
+- `characters/owner_apartment`
+- `characters/owner_house_vs_apartment`
+
 
 ## icons
 
@@ -68,6 +105,20 @@ Finance and business icons (3D, gold/green).
 - `icons/tick`
 - `icons/cross`
 - `icons/divider_brand`
+- `icons/land_plot`
+- `icons/land_deed`
+- `icons/cash_coins`
+- `icons/calculator_dark`
+- `icons/bank_classic`
+- `icons/loan_document`
+- `icons/interest_growth`
+- `icons/price_tags_property`
+- `icons/ledger_book`
+- `icons/ledger_open`
+- `icons/timeline_5`
+- `icons/chart_up_gold`
+- `icons/map_pin`
+
 
 ## scenes
 
@@ -95,3 +146,22 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
 - `scenes/owner_scale`
 - `scenes/volume_leak`
 - `scenes/custB_growth`
+- `scenes/custA_clipboard_thumbsup`
+- `scenes/custB_handshake_custA`
+- `scenes/custB_warehouse`
+- `scenes/custB_clipboard_warehouse`
+- `scenes/custB_growth`
+- `scenes/excavator`
+- `scenes/road_roller`
+- `scenes/hospital`
+- `scenes/school`
+- `scenes/shops`
+- `scenes/neighborhood`
+- `scenes/house_single_storey`
+- `scenes/apartment_tower`
+- `scenes/blueprint_regulation`
+- `scenes/dashboard_people`
+- `scenes/sector_icons`
+- `scenes/arrows_gold`
+- `scenes/waterfall_blocks`
+- `scenes/land_compare`
