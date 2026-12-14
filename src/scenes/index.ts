@@ -25,6 +25,7 @@ import {CUSTPROFIT_SCENES} from './custprofit/Scenes';
 import {REALESTATE_SCENES} from './realestate/Scenes';
 import {WEALTH_SCENES} from './wealth/Scenes';
 import {FONELOAN_SCENES} from './foneloan/Scenes';
+import {FINFUNC_SCENES} from './finfunc/Scenes';
 
 /**
  * Scene type registry: project.json `"type"` -> component.
@@ -91,4 +92,5 @@ export const SCENES: Record<string, React.FC> = {
   ...REALESTATE_SCENES,
   ...WEALTH_SCENES,
   ...FONELOAN_SCENES,
+  ...FINFUNC_SCENES,
 };

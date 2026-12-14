@@ -155,6 +155,25 @@ LN_ICON2 = {
     'house_two': (223, 1108, 452, 1287), 'land_fence': (453, 1138, 657, 1292), 'cart_empty': (653, 1108, 832, 1282),
     'laptop': (828, 1133, 1002, 1287), 'checklist_magnifier': (1003, 1093, 1196, 1307),
 }
+# Finance-function sheets: cream icon sheet + full scene panels (kept whole, rounded).
+FF_ICON = {
+    'box_closed': (28, 28, 252, 237), 'box_open': (253, 28, 527, 247), 'box_checked': (548, 28, 777, 237), 'boxes_stack': (798, 23, 1067, 227),
+    'box_invoices': (13, 248, 277, 467), 'box_coins': (273, 253, 532, 472), 'box_invoice_coins': (528, 248, 792, 472),
+    'boxes_pallet2': (798, 243, 1072, 462), 'invoice_doc': (28, 503, 217, 707), 'invoice_stack': (233, 498, 432, 712),
+    'ledger_green': (438, 503, 652, 707), 'calculator_cream': (658, 513, 847, 707), 'checklist_clip': (863, 498, 1057, 712),
+    'bank_label': (18, 718, 232, 897), 'coins_rupee': (243, 728, 462, 897), 'cash_stacks': (468, 733, 672, 882),
+    'money_bag_rupee': (683, 723, 852, 897), 'rupee_cycle': (868, 723, 1042, 892), 'chart_arrow_bars': (28, 903, 237, 1067),
+    'chart_line_bars': (248, 903, 447, 1067), 'pie_green': (463, 913, 632, 1067), 'donut_green': (658, 913, 827, 1067),
+    'erp_laptop': (828, 918, 1072, 1072), 'cloud_network': (23, 1083, 237, 1252), 'gears': (253, 1083, 432, 1247),
+    'sync_arrows': (478, 1088, 642, 1242), 'padlock': (688, 1083, 842, 1252), 'shield_check': (878, 1083, 1042, 1252),
+    'question_gold': (38, 1258, 202, 1442), 'target_arrow': (248, 1253, 442, 1442), 'report_chart': (468, 1268, 627, 1442),
+    'calendar_check2': (658, 1263, 842, 1442), 'magnifier_gold': (868, 1263, 1042, 1442),
+}
+FF_PANEL = {
+    'owner_dilemma': (0, 0, 1024, 450), 'team_paperwork': (0, 452, 511, 799), 'automation_robot': (514, 452, 1024, 799),
+    'capital_locked': (0, 801, 511, 1126), 'capital_to_bank': (514, 801, 1024, 1126), 'analyst_magnifier': (0, 1128, 511, 1536),
+    'business_growth': (514, 1128, 1024, 1536),
+}
 SHEETS = {
     'characters.png': [('characters', CHAR)],
     'icons.png': [('icons', ICON)],
@@ -166,11 +185,13 @@ SHEETS = {
     'loan_icons.png': [('icons', LN_ICON)],
     'loan_panels.png': [('scenes', LN_PANEL)],
     'loan_characters.png': [('characters', LN_CHAR), ('icons', LN_ICON2)],
+    'ff_icons.png': [('icons', FF_ICON)],
+    'ff_panels.png': [('scenes', FF_PANEL)],
 }
 # cut-out mode per sheet (default 'white'): 'near' = match the sheet's cream background, 'rect' = keep whole panel
 # per-asset override (cream objects that 'near' would eat)
-AMODE = {n: 'white' for n in ['receipt_percent', 'warning_notice', 'calendar_plain', 'phone_transfer', 'scale_green']}
-MODE = {'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
+AMODE = {n: 'white' for n in ['receipt_percent', 'warning_notice', 'calendar_plain', 'phone_transfer', 'scale_green', 'invoice_doc', 'invoice_stack', 'report_chart', 'calendar_check2']}
+MODE = {'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
 }
 
 

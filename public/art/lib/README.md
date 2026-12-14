@@ -101,6 +101,7 @@ Cast: `owner_*` = business owner (cardboard-box head, dark green suit, gold tie)
 
 
 ## icons
+- `box_closed`, `box_open`, `box_checked`, `boxes_stack`, `box_invoices`, `box_coins`, `box_invoice_coins`, `boxes_pallet2`, `invoice_doc`, `invoice_stack`, `ledger_green`, `calculator_cream`, `checklist_clip`, `bank_label`, `coins_rupee`, `cash_stacks`, `money_bag_rupee`, `rupee_cycle`, `chart_arrow_bars`, `chart_line_bars`, `pie_green`, `donut_green`, `erp_laptop`, `cloud_network`, `gears`, `sync_arrows`, `padlock`, `shield_check`, `question_gold`, `target_arrow`, `report_chart`, `calendar_check2`, `magnifier_gold`
 
 Finance and business icons (3D, gold/green).
 
@@ -228,6 +229,7 @@ Finance and business icons (3D, gold/green).
 
 
 ## scenes
+- `owner_dilemma`, `team_paperwork`, `automation_robot`, `capital_locked`, `capital_to_bank`, `analyst_magnifier`, `business_growth`
 
 Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_scale` and `meeting_three` the green-suit person is a glasses-wearing human, not the box-head owner.
 

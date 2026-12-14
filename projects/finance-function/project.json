@@ -1,0 +1,318 @@
+{
+  "slug": "finance-function",
+  "topic": "Finance_Officer_vs_Accountant",
+  "title": "FINANCE OFFICER कि ACCOUNTANT?",
+  "fps": 30,
+  "theme": "dark",
+  "timing": {
+    "leadSec": 0.25,
+    "endHoldSec": 5.0,
+    "transitionFrames": 14,
+    "cutBeforeWordSec": 0.25
+  },
+  "music": {
+    "file": "audio/music/gg-inspire-84bpm.mp3",
+    "volume": 0.045,
+    "duckedVolume": 0.016
+  },
+  "sfx": {
+    "level": 1,
+    "transition": 0
+  },
+  "brand": {
+    "logo": "brand/logo.png",
+    "handle": "@growthgrantha"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "ff-hook",
+      "transition": "none",
+      "narration": "तपाईंको व्यवसायमा Finance Officer छ कि Accountant मात्र छ?",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s02",
+      "type": "ff-desig",
+      "transition": "fade",
+      "narration": "पद Finance Manager वा Finance Officer हुँदैमा उसले गर्ने काम Finance नै हुन्छ भन्ने छैन।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s03",
+      "type": "ff-active",
+      "transition": "fade",
+      "narration": "यदि तपाईंको Finance Team को अधिकांश समय कारोबार अभिलेख गर्ने, हिसाब मिलाउने, भुक्तानी गर्ने, कर तिर्ने र Financial Statement तयार गर्ने काममा बितिरहेको छ भने तपाईंको संस्थामा Accounting Function सक्रिय छ।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s04",
+      "type": "ff-active",
+      "transition": "none",
+      "narration": "तर Finance Function कत्तिको सक्रिय छ?",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s05",
+      "type": "ff-vs1",
+      "transition": "fade",
+      "narration": "Accounting ले तपाईंको व्यवसायमा कति नाफा भयो भन्ने देखाउँछ।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s06",
+      "type": "ff-vs1",
+      "transition": "none",
+      "narration": "Finance ले त्यो नाफा पर्याप्त छ कि छैन र कसरी बढाउन सकिन्छ भन्ने प्रश्नको उत्तर खोज्छ।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s07",
+      "type": "ff-vs2",
+      "transition": "fade",
+      "narration": "Accounting ले ग्राहकबाट कति पैसा उठ्न बाँकी छ भन्ने देखाउँछ।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s08",
+      "type": "ff-vs2",
+      "transition": "none",
+      "narration": "Finance ले त्यो पैसा ग्राहकमा अड्किँदा व्यवसायले कति आर्थिक मूल्य गुमाइरहेको छ भन्ने विश्लेषण गर्छ।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s09",
+      "type": "ff-vs3",
+      "transition": "fade",
+      "narration": "Accounting ले व्यवसायको आर्थिक अवस्था मापन गर्छ।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s10",
+      "type": "ff-vs3",
+      "transition": "none",
+      "narration": "Finance ले त्यो अवस्था सुधार्न आवश्यक निर्णयमा योगदान गर्छ।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s11",
+      "type": "ff-chain",
+      "transition": "fade",
+      "narration": "अर्थात् Accounting को Output, Finance को Input हो।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s12",
+      "type": "ff-capacity",
+      "transition": "fade",
+      "narration": "तर धेरै संस्थामा Finance Team को अधिकांश क्षमता Accounting मै खर्च भइरहेको हुन्छ।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s13",
+      "type": "ff-auto",
+      "transition": "fade",
+      "narration": "यही चुनौतीलाई समाधान गर्ने एउटा महत्वपूर्ण माध्यम हो Accounting Automation।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s14",
+      "type": "ff-case",
+      "transition": "fade",
+      "narration": "एउटा उदाहरणात्मक Financial Case Study हेरौँ।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s15",
+      "type": "ff-case",
+      "transition": "none",
+      "narration": "एउटा कम्पनीमा दस जना Finance कर्मचारी छन्।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s16",
+      "type": "ff-bar",
+      "transition": "fade",
+      "narration": "उनीहरूको सत्तरी प्रतिशत समय Routine Accounting मा खर्च भइरहेको छ।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s17",
+      "type": "ff-calc",
+      "transition": "fade",
+      "narration": "यदि Accounting Automation मार्फत उक्त काममा खर्च हुने समय साठी प्रतिशत घटाउन सकियो भने थप कर्मचारी नियुक्त नगरी चार जनाभन्दा बढी कर्मचारी बराबरको कार्यक्षमता उपलब्ध हुन्छ।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s18",
+      "type": "ff-redeploy",
+      "transition": "fade",
+      "narration": "अब त्यो क्षमतालाई व्यवसायको आर्थिक मूल्य बढाउन परिचालन गर्ने सम्भावना खुल्छ।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s19",
+      "type": "ff-crore",
+      "transition": "fade",
+      "narration": "मानौँ, Finance Team ले प्रभावकारी Working Capital Management मार्फत ग्राहकमा अड्किएको एक करोड रुपैयाँ पूँजी मुक्त गर्‍यो।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s20",
+      "type": "ff-interest",
+      "transition": "fade",
+      "narration": "त्यो रकमले वार्षिक बाह्र प्रतिशत लागतको ऋण प्रतिस्थापन गर्न सक्यो भने कम्पनीले वार्षिक बाह्र लाख रुपैयाँ ब्याज खर्च बचाउन सक्छ।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s21",
+      "type": "ff-sales",
+      "transition": "fade",
+      "narration": "बिक्री नबढाई पनि आर्थिक लाभ सिर्जना भयो।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s22",
+      "type": "ff-levers",
+      "transition": "fade",
+      "narration": "त्यस्तै Customer Profitability Analysis, Cost Optimization, Capital Allocation र Financial Planning मार्फत व्यवसायको आर्थिक मूल्य बढाउने थप अवसर पहिचान गर्न सकिन्छ।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s23",
+      "type": "ff-transform",
+      "transition": "fade",
+      "narration": "यही हो Finance Transformation को वास्तविक उद्देश्य।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s24",
+      "type": "ff-transform",
+      "transition": "none",
+      "narration": "Growth Grantha को दृष्टिकोणमा Accounting Automation भनेको कर्मचारी घटाउने माध्यम मात्र होइन, व्यवसायको Financial Intelligence र Decision-Making Capacity बढाउने रणनीति हो।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s25",
+      "type": "ff-found",
+      "transition": "fade",
+      "narration": "यसको अर्थ Accountant को महत्व कम गर्नु होइन।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s26",
+      "type": "ff-found",
+      "transition": "none",
+      "narration": "बरु Accounting को बलियो आधारमा Finance Function लाई थप सक्षम बनाउनु हो।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s27",
+      "type": "ff-question",
+      "transition": "fade",
+      "narration": "त्यसैले व्यवसायीले आफ्नो Finance Team लाई एउटा प्रश्न सोध्न आवश्यक छ।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s28",
+      "type": "ff-question",
+      "transition": "none",
+      "narration": "तपाईंहरू मेरो व्यवसायको हिसाब मात्र राख्दै हुनुहुन्छ कि व्यवसायको आर्थिक मूल्य बढाउन पनि योगदान गरिरहनुभएको छ?",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s29",
+      "type": "ff-future",
+      "transition": "fade",
+      "narration": "किनकि एउटा सक्षम Finance Department ले व्यवसायको आर्थिक इतिहास मात्र लेख्दैन, आर्थिक भविष्य निर्माण गर्न पनि योगदान गर्छ।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s30",
+      "type": "ff-cta",
+      "transition": "fade",
+      "narration": "पैसा, व्यवसाय र लगानीको वास्तविक अर्थशास्त्र बुझ्न Growth Grantha लाई Follow गर्नुहोस्।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s31",
+      "type": "ff-cta",
+      "transition": "none",
+      "narration": "यस सम्बन्धी कुनै जिज्ञासा वा अनुभव छ भने Comment मा राख्नुहोस्।",
+      "data": {
+        "noCamera": true
+      }
+    },
+    {
+      "id": "s32",
+      "type": "ff-outro",
+      "transition": "fade",
+      "narration": "Growth Grantha, Finance Beyond the Numbers.",
+      "data": {
+        "noCamera": true,
+        "subtitles": false,
+        "hideWatermarkLast": 400
+      }
+    }
+  ]
+}

@@ -974,5 +974,165 @@
  "icons/checklist_magnifier": [
   386,
   428
+ ],
+ "icons/box_closed": [
+  448,
+  418
+ ],
+ "icons/box_open": [
+  548,
+  438
+ ],
+ "icons/box_checked": [
+  458,
+  418
+ ],
+ "icons/boxes_stack": [
+  538,
+  408
+ ],
+ "icons/box_invoices": [
+  528,
+  438
+ ],
+ "icons/box_coins": [
+  518,
+  438
+ ],
+ "icons/box_invoice_coins": [
+  528,
+  448
+ ],
+ "icons/boxes_pallet2": [
+  548,
+  438
+ ],
+ "icons/invoice_doc": [
+  378,
+  408
+ ],
+ "icons/invoice_stack": [
+  398,
+  428
+ ],
+ "icons/ledger_green": [
+  428,
+  408
+ ],
+ "icons/calculator_cream": [
+  378,
+  388
+ ],
+ "icons/checklist_clip": [
+  388,
+  428
+ ],
+ "icons/bank_label": [
+  428,
+  358
+ ],
+ "icons/coins_rupee": [
+  438,
+  338
+ ],
+ "icons/cash_stacks": [
+  408,
+  298
+ ],
+ "icons/money_bag_rupee": [
+  338,
+  348
+ ],
+ "icons/rupee_cycle": [
+  348,
+  338
+ ],
+ "icons/chart_arrow_bars": [
+  418,
+  328
+ ],
+ "icons/chart_line_bars": [
+  398,
+  328
+ ],
+ "icons/pie_green": [
+  338,
+  308
+ ],
+ "icons/donut_green": [
+  338,
+  308
+ ],
+ "icons/erp_laptop": [
+  488,
+  308
+ ],
+ "icons/cloud_network": [
+  428,
+  338
+ ],
+ "icons/gears": [
+  358,
+  328
+ ],
+ "icons/sync_arrows": [
+  328,
+  308
+ ],
+ "icons/padlock": [
+  308,
+  338
+ ],
+ "icons/shield_check": [
+  328,
+  338
+ ],
+ "icons/question_gold": [
+  328,
+  368
+ ],
+ "icons/target_arrow": [
+  388,
+  378
+ ],
+ "icons/report_chart": [
+  318,
+  348
+ ],
+ "icons/calendar_check2": [
+  368,
+  358
+ ],
+ "icons/magnifier_gold": [
+  348,
+  358
+ ],
+ "scenes/owner_dilemma": [
+  2048,
+  900
+ ],
+ "scenes/team_paperwork": [
+  1022,
+  694
+ ],
+ "scenes/automation_robot": [
+  1020,
+  694
+ ],
+ "scenes/capital_locked": [
+  1022,
+  650
+ ],
+ "scenes/capital_to_bank": [
+  1020,
+  650
+ ],
+ "scenes/analyst_magnifier": [
+  1022,
+  816
+ ],
+ "scenes/business_growth": [
+  1020,
+  816
  ]
 }
