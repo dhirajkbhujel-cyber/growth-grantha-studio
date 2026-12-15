@@ -1,0 +1,143 @@
+{
+ "slug": "card-test",
+ "topic": "Finance_Officer_vs_Accountant",
+ "title": "card test",
+ "fps": 30,
+ "theme": "card",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 5.0,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.016
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "card",
+   "transition": "none",
+   "narration": "Fixed rate भनेको locked rate हो, floating चाहिँ base rate अनुसार माथि तल हुन्छ।",
+   "data": {
+    "media": "characters/owner_presenting",
+    "arrows": [
+     {
+      "dir": "up",
+      "side": "l"
+     },
+     {
+      "dir": "down",
+      "side": "r",
+      "d": 10
+     }
+    ],
+    "panel": {
+     "kind": "lines",
+     "title": "FIXED vs FLOATING",
+     "series": [
+      {
+       "label": "Market rate",
+       "shape": "wave",
+       "tone": "muted"
+      },
+      {
+       "label": "Fixed EMI",
+       "shape": "flat",
+       "tone": "deep"
+      },
+      {
+       "label": "Floating EMI",
+       "shape": "zigzag",
+       "tone": "neg"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "type": "card",
+   "transition": "none",
+   "narration": "ऋण लिनुअघि यी चार कुरा सोध्नुहोस्।",
+   "data": {
+    "panel": {
+     "kind": "steps",
+     "title": "ASK 4 THINGS",
+     "items": [
+      {
+       "t": "How many years is it fixed?"
+      },
+      {
+       "t": "What rate applies after that?"
+      },
+      {
+       "t": "What is the floating premium?"
+      },
+      {
+       "t": "Any early payment charge?"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s03",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर पहिले यो प्रश्न सोध्नुहोस्।",
+   "data": {
+    "stage": "full",
+    "media": "scenes/owner_dilemma",
+    "say": [
+     {
+      "t": "BUT ASK THIS",
+      "s": 70
+     },
+     {
+      "t": "FIRST",
+      "s": 130,
+      "impact": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "type": "card",
+   "transition": "none",
+   "narration": "ब्याज एक प्रतिशत बढ्यो भने किस्ता बढ्छ।",
+   "data": {
+    "stage": "small",
+    "panel": {
+     "kind": "table",
+     "title": "IF THE RATE RISES +1%",
+     "rows": [
+      {
+       "l": "EMI on Rs 30 lakh",
+       "v": "+Rs 1,400 / mo"
+      },
+      {
+       "l": "5-year loan, total",
+       "v": "+Rs 84,000"
+      }
+     ],
+     "foot": {
+      "l": "Longer loan",
+      "v": "= LONGER RISK"
+     }
+    }
+   }
+  }
+ ]
+}
