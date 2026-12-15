@@ -59,11 +59,23 @@ Reuse the film kit; write only the new scenes. Don't re-explore the codebase, it
   (`node scripts/stills.mjs <slug> f1,f2,...`), one short sample render, then the full render
   (`bash scripts/render.sh <slug> reels --no-thumbs`, ~15 min) and `bash scripts/verify.sh <slug>`.
 
-## Default look for new explainers (user preference)
-- Wherever possible use the Growth Grantha theme: **dark navy background with gold accents**, white type,
-  emerald = benefit/positive, red = cost/risk. Set `"theme": "dark"` (white subtitles, gold active word) and give
-  scenes their own navy `Bg`. Reference: `src/scenes/vat/Scenes.tsx` (palette at the top: navy bg, `GOLD`, dark `Box`/`T`).
-- Use a white background only when the user asks for it for that video.
+## Default look for new videos: CARD STYLE (user decision, Dec 2026)
+- **Every new video uses `"theme": "card"`** unless the user asks otherwise for that video. Model: the user's TikTok
+  reference (talking presenter + clean number cards): light mint background, rounded green-bordered MEDIA CARD at the top,
+  white INFO CARD below with one idea per scene, small captions inside the media card (spoken word on a dark-green chip),
+  red/green arrows and round badges beside the card, dark-green hook screen, brand outro + `EndCard`.
+- Build videos from project.json alone with the generic types `card-hook`, `card`, `card-outro` (`src/scenes/card/Scenes.tsx`,
+  stage/captions in `src/components/card/kit.tsx`). Panel kinds: stat, compare, table, checklist, steps, formula, lines,
+  text, icons, split, people; overlays: pill, badges, arrows, stickers, say. Field reference: README "Card style".
+  Full example: `projects/finance-function-card/project.json`. Write a custom TSX scene only for something the kinds can't show.
+- Presenter: if the user uploads a **camera recording** (`projects/<slug>/voiceover.mp4|mov` with picture), `import_voice.py`
+  takes the voice from it and keeps the picture as `presenter.mp4` (same trim, lips in sync); the media card then shows the
+  user's face, and `data.stage` (`card` | `full` | `small` | `hidden`) moves it per scene. `data.media` (art/scene) overrides it
+  for a scene. Without a camera recording the media card shows library art (`data.media`, carried forward).
+  Ask the user for a vertical phone video when they want to be on screen; never fake a presenter (no avatar unless asked).
+- Cut between `card` scenes (`"transition": "none"`); panels animate in themselves. Cue every reveal on a spoken word (`on`).
+- Older looks stay available on request: dark navy/gold (`"theme": "dark"`, e.g. `src/scenes/vat`), green/gold documentary
+  (`src/scenes/ham` kit), light, cinema.
 
 ## Cartoon asset library (user's own art, reuse it)
 - `public/art/lib/{characters,icons,scenes}/*.png`: transparent cut-outs of the user's 3D cartoon sheets (box-head owner,

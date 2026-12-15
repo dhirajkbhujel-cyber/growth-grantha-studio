@@ -205,6 +205,8 @@ const timeline = {
   music: proj.music ?? null,
   sfx: proj.sfx ?? null,
   avatar: proj.avatar ?? null,
+  // camera recording imported by import_voice.py (theme "card"): starts with the voice track
+  presenter: continuous && fs.existsSync(path.join(pub, 'presenter.mp4')) ? {src: `projects/${slug}/presenter.mp4`, fromFrame: voices[0].fromFrame} : null,
   brand: proj.brand ?? {},
   theme: proj.theme ?? 'dark',
   thumbnail: proj.thumbnail ?? null,

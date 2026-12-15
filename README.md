@@ -52,6 +52,41 @@ again to get the final `..._SFX.mp4`, timed to your voice.
 `npm run make -- <slug> [--file voiceover.m4a] [--timing auto|whisper|align]` runs all of it
 (`auto` tries whisper, then falls back to offline align).
 
+## Card style (default look, `"theme": "card"`)
+
+Mint background, media card on top (your camera recording or library art), white info card below, captions inside the card.
+A whole video is written in `project.json` with three scene types; every reveal takes a cue
+`{"on": "spoken word", "n": 2, "d": 6, "pre": true}` (prefix match on the scene's words; `pre` = already on screen).
+
+| type | use | `data` |
+|---|---|---|
+| `card-hook` | dark-green opener | `pill`, `media`, `big`, `bigCue`, `small`, `smallCue`, `bigTone`, `bigSize` |
+| `card` | any explainer beat | `stage` (`card`/`full`/`small`/`hidden`), `media`, `pill`, `badges[]`, `arrows[]`, `stickers[]`, `say[]`, `panel` |
+| `card-outro` | logo + tagline, then the end card | `line`, `endAt` (frame the end card starts) |
+
+`panel.kind` (all take `title`, `pill`, `tone`, `note`, `y`, `keep` = no entry animation when the card stays from the previous scene):
+
+| kind | fields |
+|---|---|
+| `stat` | `label`, `value` or `count` (+`prefix`/`suffix`/`ind`), `size`, `sub`, `chips[]`, `impact` |
+| `compare` | `cols[]`: `{tag, tone, art, rows[{l,v,s}], foot{l,v}}` |
+| `table` | `rows[{l, v, tone}]`, `foot{l, v}` (e.g. "IF THE RATE RISES +1%") |
+| `checklist` | `items[{t, cross}]`, `button{t, tone}` ("FIXED IS FOR YOU IF ...") |
+| `steps` | numbered `items[{t}]` ("ASK 4 THINGS") |
+| `formula` | `tokens[{t}]` (`+ × = → ↓ ÷ ≠` render as operators), `dir: "col"`, `step`, `result{t, sub, impact}` |
+| `lines` | `series[{label, shape: flat|wave|up|down|zigzag, tone}]` (fixed vs floating) |
+| `text` | `lines[{t, s, tone, strike}]` |
+| `icons` | `items[{art, t, sub}]`, `cols`, `artH` |
+| `split` | `parts[{pct, label, tone}]`, `result{count|t, sub}` |
+| `people` | `count` (4.2 = 4 full + one 20% figure), `big`, `sub`, `bigCue` |
+
+Tones: `pos` (green), `neg` (red), `gold`, `deep`, `ink`, `muted`. Overlays: `badges[{t, sub, side: l|r, tone, light}]`,
+`arrows[{dir: up|down, side, tone}]`, `stickers[{art, side, w}]`, `say[{t, s, tone}]` (big words, e.g. over `stage: full`).
+
+**Presenter video:** put your phone recording (vertical, face + voice) at `projects/<slug>/voiceover.mp4` (or `.mov`).
+`npm run import-voice` keeps the picture as `public/projects/<slug>/presenter.mp4` in sync with the voice. Without it, the card shows art.
+Example: `projects/finance-function-card`.
+
 ## Scene types (`"type"` in project.json)
 
 | type | what it shows | key `data` fields |

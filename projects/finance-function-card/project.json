@@ -1,0 +1,1169 @@
+{
+ "slug": "finance-function-card",
+ "topic": "Finance_Officer_vs_Accountant",
+ "title": "FINANCE OFFICER कि ACCOUNTANT? (card style)",
+ "fps": 30,
+ "theme": "card",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 5.0,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.016
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "card-hook",
+   "transition": "none",
+   "narration": "तपाईंको व्यवसायमा Finance Officer छ कि Accountant मात्र छ?",
+   "data": {
+    "pill": "FINANCE TEAM",
+    "media": "scenes/owner_dilemma",
+    "big": "OFFICER?",
+    "bigCue": {
+     "on": "Officer"
+    },
+    "small": "कि ACCOUNTANT मात्र?",
+    "smallCue": {
+     "on": "Accountant"
+    },
+    "bigTone": "#F2D68A"
+   }
+  },
+  {
+   "id": "s02",
+   "type": "card",
+   "transition": "fade",
+   "narration": "पद Finance Manager वा Finance Officer हुँदैमा उसले गर्ने काम Finance नै हुन्छ भन्ने छैन।",
+   "data": {
+    "media": "characters/owner_question",
+    "pill": "TITLE vs WORK",
+    "panel": {
+     "kind": "formula",
+     "title": "पद हुँदैमा काम हुँदैन",
+     "tokens": [
+      {
+       "t": "DESIGNATION",
+       "on": "पद"
+      },
+      {
+       "t": "≠",
+       "on": "काम"
+      },
+      {
+       "t": "FUNCTION",
+       "on": "काम",
+       "d": 6,
+       "tone": "deep"
+      }
+     ],
+     "result": {
+      "t": "TITLE ≠ WORK",
+      "on": "छैन",
+      "tone": "gold",
+      "s": 69
+     }
+    }
+   }
+  },
+  {
+   "id": "s03",
+   "type": "card",
+   "transition": "none",
+   "narration": "यदि तपाईंको Finance Team को अधिकांश समय कारोबार अभिलेख गर्ने, हिसाब मिलाउने, भुक्तानी गर्ने, कर तिर्ने र Financial Statement तयार गर्ने काममा बितिरहेको छ भने तपाईंको संस्थामा Accounting Function सक्रिय छ।",
+   "data": {
+    "media": "scenes/team_paperwork",
+    "panel": {
+     "kind": "checklist",
+     "title": "ACCOUNTING FUNCTION",
+     "tone": "deep",
+     "items": [
+      {
+       "t": "Recording",
+       "on": "अभिलेख"
+      },
+      {
+       "t": "Reconciliation",
+       "on": "मिलाउने"
+      },
+      {
+       "t": "Payments",
+       "on": "भुक्तानी"
+      },
+      {
+       "t": "Tax",
+       "on": "कर"
+      },
+      {
+       "t": "Financial Statements",
+       "on": "Statement"
+      }
+     ],
+     "button": {
+      "t": "ACCOUNTING: ACTIVE",
+      "on": "सक्रिय",
+      "tone": "pos"
+     }
+    }
+   }
+  },
+  {
+   "id": "s04",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर Finance Function कत्तिको सक्रिय छ?",
+   "data": {
+    "media": "scenes/owner_dilemma",
+    "badges": [
+     {
+      "t": "?",
+      "s": 90,
+      "side": "r",
+      "tone": "gold",
+      "on": "कत्तिको"
+     }
+    ],
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "IS YOUR",
+       "s": 60,
+       "tone": "muted",
+       "on": "Finance"
+      },
+      {
+       "t": "FINANCE FUNCTION",
+       "s": 76,
+       "tone": "deep",
+       "on": "Function"
+      },
+      {
+       "t": "ACTIVE?",
+       "s": 96,
+       "tone": "gold",
+       "on": "कत्तिको"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s05",
+   "type": "card",
+   "transition": "none",
+   "narration": "Accounting ले तपाईंको व्यवसायमा कति नाफा भयो भन्ने देखाउँछ।",
+   "data": {
+    "media": "icons/ledger_green",
+    "panel": {
+     "kind": "compare",
+     "title": "ACCOUNTING vs FINANCE  1/3",
+     "cols": [
+      {
+       "tag": "ACCOUNTING",
+       "tone": "deep",
+       "rows": [
+        {
+         "l": "काम",
+         "v": "Measure Profit",
+         "s": 51
+        }
+       ],
+       "foot": {
+        "l": "प्रश्न",
+        "v": "कति नाफा भयो?",
+        "s": 46,
+        "pre": false
+       },
+       "on": "Accounting"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s06",
+   "type": "card",
+   "transition": "none",
+   "narration": "Finance ले त्यो नाफा पर्याप्त छ कि छैन र कसरी बढाउन सकिन्छ भन्ने प्रश्नको उत्तर खोज्छ।",
+   "data": {
+    "media": "icons/chart_arrow_bars",
+    "panel": {
+     "kind": "compare",
+     "title": "ACCOUNTING vs FINANCE  1/3",
+     "keep": true,
+     "titleCue": {
+      "pre": true
+     },
+     "cols": [
+      {
+       "tag": "ACCOUNTING",
+       "tone": "deep",
+       "rows": [
+        {
+         "l": "काम",
+         "v": "Measure Profit",
+         "s": 51
+        }
+       ],
+       "foot": {
+        "l": "प्रश्न",
+        "v": "कति नाफा भयो?",
+        "s": 46,
+        "pre": true
+       },
+       "pre": true
+      },
+      {
+       "tag": "FINANCE",
+       "tone": "gold",
+       "rows": [
+        {
+         "l": "काम",
+         "v": "Improve Profit",
+         "s": 51
+        }
+       ],
+       "foot": {
+        "l": "प्रश्न",
+        "v": "कसरी बढाउने?",
+        "s": 46,
+        "d": 8
+       },
+       "on": "Finance"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s07",
+   "type": "card",
+   "transition": "none",
+   "narration": "Accounting ले ग्राहकबाट कति पैसा उठ्न बाँकी छ भन्ने देखाउँछ।",
+   "data": {
+    "media": "icons/invoice_stack",
+    "panel": {
+     "kind": "compare",
+     "title": "ACCOUNTING vs FINANCE  2/3",
+     "cols": [
+      {
+       "tag": "ACCOUNTING",
+       "tone": "deep",
+       "rows": [
+        {
+         "l": "काम",
+         "v": "Receivables",
+         "s": 51
+        }
+       ],
+       "foot": {
+        "l": "प्रश्न",
+        "v": "कति उठ्न बाँकी?",
+        "s": 46,
+        "pre": false
+       },
+       "on": "Accounting"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s08",
+   "type": "card",
+   "transition": "none",
+   "narration": "Finance ले त्यो पैसा ग्राहकमा अड्किँदा व्यवसायले कति आर्थिक मूल्य गुमाइरहेको छ भन्ने विश्लेषण गर्छ।",
+   "data": {
+    "media": "scenes/capital_locked",
+    "panel": {
+     "kind": "compare",
+     "title": "ACCOUNTING vs FINANCE  2/3",
+     "keep": true,
+     "titleCue": {
+      "pre": true
+     },
+     "cols": [
+      {
+       "tag": "ACCOUNTING",
+       "tone": "deep",
+       "rows": [
+        {
+         "l": "काम",
+         "v": "Receivables",
+         "s": 51
+        }
+       ],
+       "foot": {
+        "l": "प्रश्न",
+        "v": "कति उठ्न बाँकी?",
+        "s": 46,
+        "pre": true
+       },
+       "pre": true
+      },
+      {
+       "tag": "FINANCE",
+       "tone": "gold",
+       "rows": [
+        {
+         "l": "काम",
+         "v": "Working Capital",
+         "s": 51
+        }
+       ],
+       "foot": {
+        "l": "प्रश्न",
+        "v": "कति मूल्य गुम्यो?",
+        "s": 46,
+        "d": 8
+       },
+       "on": "Finance"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s09",
+   "type": "card",
+   "transition": "none",
+   "narration": "Accounting ले व्यवसायको आर्थिक अवस्था मापन गर्छ।",
+   "data": {
+    "media": "icons/calculator_cream",
+    "panel": {
+     "kind": "compare",
+     "title": "ACCOUNTING vs FINANCE  3/3",
+     "cols": [
+      {
+       "tag": "ACCOUNTING",
+       "tone": "deep",
+       "rows": [
+        {
+         "l": "काम",
+         "v": "Measure Position",
+         "s": 51
+        }
+       ],
+       "foot": {
+        "l": "प्रश्न",
+        "v": "अवस्था मापन",
+        "s": 46,
+        "pre": false
+       },
+       "on": "Accounting"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s10",
+   "type": "card",
+   "transition": "none",
+   "narration": "Finance ले त्यो अवस्था सुधार्न आवश्यक निर्णयमा योगदान गर्छ।",
+   "data": {
+    "media": "icons/target_arrow",
+    "panel": {
+     "kind": "compare",
+     "title": "ACCOUNTING vs FINANCE  3/3",
+     "keep": true,
+     "titleCue": {
+      "pre": true
+     },
+     "cols": [
+      {
+       "tag": "ACCOUNTING",
+       "tone": "deep",
+       "rows": [
+        {
+         "l": "काम",
+         "v": "Measure Position",
+         "s": 51
+        }
+       ],
+       "foot": {
+        "l": "प्रश्न",
+        "v": "अवस्था मापन",
+        "s": 46,
+        "pre": true
+       },
+       "pre": true
+      },
+      {
+       "tag": "FINANCE",
+       "tone": "gold",
+       "rows": [
+        {
+         "l": "काम",
+         "v": "Drive Decisions",
+         "s": 51
+        }
+       ],
+       "foot": {
+        "l": "प्रश्न",
+        "v": "सुधारको निर्णय",
+        "s": 46,
+        "d": 8
+       },
+       "on": "Finance"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s11",
+   "type": "card",
+   "transition": "none",
+   "narration": "अर्थात् Accounting को Output, Finance को Input हो।",
+   "data": {
+    "media": "icons/report_chart",
+    "panel": {
+     "kind": "formula",
+     "dir": "col",
+     "title": "OUTPUT → INPUT",
+     "tokens": [
+      {
+       "t": "ACCOUNTING",
+       "s": 40
+      },
+      {
+       "t": "↓",
+       "s": 34
+      },
+      {
+       "t": "FINANCIAL INFORMATION",
+       "s": 40
+      },
+      {
+       "t": "↓",
+       "s": 34
+      },
+      {
+       "t": "FINANCIAL INTELLIGENCE",
+       "s": 40,
+       "tone": "gold"
+      },
+      {
+       "t": "↓",
+       "s": 34
+      },
+      {
+       "t": "BUSINESS DECISIONS",
+       "s": 40,
+       "tone": "deep"
+      }
+     ],
+     "step": 7
+    }
+   }
+  },
+  {
+   "id": "s12",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर धेरै संस्थामा Finance Team को अधिकांश क्षमता Accounting मै खर्च भइरहेको हुन्छ।",
+   "data": {
+    "media": "characters/owner_full_thinking",
+    "panel": {
+     "kind": "split",
+     "title": "FINANCE TEAM CAPACITY",
+     "on": "Accounting",
+     "parts": [
+      {
+       "pct": 85,
+       "label": "Accounting",
+       "tone": "pos"
+      },
+      {
+       "pct": 15,
+       "label": "Finance",
+       "tone": "gold"
+      }
+     ],
+     "result": {
+      "t": "LIMITED CAPACITY",
+      "s": 70,
+      "on": "खर्च",
+      "sub": "Untapped Business Value"
+     }
+    }
+   }
+  },
+  {
+   "id": "s13",
+   "type": "card",
+   "transition": "none",
+   "narration": "यही चुनौतीलाई समाधान गर्ने एउटा महत्वपूर्ण माध्यम हो Accounting Automation।",
+   "data": {
+    "media": "scenes/automation_robot",
+    "panel": {
+     "kind": "stat",
+     "pill": "THE SOLUTION",
+     "label": "ACCOUNTING",
+     "value": "AUTOMATION",
+     "size": 112,
+     "on": "समाधान",
+     "chips": [
+      {
+       "t": "Recording",
+       "on": "माध्यम"
+      },
+      {
+       "t": "Reconciliation",
+       "on": "माध्यम",
+       "d": 6
+      },
+      {
+       "t": "Reporting",
+       "on": "माध्यम",
+       "d": 12
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s14",
+   "type": "card",
+   "transition": "none",
+   "narration": "एउटा उदाहरणात्मक Financial Case Study हेरौँ।",
+   "data": {
+    "media": "icons/report_chart",
+    "panel": {
+     "kind": "stat",
+     "pill": "ILLUSTRATIVE SCENARIO",
+     "label": "FINANCIAL",
+     "value": "CASE STUDY",
+     "size": 104,
+     "on": "Financial",
+     "sub": "उदाहरणात्मक परिदृश्य",
+     "note": "कुनै वास्तविक कम्पनीको नतिजा होइन।"
+    }
+   }
+  },
+  {
+   "id": "s15",
+   "type": "card",
+   "transition": "none",
+   "narration": "एउटा कम्पनीमा दस जना Finance कर्मचारी छन्।",
+   "data": {
+    "media": "scenes/team_paperwork",
+    "panel": {
+     "kind": "people",
+     "count": 10,
+     "size": 110,
+     "on": "दस",
+     "big": "10 Finance Employees",
+     "bigSize": 71,
+     "bigCue": {
+      "on": "Finance"
+     }
+    }
+   }
+  },
+  {
+   "id": "s16",
+   "type": "card",
+   "transition": "none",
+   "narration": "उनीहरूको सत्तरी प्रतिशत समय Routine Accounting मा खर्च भइरहेको छ।",
+   "data": {
+    "media": "icons/calendar_check2",
+    "panel": {
+     "kind": "split",
+     "title": "10 × 160 = 1,600 HOURS / MONTH",
+     "titleSize": 51,
+     "on": "सत्तरी",
+     "parts": [
+      {
+       "pct": 70,
+       "label": "Routine Accounting",
+       "tone": "pos"
+      },
+      {
+       "pct": 30,
+       "label": "Other work",
+       "tone": "gold"
+      }
+     ],
+     "result": {
+      "count": 1120,
+      "on": "Routine",
+      "sub": "HOURS ON ROUTINE ACCOUNTING"
+     },
+     "note": "160 working hours per person per month (assumed)"
+    }
+   }
+  },
+  {
+   "id": "s17",
+   "type": "card",
+   "transition": "none",
+   "narration": "यदि Accounting Automation मार्फत उक्त काममा खर्च हुने समय साठी प्रतिशत घटाउन सकियो भने थप कर्मचारी नियुक्त नगरी चार जनाभन्दा बढी कर्मचारी बराबरको कार्यक्षमता उपलब्ध हुन्छ।",
+   "data": {
+    "media": "scenes/automation_robot",
+    "badges": [
+     {
+      "t": "-60%",
+      "sub": "ROUTINE TIME",
+      "side": "l",
+      "tone": "pos",
+      "on": "साठी"
+     },
+     {
+      "t": "NO",
+      "sub": "NEW HIRING",
+      "side": "r",
+      "light": true,
+      "on": "नियुक्त"
+     }
+    ],
+    "panel": {
+     "kind": "people",
+     "title": "1,120 × 60% = 672 HOURS RELEASED",
+     "titleSize": 48,
+     "titleCue": {
+      "on": "घटाउन"
+     },
+     "count": 4.2,
+     "size": 130,
+     "on": "चार",
+     "big": "4.2 FTE",
+     "sub": "EQUIVALENT CAPACITY RELEASED",
+     "bigCue": {
+      "on": "उपलब्ध"
+     },
+     "note": "Not employee reduction. Released capacity ≠ payroll savings."
+    }
+   }
+  },
+  {
+   "id": "s18",
+   "type": "card",
+   "transition": "none",
+   "narration": "अब त्यो क्षमतालाई व्यवसायको आर्थिक मूल्य बढाउन परिचालन गर्ने सम्भावना खुल्छ।",
+   "data": {
+    "media": "characters/owner_presenting",
+    "panel": {
+     "kind": "icons",
+     "title": "REDEPLOY 4.2 FTE",
+     "items": [
+      {
+       "art": "icons/rupee_cycle",
+       "t": "Working Capital",
+       "on": "मूल्य"
+      },
+      {
+       "art": "icons/chart_arrow_bars",
+       "t": "Profitability",
+       "on": "मूल्य",
+       "d": 10
+      },
+      {
+       "art": "icons/gears",
+       "t": "Cost Optimization",
+       "on": "मूल्य",
+       "d": 20
+      },
+      {
+       "art": "icons/calendar_check2",
+       "t": "Financial Planning",
+       "on": "मूल्य",
+       "d": 30
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s19",
+   "type": "card",
+   "transition": "none",
+   "narration": "मानौँ, Finance Team ले प्रभावकारी Working Capital Management मार्फत ग्राहकमा अड्किएको एक करोड रुपैयाँ पूँजी मुक्त गर्‍यो।",
+   "data": {
+    "media": "scenes/capital_locked",
+    "pill": "ILLUSTRATIVE",
+    "badges": [
+     {
+      "t": "FREE",
+      "sub": "मुक्त",
+      "side": "r",
+      "tone": "pos",
+      "on": "मुक्त"
+     }
+    ],
+    "panel": {
+     "kind": "stat",
+     "title": "Working Capital Management",
+     "titleCue": {
+      "on": "Working"
+     },
+     "tone": "deep",
+     "label": "CAPITAL RELEASED",
+     "value": "NPR 1 CRORE",
+     "size": 118,
+     "on": "करोड",
+     "sub": "ग्राहकमा अड्किएको पूँजी",
+     "subCue": {
+      "on": "मुक्त"
+     }
+    }
+   }
+  },
+  {
+   "id": "s20",
+   "type": "card",
+   "transition": "none",
+   "narration": "त्यो रकमले वार्षिक बाह्र प्रतिशत लागतको ऋण प्रतिस्थापन गर्न सक्यो भने कम्पनीले वार्षिक बाह्र लाख रुपैयाँ ब्याज खर्च बचाउन सक्छ।",
+   "data": {
+    "media": "scenes/capital_to_bank",
+    "panel": {
+     "kind": "formula",
+     "title": "IF IT REPLACES 12% BORROWING",
+     "titleSize": 46,
+     "titleCue": {
+      "on": "प्रतिस्थापन"
+     },
+     "tokens": [
+      {
+       "t": "NPR 1 CRORE",
+       "pre": true
+      },
+      {
+       "t": "×",
+       "on": "बाह्र"
+      },
+      {
+       "t": "12%",
+       "on": "बाह्र",
+       "d": 4,
+       "tone": "neg"
+      }
+     ],
+     "result": {
+      "t": "NPR 12 LAKH",
+      "s": 100,
+      "on": "बाह्र",
+      "n": 2,
+      "impact": true,
+      "sub": "Potential annual interest saving"
+     },
+     "note": "Assuming full-year replacement of 12% borrowing. Automation costs not included."
+    }
+   }
+  },
+  {
+   "id": "s21",
+   "type": "card",
+   "transition": "none",
+   "narration": "बिक्री नबढाई पनि आर्थिक लाभ सिर्जना भयो।",
+   "data": {
+    "media": "scenes/business_growth",
+    "panel": {
+     "kind": "table",
+     "title": "WITHOUT NEW SALES",
+     "tone": "deep",
+     "rows": [
+      {
+       "l": "SALES",
+       "v": "= UNCHANGED",
+       "tone": "muted"
+      },
+      {
+       "l": "FINANCING COST",
+       "v": "↓ LOWER",
+       "tone": "pos"
+      },
+      {
+       "l": "PROFIT POTENTIAL",
+       "v": "↑ HIGHER",
+       "tone": "pos"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s22",
+   "type": "card",
+   "transition": "none",
+   "narration": "त्यस्तै Customer Profitability Analysis, Cost Optimization, Capital Allocation र Financial Planning मार्फत व्यवसायको आर्थिक मूल्य बढाउने थप अवसर पहिचान गर्न सकिन्छ।",
+   "data": {
+    "media": "scenes/analyst_magnifier",
+    "panel": {
+     "kind": "icons",
+     "title": "REVENUE ≠ PROFITABILITY",
+     "items": [
+      {
+       "art": "icons/pie_green",
+       "t": "Customer Profitability",
+       "s": 37,
+       "on": "Customer"
+      },
+      {
+       "art": "icons/gears",
+       "t": "Cost Optimization",
+       "s": 37,
+       "on": "Cost"
+      },
+      {
+       "art": "icons/donut_green",
+       "t": "Capital Allocation",
+       "s": 37,
+       "on": "Capital"
+      },
+      {
+       "art": "icons/calendar_check2",
+       "t": "Financial Planning",
+       "s": 37,
+       "on": "Planning"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s23",
+   "type": "card",
+   "transition": "none",
+   "narration": "यही हो Finance Transformation को वास्तविक उद्देश्य।",
+   "data": {
+    "media": "characters/owner_full_point_up",
+    "panel": {
+     "kind": "formula",
+     "dir": "col",
+     "title": "FINANCE TRANSFORMATION",
+     "tokens": [
+      {
+       "t": "ACCOUNTING AUTOMATION",
+       "s": 40
+      },
+      {
+       "t": "↓",
+       "s": 34
+      },
+      {
+       "t": "FINANCIAL INTELLIGENCE",
+       "s": 40
+      },
+      {
+       "t": "↓",
+       "s": 34
+      },
+      {
+       "t": "BETTER DECISIONS",
+       "s": 40,
+       "tone": "gold"
+      },
+      {
+       "t": "↓",
+       "s": 34
+      },
+      {
+       "t": "VALUE CREATION",
+       "s": 40,
+       "tone": "deep"
+      }
+     ],
+     "step": 7
+    }
+   }
+  },
+  {
+   "id": "s24",
+   "type": "card",
+   "transition": "none",
+   "narration": "Growth Grantha को दृष्टिकोणमा Accounting Automation भनेको कर्मचारी घटाउने माध्यम मात्र होइन, व्यवसायको Financial Intelligence र Decision-Making Capacity बढाउने रणनीति हो।",
+   "data": {
+    "media": "characters/owner_presenting",
+    "pill": "GROWTH GRANTHA VIEW",
+    "panel": {
+     "kind": "checklist",
+     "title": "ACCOUNTING AUTOMATION",
+     "tone": "deep",
+     "items": [
+      {
+       "t": "Headcount Reduction मात्र होइन",
+       "cross": true,
+       "on": "घटाउने"
+      },
+      {
+       "t": "Financial Intelligence ↑",
+       "on": "Intelligence"
+      },
+      {
+       "t": "Decision-Making Capacity ↑",
+       "on": "Decision"
+      }
+     ],
+     "button": {
+      "t": "= A STRATEGY",
+      "on": "रणनीति",
+      "tone": "gold"
+     }
+    }
+   }
+  },
+  {
+   "id": "s25",
+   "type": "card",
+   "transition": "none",
+   "narration": "यसको अर्थ Accountant को महत्व कम गर्नु होइन।",
+   "data": {
+    "media": "icons/shield_check",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "Accountant को महत्व",
+       "s": 69,
+       "on": "महत्व"
+      },
+      {
+       "t": "कम होइन।",
+       "s": 80,
+       "tone": "pos",
+       "on": "होइन"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s26",
+   "type": "card",
+   "transition": "none",
+   "narration": "बरु Accounting को बलियो आधारमा Finance Function लाई थप सक्षम बनाउनु हो।",
+   "data": {
+    "media": "icons/ledger_green",
+    "panel": {
+     "kind": "formula",
+     "dir": "col",
+     "title": "STRONG ACCOUNTING",
+     "tokens": [
+      {
+       "t": "Strategic Finance",
+       "s": 40,
+       "on": "बलियो",
+       "d": 18
+      },
+      {
+       "t": "Business Finance",
+       "s": 40,
+       "on": "बलियो",
+       "d": 10
+      },
+      {
+       "t": "Financial Analysis",
+       "s": 40,
+       "on": "बलियो",
+       "d": 2
+      },
+      {
+       "t": "ACCOUNTING (FOUNDATION)",
+       "s": 40,
+       "tone": "deep",
+       "pre": true
+      }
+     ],
+     "result": {
+      "t": "STRONGER FINANCE",
+      "on": "सक्षम",
+      "tone": "gold",
+      "s": 64
+     },
+     "step": 7
+    }
+   }
+  },
+  {
+   "id": "s27",
+   "type": "card",
+   "transition": "none",
+   "narration": "त्यसैले व्यवसायीले आफ्नो Finance Team लाई एउटा प्रश्न सोध्न आवश्यक छ।",
+   "data": {
+    "media": "characters/owner_question",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "ONE QUESTION",
+       "s": 78,
+       "tone": "deep",
+       "on": "प्रश्न"
+      },
+      {
+       "t": "FOR YOUR FINANCE TEAM",
+       "s": 57,
+       "on": "प्रश्न",
+       "d": 6
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s28",
+   "type": "card",
+   "transition": "none",
+   "narration": "तपाईंहरू मेरो व्यवसायको हिसाब मात्र राख्दै हुनुहुन्छ कि व्यवसायको आर्थिक मूल्य बढाउन पनि योगदान गरिरहनुभएको छ?",
+   "data": {
+    "media": "characters/owner_question",
+    "panel": {
+     "kind": "compare",
+     "title": "WHAT IS YOUR FINANCE TEAM CONTRIBUTING?",
+     "titleSize": 41,
+     "cols": [
+      {
+       "tag": "ONLY THIS?",
+       "tone": "neg",
+       "art": "icons/ledger_green",
+       "rows": [
+        {
+         "v": "हिसाब राख्ने",
+         "s": 51
+        }
+       ],
+       "on": "हिसाब"
+      },
+      {
+       "tag": "OR ALSO",
+       "tone": "pos",
+       "art": "icons/chart_arrow_bars",
+       "rows": [
+        {
+         "v": "मूल्य बढाउने",
+         "s": 51
+        }
+       ],
+       "on": "मूल्य"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s29",
+   "type": "card",
+   "transition": "none",
+   "narration": "किनकि एउटा सक्षम Finance Department ले व्यवसायको आर्थिक इतिहास मात्र लेख्दैन, आर्थिक भविष्य निर्माण गर्न पनि योगदान गर्छ।",
+   "data": {
+    "media": "scenes/business_growth",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "BEYOND RECORDING THE PAST.",
+       "s": 60,
+       "tone": "muted",
+       "on": "इतिहास"
+      },
+      {
+       "t": "SHAPING THE",
+       "s": 72,
+       "tone": "deep",
+       "on": "भविष्य"
+      },
+      {
+       "t": "FINANCIAL FUTURE.",
+       "s": 72,
+       "tone": "deep",
+       "on": "भविष्य",
+       "d": 6
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s30",
+   "type": "card",
+   "transition": "none",
+   "narration": "पैसा, व्यवसाय र लगानीको वास्तविक अर्थशास्त्र बुझ्न Growth Grantha लाई Follow गर्नुहोस्।",
+   "data": {
+    "media": "characters/owner_follow",
+    "stickers": [
+     {
+      "art": "icons/follow_button",
+      "side": "r",
+      "on": "Follow",
+      "w": 180
+     }
+    ],
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "पैसा • व्यवसाय • लगानी",
+       "s": 53,
+       "tone": "muted"
+      },
+      {
+       "t": "FOLLOW",
+       "s": 84,
+       "tone": "deep",
+       "on": "Follow"
+      },
+      {
+       "t": "GROWTH GRANTHA",
+       "s": 84,
+       "tone": "gold",
+       "on": "Follow",
+       "d": 6
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s31",
+   "type": "card",
+   "transition": "none",
+   "narration": "यस सम्बन्धी कुनै जिज्ञासा वा अनुभव छ भने Comment मा राख्नुहोस्।",
+   "data": {
+    "media": "icons/comment_bubble",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "जिज्ञासा वा अनुभव छ?",
+       "s": 67,
+       "on": "जिज्ञासा"
+      },
+      {
+       "t": "COMMENT गर्नुहोस्",
+       "s": 80,
+       "tone": "deep",
+       "on": "Comment"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s32",
+   "type": "card-outro",
+   "transition": "fade",
+   "narration": "Growth Grantha, Finance Beyond the Numbers.",
+   "data": {
+    "subtitles": false,
+    "hideWatermarkLast": 400,
+    "endAt": 80
+   }
+  }
+ ]
+}

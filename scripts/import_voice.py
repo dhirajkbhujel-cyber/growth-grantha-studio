@@ -54,6 +54,34 @@ def import_file(src: Path, dst: Path):
     print(f"  {src.name} -> {dst.relative_to(ROOT)} ({duration(dst):.2f}s)")
 
 
+def has_video(p: Path) -> bool:
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=codec_name,disposition",
+                        "-of", "json", str(p)], capture_output=True, text=True)
+    st = json.loads(r.stdout or "{}").get("streams", [])
+    return any(not x.get("disposition", {}).get("attached_pic") for x in st)
+
+
+def lead_silence(p: Path) -> float:
+    """seconds of silence at the very start (same threshold as TRIM)"""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(p), "-vn", "-af", "silencedetect=n=-45dB:d=0.08", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    starts = [float(l.split("silence_start:")[1]) for l in r.stderr.splitlines() if "silence_start:" in l]
+    ends = [float(l.split("silence_end:")[1].split("|")[0]) for l in r.stderr.splitlines() if "silence_end:" in l]
+    return max(0.0, ends[0] - 0.08) if starts and ends and starts[0] <= 0.05 else 0.0
+
+
+def import_presenter(src: Path, dst_dir: Path):
+    """Camera recording (face + voice): the voice is cut from it, and the picture is kept as presenter.mp4,
+    trimmed by the same leading silence so lips stay in sync with the voice track (theme "card")."""
+    lead = lead_silence(src)
+    ffmpeg("-ss", f"{lead:.3f}", "-i", str(src), "-vn", "-af", "highpass=f=70,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.15,areverse",
+           "-ac", "1", "-ar", "44100", "-c:a", "libmp3lame", "-q:a", "2", str(dst_dir / "voice" / "full.mp3"))
+    # 1080x1920 cover crop, 30 fps, no audio (voice plays from full.mp3)
+    ffmpeg("-ss", f"{lead:.3f}", "-i", str(src), "-an", "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(dst_dir / "presenter.mp4"))
+    print(f"  {src.name} -> voice/full.mp3 ({duration(dst_dir / 'voice' / 'full.mp3'):.2f}s) + presenter.mp4 (camera, trimmed {lead:.2f}s)")
+
+
 def find(base: Path, stem: str):
     return next((base / f"{stem}.{e}" for e in EXTS if (base / f"{stem}.{e}").exists()), None)
 
@@ -74,8 +102,13 @@ def main():
 
     single = Path(a.file).resolve() if a.file else find(pdir, "voiceover")
     if single:
-        print("Continuous voice-over:")
-        import_file(single, out / "voice" / "full.mp3")
+        (out / "presenter.mp4").unlink(missing_ok=True)
+        if has_video(single):
+            print("Camera recording (presenter + voice):")
+            import_presenter(single, out)
+        else:
+            print("Continuous voice-over:")
+            import_file(single, out / "voice" / "full.mp3")
     else:
         rec = pdir / "recordings"
         missing = [s["id"] for s in proj["scenes"] if not find(rec, s["id"])]
