@@ -22,6 +22,7 @@ fi
 PIP="python3 -m pip install -q"
 python3 -m pip install --help 2>/dev/null | grep -q -- --break-system-packages && PIP="$PIP --break-system-packages"
 $PIP numpy pillow   # music/SFX/texture generators
+[[ "${ASSETS:-0}" == "1" ]] && $PIP rembg onnxruntime   # "ai" cut-out mode for new asset sheets (ASSETS=1 npm run setup)
 
 [[ -d node_modules/remotion ]] || npm ci --no-audit --no-fund
 

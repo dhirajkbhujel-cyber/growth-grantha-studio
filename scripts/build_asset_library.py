@@ -191,6 +191,21 @@ BK_A = {
     'bk_network_people': (5, 280, 325, 505), 'bk_loan_desk': (335, 285, 650, 505), 'bk_balance_sheet_big': (30, 535, 305, 760),
     'bk_pillars_white': (390, 968, 740, 1195),
 }
+# Dell / working-capital sheets: entre_* = young entrepreneur in navy blazer (dark studio sheet -> 'ai' cut-out),
+# dl_* = illustrated scene panels, ph_* = realistic photos (kept whole), icons on a soft gradient ('ai').
+def grid(names, xs, ys):
+    return {n: (xs[i % len(xs)][0], ys[i // len(xs)][0], xs[i % len(xs)][1], ys[i // len(xs)][1]) for i, n in enumerate(names)}
+
+
+DL_CHAR = grid(['entre_wallet_empty', 'entre_thinking', 'entre_pointing', 'entre_phone_cheer', 'entre_handshake_supplier',
+                'entre_with_advisor'], [(0, 512), (512, 1024), (1024, 1536)], [(0, 512), (512, 1024)])
+DL_SCENE = grid(['dl_warehouse_cash_locked', 'dl_online_order', 'dl_assembly_line', 'dl_supplier_delivery', 'dl_shop_qr_payment',
+                 'dl_owner_cashflow_think'], [(3, 495), (520, 1015), (1041, 1529)], [(38, 495), (547, 1001)])
+DL_PHOTO = grid(['ph_pc_assembly_floor', 'ph_technician_pc', 'ph_warehouse_pcs', 'ph_shop_owner', 'ph_qr_payment_box',
+                 'ph_shop_handshake'], [(7, 509), (518, 1021), (1027, 1529)], [(7, 508), (516, 1016)])
+DL_ICON = grid(['desktop_pc_green', 'motherboard_ram', 'boxes_three', 'truck_green_box', 'invoice_green', 'calendar_check_gold',
+                'phone_bank_card', 'cash_npr_coins', 'invoice_customer_in', 'invoice_supplier_out', 'wallet_green_cash', 'cash_cycle_gold'],
+               [(0, 384), (384, 768), (768, 1152), (1152, 1536)], [(0, 341), (341, 683), (683, 1024)])
 SHEETS = {
     'characters.png': [('characters', CHAR)],
     'icons.png': [('icons', ICON)],
@@ -206,11 +221,15 @@ SHEETS = {
     'ff_panels.png': [('scenes', FF_PANEL)],
     'bank_b.png': [('scenes', BK_B)],
     'bank_a.png': [('scenes', BK_A)],
+    'dell_chars.png': [('characters', DL_CHAR)],
+    'dell_scenes.png': [('scenes', DL_SCENE)],
+    'dell_photos.png': [('scenes', DL_PHOTO)],
+    'dell_icons.png': [('icons', DL_ICON)],
 }
 # cut-out mode per sheet (default 'white'): 'near' = match the sheet's cream background, 'rect' = keep whole panel
 # per-asset override (cream objects that 'near' would eat)
 AMODE = {n: 'white' for n in ['receipt_percent', 'warning_notice', 'calendar_plain', 'phone_transfer', 'scale_green', 'invoice_doc', 'invoice_stack', 'report_chart', 'calendar_check2']}
-MODE = {'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
+MODE = {'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
 }
 
 

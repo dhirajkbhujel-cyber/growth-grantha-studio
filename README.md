@@ -79,6 +79,7 @@ A whole video is written in `project.json` with three scene types; every reveal 
 | `icons` | `items[{art, t, sub}]`, `cols`, `artH` |
 | `split` | `parts[{pct, label, tone}]`, `result{count|t, sub}` |
 | `bars` | proportional vertical bars `items[{label, value, text, tone}]`, `h`, `w`, `max` |
+| `timeline` | day axis `items[{pos, label, sub, up, tone, day}]` + `gap{from, to, label, tone, below}` (e.g. collect Day 15, pay Day 30) |
 | `people` | `count` (4.2 = 4 full + one 20% figure), `big`, `sub`, `bigCue` |
 
 Tones: `pos` (green), `neg` (red), `gold`, `deep`, `ink`, `muted`. Overlays: `badges[{t, sub, side: l|r, tone, light}]`,

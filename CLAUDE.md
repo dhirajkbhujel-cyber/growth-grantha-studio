@@ -82,6 +82,9 @@ Reuse the film kit; write only the new scenes. Don't re-explore the codebase, it
   Customer A in navy suit, Customer B in green apron, finance icons, small scenes). List: `public/art/lib/README.md`.
 - Use with `<Art name="characters/owner_thinking" h={300} float={3} />` (`src/components/Art.tsx`). Don't redraw these.
 - New sheets: `scripts/extract_assets.py` (auto cut-out + contact sheet) and named boxes in `scripts/build_asset_library.py`.
+  Cut-out modes: `white`, `near` (cream), `checker` (fake-transparency grid), `rect` (keep panel/photo whole),
+  `ai` (rembg isnet model, for dark/gradient studio backgrounds; `pip install rembg onnxruntime`, model from github).
+  `grid(names, xs, ys)` builds boxes for evenly laid-out sheets.
 - Green/gold documentary kit (palette, `F`, `Kicker`, `Box`, `Note`, `Pill`, `Icon`): exported from `src/scenes/ham/Scenes.tsx`;
   examples: `src/scenes/{poverty,econprofit,custprofit}/Scenes.tsx`.
 

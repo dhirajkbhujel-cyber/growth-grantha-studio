@@ -1258,5 +1258,125 @@
  "scenes/bk_pillars_white": [
   700,
   454
+ ],
+ "characters/entre_wallet_empty": [
+  379,
+  973
+ ],
+ "characters/entre_thinking": [
+  312,
+  978
+ ],
+ "characters/entre_pointing": [
+  567,
+  983
+ ],
+ "characters/entre_phone_cheer": [
+  390,
+  990
+ ],
+ "characters/entre_handshake_supplier": [
+  726,
+  987
+ ],
+ "characters/entre_with_advisor": [
+  772,
+  995
+ ],
+ "scenes/dl_warehouse_cash_locked": [
+  984,
+  914
+ ],
+ "scenes/dl_online_order": [
+  990,
+  914
+ ],
+ "scenes/dl_assembly_line": [
+  976,
+  914
+ ],
+ "scenes/dl_supplier_delivery": [
+  984,
+  908
+ ],
+ "scenes/dl_shop_qr_payment": [
+  990,
+  908
+ ],
+ "scenes/dl_owner_cashflow_think": [
+  976,
+  908
+ ],
+ "scenes/ph_pc_assembly_floor": [
+  1004,
+  1002
+ ],
+ "scenes/ph_technician_pc": [
+  1006,
+  1002
+ ],
+ "scenes/ph_warehouse_pcs": [
+  1004,
+  1002
+ ],
+ "scenes/ph_shop_owner": [
+  1004,
+  1000
+ ],
+ "scenes/ph_qr_payment_box": [
+  1006,
+  1000
+ ],
+ "scenes/ph_shop_handshake": [
+  1004,
+  1000
+ ],
+ "icons/desktop_pc_green": [
+  673,
+  513
+ ],
+ "icons/motherboard_ram": [
+  626,
+  548
+ ],
+ "icons/boxes_three": [
+  655,
+  545
+ ],
+ "icons/truck_green_box": [
+  702,
+  485
+ ],
+ "icons/invoice_green": [
+  506,
+  597
+ ],
+ "icons/calendar_check_gold": [
+  640,
+  565
+ ],
+ "icons/phone_bank_card": [
+  359,
+  607
+ ],
+ "icons/cash_npr_coins": [
+  737,
+  543
+ ],
+ "icons/invoice_customer_in": [
+  640,
+  578
+ ],
+ "icons/invoice_supplier_out": [
+  608,
+  571
+ ],
+ "icons/wallet_green_cash": [
+  592,
+  593
+ ],
+ "icons/cash_cycle_gold": [
+  611,
+  598
  ]
 }

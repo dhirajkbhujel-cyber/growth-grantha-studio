@@ -295,7 +295,7 @@ const Formula: React.FC<{p: P}> = ({p}) => {
       <div style={{display: 'flex', flexDirection: col ? 'column' : 'row', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center', gap: col ? 8 : 14}}>
         {toks.map((tk, i) => {
           const t = at(tk, i, 4, p.step ?? 8);
-          const op = ['+', '×', '=', '→', '↓', '÷', '-', '≠', 'vs'].includes(tk.t);
+          const op = ['+', '×', '=', '→', '↓', '÷', '-', '−', '≠', 'vs'].includes(tk.t);
           return (
             <Pop key={i} at={t}>
               {!op && <S name="tick" at={t} v={0.1} />}
@@ -525,7 +525,60 @@ const Bars: React.FC<{p: P}> = ({p}) => {
   );
 };
 
-const PANELS: Record<string, React.FC<{p: P}>> = {stat: Stat, compare: Compare, table: Table, checklist: Checklist, steps: Steps, formula: Formula, lines: Lines, text: TextP, icons: Icons, split: Split, people: People, bars: Bars};
+// horizontal day timeline: markers above/below the axis, an optional highlighted gap (e.g. collection -> supplier payment)
+const Timeline: React.FC<{p: P}> = ({p}) => {
+  const at = useCues();
+  const f = useCurrentFrame();
+  const items = p.items as Item[];
+  const lo = p.min ?? Math.min(0, ...items.map((it) => it.pos));
+  const hi = p.max ?? Math.max(...items.map((it) => it.pos));
+  const W = 720;
+  const H = p.h ?? 330;
+  const AY = H / 2;
+  const x = (d: number) => 20 + ((d - lo) / (hi - lo)) * (W - 40);
+  const t0 = at(p.axisCue ?? items[0], 0, 4, 0);
+  const g = ramp(f, t0, t0 + 18);
+  const gap = p.gap as Item | undefined;
+  const tg = gap ? at(gap, items.length, 8, 14) : 1e9;
+  const gg = ramp(f, tg, tg + 20);
+  return (
+    <div>
+      <Head p={p} at={at} />
+      <div style={{position: 'relative', width: W, height: H, margin: '0 auto'}}>
+        <div style={{position: 'absolute', left: 0, top: AY - 4, height: 8, width: W * g, background: CC.soft, borderRadius: 4}} />
+        {gap && f >= tg && (
+          <>
+            <S name="rise" at={tg} v={0.1} />
+            <div style={{position: 'absolute', left: x(gap.from), top: AY - 10, height: 20, width: (x(gap.to) - x(gap.from)) * gg, background: tone(gap.tone ?? 'gold'), borderRadius: 10, boxShadow: CC.shadow}} />
+            <div style={{position: 'absolute', left: x(gap.from), width: x(gap.to) - x(gap.from), top: AY + (gap.below ? 34 : -92), textAlign: 'center', opacity: gg}}>
+              <span style={{display: 'inline-block', background: tone(gap.tone ?? 'gold'), color: '#fff', borderRadius: 999, padding: '6px 20px', fontFamily: FONT, fontSize: gap.s ?? 40, fontWeight: 800, paddingTop: 10, whiteSpace: 'nowrap'}}>{gap.label}</span>
+            </div>
+          </>
+        )}
+        {items.map((it, i) => {
+          const t = at(it, i, 6, 12);
+          const e = ramp(f, t, t + 10);
+          const up = it.up ?? i % 2 === 0;
+          const c = tone(it.tone ?? 'deep');
+          return (
+            <div key={i} style={{opacity: f >= t ? 1 : 0}}>
+              <S name="pop" at={t} v={0.09} />
+              <div style={{position: 'absolute', left: x(it.pos) - 17, top: AY - 17, width: 34, height: 34, borderRadius: 17, background: c, border: '5px solid #fff', boxShadow: CC.shadow, transform: `scale(${0.4 + 0.6 * e})`, boxSizing: 'border-box'}} />
+              <div style={{position: 'absolute', left: x(it.pos) - 130, width: 260, textAlign: 'center', top: up ? AY - 168 : AY + 36, opacity: e, transform: `translateY(${(1 - e) * (up ? 14 : -14)}px)`}}>
+                {up && <Txt s={it.ss ?? 30} c={CC.muted} w={700}>{it.sub}</Txt>}
+                <Txt s={36} c={c} w={900}>{it.day ?? `DAY ${it.pos}`}</Txt>
+                <Txt s={it.s ?? 42} c={CC.ink} w={800} style={{lineHeight: 1.1}}>{it.label}</Txt>
+                {!up && <Txt s={it.ss ?? 28} c={CC.muted} w={700}>{it.sub}</Txt>}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
+const PANELS: Record<string, React.FC<{p: P}>> = {stat: Stat, compare: Compare, table: Table, checklist: Checklist, steps: Steps, formula: Formula, lines: Lines, text: TextP, icons: Icons, split: Split, people: People, bars: Bars, timeline: Timeline};
 
 const InfoCard: React.FC<{p: P}> = ({p}) => {
   const f = useCurrentFrame();

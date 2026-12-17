@@ -1,0 +1,1003 @@
+{
+ "slug": "dell-ccc",
+ "topic": "Dell_Cash_Conversion_Cycle",
+ "title": "Customer बाट पैसा पहिले, Supplier लाई पछि: Dell को −42 दिन",
+ "fps": 30,
+ "theme": "card",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 5.0,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.016
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "card-hook",
+   "transition": "none",
+   "narration": "Business गर्न आफ्नै पैसा लगानी गर्नुपर्छ भन्ने सोच्नुहुन्छ?",
+   "data": {
+    "pill": "GROWTH GRANTHA",
+    "media": "characters/entre_wallet_empty",
+    "fit": "contain",
+    "big": "BUSINESS =",
+    "bigSize": 120,
+    "bigCue": {
+     "on": "Business"
+    },
+    "small": "OWN CAPITAL?",
+    "smallSize": 96,
+    "smallCue": {
+     "on": "लगानी"
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "type": "card",
+   "transition": "fade",
+   "narration": "तर के तपाईंलाई थाहा छ, विश्वकै चर्चित Computer कम्पनी Dell ले Supplier लाई पैसा तिर्नुअघि नै Customer बाट पैसा उठाउने Business Model बनाएको थियो।",
+   "data": {
+    "media": "scenes/ph_pc_assembly_floor",
+    "pill": "CASE STUDY: DELL",
+    "panel": {
+     "kind": "text",
+     "title": "DELL को BUSINESS MODEL",
+     "titleCue": {
+      "on": "Dell"
+     },
+     "lines": [
+      {
+       "t": "COLLECT FROM CUSTOMERS",
+       "s": 62,
+       "tone": "pos",
+       "on": "Customer"
+      },
+      {
+       "t": "BEFORE",
+       "s": 52,
+       "tone": "gold",
+       "on": "Customer",
+       "d": 10
+      },
+      {
+       "t": "PAYING SUPPLIERS",
+       "s": 62,
+       "tone": "deep",
+       "on": "उठाउने"
+      }
+     ]
+    },
+    "badges": [
+     {
+      "t": "1st",
+      "sub": "CUSTOMER",
+      "side": "l",
+      "tone": "pos",
+      "on": "Customer"
+     },
+     {
+      "t": "2nd",
+      "sub": "SUPPLIER",
+      "side": "r",
+      "tone": "gold",
+      "on": "Supplier"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "type": "card",
+   "transition": "none",
+   "narration": "त्यो पनि औसतमा ४२ दिन अगाडि!",
+   "data": {
+    "media": "icons/calendar_check_gold",
+    "fit": "contain",
+    "panel": {
+     "kind": "stat",
+     "label": "औसतमा",
+     "count": 42,
+     "suffix": " DAYS",
+     "size": 150,
+     "tone": "pos",
+     "on": "४२",
+     "sub": "EARLIER!",
+     "impact": true,
+     "note": "कम्पनी-स्तरको औसत; हरेक कारोबारको भुक्तानी शर्त होइन"
+    },
+    "arrows": [
+     {
+      "dir": "up",
+      "side": "r",
+      "tone": "pos",
+      "on": "अगाडि"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "type": "card",
+   "transition": "none",
+   "narration": "आखिर कसरी सम्भव भयो यो?",
+   "data": {
+    "media": "characters/entre_thinking",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "कसरी सम्भव भयो?",
+       "s": 80,
+       "tone": "deep",
+       "on": "कसरी"
+      },
+      {
+       "t": "HOW?",
+       "s": 110,
+       "tone": "gold",
+       "on": "सम्भव"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s05",
+   "type": "card",
+   "transition": "none",
+   "narration": "यसको रहस्य लुकेको छ — Working Capital Management मा।",
+   "data": {
+    "media": "scenes/dl_owner_cashflow_think",
+    "panel": {
+     "kind": "icons",
+     "title": "WORKING CAPITAL MANAGEMENT",
+     "titleSize": 46,
+     "titleCue": {
+      "on": "Working"
+     },
+     "cols": 4,
+     "artH": 110,
+     "items": [
+      {
+       "art": "icons/boxes_three",
+       "t": "Inventory",
+       "s": 30,
+       "on": "Working"
+      },
+      {
+       "art": "icons/invoice_customer_in",
+       "t": "Receivable",
+       "s": 30,
+       "on": "Capital"
+      },
+      {
+       "art": "icons/invoice_supplier_out",
+       "t": "Payable",
+       "s": 30,
+       "on": "Management"
+      },
+      {
+       "art": "icons/cash_cycle_gold",
+       "t": "Cash",
+       "s": 30,
+       "on": "Management",
+       "d": 8
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s06",
+   "type": "card",
+   "transition": "none",
+   "narration": "सन् २००७ मा Dell को Annual Revenue ५७.४२ Billion Dollar थियो। तर यसको Business Model को एउटा विशेषता थियो — Negative Cash Conversion Cycle.",
+   "data": {
+    "media": "scenes/ph_technician_pc",
+    "pill": "DELL FY2007",
+    "panel": {
+     "kind": "table",
+     "title": "DELL FY2007",
+     "rows": [
+      {
+       "l": "Revenue",
+       "v": "$57.42 Billion",
+       "on": "Revenue"
+      },
+      {
+       "l": "Operating Cash Flow",
+       "v": "$3.97 Billion",
+       "on": "Billion",
+       "d": 14
+      },
+      {
+       "l": "Cash Conversion Cycle",
+       "v": "−42 Days",
+       "tone": "pos",
+       "on": "Negative"
+      }
+     ],
+     "note": "स्रोत: Dell Inc. FY2007 Form 10-K (वर्ष समाप्त: 2 Feb 2007)"
+    }
+   }
+  },
+  {
+   "id": "s07",
+   "type": "card",
+   "transition": "none",
+   "narration": "सामान्य Business ले पहिला सामान किन्छ, Stock मा राख्छ, अनि Customer खोजेर बेच्छ।",
+   "data": {
+    "media": "scenes/dl_warehouse_cash_locked",
+    "pill": "TRADITIONAL BUSINESS",
+    "panel": {
+     "kind": "formula",
+     "dir": "col",
+     "title": "सामान्य Business",
+     "tokens": [
+      {
+       "t": "Purchase (किन्ने)",
+       "on": "किन्छ"
+      },
+      {
+       "t": "↓",
+       "on": "किन्छ",
+       "d": 6
+      },
+      {
+       "t": "Stock (राख्ने)",
+       "on": "Stock"
+      },
+      {
+       "t": "↓",
+       "on": "Stock",
+       "d": 6
+      },
+      {
+       "t": "Sales (बेच्ने)",
+       "on": "बेच्छ"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s08",
+   "type": "card",
+   "transition": "none",
+   "narration": "यसरी लामो समयसम्म पैसा Inventory र Receivable मा Block भएर बस्छ।",
+   "data": {
+    "media": "scenes/warehouse",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "Inventory + Receivable",
+       "s": 58,
+       "tone": "ink",
+       "on": "Inventory"
+      },
+      {
+       "t": "CASH BLOCKED",
+       "s": 96,
+       "tone": "neg",
+       "on": "Block"
+      }
+     ]
+    },
+    "arrows": [
+     {
+      "dir": "down",
+      "side": "r",
+      "tone": "neg",
+      "on": "Block",
+      "y": 520
+     }
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर Dell ले फरक Strategy अपनायो।",
+   "data": {
+    "media": "characters/entre_pointing",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "DELL:",
+       "s": 64,
+       "tone": "deep",
+       "on": "Dell"
+      },
+      {
+       "t": "DIFFERENT STRATEGY",
+       "s": 78,
+       "tone": "pos",
+       "on": "फरक"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s10",
+   "type": "card",
+   "transition": "none",
+   "narration": "पहिला Customer बाट Order लिने, त्यसपछि आवश्यकताअनुसार Computer Assemble गर्ने र Delivery गर्ने।",
+   "data": {
+    "media": "scenes/dl_online_order",
+    "pill": "DELL MODEL",
+    "panel": {
+     "kind": "formula",
+     "dir": "col",
+     "title": "पहिले Order, अनि मात्र Computer",
+     "titleSize": 46,
+     "tokens": [
+      {
+       "t": "Customer Order",
+       "tone": "pos",
+       "on": "Order"
+      },
+      {
+       "t": "↓",
+       "on": "Order",
+       "d": 8
+      },
+      {
+       "t": "Assembly",
+       "on": "Assemble"
+      },
+      {
+       "t": "↓",
+       "on": "Assemble",
+       "d": 8
+      },
+      {
+       "t": "Delivery",
+       "on": "Delivery"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s11",
+   "type": "card",
+   "transition": "none",
+   "narration": "यसलाई भनिन्छ — Build-to-Order Model.",
+   "data": {
+    "media": "scenes/dl_assembly_line",
+    "panel": {
+     "kind": "compare",
+     "cols": [
+      {
+       "tag": "Traditional",
+       "tone": "neg",
+       "rows": [
+        {
+         "l": "Model",
+         "v": "Make-to-Stock",
+         "s": 40
+        },
+        {
+         "l": "Inventory",
+         "v": "धेरै"
+        },
+        {
+         "l": "Cash",
+         "v": "Blocked",
+         "tone": "neg"
+        }
+       ],
+       "pre": true
+      },
+      {
+       "tag": "Dell",
+       "tone": "pos",
+       "rows": [
+        {
+         "l": "Model",
+         "v": "Build-to-Order",
+         "s": 40
+        },
+        {
+         "l": "Inventory",
+         "v": "कम"
+        },
+        {
+         "l": "Cash",
+         "v": "Free",
+         "tone": "pos"
+        }
+       ],
+       "on": "Build"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s12",
+   "type": "card",
+   "transition": "none",
+   "narration": "सन् २००७ को Financial Report अनुसार Dell को Inventory Days जम्मा ५ दिन, Receivable Days ३१ दिन र Supplier लाई Payment गर्ने अवधि ७८ दिन थियो।",
+   "data": {
+    "media": "scenes/ph_warehouse_pcs",
+    "pill": "DELL FY2007",
+    "panel": {
+     "kind": "table",
+     "title": "FINANCIAL REPORT 2007",
+     "rows": [
+      {
+       "l": "Inventory Days (DIO)",
+       "v": "5",
+       "on": "५"
+      },
+      {
+       "l": "Receivable Days (DSO)",
+       "v": "31",
+       "on": "३१"
+      },
+      {
+       "l": "Payable Days (DPO)",
+       "v": "78",
+       "tone": "gold",
+       "on": "७८"
+      }
+     ],
+     "note": "Dell को DSO मा in-transit shipment समायोजन समावेश; स्रोत: Dell Inc. FY2007 Form 10-K (वर्ष समाप्त: 2 Feb 2007)",
+     "noteY": 1560
+    }
+   }
+  },
+  {
+   "id": "s13",
+   "type": "card",
+   "transition": "none",
+   "narration": "अर्थात् ५ जोड ३१, घटाउ ७८।",
+   "data": {
+    "media": "icons/calendar_check_gold",
+    "fit": "contain",
+    "panel": {
+     "kind": "formula",
+     "title": "CCC = DIO + DSO − DPO",
+     "titleSize": 48,
+     "tokens": [
+      {
+       "t": "5",
+       "on": "५",
+       "s": 84
+      },
+      {
+       "t": "+",
+       "on": "जोड",
+       "s": 80
+      },
+      {
+       "t": "31",
+       "on": "३१",
+       "s": 84
+      },
+      {
+       "t": "−",
+       "on": "घटाउ",
+       "s": 80
+      },
+      {
+       "t": "78",
+       "tone": "gold",
+       "on": "७८",
+       "s": 84
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s14",
+   "type": "card",
+   "transition": "none",
+   "narration": "Cash Conversion Cycle — Minus ४२ दिन।",
+   "data": {
+    "media": "icons/cash_cycle_gold",
+    "fit": "contain",
+    "panel": {
+     "kind": "timeline",
+     "title": "CASH CONVERSION CYCLE = −42 DAYS",
+     "titleSize": 44,
+     "titleCue": {
+      "on": "Minus"
+     },
+     "h": 400,
+     "items": [
+      {
+       "pos": 0,
+       "label": "Stock आयो",
+       "tone": "deep",
+       "up": true
+      },
+      {
+       "pos": 5,
+       "label": "बिक्री",
+       "up": false,
+       "tone": "deep"
+      },
+      {
+       "pos": 36,
+       "label": "Cash आयो",
+       "tone": "pos",
+       "up": true
+      },
+      {
+       "pos": 78,
+       "label": "Supplier भुक्तानी",
+       "up": true,
+       "tone": "gold"
+      }
+     ],
+     "gap": {
+      "from": 36,
+      "to": 78,
+      "label": "42 DAYS",
+      "tone": "pos",
+      "on": "४२",
+      "below": true
+     },
+     "note": "Dell को औसत अनुपातबाट बनाइएको चित्रण"
+    }
+   }
+  },
+  {
+   "id": "s15",
+   "type": "card",
+   "transition": "fade",
+   "narration": "अब एउटा सरल उदाहरणबाट बुझौँ।",
+   "data": {
+    "media": "scenes/ph_shop_owner",
+    "pill": "उदाहरण",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "PRACTICAL",
+       "s": 72,
+       "tone": "deep",
+       "on": "सरल"
+      },
+      {
+       "t": "BUSINESS EXAMPLE",
+       "s": 72,
+       "tone": "pos",
+       "on": "उदाहरण"
+      }
+     ],
+     "note": "काल्पनिक उदाहरण; Dell को तथ्यांक होइन"
+    }
+   }
+  },
+  {
+   "id": "s16",
+   "type": "card",
+   "transition": "none",
+   "narration": "मानौँ, तपाईंले Supplier बाट ८० हजार रुपैयाँको सामान ३० दिनको Credit मा किन्नुभयो।",
+   "data": {
+    "media": "scenes/dl_supplier_delivery",
+    "pill": "DAY 0",
+    "panel": {
+     "kind": "table",
+     "title": "DAY 0: सामान खरिद",
+     "rows": [
+      {
+       "l": "Purchase",
+       "v": "Rs. 80,000",
+       "on": "८०"
+      },
+      {
+       "l": "Supplier Credit",
+       "v": "30 Days",
+       "tone": "gold",
+       "on": "३०"
+      },
+      {
+       "l": "Cash Outflow",
+       "v": "Rs. 0",
+       "tone": "pos",
+       "on": "किन्नुभयो"
+      }
+     ],
+     "note": "काल्पनिक उदाहरण; Dell को तथ्यांक होइन"
+    }
+   }
+  },
+  {
+   "id": "s17",
+   "type": "card",
+   "transition": "none",
+   "narration": "त्यो सामान पाँचौँ दिनमा एक लाख रुपैयाँमा बेच्नुभयो र पन्ध्रौँ दिनमा Customer बाट Payment प्राप्त गर्नुभयो।",
+   "data": {
+    "media": "scenes/dl_shop_qr_payment",
+    "panel": {
+     "kind": "table",
+     "title": "बिक्री र असुली",
+     "rows": [
+      {
+       "l": "DAY 5: Sales",
+       "v": "Rs. 1,00,000",
+       "on": "पाँचौँ"
+      },
+      {
+       "l": "DAY 15: Collection",
+       "v": "Rs. 1,00,000",
+       "tone": "pos",
+       "on": "पन्ध्रौँ"
+      }
+     ]
+    },
+    "badges": [
+     {
+      "t": "+1 लाख",
+      "sub": "Cash In",
+      "side": "r",
+      "tone": "pos",
+      "on": "प्राप्त"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s18",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर Supplier लाई Payment गर्न अझै १५ दिन बाँकी छ।",
+   "data": {
+    "media": "scenes/ph_qr_payment_box",
+    "panel": {
+     "kind": "timeline",
+     "title": "30 दिनको TIMELINE",
+     "h": 400,
+     "items": [
+      {
+       "pos": 0,
+       "label": "Purchase",
+       "tone": "deep",
+       "pre": true,
+       "up": true
+      },
+      {
+       "pos": 5,
+       "label": "Sales",
+       "up": false,
+       "tone": "deep",
+       "pre": true
+      },
+      {
+       "pos": 15,
+       "label": "Collection",
+       "tone": "pos",
+       "pre": true,
+       "up": true
+      },
+      {
+       "pos": 30,
+       "label": "Supplier Payment",
+       "up": true,
+       "tone": "gold",
+       "on": "Supplier"
+      }
+     ],
+     "gap": {
+      "from": 15,
+      "to": 30,
+      "label": "15 दिन बाँकी",
+      "tone": "gold",
+      "on": "१५",
+      "below": true
+     }
+    }
+   }
+  },
+  {
+   "id": "s19",
+   "type": "card",
+   "transition": "none",
+   "narration": "यसरी सामानको लागत तिर्नुअघि नै Customer बाट पैसा प्राप्त गर्न सक्नुभयो।",
+   "data": {
+    "media": "characters/entre_phone_cheer",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "CASH FLOW ADVANTAGE: 15 DAYS",
+     "titleSize": 44,
+     "rows": [
+      {
+       "l": "Cash Inflow (Day 15)",
+       "v": "Rs. 1,00,000",
+       "tone": "pos",
+       "on": "Customer"
+      },
+      {
+       "l": "Cash Outflow (Day 30)",
+       "v": "Rs. 80,000",
+       "tone": "neg",
+       "on": "पैसा"
+      }
+     ],
+     "foot": {
+      "l": "Gross Profit",
+      "v": "Rs. 20,000",
+      "on": "सक्नुभयो"
+     },
+     "note": "Gross Profit: operating खर्च र कर घटाउनुअघि; काल्पनिक उदाहरण; Dell को तथ्यांक होइन",
+     "noteY": 1560
+    }
+   }
+  },
+  {
+   "id": "s20",
+   "type": "card",
+   "transition": "none",
+   "narration": "यसले Business मा Working Capital को आवश्यकता र Financing Cost कम गर्न सहयोग गर्छ।",
+   "data": {
+    "media": "characters/entre_pointing",
+    "fit": "contain",
+    "panel": {
+     "kind": "checklist",
+     "title": "फाइदा",
+     "items": [
+      {
+       "t": "Lower Working Capital Requirement",
+       "on": "Working"
+      },
+      {
+       "t": "Lower Financing Cost",
+       "on": "Financing"
+      },
+      {
+       "t": "Better Cash Flow",
+       "on": "सहयोग"
+      }
+     ]
+    },
+    "arrows": [
+     {
+      "dir": "down",
+      "side": "r",
+      "tone": "pos",
+      "on": "कम"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s21",
+   "type": "card",
+   "transition": "fade",
+   "narration": "यही Strategy आफ्नो Business मा लागू गर्न तीनवटा कुरामा ध्यान दिनुहोस्।",
+   "data": {
+    "media": "characters/entre_with_advisor",
+    "fit": "contain",
+    "panel": {
+     "kind": "stat",
+     "count": 3,
+     "size": 170,
+     "tone": "gold",
+     "on": "तीनवटा",
+     "label": "आफ्नो Business मा",
+     "sub": "WORKING CAPITAL STRATEGIES"
+    }
+   }
+  },
+  {
+   "id": "s22",
+   "type": "card",
+   "transition": "none",
+   "narration": "पहिलो — अनावश्यक Inventory कम गर्ने।",
+   "data": {
+    "media": "icons/boxes_three",
+    "fit": "contain",
+    "panel": {
+     "kind": "steps",
+     "title": "3 STRATEGIES",
+     "items": [
+      {
+       "t": "OPTIMIZE INVENTORY",
+       "s": 52,
+       "on": "Inventory"
+      }
+     ],
+     "sub": "अनावश्यक Inventory कम"
+    },
+    "say": []
+   }
+  },
+  {
+   "id": "s23",
+   "type": "card",
+   "transition": "none",
+   "narration": "दोस्रो — Customer बाट सकेसम्म छिटो Payment प्राप्त गर्ने।",
+   "data": {
+    "media": "icons/phone_bank_card",
+    "fit": "contain",
+    "panel": {
+     "kind": "steps",
+     "title": "3 STRATEGIES",
+     "keep": true,
+     "titleCue": {
+      "pre": true
+     },
+     "items": [
+      {
+       "t": "OPTIMIZE INVENTORY",
+       "s": 52,
+       "pre": true
+      },
+      {
+       "t": "COLLECT FASTER",
+       "s": 52,
+       "on": "छिटो"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s24",
+   "type": "card",
+   "transition": "none",
+   "narration": "र तेस्रो — Supplier सँग उपयुक्त Credit Period Negotiate गर्ने।",
+   "data": {
+    "media": "scenes/ph_shop_handshake",
+    "panel": {
+     "kind": "steps",
+     "title": "3 STRATEGIES",
+     "keep": true,
+     "titleCue": {
+      "pre": true
+     },
+     "items": [
+      {
+       "t": "OPTIMIZE INVENTORY",
+       "s": 52,
+       "pre": true
+      },
+      {
+       "t": "COLLECT FASTER",
+       "s": 52,
+       "pre": true
+      },
+      {
+       "t": "NEGOTIATE SUPPLIER CREDIT",
+       "s": 50,
+       "on": "Credit"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s25",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर याद राख्नुहोस्, Customer बाट प्राप्त भएको सबै पैसा तपाईंको Profit होइन।",
+   "data": {
+    "media": "icons/cash_npr_coins",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "CASH RECEIVED ≠ PROFIT",
+     "titleSize": 50,
+     "rows": [
+      {
+       "l": "Cash Received",
+       "v": "Rs. 1,00,000",
+       "tone": "pos",
+       "on": "प्राप्त"
+      },
+      {
+       "l": "Supplier Payment",
+       "v": "− Rs. 80,000",
+       "tone": "neg",
+       "on": "सबै"
+      },
+      {
+       "l": "Operating खर्च",
+       "v": "− Rs. 12,000",
+       "tone": "neg",
+       "on": "तपाईंको"
+      }
+     ],
+     "foot": {
+      "l": "Profit (कर अघि)",
+      "v": "Rs. 8,000",
+      "on": "होइन"
+     },
+     "note": "काल्पनिक उदाहरण; खर्च र Profit अंक उदाहरणका लागि मात्र"
+    }
+   }
+  },
+  {
+   "id": "s26",
+   "type": "card",
+   "transition": "none",
+   "narration": "राम्रो Business Model ले Profit मात्र कमाउँदैन, Cash Flow पनि Manage गर्छ।",
+   "data": {
+    "media": "scenes/dl_owner_cashflow_think",
+    "panel": {
+     "kind": "checklist",
+     "title": "राम्रो BUSINESS MODEL",
+     "items": [
+      {
+       "t": "Profit कमाउँछ",
+       "on": "Profit"
+      },
+      {
+       "t": "Cash Flow Manage गर्छ",
+       "on": "Cash"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s27",
+   "type": "card",
+   "transition": "none",
+   "narration": "अनि तपाईंको Business को Cash Conversion Cycle चाहिँ कति छ?",
+   "data": {
+    "media": "characters/entre_pointing",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "WHAT IS YOUR",
+       "s": 64,
+       "tone": "ink",
+       "on": "तपाईंको"
+      },
+      {
+       "t": "CASH CONVERSION CYCLE?",
+       "s": 66,
+       "tone": "pos",
+       "on": "Cash"
+      },
+      {
+       "t": "Comment मा लेख्नुहोस्",
+       "s": 44,
+       "tone": "gold",
+       "on": "कति"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s28",
+   "type": "card-outro",
+   "transition": "fade",
+   "narration": "Growth Grantha — Finance Beyond the Numbers.",
+   "data": {
+    "line": "FINANCE BEYOND THE NUMBERS",
+    "subtitles": false
+   }
+  }
+ ]
+}
