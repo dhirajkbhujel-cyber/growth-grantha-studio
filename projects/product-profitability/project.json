@@ -1,0 +1,655 @@
+{
+ "slug": "product-profitability",
+ "topic": "Product_Profitability",
+ "title": "कम बेचेर धेरै Profit? Product Profitability",
+ "fps": 30,
+ "theme": "card",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 5.0,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.016
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "card-hook",
+   "transition": "none",
+   "narration": "Business मा कहिलेकाहीँ सामान कम बेचेर पनि धेरै Profit कमाउन सकिन्छ।",
+   "data": {
+    "pill": "GROWTH GRANTHA",
+    "media": "scenes/lg_exec_relaxed_growth",
+    "big": "LOWER SALES",
+    "bigSize": 120,
+    "bigTone": "#FF8A80",
+    "bigCue": {
+     "on": "कम"
+    },
+    "small": "HIGHER PROFIT?",
+    "smallSize": 100,
+    "smallCue": {
+     "on": "Profit"
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "type": "card",
+   "transition": "fade",
+   "narration": "अचम्म लाग्यो?",
+   "data": {
+    "media": "characters/toyowner_box_puzzled",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "अचम्म लाग्यो?",
+       "s": 90,
+       "tone": "deep",
+       "pre": true
+      },
+      {
+       "t": "?",
+       "s": 150,
+       "tone": "gold",
+       "on": "लाग्यो"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s03",
+   "type": "card",
+   "transition": "none",
+   "narration": "हामी Business बढाउन नयाँ-नयाँ Product थप्छौँ, धेरै Stock राख्छौँ र Sales बढाउने प्रयास गर्छौँ।",
+   "data": {
+    "media": "scenes/ph_toy_store_shelves",
+    "pill": "हाम्रो सोच",
+    "panel": {
+     "kind": "icons",
+     "title": "BUSINESS बढाउन...",
+     "cols": 3,
+     "artH": 130,
+     "items": [
+      {
+       "art": "icons/brick_toy_box",
+       "t": "More Products",
+       "s": 34,
+       "on": "Product"
+      },
+      {
+       "art": "icons/pallet_boxes",
+       "t": "More Inventory",
+       "s": 34,
+       "on": "Stock"
+      },
+      {
+       "art": "icons/toy_basket",
+       "t": "More Sales",
+       "s": 34,
+       "on": "Sales"
+      }
+     ]
+    },
+    "arrows": [
+     {
+      "dir": "up",
+      "side": "r",
+      "tone": "pos",
+      "on": "Sales"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर हामीले थपेको प्रत्येक Product ले Profit पनि थपिरहेको छ त?",
+   "data": {
+    "media": "icons/scale_brick_coins",
+    "fit": "contain",
+    "panel": {
+     "kind": "formula",
+     "dir": "col",
+     "tokens": [
+      {
+       "t": "MORE PRODUCTS",
+       "s": 64,
+       "on": "Product"
+      },
+      {
+       "t": "≠",
+       "s": 90,
+       "tone": "neg",
+       "on": "Profit"
+      },
+      {
+       "t": "MORE PROFIT",
+       "s": 64,
+       "tone": "pos",
+       "on": "Profit",
+       "d": 6
+      }
+     ]
+    },
+    "badges": [
+     {
+      "t": "+",
+      "sub": "PROFIT",
+      "side": "l",
+      "tone": "pos",
+      "on": "प्रत्येक"
+     },
+     {
+      "t": "−",
+      "sub": "LOSS",
+      "side": "r",
+      "tone": "neg",
+      "on": "थपिरहेको"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "type": "card",
+   "transition": "none",
+   "narration": "यही विषयमा एउटा रोचक कुरा छ।",
+   "data": {
+    "media": "scenes/ph_hands_bricks",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "एउटा रोचक कुरा...",
+       "s": 80,
+       "tone": "gold",
+       "on": "रोचक"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s06",
+   "type": "card",
+   "transition": "fade",
+   "narration": "हामीले सानैदेखि चिनेको खेलौना बनाउने कम्पनी LEGO एक समय ठूलो आर्थिक संकटमा परेको थियो।",
+   "data": {
+    "media": "scenes/ph_child_parent_bricks",
+    "mediaNext": {
+     "media": "scenes/lg_exec_worried_warehouse",
+     "on": "LEGO"
+    },
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "LEGO",
+       "s": 110,
+       "tone": "deep",
+       "on": "LEGO"
+      },
+      {
+       "t": "FINANCIAL CRISIS",
+       "s": 76,
+       "tone": "neg",
+       "on": "संकट"
+      }
+     ],
+     "note": "तस्बिरहरू चित्रण मात्र (illustrative), वास्तविक ऐतिहासिक फोटो होइनन्"
+    },
+    "arrows": [
+     {
+      "dir": "down",
+      "side": "r",
+      "tone": "neg",
+      "on": "संकट"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "type": "card",
+   "transition": "none",
+   "narration": "सन् २००४ मा झन्डै २ Billion Danish Krone घाटामा रहेको यो कम्पनीले एक वर्षपछि नै ५०५ Million Danish Krone नाफा कमायो।",
+   "data": {
+    "media": "icons/chart_down_red",
+    "fit": "contain",
+    "mediaNext": {
+     "media": "icons/chart_up_green",
+     "fit": "contain",
+     "on": "५०५"
+    },
+    "pill": "NET PROFIT / LOSS",
+    "panel": {
+     "kind": "bars",
+     "title": "NET PROFIT (DKK)",
+     "h": 360,
+     "w": 200,
+     "items": [
+      {
+       "label": "2004",
+       "value": -1931,
+       "text": "−1,931 Million",
+       "on": "घाटा"
+      },
+      {
+       "label": "2005",
+       "value": 505,
+       "text": "+505 Million",
+       "on": "५०५"
+      }
+     ],
+     "note": "स्रोत: LEGO Group Annual Report 2005"
+    }
+   }
+  },
+  {
+   "id": "s08",
+   "type": "card",
+   "transition": "none",
+   "narration": "जबकि यसको Revenue करिब १२ प्रतिशत मात्र बढेको थियो।",
+   "data": {
+    "media": "icons/report_pie_bars",
+    "fit": "contain",
+    "panel": {
+     "kind": "bars",
+     "title": "REVENUE (comparable, DKK)",
+     "titleSize": 46,
+     "h": 300,
+     "w": 200,
+     "items": [
+      {
+       "label": "2004",
+       "value": 6315,
+       "text": "6.315 Bn",
+       "tone": "muted",
+       "pre": true
+      },
+      {
+       "label": "2005",
+       "value": 7050,
+       "text": "7.050 Bn",
+       "tone": "deep",
+       "on": "Revenue"
+      }
+     ],
+     "note": "Revenue Growth: +11.64%  |  स्रोत: LEGO Group Annual Report 2005"
+    },
+    "badges": [
+     {
+      "t": "+11.6%",
+      "sub": "REVENUE",
+      "side": "r",
+      "tone": "gold",
+      "on": "१२",
+      "s": 40
+     }
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "type": "card",
+   "transition": "none",
+   "narration": "LEGO ले आफ्नो Core Business मा पुनः ध्यान दियो, खर्च व्यवस्थापन गर्‍यो र आफ्नो मुख्य Business सँग मेल नखाने केही व्यवसायहरू बेच्यो।",
+   "data": {
+    "media": "scenes/lg_exec_meeting",
+    "mediaNext": {
+     "media": "scenes/lg_exec_sorting_boxes",
+     "on": "मेल"
+    },
+    "panel": {
+     "kind": "steps",
+     "title": "TURNAROUND",
+     "items": [
+      {
+       "t": "Core Business Focus",
+       "on": "Core"
+      },
+      {
+       "t": "Cost Management",
+       "on": "खर्च"
+      },
+      {
+       "t": "Non-core Business बेच्यो",
+       "on": "मेल"
+      }
+     ],
+     "note": "नाफा सुधारमा Restructuring, Impairment परिवर्तन र Discontinued Operations को पनि भूमिका थियो"
+    }
+   }
+  },
+  {
+   "id": "s10",
+   "type": "card",
+   "transition": "fade",
+   "narration": "अब यही कुरा तपाईंको Business सँग जोडेर हेरौँ।",
+   "data": {
+    "media": "scenes/ph_owner_reviewing_docs",
+    "pill": "तपाईंको BUSINESS",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "तपाईंको Business मा?",
+       "s": 78,
+       "tone": "deep",
+       "on": "तपाईंको"
+      }
+     ],
+     "note": "काल्पनिक उदाहरण; LEGO को Product तथ्यांक होइन"
+    }
+   }
+  },
+  {
+   "id": "s11",
+   "type": "card",
+   "transition": "none",
+   "narration": "मानौँ, तपाईंले कुनै एउटा Product वर्षमा ४ लाख रुपैयाँको बेच्नुहुन्छ।",
+   "data": {
+    "media": "icons/brick_toy_box",
+    "fit": "contain",
+    "panel": {
+     "kind": "stat",
+     "label": "ANNUAL SALES",
+     "prefix": "Rs. ",
+     "count": 400000,
+     "ind": true,
+     "size": 120,
+     "tone": "deep",
+     "on": "४"
+    }
+   }
+  },
+  {
+   "id": "s12",
+   "type": "card",
+   "transition": "none",
+   "narration": "त्यसको Variable Cost साढे ३ लाख रुपैयाँ छ।",
+   "data": {
+    "media": "icons/calculator_navy",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "PRODUCT P&L",
+     "rows": [
+      {
+       "l": "Sales",
+       "v": "Rs. 4,00,000",
+       "pre": true
+      },
+      {
+       "l": "Variable Cost",
+       "v": "− Rs. 3,50,000",
+       "tone": "neg",
+       "on": "Variable"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s13",
+   "type": "card",
+   "transition": "none",
+   "narration": "झट्ट हेर्दा ५० हजार रुपैयाँ कमाएको देखियो।",
+   "data": {
+    "media": "characters/toyowner_calculator",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "PRODUCT P&L",
+     "keep": true,
+     "titleCue": {
+      "pre": true
+     },
+     "rows": [
+      {
+       "l": "Sales",
+       "v": "Rs. 4,00,000",
+       "pre": true
+      },
+      {
+       "l": "Variable Cost",
+       "v": "− Rs. 3,50,000",
+       "tone": "neg",
+       "pre": true
+      }
+     ],
+     "foot": {
+      "l": "Contribution",
+      "v": "Rs. 50,000",
+      "on": "५०",
+      "tone": "pos"
+     },
+     "note": "Contribution = Sales − Variable Cost (Net Profit होइन)"
+    }
+   }
+  },
+  {
+   "id": "s14",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर त्यही Product सञ्चालन गर्न थप एक लाख २० हजार रुपैयाँ खर्च भइरहेको छ भने?",
+   "data": {
+    "media": "characters/toyowner_report",
+    "fit": "contain",
+    "panel": {
+     "kind": "stat",
+     "label": "ADDITIONAL PRODUCT-SPECIFIC COST",
+     "prefix": "− Rs. ",
+     "count": 120000,
+     "ind": true,
+     "size": 104,
+     "tone": "neg",
+     "on": "लाख",
+     "note": "यो Product हटाउँदा यी खर्च पूरै हट्ने (avoidable) मानिएको",
+     "sub": "Storage • Marketing • Maintenance",
+     "subCue": {
+      "on": "खर्च"
+     }
+    }
+   }
+  },
+  {
+   "id": "s15",
+   "type": "card",
+   "transition": "none",
+   "narration": "वास्तवमा त्यो Product ले तपाईंलाई ७० हजार रुपैयाँ घाटा गराइरहेको छ।",
+   "data": {
+    "media": "icons/chart_down_red",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "PRODUCT PROFITABILITY",
+     "rows": [
+      {
+       "l": "Revenue",
+       "v": "Rs. 4,00,000",
+       "pre": true
+      },
+      {
+       "l": "Variable Cost",
+       "v": "− Rs. 3,50,000",
+       "tone": "neg",
+       "pre": true
+      },
+      {
+       "l": "Contribution",
+       "v": "Rs. 50,000",
+       "tone": "pos",
+       "pre": true
+      },
+      {
+       "l": "Avoidable Specific Cost",
+       "v": "− Rs. 1,20,000",
+       "tone": "neg",
+       "on": "वास्तवमा"
+      }
+     ],
+     "foot": {
+      "l": "PRODUCT LOSS",
+      "v": "− Rs. 70,000",
+      "on": "७०"
+     },
+     "note": "काल्पनिक उदाहरण; LEGO को Product तथ्यांक होइन"
+    }
+   }
+  },
+  {
+   "id": "s16",
+   "type": "card",
+   "transition": "none",
+   "narration": "यदि त्यो Product हटाउँदा सम्बन्धित खर्च पनि हट्छ भने, तपाईंको Sales चार लाखले घट्छ, तर Profit ७० हजारले बढ्छ।",
+   "data": {
+    "media": "characters/toyowner_shelf",
+    "fit": "contain",
+    "mediaNext": {
+     "media": "characters/toyowner_pointing",
+     "fit": "contain",
+     "on": "Profit"
+    },
+    "pill": "PRODUCT हटाउँदा",
+    "panel": {
+     "kind": "compare",
+     "cols": [
+      {
+       "tag": "SALES",
+       "tone": "neg",
+       "rows": [
+        {
+         "l": "↓ घट्छ",
+         "v": "Rs. 4,00,000",
+         "s": 54,
+         "tone": "neg"
+        }
+       ],
+       "on": "Sales"
+      },
+      {
+       "tag": "PROFIT",
+       "tone": "pos",
+       "rows": [
+        {
+         "l": "↑ बढ्छ",
+         "v": "Rs. 70,000",
+         "s": 54,
+         "tone": "pos"
+        }
+       ],
+       "on": "Profit"
+      }
+     ]
+    },
+    "arrows": [
+     {
+      "dir": "up",
+      "side": "r",
+      "tone": "pos",
+      "on": "बढ्छ"
+     }
+    ],
+    "badges": []
+   }
+  },
+  {
+   "id": "s17",
+   "type": "card",
+   "transition": "none",
+   "narration": "Finance मा यसलाई Product Profitability र Relevant Cost Analysis मार्फत बुझ्न सकिन्छ।",
+   "data": {
+    "media": "scenes/ph_owner_with_accountant",
+    "panel": {
+     "kind": "table",
+     "title": "RELEVANT COST ANALYSIS",
+     "titleSize": 48,
+     "titleCue": {
+      "on": "Relevant"
+     },
+     "rows": [
+      {
+       "l": "Lost Contribution",
+       "v": "− Rs. 50,000",
+       "tone": "neg",
+       "on": "Product"
+      },
+      {
+       "l": "Avoidable Cost Saved",
+       "v": "+ Rs. 1,20,000",
+       "tone": "pos",
+       "on": "Profitability"
+      }
+     ],
+     "foot": {
+      "l": "Profit Improvement",
+      "v": "+ Rs. 70,000",
+      "on": "Analysis",
+      "tone": "pos"
+     },
+     "note": "मानिएको: अरू Product को बिक्रीमा असर छैन, सबै specific खर्च avoidable; साझा Fixed Overhead बाँडेर मात्र निर्णय नगर्नुहोस्",
+     "noteY": 1560
+    }
+   }
+  },
+  {
+   "id": "s18",
+   "type": "card",
+   "transition": "none",
+   "narration": "त्यसैले कहिलेकाहीँ Business बढाउनु भनेको नयाँ कुरा थप्नु मात्र होइन, सही समयमा अनावश्यक कुरा हटाउनु पनि हो।",
+   "data": {
+    "media": "icons/scissors_ribbon",
+    "fit": "contain",
+    "mediaNext": {
+     "media": "scenes/lg_exec_relaxed_growth",
+     "on": "हटाउनु"
+    },
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "GROW SMARTER.",
+       "s": 96,
+       "tone": "pos",
+       "on": "सही"
+      },
+      {
+       "t": "NOT JUST BIGGER.",
+       "s": 80,
+       "tone": "deep",
+       "on": "हटाउनु"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s19",
+   "type": "card-outro",
+   "transition": "fade",
+   "narration": "Growth Grantha — Finance Beyond the Numbers.",
+   "data": {
+    "line": "FINANCE BEYOND THE NUMBERS",
+    "subtitles": false
+   }
+  }
+ ]
+}

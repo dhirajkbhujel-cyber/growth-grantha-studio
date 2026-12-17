@@ -9,6 +9,7 @@ In a scene: `import {Art} from '../../components/Art';` then `<Art name="charact
 The art has a light 3D style; it sits well on the dark green Growth Grantha background (`src/scenes/ham/Scenes.tsx` kit).
 
 ## characters
+- Toy-shop owner (dhaka topi, beard, navy blazer; mode "ai"): `toyowner_box_puzzled`, `toyowner_report`, `toyowner_calculator`, `toyowner_shelf`, `toyowner_pointing`; child: `kid_brick_house`
 - Young entrepreneur, navy blazer (Dell/working-capital sheet, mode "ai"): `entre_wallet_empty`, `entre_thinking`, `entre_pointing`, `entre_phone_cheer`, `entre_handshake_supplier` (with topi shopkeeper/supplier), `entre_with_advisor` (woman in green blazer + sari)
 
 Cast: `owner_*` = business owner (cardboard-box head, dark green suit, gold tie); `custA_*` = Customer A / corporate buyer (navy suit, glasses); `custB_*` = Customer B / small shopkeeper (green cap and apron). Real-estate set: `landowner_*` (Nepali topi, daura), `engineer`, `banker`, `shopkeeper`, `investor`, `family`, and owner interaction scenes (`owner_pay_landowner`, `owner_magnify_land`, ...). Wealth-creation set: `ramesh_*` = Ramesh, box-head in everyday clothes (green shirt), from struggling with bills to a small repair shop with his family. Digital-lending set: `owner_phone_tap`, `owner_question`, `owner_follow` ..., `ramesh_loan_*` (office worker, tie and backpack), `suresh_*` (brown sweater), `banker_desk`, `doctor`, `family_hospital`; `scenes/*` from loan_panels.png are whole rounded panels.
@@ -102,6 +103,7 @@ Cast: `owner_*` = business owner (cardboard-box head, dark green suit, gold tie)
 
 
 ## icons
+- Toy bricks / product profitability (mode "ai"): `bricks_pile`, `brick_toy_box`, `pallet_boxes`, `toy_factory`, `toy_basket`, `cash_green_coins`, `calculator_navy`, `report_pie_bars`, `chart_down_red`, `chart_up_green`, `scissors_ribbon`, `scale_brick_coins`
 - Working capital (mode "ai"): `desktop_pc_green`, `motherboard_ram`, `boxes_three`, `truck_green_box`, `invoice_green`, `calendar_check_gold`, `phone_bank_card`, `cash_npr_coins`, `invoice_customer_in`, `invoice_supplier_out`, `wallet_green_cash`, `cash_cycle_gold`
 - `box_closed`, `box_open`, `box_checked`, `boxes_stack`, `box_invoices`, `box_coins`, `box_invoice_coins`, `boxes_pallet2`, `invoice_doc`, `invoice_stack`, `ledger_green`, `calculator_cream`, `checklist_clip`, `bank_label`, `coins_rupee`, `cash_stacks`, `money_bag_rupee`, `rupee_cycle`, `chart_arrow_bars`, `chart_line_bars`, `pie_green`, `donut_green`, `erp_laptop`, `cloud_network`, `gears`, `sync_arrows`, `padlock`, `shield_check`, `question_gold`, `target_arrow`, `report_chart`, `calendar_check2`, `magnifier_gold`
 
@@ -231,6 +233,7 @@ Finance and business icons (3D, gold/green).
 
 
 ## scenes
+- Toy-company story (illustrative, kept whole): `lg_child_brick_house`, `lg_exec_worried_warehouse`, `lg_brick_machine_line`, `lg_exec_meeting`, `lg_exec_sorting_boxes`, `lg_exec_relaxed_growth`; photos: `ph_child_parent_bricks`, `ph_hands_bricks`, `ph_brick_factory`, `ph_toy_store_shelves`, `ph_owner_reviewing_docs`, `ph_owner_with_accountant`
 - Working capital panels (kept whole): `dl_warehouse_cash_locked`, `dl_online_order`, `dl_assembly_line`, `dl_supplier_delivery`, `dl_shop_qr_payment`, `dl_owner_cashflow_think`
 - Realistic photos (kept whole): `ph_pc_assembly_floor`, `ph_technician_pc`, `ph_warehouse_pcs`, `ph_shop_owner` (topi, Boudha view), `ph_qr_payment_box`, `ph_shop_handshake`
 - Bank / credit creation (fake-checker sheets, mode "checker"): `bk_bank_money`, `bk_nrb`, `bk_deposit_vs_currency`, `bk_question_bank`, `bk_credit_network`, `bk_loan_application`, `bk_loan_approved_phone`, `bk_printer_zero`, `bk_balance_sheet`, `bk_nepal_sectors`, `bk_repay_balances`, `bk_regulation`, `bk_money_vs_wealth`, `bk_productive`, `bk_bubble`, `bk_withdraw_queue`, `bk_bank_run`, `bk_pillars`, `bk_money_to_gold`, `bk_banks_growth`, `bk_printer_phone`, `bk_bubble_cracked`, `bk_liquidity_alarm`, `bk_money_neq_farm`, `bk_cash_queue`, `bk_teller_cash`, `bk_nepal_map_green`, `bk_network_people`, `bk_loan_desk`, `bk_balance_sheet_big`, `bk_pillars_white`

@@ -490,10 +490,57 @@ const People: React.FC<{p: P}> = ({p}) => {
 };
 
 /** proportional vertical bars: items [{label, value, text, tone}], h (px of the tallest), max */
+/** bars with negative values: common zero baseline, losses hang below it (true scale) */
+const SignedBars: React.FC<{p: P}> = ({p}) => {
+  const at = useCues();
+  const f = useCurrentFrame();
+  const items = p.items as Item[];
+  const pos = Math.max(0, ...items.map((it) => it.value));
+  const neg = Math.max(0, ...items.map((it) => -it.value));
+  const H = p.h ?? 380;
+  const k = H / (pos + neg);
+  const top = pos * k + 60;
+  const W = p.w ?? 190;
+  const gapX = 120;
+  const tw = items.length * W + (items.length - 1) * gapX;
+  return (
+    <div>
+      <Head p={p} at={at} />
+      <div style={{position: 'relative', width: tw, height: H + 130, margin: '0 auto'}}>
+        <div style={{position: 'absolute', left: -30, width: tw + 60, top, height: 4, background: CC.ink, opacity: 0.55, borderRadius: 2}} />
+        <div style={{position: 'absolute', left: -30 - 70, top: top - 20, width: 60, textAlign: 'right'}}>
+          <Txt s={28} c={CC.muted} w={700}>0</Txt>
+        </div>
+        {items.map((it, i) => {
+          const t = at(it, i, 6, 14);
+          const g = ramp(f, t, t + 24);
+          const h = Math.max(4, Math.abs(it.value) * k * g);
+          const up = it.value >= 0;
+          const c = tone(it.tone ?? (up ? 'pos' : 'neg'));
+          const x = i * (W + gapX);
+          return (
+            <div key={i} style={{opacity: f >= t ? 1 : 0}}>
+              <S name="rise" at={t} v={0.08} />
+              <div style={{position: 'absolute', left: x, width: W, top: up ? top - h : top + 4, height: h, background: c, borderRadius: up ? '16px 16px 4px 4px' : '4px 4px 16px 16px', boxShadow: CC.shadow}} />
+              <div style={{position: 'absolute', left: x - 60, width: W + 120, textAlign: 'center', top: up ? top - h - 62 : top + h + 12, opacity: g}}>
+                <Txt s={it.s ?? 46} c={c} style={{whiteSpace: 'nowrap'}}>{it.text}</Txt>
+              </div>
+              <div style={{position: 'absolute', left: x - 40, width: W + 80, textAlign: 'center', top: up ? top + 14 : top - 52}}>
+                <Txt s={34} c={CC.muted} w={800}>{it.label}</Txt>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
 const Bars: React.FC<{p: P}> = ({p}) => {
   const at = useCues();
   const f = useCurrentFrame();
   const items = p.items as Item[];
+  if (items.some((it) => it.value < 0)) return <SignedBars p={p} />;
   const max = p.max ?? Math.max(...items.map((it) => it.value));
   const H = p.h ?? 360;
   return (

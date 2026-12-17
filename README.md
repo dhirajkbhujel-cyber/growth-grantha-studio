@@ -78,13 +78,14 @@ A whole video is written in `project.json` with three scene types; every reveal 
 | `text` | `lines[{t, s, tone, strike}]` |
 | `icons` | `items[{art, t, sub}]`, `cols`, `artH` |
 | `split` | `parts[{pct, label, tone}]`, `result{count|t, sub}` |
-| `bars` | proportional vertical bars `items[{label, value, text, tone}]`, `h`, `w`, `max` |
+| `bars` | proportional vertical bars `items[{label, value, text, tone}]`, `h`, `w`, `max`; a negative value draws a common zero baseline (loss below, profit above) |
 | `timeline` | day axis `items[{pos, label, sub, up, tone, day}]` + `gap{from, to, label, tone, below}` (e.g. collect Day 15, pay Day 30) |
 | `people` | `count` (4.2 = 4 full + one 20% figure), `big`, `sub`, `bigCue` |
 
 Tones: `pos` (green), `neg` (red), `gold`, `deep`, `ink`, `muted`. Overlays: `badges[{t, sub, side: l|r, tone, light}]`,
 `arrows[{dir: up|down, side, tone}]`, `stickers[{art, side, w}]`, `say[{t, s, tone}]` (big words, e.g. over `stage: full`).
 
+Second picture in one scene: `data.mediaNext: {media, fit, on}` crossfades on a spoken word.
 Media fit: scene art fills the card (cover); for cut-out art set `"cardFit": "contain"` (project) or `data.fit` (scene).
 
 **Presenter video:** put your phone recording (vertical, face + voice) at `projects/<slug>/voiceover.mp4` (or `.mov`).

@@ -66,7 +66,7 @@ Reuse the film kit; write only the new scenes. Don't re-explore the codebase, it
   red/green arrows and round badges beside the card, dark-green hook screen, brand outro + `EndCard`.
 - Build videos from project.json alone with the generic types `card-hook`, `card`, `card-outro` (`src/scenes/card/Scenes.tsx`,
   stage/captions in `src/components/card/kit.tsx`). Panel kinds: stat, compare, table, checklist, steps, formula, lines,
-  text, icons, split, people; overlays: pill, badges, arrows, stickers, say. Field reference: README "Card style".
+  text, icons, split, people, bars (negatives OK), timeline; `data.mediaNext` = second picture on a word; overlays: pill, badges, arrows, stickers, say. Field reference: README "Card style".
   Full example: `projects/finance-function-card/project.json`. Write a custom TSX scene only for something the kinds can't show.
 - Presenter: if the user uploads a **camera recording** (`projects/<slug>/voiceover.mp4|mov` with picture), `import_voice.py`
   takes the voice from it and keeps the picture as `presenter.mp4` (same trim, lips in sync); the media card then shows the
@@ -84,7 +84,7 @@ Reuse the film kit; write only the new scenes. Don't re-explore the codebase, it
 - New sheets: `scripts/extract_assets.py` (auto cut-out + contact sheet) and named boxes in `scripts/build_asset_library.py`.
   Cut-out modes: `white`, `near` (cream), `checker` (fake-transparency grid), `rect` (keep panel/photo whole),
   `ai` (rembg isnet model, for dark/gradient studio backgrounds; `pip install rembg onnxruntime`, model from github).
-  `grid(names, xs, ys)` builds boxes for evenly laid-out sheets.
+  `grid(names, xs, ys)` builds boxes for evenly laid-out sheets; `python3 scripts/build_asset_library.py <sheet.png>...` rebuilds only those.
 - Green/gold documentary kit (palette, `F`, `Kicker`, `Box`, `Note`, `Pill`, `Icon`): exported from `src/scenes/ham/Scenes.tsx`;
   examples: `src/scenes/{poverty,econprofit,custprofit}/Scenes.tsx`.
 

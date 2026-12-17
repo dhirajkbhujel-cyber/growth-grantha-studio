@@ -4,6 +4,7 @@
 
   python3 scripts/build_asset_library.py
 
+Pass sheet file names to rebuild only those (e.g. `lego_icons.png`).
 Reads the original sheets from public/art/lib/_sheets (copy a new sheet there first, then add its boxes to SHEETS).
 Boxes are (x0, y0, x1, y1) in sheet pixels.
 """
@@ -206,6 +207,17 @@ DL_PHOTO = grid(['ph_pc_assembly_floor', 'ph_technician_pc', 'ph_warehouse_pcs',
 DL_ICON = grid(['desktop_pc_green', 'motherboard_ram', 'boxes_three', 'truck_green_box', 'invoice_green', 'calendar_check_gold',
                 'phone_bank_card', 'cash_npr_coins', 'invoice_customer_in', 'invoice_supplier_out', 'wallet_green_cash', 'cash_cycle_gold'],
                [(0, 384), (384, 768), (768, 1152), (1152, 1536)], [(0, 341), (341, 683), (683, 1024)])
+# Product-profitability (toy bricks) sheets: toyowner_* = Nepali toy-shop owner (dhaka topi, navy blazer, 'ai' cut-out),
+# lg_* = cinematic illustrative scenes (toy company turnaround), ph_* realistic photos; icons on a colourful gradient ('ai').
+LG_ICON = grid(['bricks_pile', 'brick_toy_box', 'pallet_boxes', 'toy_factory', 'toy_basket', 'cash_green_coins', 'calculator_navy',
+                'report_pie_bars', 'chart_down_red', 'chart_up_green', 'scissors_ribbon', 'scale_brick_coins'],
+               [(0, 384), (384, 768), (768, 1152), (1152, 1536)], [(0, 341), (341, 683), (683, 1024)])
+LG_CHAR = grid(['kid_brick_house', 'toyowner_box_puzzled', 'toyowner_report', 'toyowner_calculator', 'toyowner_shelf',
+                'toyowner_pointing'], [(0, 512), (512, 1024), (1024, 1536)], [(0, 512), (512, 1024)])
+LG_PHOTO_A = grid(['ph_child_parent_bricks', 'ph_hands_bricks', 'ph_brick_factory', 'ph_toy_store_shelves', 'ph_owner_reviewing_docs',
+                   'ph_owner_with_accountant'], [(5, 509), (516, 1021), (1028, 1532)], [(5, 506), (514, 1019)])
+LG_PHOTO_B = grid(['lg_child_brick_house', 'lg_exec_worried_warehouse', 'lg_brick_machine_line', 'lg_exec_meeting',
+                   'lg_exec_sorting_boxes', 'lg_exec_relaxed_growth'], [(8, 502), (521, 1016), (1035, 1529)], [(7, 503), (520, 1016)])
 SHEETS = {
     'characters.png': [('characters', CHAR)],
     'icons.png': [('icons', ICON)],
@@ -225,17 +237,26 @@ SHEETS = {
     'dell_scenes.png': [('scenes', DL_SCENE)],
     'dell_photos.png': [('scenes', DL_PHOTO)],
     'dell_icons.png': [('icons', DL_ICON)],
+    'lego_icons.png': [('icons', LG_ICON)],
+    'lego_chars.png': [('characters', LG_CHAR)],
+    'lego_photos_a.png': [('scenes', LG_PHOTO_A)],
+    'lego_photos_b.png': [('scenes', LG_PHOTO_B)],
 }
 # cut-out mode per sheet (default 'white'): 'near' = match the sheet's cream background, 'rect' = keep whole panel
 # per-asset override (cream objects that 'near' would eat)
 AMODE = {n: 'white' for n in ['receipt_percent', 'warning_notice', 'calendar_plain', 'phone_transfer', 'scale_green', 'invoice_doc', 'invoice_stack', 'report_chart', 'calendar_check2']}
-MODE = {'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
+MODE = {'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
 }
 
 
 def main():
     manifest = {}
+    only = sys.argv[1:]
+    old = json.loads((OUT / 'manifest.json').read_text()) if only and (OUT / 'manifest.json').exists() else {}
+    manifest.update(old)
     for sheet, groups in SHEETS.items():
+        if only and sheet not in only:
+            continue
         src = Image.open(OUT / '_sheets' / sheet).convert('RGB')
         for kind, boxes in groups:
             (OUT / kind).mkdir(parents=True, exist_ok=True)

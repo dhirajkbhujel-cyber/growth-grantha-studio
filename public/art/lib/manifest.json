@@ -1378,5 +1378,125 @@
  "icons/cash_cycle_gold": [
   611,
   598
+ ],
+ "icons/bricks_pile": [
+  644,
+  564
+ ],
+ "icons/brick_toy_box": [
+  651,
+  551
+ ],
+ "icons/pallet_boxes": [
+  671,
+  552
+ ],
+ "icons/toy_factory": [
+  722,
+  589
+ ],
+ "icons/toy_basket": [
+  659,
+  629
+ ],
+ "icons/cash_green_coins": [
+  670,
+  512
+ ],
+ "icons/calculator_navy": [
+  594,
+  582
+ ],
+ "icons/report_pie_bars": [
+  559,
+  601
+ ],
+ "icons/chart_down_red": [
+  623,
+  541
+ ],
+ "icons/chart_up_green": [
+  610,
+  535
+ ],
+ "icons/scissors_ribbon": [
+  768,
+  509
+ ],
+ "icons/scale_brick_coins": [
+  729,
+  575
+ ],
+ "characters/kid_brick_house": [
+  439,
+  969
+ ],
+ "characters/toyowner_box_puzzled": [
+  558,
+  989
+ ],
+ "characters/toyowner_report": [
+  456,
+  976
+ ],
+ "characters/toyowner_calculator": [
+  430,
+  1012
+ ],
+ "characters/toyowner_shelf": [
+  835,
+  1000
+ ],
+ "characters/toyowner_pointing": [
+  560,
+  1014
+ ],
+ "scenes/ph_child_parent_bricks": [
+  1008,
+  1002
+ ],
+ "scenes/ph_hands_bricks": [
+  1010,
+  1002
+ ],
+ "scenes/ph_brick_factory": [
+  1008,
+  1002
+ ],
+ "scenes/ph_toy_store_shelves": [
+  1008,
+  1010
+ ],
+ "scenes/ph_owner_reviewing_docs": [
+  1010,
+  1010
+ ],
+ "scenes/ph_owner_with_accountant": [
+  1008,
+  1010
+ ],
+ "scenes/lg_child_brick_house": [
+  988,
+  992
+ ],
+ "scenes/lg_exec_worried_warehouse": [
+  990,
+  992
+ ],
+ "scenes/lg_brick_machine_line": [
+  988,
+  992
+ ],
+ "scenes/lg_exec_meeting": [
+  988,
+  992
+ ],
+ "scenes/lg_exec_sorting_boxes": [
+  990,
+  992
+ ],
+ "scenes/lg_exec_relaxed_growth": [
+  988,
+  992
  ]
 }

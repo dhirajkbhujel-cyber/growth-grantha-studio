@@ -112,7 +112,8 @@ const mediaList = (scenes: TimelineScene[], hasPresenter: boolean, fitAll?: stri
     const m = s.data?.media as string | undefined;
     if (m) {
       const it = {m, fit: (s.data?.fit as string) ?? fitAll};
-      if (!hasPresenter) last = it;
+      const nx = s.data?.mediaNext as {media: string; fit?: string} | undefined;
+      if (!hasPresenter) last = nx ? {m: nx.media, fit: nx.fit ?? fitAll} : it;
       return it;
     }
     return hasPresenter ? {m: null} : last;
@@ -132,9 +133,19 @@ export const CardStage: React.FC = () => {
   const p = prev ? ramp(f, cur.from - 4, cur.from - 4 + T) : 1;
   const rect = mix(RECTS[prev ? stageOf(prev) : stageOf(cur)] ?? RECTS.card, RECTS[stageOf(cur)] ?? RECTS.card, p);
   const mCur = medias[idx] ?? {m: null};
-  const mPrev = prev ? medias[idx - 1] ?? {m: null} : mCur;
+  const pn = prev?.data?.mediaNext as {media: string; fit?: string} | undefined;
+  const mPrev = prev ? (pn ? {m: pn.media, fit: pn.fit ?? tl.cardFit ?? undefined} : medias[idx - 1] ?? {m: null}) : mCur;
   const mp = mPrev.m === mCur.m ? 1 : ramp(f, cur.from - 2, cur.from + 8);
   const full = rect.w > 900;
+  // data.mediaNext {media, fit, on, n}: crossfade to a second picture on a spoken word inside the scene
+  const nx = cur.data?.mediaNext as {media: string; fit?: string; on?: string; n?: number} | undefined;
+  let nxAt = 1e9;
+  if (nx) {
+    let k = 0;
+    const w = cur.words.find((x) => x.text.replace(/[,।!?:;]+$/u, '').startsWith(nx.on ?? '') && ++k === (nx.n ?? 1));
+    nxAt = cur.from + (w ? Math.round((w.startMs / 1000) * 30) : Math.round(cur.durationInFrames / 2)) - 4;
+  }
+  const np = nx ? ramp(f, nxAt, nxAt + 10) : 0;
   if (rect.o <= 0.01) return null;
   return (
     <AbsoluteFill>
@@ -159,6 +170,11 @@ export const CardStage: React.FC = () => {
         <AbsoluteFill style={{opacity: mp}}>
           <MediaFill media={mCur.m} fit={mCur.fit} presenter={tl.presenter} />
         </AbsoluteFill>
+        {nx && np > 0 && (
+          <AbsoluteFill style={{opacity: np}}>
+            <MediaFill media={nx.media} fit={nx.fit} presenter={tl.presenter} />
+          </AbsoluteFill>
+        )}
         {/* caption scrim */}
         <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0) 62%, rgba(0,0,0,0.42) 100%)'}} />
       </div>
