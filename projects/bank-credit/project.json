@@ -1,0 +1,675 @@
+{
+ "slug": "bank-credit",
+ "topic": "Bank_Credit_Creation",
+ "title": "के बैंकले पैसा सिर्जना गर्छ?",
+ "fps": 30,
+ "theme": "card",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 5.0,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.016
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "card-hook",
+   "transition": "none",
+   "narration": "के बैंकहरू आफैँले पैसा सिर्जना गर्न सक्छन्?",
+   "data": {
+    "pill": "GROWTH GRANTHA",
+    "media": "scenes/bk_bank_money",
+    "big": "CAN BANKS",
+    "bigSize": 130,
+    "bigCue": {
+     "on": "बैंकहरू"
+    },
+    "small": "CREATE MONEY?",
+    "smallSize": 88,
+    "smallCue": {
+     "on": "सिर्जना"
+    }
+   }
+  },
+  {
+   "id": "s02",
+   "type": "card",
+   "transition": "fade",
+   "narration": "नत्र सोच्नुहोस् त, नेपाल राष्ट्र बैंकले जारी गरेको Currency in Circulation करिब 9 खर्ब रुपैयाँ मात्रै छ।",
+   "data": {
+    "media": "scenes/bk_nrb",
+    "panel": {
+     "kind": "stat",
+     "label": "CURRENCY IN CIRCULATION",
+     "value": "करिब रु. 9 खर्ब",
+     "size": 104,
+     "on": "करिब",
+     "sub": "नोट र सिक्का (Physical Currency)",
+     "note": "स्रोत: नेपाल राष्ट्र बैंक, कात्तिक मसान्त 2083 (mid-Nov 2026)"
+    }
+   }
+  },
+  {
+   "id": "s03",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर नेपालका बैंक तथा वित्तीय संस्थाहरूमा 84 खर्ब 82 अर्ब रुपैयाँ Deposit छ।",
+   "data": {
+    "media": "scenes/bk_banks_growth",
+    "panel": {
+     "kind": "bars",
+     "keep": false,
+     "title": "PHYSICAL CURRENCY vs BANK DEPOSIT",
+     "titleSize": 44,
+     "titleCue": {
+      "pre": false
+     },
+     "h": 340,
+     "items": [
+      {
+       "label": "Physical Currency",
+       "value": 9.0,
+       "text": "≈ 9 खर्ब",
+       "tone": "muted",
+       "pre": false
+      },
+      {
+       "label": "Bank Deposit",
+       "value": 84.82,
+       "text": "84.82 खर्ब",
+       "tone": "deep",
+       "pre": false,
+       "on": "84"
+      }
+     ],
+     "note": "स्रोत: नेपाल राष्ट्र बैंक प्रारम्भिक तथ्यांक, 2026 Dec 12"
+    }
+   }
+  },
+  {
+   "id": "s04",
+   "type": "card",
+   "transition": "none",
+   "narration": "अर्थात् Physical Currency भन्दा Bank Deposit झन्डै साढे 9 गुणा बढी छ।",
+   "data": {
+    "media": "scenes/bk_banks_growth",
+    "badges": [
+     {
+      "t": "9.4×",
+      "sub": "गुणा",
+      "side": "r",
+      "tone": "gold",
+      "on": "साढे"
+     }
+    ],
+    "panel": {
+     "kind": "bars",
+     "keep": true,
+     "title": "DEPOSIT ≈ 9.4 × CURRENCY",
+     "titleSize": 44,
+     "titleCue": {
+      "on": "गुणा"
+     },
+     "h": 340,
+     "items": [
+      {
+       "label": "Physical Currency",
+       "value": 9.0,
+       "text": "≈ 9 खर्ब",
+       "tone": "muted",
+       "pre": true
+      },
+      {
+       "label": "Bank Deposit",
+       "value": 84.82,
+       "text": "84.82 खर्ब",
+       "tone": "deep",
+       "pre": true
+      }
+     ],
+     "note": "स्रोत: नेपाल राष्ट्र बैंक प्रारम्भिक तथ्यांक, 2026 Dec 12"
+    }
+   }
+  },
+  {
+   "id": "s05",
+   "type": "card",
+   "transition": "none",
+   "narration": "आखिर यति धेरै पैसा कहाँबाट आयो?",
+   "data": {
+    "media": "scenes/bk_question_bank",
+    "badges": [
+     {
+      "t": "?",
+      "s": 90,
+      "side": "l",
+      "tone": "neg",
+      "on": "आखिर"
+     }
+    ],
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "WHERE DID THE",
+       "s": 64,
+       "tone": "ink",
+       "on": "आखिर"
+      },
+      {
+       "t": "MONEY COME FROM?",
+       "s": 76,
+       "tone": "deep",
+       "on": "कहाँबाट"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s06",
+   "type": "card",
+   "transition": "none",
+   "narration": "यसको रहस्य लुकेको छ — Credit Creation मा।",
+   "data": {
+    "media": "scenes/bk_credit_network",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "यसको रहस्य",
+       "s": 54,
+       "tone": "muted",
+       "on": "रहस्य"
+      },
+      {
+       "t": "CREDIT CREATION",
+       "s": 96,
+       "tone": "deep",
+       "on": "Credit",
+       "impact": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s07",
+   "type": "card",
+   "transition": "none",
+   "narration": "मानौँ, तपाईं बैंकमा एक करोड रुपैयाँ Loan लिन जानुभयो।",
+   "data": {
+    "media": "scenes/bk_loan_application",
+    "pill": "EXAMPLE",
+    "panel": {
+     "kind": "stat",
+     "label": "LOAN APPLICATION",
+     "value": "NPR 1,00,00,000",
+     "size": 96,
+     "on": "करोड",
+     "sub": "एक करोड रुपैयाँ Loan",
+     "subCue": {
+      "on": "Loan"
+     }
+    }
+   }
+  },
+  {
+   "id": "s08",
+   "type": "card",
+   "transition": "none",
+   "narration": "बैंकले Loan Approve गरेर तपाईंको Account मा एक करोड रुपैयाँ जम्मा गरिदियो।",
+   "data": {
+    "media": "scenes/bk_loan_approved_phone",
+    "arrows": [
+     {
+      "dir": "up",
+      "side": "r",
+      "tone": "pos",
+      "on": "जम्मा"
+     }
+    ],
+    "panel": {
+     "kind": "stat",
+     "pill": "LOAN APPROVED",
+     "label": "ACCOUNT BALANCE",
+     "prefix": "+NPR ",
+     "count": 10000000,
+     "ind": true,
+     "size": 86,
+     "on": "जम्मा",
+     "valueTone": "pos",
+     "sub": "0 → 1 करोड"
+    }
+   }
+  },
+  {
+   "id": "s09",
+   "type": "card",
+   "transition": "none",
+   "narration": "यसका लागि नेपाल राष्ट्र बैंकले नयाँ एक करोड रुपैयाँको नोट छाप्नुपरेन।",
+   "data": {
+    "media": "scenes/bk_printer_zero",
+    "panel": {
+     "kind": "compare",
+     "title": "NO NEW NOTES PRINTED",
+     "cols": [
+      {
+       "tag": "NEW NOTES PRINTED",
+       "tone": "neg",
+       "rows": [
+        {
+         "l": "नोट छपाइ",
+         "v": "Rs. 0",
+         "s": 84
+        }
+       ],
+       "on": "नोट"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s10",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर Economy मा एक करोड रुपैयाँको नयाँ Deposit सिर्जना भयो।",
+   "data": {
+    "media": "scenes/bk_printer_phone",
+    "panel": {
+     "kind": "compare",
+     "title": "NO NEW NOTES PRINTED",
+     "keep": true,
+     "titleCue": {
+      "pre": true
+     },
+     "cols": [
+      {
+       "tag": "NEW NOTES PRINTED",
+       "tone": "neg",
+       "rows": [
+        {
+         "l": "नोट छपाइ",
+         "v": "Rs. 0",
+         "s": 84
+        }
+       ],
+       "pre": true
+      },
+      {
+       "tag": "NEW DEPOSIT",
+       "tone": "pos",
+       "rows": [
+        {
+         "l": "Economy मा",
+         "v": "+1 Crore",
+         "s": 72
+        }
+       ],
+       "on": "Deposit"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s11",
+   "type": "card",
+   "transition": "none",
+   "narration": "यसरी बैंकहरूले Loan प्रवाहमार्फत पैसा सिर्जना गर्न सक्छन्।",
+   "data": {
+    "media": "scenes/bk_balance_sheet",
+    "panel": {
+     "kind": "table",
+     "title": "BANK BALANCE SHEET",
+     "tone": "deep",
+     "rows": [
+      {
+       "l": "Asset: Loan Receivable",
+       "v": "+1 Crore",
+       "tone": "pos",
+       "d": 0
+      },
+      {
+       "l": "Liability: Customer Deposit",
+       "v": "+1 Crore",
+       "tone": "pos"
+      }
+     ],
+     "foot": {
+      "l": "Loan प्रवाह",
+      "v": "= New Money",
+      "tone": "pos",
+      "on": "सिर्जना"
+     }
+    }
+   }
+  },
+  {
+   "id": "s12",
+   "type": "card",
+   "transition": "none",
+   "narration": "नेपालमा अहिले बैंक तथा वित्तीय संस्थाहरूको Total Loan 61 खर्ब 67 अर्ब रुपैयाँ छ।",
+   "data": {
+    "media": "scenes/bk_nepal_sectors",
+    "panel": {
+     "kind": "stat",
+     "label": "NEPAL: TOTAL BANK LENDING",
+     "value": "रु. 61.67 खर्ब",
+     "size": 110,
+     "on": "61",
+     "sub": "बैंक तथा वित्तीय संस्थाहरूको Total Loan",
+     "note": "स्रोत: नेपाल राष्ट्र बैंक प्रारम्भिक तथ्यांक, 2026 Dec 12"
+    }
+   }
+  },
+  {
+   "id": "s13",
+   "type": "card",
+   "transition": "none",
+   "narration": "अझ रोचक कुरा त के छ भने, बैंकले Loan दिँदा पैसा सिर्जना हुन्छ भने Loan को Principal Repayment गर्दा सिर्जना भएको पैसा घट्दै जान्छ।",
+   "data": {
+    "media": "scenes/bk_repay_balances",
+    "arrows": [
+     {
+      "dir": "down",
+      "side": "r",
+      "tone": "neg",
+      "on": "घट्दै"
+     }
+    ],
+    "panel": {
+     "kind": "formula",
+     "dir": "col",
+     "title": "MONEY CAN ALSO DISAPPEAR",
+     "tokens": [
+      {
+       "t": "LOAN GIVEN → MONEY CREATED",
+       "tone": "pos",
+       "s": 40,
+       "on": "दिँदा"
+      },
+      {
+       "t": "REPAYMENT → MONEY DESTROYED",
+       "tone": "neg",
+       "s": 40,
+       "on": "Repayment"
+      }
+     ],
+     "result": {
+      "t": "Loan ↓  Deposit ↓",
+      "tone": "deep",
+      "s": 54,
+      "on": "घट्दै"
+     }
+    }
+   }
+  },
+  {
+   "id": "s14",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर Money Creation र Wealth Creation एउटै कुरा होइन।",
+   "data": {
+    "media": "scenes/bk_money_vs_wealth",
+    "panel": {
+     "kind": "formula",
+     "dir": "col",
+     "tokens": [
+      {
+       "t": "MONEY CREATION",
+       "s": 56,
+       "on": "Money"
+      },
+      {
+       "t": "≠",
+       "s": 90,
+       "tone": "neg",
+       "on": "Wealth"
+      },
+      {
+       "t": "WEALTH CREATION",
+       "s": 56,
+       "tone": "pos",
+       "on": "Wealth",
+       "d": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s15",
+   "type": "card",
+   "transition": "none",
+   "narration": "यदि सिर्जना भएको पैसा Industry, Agriculture र Productive Sector मा Investment भयो भने Economic Growth हुन सक्छ।",
+   "data": {
+    "media": "scenes/bk_productive",
+    "panel": {
+     "kind": "checklist",
+     "title": "PRODUCTIVE INVESTMENT",
+     "tone": "pos",
+     "items": [
+      {
+       "t": "Industry",
+       "on": "Industry"
+      },
+      {
+       "t": "Agriculture",
+       "on": "Agriculture"
+      },
+      {
+       "t": "Productive Sector",
+       "on": "Productive"
+      }
+     ],
+     "button": {
+      "t": "= ECONOMIC GROWTH",
+      "on": "Growth",
+      "tone": "pos"
+     }
+    }
+   }
+  },
+  {
+   "id": "s16",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर त्यही पैसाले उत्पादन नबढाई Real Estate र Share Market को मूल्य मात्र अस्वाभाविक रूपमा बढायो भने Financial Bubble सिर्जना हुन सक्छ।",
+   "data": {
+    "media": "scenes/bk_bubble",
+    "arrows": [
+     {
+      "dir": "up",
+      "side": "r",
+      "tone": "neg",
+      "on": "मूल्य"
+     }
+    ],
+    "panel": {
+     "kind": "formula",
+     "dir": "col",
+     "title": "उत्पादन नबढाई",
+     "tokens": [
+      {
+       "t": "Excessive Credit",
+       "s": 44,
+       "on": "पैसाले"
+      },
+      {
+       "t": "↓",
+       "s": 40
+      },
+      {
+       "t": "Real Estate & Share Prices ↑",
+       "s": 42,
+       "tone": "neg",
+       "on": "Real"
+      }
+     ],
+     "result": {
+      "t": "FINANCIAL BUBBLE",
+      "tone": "neg",
+      "s": 66,
+      "on": "Bubble",
+      "impact": true
+     },
+     "note": "सैद्धान्तिक जोखिम मात्र; नेपालमा अहिले bubble छ भन्ने दाबी होइन।"
+    }
+   }
+  },
+  {
+   "id": "s17",
+   "type": "card",
+   "transition": "none",
+   "narration": "अब कल्पना गर्नुहोस्, यदि सबै Depositors ले एकैपटक आफ्नो Bank Account मा भएको पैसा Cash मा Withdraw गर्न खोजे भने के होला?",
+   "data": {
+    "media": "scenes/bk_withdraw_queue",
+    "arrows": [
+     {
+      "dir": "down",
+      "side": "r",
+      "tone": "neg",
+      "on": "Withdraw"
+     }
+    ],
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "WHAT IF EVERYONE",
+       "s": 66,
+       "tone": "ink",
+       "on": "सबै"
+      },
+      {
+       "t": "WITHDRAWS AT ONCE?",
+       "s": 74,
+       "tone": "deep",
+       "on": "एकैपटक"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s18",
+   "type": "card",
+   "transition": "none",
+   "narration": "सम्पूर्ण Banking System ठूलो संकटमा पर्न सक्छ।",
+   "data": {
+    "media": "scenes/bk_liquidity_alarm",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "BANKING SYSTEM",
+       "s": 72,
+       "tone": "deep",
+       "on": "Banking"
+      },
+      {
+       "t": "IN CRISIS",
+       "s": 96,
+       "tone": "neg",
+       "on": "संकट",
+       "impact": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s19",
+   "type": "card",
+   "transition": "none",
+   "narration": "यसलाई भनिन्छ — Bank Run.",
+   "data": {
+    "media": "scenes/bk_bank_run",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "BANK RUN",
+       "s": 150,
+       "tone": "neg",
+       "on": "Bank",
+       "impact": true
+      },
+      {
+       "t": "Liquidity Crisis",
+       "s": 52,
+       "tone": "ink",
+       "on": "Run"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s20",
+   "type": "card",
+   "transition": "none",
+   "narration": "किनकि आधुनिक Banking System Physical Currency मा मात्र होइन, Trust, Liquidity र Loan Recovery Capacity मा पनि टिकेको हुन्छ।",
+   "data": {
+    "media": "scenes/bk_pillars",
+    "panel": {
+     "kind": "icons",
+     "cols": 3,
+     "title": "NOT ONLY PHYSICAL CURRENCY",
+     "titleCue": {
+      "on": "Physical"
+     },
+     "artH": 110,
+     "items": [
+      {
+       "art": "icons/shield_check",
+       "t": "TRUST",
+       "s": 40,
+       "on": "Trust"
+      },
+      {
+       "art": "icons/cash_stacks",
+       "t": "LIQUIDITY",
+       "s": 40,
+       "on": "Liquidity"
+      },
+      {
+       "art": "icons/rupee_cycle",
+       "t": "LOAN RECOVERY",
+       "s": 34,
+       "on": "Recovery"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s21",
+   "type": "card-outro",
+   "transition": "fade",
+   "narration": "Growth Grantha — पैसाको पछाडिको अर्थशास्त्र।",
+   "data": {
+    "subtitles": false,
+    "hideWatermarkLast": 400,
+    "endAt": 90,
+    "line": "पैसाको पछाडिको अर्थशास्त्र"
+   }
+  }
+ ],
+ "cardFit": "contain"
+}

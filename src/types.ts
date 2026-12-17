@@ -33,6 +33,8 @@ export type Timeline = {
   theme?: 'dark' | 'light' | 'cinema' | 'card';
   /** the creator's camera recording (theme card): muted video, in sync with voices[0] */
   presenter?: {src: string; fromFrame: number} | null;
+  /** theme card: "contain" shows scene art whole (cut-outs) instead of filling the card */
+  cardFit?: string | null;
   brand: {logo?: string | null; handle?: string};
   thumbnail?: Record<string, any>;
   scenes: TimelineScene[];

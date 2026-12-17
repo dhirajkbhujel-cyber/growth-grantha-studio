@@ -489,7 +489,43 @@ const People: React.FC<{p: P}> = ({p}) => {
   );
 };
 
-const PANELS: Record<string, React.FC<{p: P}>> = {stat: Stat, compare: Compare, table: Table, checklist: Checklist, steps: Steps, formula: Formula, lines: Lines, text: TextP, icons: Icons, split: Split, people: People};
+/** proportional vertical bars: items [{label, value, text, tone}], h (px of the tallest), max */
+const Bars: React.FC<{p: P}> = ({p}) => {
+  const at = useCues();
+  const f = useCurrentFrame();
+  const items = p.items as Item[];
+  const max = p.max ?? Math.max(...items.map((it) => it.value));
+  const H = p.h ?? 360;
+  return (
+    <div>
+      <Head p={p} at={at} />
+      <div style={{display: 'flex', justifyContent: 'center', alignItems: 'flex-end', gap: 90, height: H + 70}}>
+        {items.map((it, i) => {
+          const t = at(it, i, 6, 14);
+          const g = ramp(f, t, t + 24);
+          return (
+            <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: f >= t ? 1 : 0}}>
+              <S name="rise" at={t} v={0.08} />
+              <Txt s={it.s ?? 48} c={tone(it.tone ?? 'deep')} style={{opacity: g, whiteSpace: 'nowrap', marginBottom: 8}}>
+                {it.text}
+              </Txt>
+              <div style={{width: p.w ?? 190, height: Math.max(6, (H * it.value * g) / max), background: tone(it.tone ?? 'deep'), borderRadius: '16px 16px 4px 4px', boxShadow: CC.shadow}} />
+            </div>
+          );
+        })}
+      </div>
+      <div style={{display: 'flex', justifyContent: 'center', gap: 90, marginTop: 12}}>
+        {items.map((it, i) => (
+          <Txt key={i} s={32} c={CC.muted} w={700} style={{width: p.w ?? 190, textAlign: 'center'}}>
+            {it.label}
+          </Txt>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+const PANELS: Record<string, React.FC<{p: P}>> = {stat: Stat, compare: Compare, table: Table, checklist: Checklist, steps: Steps, formula: Formula, lines: Lines, text: TextP, icons: Icons, split: Split, people: People, bars: Bars};
 
 const InfoCard: React.FC<{p: P}> = ({p}) => {
   const f = useCurrentFrame();

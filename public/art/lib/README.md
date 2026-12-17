@@ -229,6 +229,7 @@ Finance and business icons (3D, gold/green).
 
 
 ## scenes
+- Bank / credit creation (fake-checker sheets, mode "checker"): `bk_bank_money`, `bk_nrb`, `bk_deposit_vs_currency`, `bk_question_bank`, `bk_credit_network`, `bk_loan_application`, `bk_loan_approved_phone`, `bk_printer_zero`, `bk_balance_sheet`, `bk_nepal_sectors`, `bk_repay_balances`, `bk_regulation`, `bk_money_vs_wealth`, `bk_productive`, `bk_bubble`, `bk_withdraw_queue`, `bk_bank_run`, `bk_pillars`, `bk_money_to_gold`, `bk_banks_growth`, `bk_printer_phone`, `bk_bubble_cracked`, `bk_liquidity_alarm`, `bk_money_neq_farm`, `bk_cash_queue`, `bk_teller_cash`, `bk_nepal_map_green`, `bk_network_people`, `bk_loan_desk`, `bk_balance_sheet_big`, `bk_pillars_white`
 - `owner_dilemma`, `team_paperwork`, `automation_robot`, `capital_locked`, `capital_to_bank`, `analyst_magnifier`, `business_growth`
 
 Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_scale` and `meeting_three` the green-suit person is a glasses-wearing human, not the box-head owner.

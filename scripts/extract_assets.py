@@ -23,6 +23,13 @@ def bg_mask(a: np.ndarray, thr: int = 236) -> np.ndarray:
     return (mn >= thr) & (mx - mn <= 18)
 
 
+def bg_checker(a: np.ndarray) -> np.ndarray:
+    """fake-transparency checkerboard (light grey + white squares baked into the image)"""
+    mx = a.max(axis=2).astype(int)
+    mn = a.min(axis=2).astype(int)
+    return (mn >= 224) & (mx - mn <= 10)
+
+
 def bg_near(a: np.ndarray, tol: int = 26) -> np.ndarray:
     """pixels close to the crop's own border colour (for cream / off-white sheets)"""
     edge = np.concatenate([a[0], a[-1], a[:, 0], a[:, -1]]).astype(int)
@@ -38,7 +45,7 @@ def cutout(rgb: Image.Image, scale: int, mode: str = 'white') -> Image.Image:
         ImageDraw.Draw(m).rounded_rectangle((0, 0, im.width - 1, im.height - 1), radius=14, fill=255)
         im.putalpha(m)
         return im.resize((im.width * scale, im.height * scale), Image.LANCZOS) if scale > 1 else im
-    bg = bg_near(a) if mode == 'near' else bg_mask(a)
+    bg = bg_near(a) if mode == 'near' else bg_checker(a) if mode == 'checker' else bg_mask(a)
     lab, _ = ndi.label(bg)
     border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
     outside = np.isin(lab, list(border))
@@ -59,10 +66,11 @@ def main():
     ap.add_argument('--merge', type=int, default=14, help='px gap that still joins parts of one object')
     ap.add_argument('--min', type=int, default=2500, help='min object area (px) to keep')
     ap.add_argument('--scale', type=int, default=2)
+    ap.add_argument('--mode', default='white', help='white | near | checker (fake-transparency grid)')
     a = ap.parse_args()
     rgb = Image.open(a.sheet).convert('RGB')
     arr = np.asarray(rgb)
-    fg = ~bg_mask(arr)
+    fg = ~(bg_checker(arr) if a.mode == 'checker' else bg_mask(arr))
     fg = ndi.binary_opening(fg, iterations=1)
     joined = ndi.binary_dilation(fg, iterations=a.merge)
     lab, n = ndi.label(joined)

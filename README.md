@@ -78,10 +78,13 @@ A whole video is written in `project.json` with three scene types; every reveal 
 | `text` | `lines[{t, s, tone, strike}]` |
 | `icons` | `items[{art, t, sub}]`, `cols`, `artH` |
 | `split` | `parts[{pct, label, tone}]`, `result{count|t, sub}` |
+| `bars` | proportional vertical bars `items[{label, value, text, tone}]`, `h`, `w`, `max` |
 | `people` | `count` (4.2 = 4 full + one 20% figure), `big`, `sub`, `bigCue` |
 
 Tones: `pos` (green), `neg` (red), `gold`, `deep`, `ink`, `muted`. Overlays: `badges[{t, sub, side: l|r, tone, light}]`,
 `arrows[{dir: up|down, side, tone}]`, `stickers[{art, side, w}]`, `say[{t, s, tone}]` (big words, e.g. over `stage: full`).
+
+Media fit: scene art fills the card (cover); for cut-out art set `"cardFit": "contain"` (project) or `data.fit` (scene).
 
 **Presenter video:** put your phone recording (vertical, face + voice) at `projects/<slug>/voiceover.mp4` (or `.mov`).
 `npm run import-voice` keeps the picture as `public/projects/<slug>/presenter.mp4` in sync with the voice. Without it, the card shows art.

@@ -174,6 +174,23 @@ FF_PANEL = {
     'capital_locked': (0, 801, 511, 1126), 'capital_to_bank': (514, 801, 1024, 1126), 'analyst_magnifier': (0, 1128, 511, 1536),
     'business_growth': (514, 1128, 1024, 1536),
 }
+# Bank / credit-creation sheets (fake checkerboard background -> 'checker' mode)
+BK_B = {
+    'bk_bank_money': (0, 5, 300, 248), 'bk_nrb': (310, 10, 605, 268), 'bk_deposit_vs_currency': (610, 10, 900, 255),
+    'bk_question_bank': (910, 15, 1210, 250), 'bk_credit_network': (1220, 10, 1520, 262),
+    'bk_loan_application': (0, 305, 312, 522), 'bk_loan_approved_phone': (318, 305, 598, 528),
+    'bk_printer_zero': (598, 315, 905, 520), 'bk_balance_sheet': (935, 295, 1205, 535), 'bk_nepal_sectors': (1225, 280, 1525, 520),
+    'bk_repay_balances': (0, 578, 302, 762), 'bk_regulation': (305, 548, 605, 762), 'bk_money_vs_wealth': (610, 578, 905, 752),
+    'bk_productive': (918, 565, 1235, 752), 'bk_bubble': (1250, 545, 1500, 765), 'bk_withdraw_queue': (0, 778, 360, 1020),
+    'bk_bank_run': (375, 785, 735, 1020), 'bk_pillars': (770, 775, 1100, 1015),
+}
+BK_A = {
+    'bk_money_to_gold': (1030, 15, 1300, 245), 'bk_banks_growth': (680, 10, 1000, 248), 'bk_printer_phone': (958, 280, 1300, 505),
+    'bk_bubble_cracked': (700, 765, 960, 975), 'bk_liquidity_alarm': (25, 980, 345, 1175), 'bk_money_neq_farm': (0, 790, 345, 960),
+    'bk_cash_queue': (965, 770, 1312, 965), 'bk_teller_cash': (665, 535, 985, 760), 'bk_nepal_map_green': (320, 535, 655, 755),
+    'bk_network_people': (5, 280, 325, 505), 'bk_loan_desk': (335, 285, 650, 505), 'bk_balance_sheet_big': (30, 535, 305, 760),
+    'bk_pillars_white': (390, 968, 740, 1195),
+}
 SHEETS = {
     'characters.png': [('characters', CHAR)],
     'icons.png': [('icons', ICON)],
@@ -187,11 +204,13 @@ SHEETS = {
     'loan_characters.png': [('characters', LN_CHAR), ('icons', LN_ICON2)],
     'ff_icons.png': [('icons', FF_ICON)],
     'ff_panels.png': [('scenes', FF_PANEL)],
+    'bank_b.png': [('scenes', BK_B)],
+    'bank_a.png': [('scenes', BK_A)],
 }
 # cut-out mode per sheet (default 'white'): 'near' = match the sheet's cream background, 'rect' = keep whole panel
 # per-asset override (cream objects that 'near' would eat)
 AMODE = {n: 'white' for n in ['receipt_percent', 'warning_notice', 'calendar_plain', 'phone_transfer', 'scale_green', 'invoice_doc', 'invoice_stack', 'report_chart', 'calendar_check2']}
-MODE = {'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
+MODE = {'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
 }
 
 

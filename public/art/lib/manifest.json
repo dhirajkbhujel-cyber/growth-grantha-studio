@@ -1134,5 +1134,129 @@
  "scenes/business_growth": [
   1020,
   816
+ ],
+ "scenes/bk_bank_money": [
+  600,
+  486
+ ],
+ "scenes/bk_nrb": [
+  590,
+  516
+ ],
+ "scenes/bk_deposit_vs_currency": [
+  580,
+  490
+ ],
+ "scenes/bk_question_bank": [
+  600,
+  470
+ ],
+ "scenes/bk_credit_network": [
+  600,
+  504
+ ],
+ "scenes/bk_loan_application": [
+  624,
+  434
+ ],
+ "scenes/bk_loan_approved_phone": [
+  560,
+  446
+ ],
+ "scenes/bk_printer_zero": [
+  614,
+  410
+ ],
+ "scenes/bk_balance_sheet": [
+  540,
+  480
+ ],
+ "scenes/bk_nepal_sectors": [
+  600,
+  480
+ ],
+ "scenes/bk_repay_balances": [
+  604,
+  368
+ ],
+ "scenes/bk_regulation": [
+  600,
+  428
+ ],
+ "scenes/bk_money_vs_wealth": [
+  590,
+  348
+ ],
+ "scenes/bk_productive": [
+  634,
+  374
+ ],
+ "scenes/bk_bubble": [
+  500,
+  440
+ ],
+ "scenes/bk_withdraw_queue": [
+  720,
+  484
+ ],
+ "scenes/bk_bank_run": [
+  720,
+  470
+ ],
+ "scenes/bk_pillars": [
+  660,
+  480
+ ],
+ "scenes/bk_money_to_gold": [
+  540,
+  460
+ ],
+ "scenes/bk_banks_growth": [
+  640,
+  476
+ ],
+ "scenes/bk_printer_phone": [
+  684,
+  450
+ ],
+ "scenes/bk_bubble_cracked": [
+  520,
+  420
+ ],
+ "scenes/bk_liquidity_alarm": [
+  640,
+  390
+ ],
+ "scenes/bk_money_neq_farm": [
+  690,
+  340
+ ],
+ "scenes/bk_cash_queue": [
+  694,
+  390
+ ],
+ "scenes/bk_teller_cash": [
+  640,
+  450
+ ],
+ "scenes/bk_nepal_map_green": [
+  670,
+  440
+ ],
+ "scenes/bk_network_people": [
+  640,
+  450
+ ],
+ "scenes/bk_loan_desk": [
+  630,
+  440
+ ],
+ "scenes/bk_balance_sheet_big": [
+  550,
+  450
+ ],
+ "scenes/bk_pillars_white": [
+  700,
+  454
  ]
 }

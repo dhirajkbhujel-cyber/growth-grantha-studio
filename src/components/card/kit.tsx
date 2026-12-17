@@ -82,15 +82,16 @@ export const CardBackground: React.FC = () => {
 };
 
 // ------------------------------------------------------------ media (camera recording or library art)
-const MediaFill: React.FC<{media: string | null; presenter: {src: string; fromFrame: number} | null | undefined}> = ({media, presenter}) => {
+const MediaFill: React.FC<{media: string | null; presenter: {src: string; fromFrame: number} | null | undefined; fit?: string}> = ({media, presenter, fit}) => {
   if (media) {
-    const panel = media.startsWith('scenes/') || media.startsWith('photo/');
+    // scenes/photos fill the card (cover); cut-outs and fit: "contain" sit whole on a soft backdrop
+    const panel = fit !== 'contain' && (media.startsWith('scenes/') || media.startsWith('photo/'));
     const src = media.startsWith('photo/') ? staticFile(media.replace(/^photo\//, '')) : staticFile(`art/lib/${media}.png`);
     return panel ? (
       <Img src={src} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
     ) : (
       <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 42%, #FFFFFF 0%, #DDEFE3 70%, #CBE6D4 100%)', alignItems: 'center', justifyContent: 'center'}}>
-        <Img src={src} style={{width: '82%', height: '82%', objectFit: 'contain', filter: 'drop-shadow(0 18px 26px rgba(12,79,43,0.25))'}} />
+        <Img src={src} style={{width: fit === 'contain' ? '94%' : '82%', height: '82%', objectFit: 'contain', filter: 'drop-shadow(0 18px 26px rgba(12,79,43,0.25))'}} />
       </AbsoluteFill>
     );
   }
@@ -105,15 +106,16 @@ const MediaFill: React.FC<{media: string | null; presenter: {src: string; fromFr
 };
 
 /** which media each scene shows: data.media (art / photo) wins, else the camera, else the previous scene's art */
-const mediaList = (scenes: TimelineScene[], hasPresenter: boolean): (string | null)[] => {
-  let last: string | null = null;
+const mediaList = (scenes: TimelineScene[], hasPresenter: boolean, fitAll?: string): {m: string | null; fit?: string}[] => {
+  let last: {m: string | null; fit?: string} = {m: null};
   return scenes.map((s) => {
     const m = s.data?.media as string | undefined;
     if (m) {
-      if (!hasPresenter) last = m;
-      return m;
+      const it = {m, fit: (s.data?.fit as string) ?? fitAll};
+      if (!hasPresenter) last = it;
+      return it;
     }
-    return hasPresenter ? null : last;
+    return hasPresenter ? {m: null} : last;
   });
 };
 
@@ -125,13 +127,13 @@ export const CardStage: React.FC = () => {
   const idx = Math.max(0, scenes.findIndex((s) => f >= s.from && f < s.from + s.durationInFrames));
   const cur = scenes[idx] ?? scenes[0];
   const prev = scenes[idx - 1];
-  const medias = mediaList(scenes, !!tl.presenter);
+  const medias = mediaList(scenes, !!tl.presenter, tl.cardFit ?? undefined);
   const T = 12;
   const p = prev ? ramp(f, cur.from - 4, cur.from - 4 + T) : 1;
   const rect = mix(RECTS[prev ? stageOf(prev) : stageOf(cur)] ?? RECTS.card, RECTS[stageOf(cur)] ?? RECTS.card, p);
-  const mCur = medias[idx] ?? null;
-  const mPrev = prev ? medias[idx - 1] ?? null : mCur;
-  const mp = mPrev === mCur ? 1 : ramp(f, cur.from - 2, cur.from + 8);
+  const mCur = medias[idx] ?? {m: null};
+  const mPrev = prev ? medias[idx - 1] ?? {m: null} : mCur;
+  const mp = mPrev.m === mCur.m ? 1 : ramp(f, cur.from - 2, cur.from + 8);
   const full = rect.w > 900;
   if (rect.o <= 0.01) return null;
   return (
@@ -151,11 +153,11 @@ export const CardStage: React.FC = () => {
       >
         {mp < 1 && (
           <AbsoluteFill>
-            <MediaFill media={mPrev} presenter={tl.presenter} />
+            <MediaFill media={mPrev.m} fit={mPrev.fit} presenter={tl.presenter} />
           </AbsoluteFill>
         )}
         <AbsoluteFill style={{opacity: mp}}>
-          <MediaFill media={mCur} presenter={tl.presenter} />
+          <MediaFill media={mCur.m} fit={mCur.fit} presenter={tl.presenter} />
         </AbsoluteFill>
         {/* caption scrim */}
         <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0) 62%, rgba(0,0,0,0.42) 100%)'}} />
