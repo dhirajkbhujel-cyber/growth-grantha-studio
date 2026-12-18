@@ -1,0 +1,141 @@
+{
+ "slug": "gg-brand-film",
+ "topic": "Growth_Grantha_Brand_Film",
+ "title": "Growth Grantha: Brand Film",
+ "fps": 30,
+ "theme": "card",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 5.0,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.016
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "b01",
+   "type": "card",
+   "transition": "none",
+   "narration": "व्यापार बढिरहेको छ, तर पैसा किन बचिरहेको छैन?",
+   "data": {}
+  },
+  {
+   "id": "b02",
+   "type": "card",
+   "transition": "none",
+   "narration": "नाफा देखिन्छ, तर नगद किन छैन?",
+   "data": {}
+  },
+  {
+   "id": "b03",
+   "type": "card",
+   "transition": "none",
+   "narration": "कर तिरिरहनुभएको छ, तर कर बुझ्नुभएको छ?",
+   "data": {}
+  },
+  {
+   "id": "b04",
+   "type": "card",
+   "transition": "none",
+   "narration": "व्यवसायमा मेहनत मात्र पर्याप्त हुँदैन।",
+   "data": {}
+  },
+  {
+   "id": "b05",
+   "type": "card",
+   "transition": "none",
+   "narration": "सही समयमा सही निर्णय लिन सक्नुपर्छ।",
+   "data": {}
+  },
+  {
+   "id": "b06",
+   "type": "card",
+   "transition": "none",
+   "narration": "त्यसैले प्रस्तुत छ — Growth Grantha।",
+   "data": {}
+  },
+  {
+   "id": "b07",
+   "type": "card",
+   "transition": "none",
+   "narration": "Business, Taxation, Financial Management र Accounting to Financial Transformation.",
+   "data": {}
+  },
+  {
+   "id": "b08",
+   "type": "card",
+   "transition": "none",
+   "narration": "वास्तविक व्यावसायिक कथाहरूबाट जटिल विषयलाई सरल भाषामा बुझ्ने एउटा प्लेटफर्म।",
+   "data": {}
+  },
+  {
+   "id": "b09",
+   "type": "card",
+   "transition": "none",
+   "narration": "जहाँ तपाईं ज्ञान मात्र प्राप्त गर्नुहुन्न, हामीसँग जोडिएर आफ्नो व्यवसायका चुनौतीहरूको व्यावहारिक समाधान पनि खोज्न सक्नुहुन्छ।",
+   "data": {}
+  },
+  {
+   "id": "b10",
+   "type": "card",
+   "transition": "none",
+   "narration": "हिसाबकिताबबाट विश्लेषणतर्फ।",
+   "data": {}
+  },
+  {
+   "id": "b11",
+   "type": "card",
+   "transition": "none",
+   "narration": "विश्लेषणबाट रणनीतिक निर्णयतर्फ।",
+   "data": {}
+  },
+  {
+   "id": "b12",
+   "type": "card",
+   "transition": "none",
+   "narration": "अनि सही निर्णयबाट दिगो व्यावसायिक वृद्धितर्फ।",
+   "data": {}
+  },
+  {
+   "id": "b13",
+   "type": "card",
+   "transition": "none",
+   "narration": "तपाईंको व्यवसाय पसिनाले बनेको हो।",
+   "data": {}
+  },
+  {
+   "id": "b14",
+   "type": "card",
+   "transition": "none",
+   "narration": "वित्तीय अज्ञानताले डुब्न नदिनुहोस्।",
+   "data": {}
+  },
+  {
+   "id": "b15",
+   "type": "card",
+   "transition": "none",
+   "narration": "Follow Growth Grantha.",
+   "data": {}
+  },
+  {
+   "id": "b16",
+   "type": "card",
+   "transition": "none",
+   "narration": "सही ज्ञान। सही समाधान। दिगो व्यवसाय।",
+   "data": {}
+  }
+ ],
+ "captions": "bottom"
+}
