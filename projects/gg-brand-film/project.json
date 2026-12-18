@@ -3,17 +3,17 @@
  "topic": "Growth_Grantha_Brand_Film",
  "title": "Growth Grantha: Brand Film",
  "fps": 30,
- "theme": "card",
+ "theme": "brand",
  "timing": {
-  "leadSec": 0.25,
-  "endHoldSec": 5.0,
-  "transitionFrames": 14,
+  "leadSec": 0.0,
+  "endHoldSec": 5.85,
+  "transitionFrames": 8,
   "cutBeforeWordSec": 0.25
  },
  "music": {
-  "file": "audio/music/gg-inspire-84bpm.mp3",
-  "volume": 0.045,
-  "duckedVolume": 0.016
+  "file": "projects/gg-brand-film/score.mp3",
+  "volume": 1,
+  "duckedVolume": 1
  },
  "sfx": {
   "level": 1,
@@ -26,115 +26,163 @@
  "scenes": [
   {
    "id": "b01",
-   "type": "card",
+   "type": "brand-line",
    "transition": "none",
    "narration": "व्यापार बढिरहेको छ, तर पैसा किन बचिरहेको छैन?",
-   "data": {}
+   "data": {
+    "hideWatermark": true,
+    "noCamera": true
+   }
   },
   {
    "id": "b02",
-   "type": "card",
+   "type": "brand-line",
    "transition": "none",
    "narration": "नाफा देखिन्छ, तर नगद किन छैन?",
-   "data": {}
+   "data": {
+    "hideWatermark": true,
+    "noCamera": true
+   }
   },
   {
    "id": "b03",
-   "type": "card",
+   "type": "brand-line",
    "transition": "none",
    "narration": "कर तिरिरहनुभएको छ, तर कर बुझ्नुभएको छ?",
-   "data": {}
+   "data": {
+    "hideWatermark": true,
+    "noCamera": true
+   }
   },
   {
    "id": "b04",
-   "type": "card",
+   "type": "brand-line",
    "transition": "none",
    "narration": "व्यवसायमा मेहनत मात्र पर्याप्त हुँदैन।",
-   "data": {}
+   "data": {
+    "hideWatermark": true,
+    "noCamera": true
+   }
   },
   {
    "id": "b05",
-   "type": "card",
+   "type": "brand-line",
    "transition": "none",
    "narration": "सही समयमा सही निर्णय लिन सक्नुपर्छ।",
-   "data": {}
+   "data": {
+    "hideWatermark": true,
+    "noCamera": true
+   }
   },
   {
    "id": "b06",
-   "type": "card",
+   "type": "brand-line",
    "transition": "none",
    "narration": "त्यसैले प्रस्तुत छ — Growth Grantha।",
-   "data": {}
+   "data": {
+    "hideWatermark": true,
+    "noCamera": true
+   }
   },
   {
    "id": "b07",
-   "type": "card",
+   "type": "brand-line",
    "transition": "none",
    "narration": "Business, Taxation, Financial Management र Accounting to Financial Transformation.",
-   "data": {}
+   "data": {
+    "hideWatermark": true,
+    "noCamera": true
+   }
   },
   {
    "id": "b08",
-   "type": "card",
+   "type": "brand-line",
    "transition": "none",
    "narration": "वास्तविक व्यावसायिक कथाहरूबाट जटिल विषयलाई सरल भाषामा बुझ्ने एउटा प्लेटफर्म।",
-   "data": {}
+   "data": {
+    "hideWatermark": true,
+    "noCamera": true
+   }
   },
   {
    "id": "b09",
-   "type": "card",
+   "type": "brand-line",
    "transition": "none",
    "narration": "जहाँ तपाईं ज्ञान मात्र प्राप्त गर्नुहुन्न, हामीसँग जोडिएर आफ्नो व्यवसायका चुनौतीहरूको व्यावहारिक समाधान पनि खोज्न सक्नुहुन्छ।",
-   "data": {}
+   "data": {
+    "hideWatermark": true,
+    "noCamera": true
+   }
   },
   {
    "id": "b10",
-   "type": "card",
+   "type": "brand-line",
    "transition": "none",
    "narration": "हिसाबकिताबबाट विश्लेषणतर्फ।",
-   "data": {}
+   "data": {
+    "hideWatermark": true,
+    "noCamera": true
+   }
   },
   {
    "id": "b11",
-   "type": "card",
+   "type": "brand-line",
    "transition": "none",
    "narration": "विश्लेषणबाट रणनीतिक निर्णयतर्फ।",
-   "data": {}
+   "data": {
+    "hideWatermark": true,
+    "noCamera": true
+   }
   },
   {
    "id": "b12",
-   "type": "card",
+   "type": "brand-line",
    "transition": "none",
    "narration": "अनि सही निर्णयबाट दिगो व्यावसायिक वृद्धितर्फ।",
-   "data": {}
+   "data": {
+    "hideWatermark": true,
+    "noCamera": true
+   }
   },
   {
    "id": "b13",
-   "type": "card",
+   "type": "brand-line",
    "transition": "none",
    "narration": "तपाईंको व्यवसाय पसिनाले बनेको हो।",
-   "data": {}
+   "data": {
+    "hideWatermark": true,
+    "noCamera": true
+   }
   },
   {
    "id": "b14",
-   "type": "card",
+   "type": "brand-line",
    "transition": "none",
    "narration": "वित्तीय अज्ञानताले डुब्न नदिनुहोस्।",
-   "data": {}
+   "data": {
+    "hideWatermark": true,
+    "noCamera": true
+   }
   },
   {
    "id": "b15",
-   "type": "card",
+   "type": "brand-line",
    "transition": "none",
    "narration": "Follow Growth Grantha.",
-   "data": {}
+   "data": {
+    "hideWatermark": true,
+    "noCamera": true
+   }
   },
   {
    "id": "b16",
-   "type": "card",
+   "type": "brand-line",
    "transition": "none",
    "narration": "सही ज्ञान। सही समाधान। दिगो व्यवसाय।",
-   "data": {}
+   "data": {
+    "hideWatermark": true,
+    "noCamera": true
+   }
   }
  ],
  "captions": "bottom"

@@ -27,6 +27,7 @@ import {WEALTH_SCENES} from './wealth/Scenes';
 import {FONELOAN_SCENES} from './foneloan/Scenes';
 import {FINFUNC_SCENES} from './finfunc/Scenes';
 import {CARD_SCENES} from './card/Scenes';
+import {BrandLine} from './brand/BrandFilm';
 
 /**
  * Scene type registry: project.json `"type"` -> component.
@@ -95,4 +96,5 @@ export const SCENES: Record<string, React.FC> = {
   ...FONELOAN_SCENES,
   ...FINFUNC_SCENES,
   ...CARD_SCENES,
+  'brand-line': BrandLine,
 };

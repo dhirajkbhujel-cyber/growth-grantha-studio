@@ -15,6 +15,7 @@ import {AvatarTrack} from './components/avatar/Avatar';
 import {Sfx} from './components/ui';
 import {SceneProvider, TimelineProvider, useLayout} from './lib/context';
 import {SCENES} from './scenes';
+import {BrandFilm} from './scenes/brand/BrandFilm';
 import type {Timeline, VideoProps} from './types';
 
 const presentation = (name: string, W: number, H: number): TransitionPresentation<any> | null => {
@@ -124,14 +125,15 @@ export const GrowthGranthaVideo: React.FC<VideoProps> = ({timeline}) => {
     <TimelineProvider value={tl}>
       <AbsoluteFill>
         <GrainPreload />
-        {tl.theme === 'card' ? <CardBackground /> : tl.theme === 'light' ? <LightBackground /> : tl.theme === 'cinema' ? <AbsoluteFill style={{background: '#000'}} /> : <Background />}
+        {tl.theme === 'card' ? <CardBackground /> : tl.theme === 'light' ? <LightBackground /> : tl.theme === 'cinema' || tl.theme === 'brand' ? <AbsoluteFill style={{background: '#000'}} /> : <Background />}
         {/* card theme: the media card (camera recording or art) sits behind the scenes' panels */}
         {tl.theme === 'card' && <CardStage />}
-        <TransitionSeries>{series}</TransitionSeries>
+        {/* brand film: one absolute-time picture track; project.json scenes only carry the narration */}
+        {tl.theme === 'brand' ? <BrandFilm /> : <TransitionSeries>{series}</TransitionSeries>}
         <AvatarTrack />
-        {tl.theme === 'card' ? <CardCaptions /> : <Subtitles />}
+        {tl.theme === 'card' || tl.theme === 'brand' ? <CardCaptions /> : <Subtitles />}
         <Watermark tl={tl} />
-        {tl.theme !== 'cinema' && <ProgressBar />}
+        {tl.theme !== 'cinema' && tl.theme !== 'brand' && <ProgressBar />}
         {/* your recorded voice-over: absolute positions, independent of visual transitions */}
         {tl.voices.map((v) => (
           <Sequence key={v.src} from={v.fromFrame} layout="none">
@@ -140,7 +142,7 @@ export const GrowthGranthaVideo: React.FC<VideoProps> = ({timeline}) => {
         ))}
         {/* whoosh on each scene cut */}
         {tl.scenes.slice(1).map((s) =>
-          s.transition !== 'none' && (tl.theme !== 'cinema' || s.transition.startsWith('whip')) ? (
+          s.transition !== 'none' && tl.theme !== 'brand' && (tl.theme !== 'cinema' || s.transition.startsWith('whip')) ? (
             <Sequence key={`w-${s.id}`} from={Math.max(0, s.from - 4)} layout="none">
               <Sfx name="whoosh" at={0} volume={0.2} />
             </Sequence>

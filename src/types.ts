@@ -30,7 +30,7 @@ export type Timeline = {
   sfx?: {level?: number; transition?: number} | null;
   /** creator avatar track (see src/components/avatar/Avatar.tsx) */
   avatar?: {src?: string; keys: AvatarKey[]} | null;
-  theme?: 'dark' | 'light' | 'cinema' | 'card';
+  theme?: 'dark' | 'light' | 'cinema' | 'card' | 'brand';
   /** the creator's camera recording (theme card): muted video, in sync with voices[0] */
   presenter?: {src: string; fromFrame: number} | null;
   /** theme card: "contain" shows scene art whole (cut-outs) instead of filling the card */
