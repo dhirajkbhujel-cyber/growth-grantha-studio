@@ -218,6 +218,16 @@ LG_PHOTO_A = grid(['ph_child_parent_bricks', 'ph_hands_bricks', 'ph_brick_factor
                    'ph_owner_with_accountant'], [(5, 509), (516, 1021), (1028, 1532)], [(5, 506), (514, 1019)])
 LG_PHOTO_B = grid(['lg_child_brick_house', 'lg_exec_worried_warehouse', 'lg_brick_machine_line', 'lg_exec_meeting',
                    'lg_exec_sorting_boxes', 'lg_exec_relaxed_growth'], [(8, 502), (521, 1016), (1035, 1529)], [(7, 503), (520, 1016)])
+# Home-loan sheets: hl_* couple / banker cut-outs ('ai'), icons on gradient ('ai'), photos kept whole.
+HL_CHAR = grid(['hl_couple_dreaming', 'hl_couple_keys', 'hl_couple_worried_bills', 'hl_banker_woman', 'hl_couple_reviewing_loan',
+                'hl_man_explaining'], [(0, 512), (512, 1024), (1024, 1536)], [(0, 512), (512, 1024)])
+HL_ICON = grid(['house_modern_green', 'bank_classic_green', 'house_key_gold', 'cash_npr_stack', 'home_loan_contract', 'calendar_green_navy',
+                'calculator_navy_green', 'wallet_family_home', 'house_construction', 'growth_board', 'interest_coins_arrow',
+                'house_coins_down'], [(0, 384), (384, 768), (768, 1152), (1152, 1536)], [(0, 341), (341, 683), (683, 1024)])
+HL_PHOTO_A = grid(['ph_family_new_home', 'ph_couple_keys_handover', 'ph_couple_bank_meeting', 'ph_house_construction',
+                   'ph_desk_calculator_keys', 'ph_parents_planning'], [(0, 507), (517, 1022), (1031, 1536)], [(0, 506), (516, 1024)])
+HL_PHOTO_B = grid(['hl_family_dream_house', 'hl_couple_signing_loan', 'hl_house_two_stacks', 'hl_calendar_coins_compare',
+                   'hl_loan_path_house', 'hl_family_planning_laptop'], [(10, 509), (519, 1020), (1030, 1536)], [(8, 506), (516, 1016)])
 SHEETS = {
     'characters.png': [('characters', CHAR)],
     'icons.png': [('icons', ICON)],
@@ -241,11 +251,16 @@ SHEETS = {
     'lego_chars.png': [('characters', LG_CHAR)],
     'lego_photos_a.png': [('scenes', LG_PHOTO_A)],
     'lego_photos_b.png': [('scenes', LG_PHOTO_B)],
+    'hl_chars.png': [('characters', HL_CHAR)],
+    'hl_icons.png': [('icons', HL_ICON)],
+    'hl_photos_a.png': [('scenes', HL_PHOTO_A)],
+    'hl_photos_b.png': [('scenes', HL_PHOTO_B)],
 }
 # cut-out mode per sheet (default 'white'): 'near' = match the sheet's cream background, 'rect' = keep whole panel
 # per-asset override (cream objects that 'near' would eat)
 AMODE = {n: 'white' for n in ['receipt_percent', 'warning_notice', 'calendar_plain', 'phone_transfer', 'scale_green', 'invoice_doc', 'invoice_stack', 'report_chart', 'calendar_check2']}
-MODE = {'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
+AMODE.update({n: 'ai-u2' for n in ['house_construction', 'house_coins_down', 'bank_classic_green']})
+MODE = {'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
 }
 
 

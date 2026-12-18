@@ -1498,5 +1498,125 @@
  "scenes/lg_exec_relaxed_growth": [
   988,
   992
+ ],
+ "characters/hl_couple_dreaming": [
+  658,
+  985
+ ],
+ "characters/hl_couple_keys": [
+  659,
+  962
+ ],
+ "characters/hl_couple_worried_bills": [
+  768,
+  998
+ ],
+ "characters/hl_banker_woman": [
+  464,
+  1000
+ ],
+ "characters/hl_couple_reviewing_loan": [
+  994,
+  988
+ ],
+ "characters/hl_man_explaining": [
+  420,
+  1005
+ ],
+ "icons/house_modern_green": [
+  695,
+  612
+ ],
+ "icons/bank_classic_green": [
+  662,
+  554
+ ],
+ "icons/house_key_gold": [
+  658,
+  543
+ ],
+ "icons/cash_npr_stack": [
+  700,
+  525
+ ],
+ "icons/home_loan_contract": [
+  620,
+  597
+ ],
+ "icons/calendar_green_navy": [
+  651,
+  568
+ ],
+ "icons/calculator_navy_green": [
+  598,
+  577
+ ],
+ "icons/wallet_family_home": [
+  612,
+  558
+ ],
+ "icons/house_construction": [
+  689,
+  556
+ ],
+ "icons/growth_board": [
+  600,
+  504
+ ],
+ "icons/interest_coins_arrow": [
+  650,
+  558
+ ],
+ "icons/house_coins_down": [
+  654,
+  520
+ ],
+ "scenes/ph_family_new_home": [
+  1014,
+  1012
+ ],
+ "scenes/ph_couple_keys_handover": [
+  1010,
+  1012
+ ],
+ "scenes/ph_couple_bank_meeting": [
+  1010,
+  1012
+ ],
+ "scenes/ph_house_construction": [
+  1014,
+  1016
+ ],
+ "scenes/ph_desk_calculator_keys": [
+  1010,
+  1016
+ ],
+ "scenes/ph_parents_planning": [
+  1010,
+  1016
+ ],
+ "scenes/hl_family_dream_house": [
+  998,
+  996
+ ],
+ "scenes/hl_couple_signing_loan": [
+  1002,
+  996
+ ],
+ "scenes/hl_house_two_stacks": [
+  1012,
+  996
+ ],
+ "scenes/hl_calendar_coins_compare": [
+  998,
+  1000
+ ],
+ "scenes/hl_loan_path_house": [
+  1002,
+  1000
+ ],
+ "scenes/hl_family_planning_laptop": [
+  1012,
+  1000
  ]
 }

@@ -60,6 +60,10 @@ const mix = (a: Rect, b: Rect, p: number): Rect => ({
   rot: a.rot + (b.rot - a.rot) * p,
 });
 
+/** top of the bottom subtitle strip (project "captions": "bottom"); notes sit above it */
+export const CAP_BOTTOM_Y = 1505;
+export const NOTE_Y_BOTTOM = 1440;
+
 export const ramp = (f: number, a: number, b: number) =>
   interpolate(f, [a, b], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)});
 
@@ -219,7 +223,7 @@ export const CardCaptions: React.FC = () => {
         const off = (s.from / fps) * 1000;
         const ws = s.words.map((w) => ({text: w.text, startMs: w.startMs + off, endMs: w.endMs + off}));
         const full = stageOf(s) === 'full' || s.type === 'card-hook';
-        return lines(ws, full ? 26 : 22).map((l) => ({l, s}));
+        return lines(ws, tl.captions === 'bottom' ? 30 : full ? 26 : 22).map((l) => ({l, s}));
       }),
     [tl, fps],
   );
@@ -237,6 +241,24 @@ export const CardCaptions: React.FC = () => {
   const x1 = full ? 930 : mode === 'small' ? RECTS.small.x + RECTS.small.w - 20 : MC.x + MC.w - 24;
   const lf = Math.round((l[0].startMs / 1000) * fps);
   const enter = spring({frame: f - lf + 2, fps, config: {damping: 16, stiffness: 240}});
+  if (tl.captions === 'bottom' && s.data?.capY === undefined) {
+    // one strip near the bottom of the frame (above the TikTok bottom UI at y 1650)
+    const bs = 46;
+    return (
+      <div style={{position: 'absolute', left: X0, width: X1 - X0, top: CAP_BOTTOM_Y, display: 'flex', justifyContent: 'center', opacity: enter, transform: `translateY(${(1 - enter) * 10}px)`}}>
+        <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: `4px ${bs * 0.2}px`, background: 'rgba(12,38,24,0.9)', borderRadius: 22, padding: '10px 20px 6px', boxShadow: '0 10px 30px rgba(12,79,43,0.25)'}}>
+          {l.map((w, k) => {
+            const on = ms >= w.startMs - 40 && ms < (l[k + 1] ? l[k + 1].startMs - 40 : w.endMs + 300);
+            return (
+              <span key={k} style={{fontFamily: FONT, fontWeight: 700, fontSize: bs, lineHeight: 1.3, color: on ? CC.ink : '#FFFFFF', padding: `${bs * 0.08}px ${bs * 0.16}px 0`, borderRadius: bs * 0.2, background: on ? '#F5C542' : 'transparent'}}>
+                {cleanW(w.text)}
+              </span>
+            );
+          })}
+        </div>
+      </div>
+    );
+  }
   return (
     <div style={{position: 'absolute', left: x0, width: x1 - x0, top: y - size * 0.7, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: `4px ${size * 0.22}px`, opacity: enter, transform: `translateY(${(1 - enter) * 10}px)`}}>
       {l.map((w, k) => {

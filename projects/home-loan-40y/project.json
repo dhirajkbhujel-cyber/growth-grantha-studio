@@ -1,0 +1,772 @@
+{
+ "slug": "home-loan-40y",
+ "topic": "Home_Loan_40_Years",
+ "title": "40 वर्षको Home Loan: सहज कि महँगो?",
+ "fps": 30,
+ "theme": "card",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 5.0,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.016
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "card-hook",
+   "transition": "none",
+   "narration": "दुई करोड रुपैयाँको घर किन्दा तपाईंले अन्त्यमा ५ करोड ७४ लाख रुपैयाँसम्म तिर्नुपर्ने हुन सक्छ।",
+   "data": {
+    "pill": "GROWTH GRANTHA",
+    "media": "icons/house_modern_green",
+    "big": "Rs. 2 CRORE घर",
+    "bigSize": 110,
+    "bigCue": {
+     "on": "दुई"
+    },
+    "small": "= Rs. 5.74 CRORE?",
+    "smallSize": 100,
+    "smallTone": "#F5C542",
+    "smallCue": {
+     "on": "५"
+    },
+    "note": "40 वर्ष, 8% स्थिर ब्याज मानिएको काल्पनिक हिसाब"
+   }
+  },
+  {
+   "id": "s02",
+   "type": "card",
+   "transition": "fade",
+   "narration": "तर अचम्मको कुरा, यही Loan ले तपाईंलाई घर किन्न अझ सहज पनि बनाउन सक्छ।",
+   "data": {
+    "media": "scenes/hl_family_dream_house",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "Higher Total Cost",
+       "s": 60,
+       "tone": "neg",
+       "on": "अचम्म"
+      },
+      {
+       "t": "तर घर किन्न सहज?",
+       "s": 76,
+       "tone": "pos",
+       "on": "सहज"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s03",
+   "type": "card",
+   "transition": "none",
+   "narration": "आखिर कसरी?",
+   "data": {
+    "media": "characters/hl_man_explaining",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "कसरी?",
+       "s": 130,
+       "tone": "gold",
+       "on": "कसरी"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s04",
+   "type": "card",
+   "transition": "none",
+   "narration": "नेपाल राष्ट्र बैंकले पहिलो पटक घर किन्ने वा बनाउने व्यक्तिका लागि अधिकतम ४० वर्षसम्म Home Loan लिन सकिने व्यवस्था गरेको छ।",
+   "data": {
+    "media": "icons/bank_classic_green",
+    "fit": "contain",
+    "mediaNext": {
+     "media": "icons/calendar_green_navy",
+     "fit": "contain",
+     "on": "४०"
+    },
+    "pill": "NEW HOME LOAN PROVISION",
+    "panel": {
+     "kind": "stat",
+     "label": "FIRST HOME BUYER",
+     "on": "४०",
+     "count": 40,
+     "suffix": " वर्ष",
+     "size": 150,
+     "tone": "pos",
+     "sub": "Maximum Loan Tenure",
+     "impact": true,
+     "note": "स्रोत: नेपाल राष्ट्र बैंक, परिपत्र नं. 7 (2083/84), 16 Dec 2026"
+    }
+   }
+  },
+  {
+   "id": "s05",
+   "type": "card",
+   "transition": "none",
+   "narration": "यसअन्तर्गत बैंकको Valuation को ८० प्रतिशतसम्म, अधिकतम ३ करोड रुपैयाँसम्म Loan लिन सकिन्छ।",
+   "data": {
+    "media": "scenes/hl_house_two_stacks",
+    "panel": {
+     "kind": "split",
+     "title": "घरको Valuation",
+     "on": "८०",
+     "parts": [
+      {
+       "pct": 80,
+       "label": "Bank Loan (max 80%)",
+       "tone": "deep"
+      },
+      {
+       "pct": 20,
+       "label": "आफ्नो (20%+)",
+       "tone": "gold"
+      }
+     ],
+     "result": {
+      "t": "Max Loan: Rs. 3 Crore",
+      "s": 64,
+      "tone": "deep",
+      "on": "३"
+     },
+     "note": "80% LTV र 3 करोड सीमा पहिलेदेखिकै; नयाँ: अधिकतम 40 वर्ष अवधि"
+    }
+   }
+  },
+  {
+   "id": "s06",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर यो सुविधा आफैँ बस्ने, अधिकतम ३ हजार वर्गफिटको घर वा Apartment का लागि हो।",
+   "data": {
+    "media": "scenes/ph_family_new_home",
+    "panel": {
+     "kind": "checklist",
+     "title": "सर्तहरू",
+     "items": [
+      {
+       "t": "आफैँ बस्ने घर/Apartment",
+       "on": "आफैँ",
+       "s": 44
+      },
+      {
+       "t": "अधिकतम 3,000 sq. ft.",
+       "on": "३",
+       "s": 44
+      },
+      {
+       "t": "पहिले Home Loan नलिएको",
+       "on": "Apartment",
+       "s": 44
+      },
+      {
+       "t": "घरभाडा आम्दानीमा नगनिने",
+       "on": "Apartment",
+       "d": 10,
+       "s": 44
+      }
+     ],
+     "note": "आम्दानी र उमेर विश्लेषणपछि मात्र; सबैलाई स्वतः 40 वर्ष होइन"
+    }
+   }
+  },
+  {
+   "id": "s07",
+   "type": "card",
+   "transition": "fade",
+   "narration": "अब यसको वास्तविक Financial Impact बुझौँ।",
+   "data": {
+    "media": "characters/hl_couple_reviewing_loan",
+    "fit": "contain",
+    "pill": "उदाहरण",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "FINANCIAL IMPACT",
+       "s": 80,
+       "tone": "deep",
+       "on": "Financial"
+      }
+     ],
+     "note": "काल्पनिक उदाहरण"
+    }
+   }
+  },
+  {
+   "id": "s08",
+   "type": "card",
+   "transition": "none",
+   "narration": "मानौँ, तपाईंले दुई करोड रुपैयाँको घर किन्नुभयो।",
+   "data": {
+    "media": "icons/house_modern_green",
+    "fit": "contain",
+    "panel": {
+     "kind": "stat",
+     "label": "HOUSE PRICE",
+     "prefix": "Rs. ",
+     "count": 20000000,
+     "ind": true,
+     "size": 112,
+     "tone": "deep",
+     "on": "दुई"
+    }
+   }
+  },
+  {
+   "id": "s09",
+   "type": "card",
+   "transition": "none",
+   "narration": "४० लाख आफ्नो लगानी गर्नुभयो र एक करोड ६० लाख रुपैयाँ बैंकबाट Loan लिनुभयो।",
+   "data": {
+    "media": "icons/cash_npr_stack",
+    "fit": "contain",
+    "panel": {
+     "kind": "split",
+     "title": "Rs. 2 Crore को घर",
+     "on": "४०",
+     "parts": [
+      {
+       "pct": 20,
+       "label": "आफ्नो Rs. 40 लाख",
+       "tone": "gold"
+      },
+      {
+       "pct": 80,
+       "label": "Loan Rs. 1.60 Crore",
+       "tone": "deep"
+      }
+     ],
+     "note": "खरिद मूल्य = बैंक Valuation मानिएको"
+    }
+   }
+  },
+  {
+   "id": "s10",
+   "type": "card",
+   "transition": "none",
+   "narration": "यदि वार्षिक ब्याजदर ८ प्रतिशत स्थिर रह्यो भने, २० वर्षको Loan मा तपाईंको मासिक EMI करिब एक लाख ३४ हजार रुपैयाँ पर्छ।",
+   "data": {
+    "media": "icons/calculator_navy_green",
+    "fit": "contain",
+    "pill": "20 वर्ष",
+    "panel": {
+     "kind": "table",
+     "title": "20-YEAR LOAN",
+     "rows": [
+      {
+       "l": "Loan",
+       "v": "Rs. 1.60 Crore",
+       "pre": true
+      },
+      {
+       "l": "Interest Rate",
+       "v": "8% p.a.",
+       "on": "ब्याजदर"
+      },
+      {
+       "l": "Tenure",
+       "v": "20 Years",
+       "on": "२०"
+      }
+     ],
+     "foot": {
+      "l": "Monthly EMI",
+      "v": "Rs. 1,33,830",
+      "tone": "deep",
+      "on": "EMI"
+     },
+     "note": "8% स्थिर वार्षिक ब्याज मानिएको (काल्पनिक); कर, बीमा र शुल्क समावेश छैन"
+    }
+   }
+  },
+  {
+   "id": "s11",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर त्यही Loan ४० वर्षका लागि लिनुभयो भने EMI करिब एक लाख ११ हजार रुपैयाँमा झर्छ।",
+   "data": {
+    "media": "icons/calendar_green_navy",
+    "fit": "contain",
+    "pill": "40 वर्ष",
+    "panel": {
+     "kind": "table",
+     "title": "40-YEAR LOAN",
+     "rows": [
+      {
+       "l": "Loan",
+       "v": "Rs. 1.60 Crore",
+       "pre": true
+      },
+      {
+       "l": "Interest Rate",
+       "v": "8% p.a.",
+       "pre": true
+      },
+      {
+       "l": "Tenure",
+       "v": "40 Years",
+       "tone": "gold",
+       "on": "४०"
+      }
+     ],
+     "foot": {
+      "l": "Monthly EMI",
+      "v": "Rs. 1,11,250",
+      "tone": "pos",
+      "on": "EMI"
+     },
+     "note": "8% स्थिर वार्षिक ब्याज मानिएको (काल्पनिक); कर, बीमा र शुल्क समावेश छैन"
+    },
+    "arrows": [
+     {
+      "dir": "down",
+      "side": "r",
+      "tone": "pos",
+      "on": "झर्छ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "type": "card",
+   "transition": "none",
+   "narration": "अर्थात् हरेक महिना २२ हजार ५८० रुपैयाँ Cash Flow राहत!",
+   "data": {
+    "media": "icons/wallet_family_home",
+    "fit": "contain",
+    "panel": {
+     "kind": "stat",
+     "label": "MONTHLY CASH FLOW RELIEF",
+     "prefix": "Rs. ",
+     "count": 22580,
+     "ind": true,
+     "size": 140,
+     "tone": "pos",
+     "on": "२२",
+     "sub": "20 वर्ष Rs. 1,33,830 → 40 वर्ष Rs. 1,11,250",
+     "impact": true
+    },
+    "badges": [
+     {
+      "t": "−16.9%",
+      "sub": "EMI",
+      "side": "r",
+      "tone": "pos",
+      "on": "राहत",
+      "s": 40
+     }
+    ]
+   }
+  },
+  {
+   "id": "s13",
+   "type": "card",
+   "transition": "none",
+   "narration": "अब सोच्नुहोस्, महिनाको एक लाख २० हजार रुपैयाँसम्म EMI तिर्न सक्ने व्यक्तिले पहिले यो घर किन्न नसक्ने अवस्था थियो भने अब किन्न सक्ने सम्भावना हुन्छ।",
+   "data": {
+    "media": "characters/hl_couple_dreaming",
+    "fit": "contain",
+    "mediaNext": {
+     "media": "scenes/hl_family_dream_house",
+     "on": "किन्न",
+     "n": 2
+    },
+    "panel": {
+     "kind": "checklist",
+     "title": "EMI क्षमता: Rs. 1,20,000/महिना",
+     "titleSize": 44,
+     "items": [
+      {
+       "t": "20 वर्ष: Rs. 1,33,830 (बढी)",
+       "cross": true,
+       "on": "नसक्ने",
+       "s": 44
+      },
+      {
+       "t": "40 वर्ष: Rs. 1,11,250 (भित्र)",
+       "on": "किन्न",
+       "n": 2,
+       "s": 44
+      }
+     ],
+     "note": "Payment क्षमता मात्र; Loan स्वीकृतिको ग्यारेन्टी होइन"
+    }
+   }
+  },
+  {
+   "id": "s14",
+   "type": "card",
+   "transition": "none",
+   "narration": "यही हो यो नीतिको मुख्य फाइदा — Housing Affordability.",
+   "data": {
+    "media": "scenes/ph_couple_keys_handover",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "HOUSING AFFORDABILITY",
+       "s": 66,
+       "tone": "pos",
+       "on": "Housing"
+      },
+      {
+       "t": "Lower Monthly Payment",
+       "s": 50,
+       "tone": "ink",
+       "on": "Affordability"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s15",
+   "type": "card",
+   "transition": "fade",
+   "narration": "तर यसको अर्को पाटो पनि छ।",
+   "data": {
+    "media": "characters/hl_couple_worried_bills",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "अर्को पाटो...",
+       "s": 76,
+       "tone": "deep",
+       "on": "अर्को"
+      },
+      {
+       "t": "TOTAL INTEREST?",
+       "s": 72,
+       "tone": "neg",
+       "on": "पाटो"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s16",
+   "type": "card",
+   "transition": "none",
+   "narration": "२० वर्षमा तपाईंले करिब एक करोड ६१ लाख रुपैयाँ ब्याज तिर्नुहुन्छ।",
+   "data": {
+    "media": "icons/interest_coins_arrow",
+    "fit": "contain",
+    "panel": {
+     "kind": "bars",
+     "title": "20-YEAR LOAN (Rs. Crore)",
+     "h": 230,
+     "w": 170,
+     "max": 3.74,
+     "items": [
+      {
+       "label": "Principal",
+       "value": 1.6,
+       "text": "1.60",
+       "tone": "deep",
+       "pre": true
+      },
+      {
+       "label": "Interest",
+       "value": 1.61,
+       "text": "1.61",
+       "tone": "gold",
+       "on": "करोड"
+      }
+     ],
+     "note": "Total Repayment: Rs. 3.21 Crore"
+    }
+   }
+  },
+  {
+   "id": "s17",
+   "type": "card",
+   "transition": "none",
+   "narration": "४० वर्षमा भने ब्याज मात्रै करिब ३ करोड ७४ लाख रुपैयाँ पुग्छ।",
+   "data": {
+    "media": "icons/house_coins_down",
+    "fit": "contain",
+    "panel": {
+     "kind": "bars",
+     "title": "40-YEAR LOAN (Rs. Crore)",
+     "h": 230,
+     "w": 170,
+     "max": 3.74,
+     "items": [
+      {
+       "label": "Principal",
+       "value": 1.6,
+       "text": "1.60",
+       "tone": "deep",
+       "pre": true
+      },
+      {
+       "label": "Interest",
+       "value": 3.74,
+       "text": "3.74",
+       "tone": "neg",
+       "on": "३"
+      }
+     ],
+     "note": "Total Repayment: Rs. 5.34 Crore  |  घर मूल्य + ब्याज: Rs. 5.74 Crore"
+    }
+   }
+  },
+  {
+   "id": "s18",
+   "type": "card",
+   "transition": "none",
+   "narration": "अर्थात् मासिक EMI करिब २२ हजारले घटाउँदा कुल ब्याज दुई करोड १३ लाख रुपैयाँले बढ्न सक्छ।",
+   "data": {
+    "media": "scenes/hl_calendar_coins_compare",
+    "panel": {
+     "kind": "compare",
+     "cols": [
+      {
+       "tag": "MONTHLY EMI",
+       "tone": "pos",
+       "rows": [
+        {
+         "l": "घट्छ",
+         "v": "− Rs. 22,580",
+         "s": 54,
+         "tone": "pos"
+        }
+       ],
+       "on": "२२"
+      },
+      {
+       "tag": "TOTAL INTEREST",
+       "tone": "neg",
+       "rows": [
+        {
+         "l": "बढ्छ",
+         "v": "+ Rs. 2.13 Cr",
+         "s": 54,
+         "tone": "neg"
+        }
+       ],
+       "on": "दुई"
+      }
+     ],
+     "note": "8% स्थिर वार्षिक ब्याज मानिएको (काल्पनिक); कर, बीमा र शुल्क समावेश छैन"
+    }
+   }
+  },
+  {
+   "id": "s19",
+   "type": "card",
+   "transition": "fade",
+   "narration": "त्यसो भए ४० वर्षको Loan लिनु गलत हो त?",
+   "data": {
+    "media": "characters/hl_man_explaining",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "40 वर्षको Loan",
+       "s": 70,
+       "tone": "deep",
+       "on": "४०"
+      },
+      {
+       "t": "गलत हो त?",
+       "s": 90,
+       "tone": "neg",
+       "on": "गलत"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s20",
+   "type": "card",
+   "transition": "none",
+   "narration": "आवश्यक छैन।",
+   "data": {
+    "media": "characters/hl_banker_woman",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "LONGER TENURE",
+       "s": 66,
+       "tone": "deep",
+       "pre": true
+      },
+      {
+       "t": "≠ BAD DECISION",
+       "s": 76,
+       "tone": "pos",
+       "on": "आवश्यक"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s21",
+   "type": "card",
+   "transition": "none",
+   "narration": "लामो Loan Tenure लिएर आफ्नो Monthly Cash Flow सहज बनाउने र भविष्यमा आम्दानी बढ्दै जाँदा बैंकको सर्तअनुसार थप Principal Repayment गर्दै जाने Strategy पनि अपनाउन सकिन्छ।",
+   "data": {
+    "media": "scenes/hl_loan_path_house",
+    "panel": {
+     "kind": "steps",
+     "title": "SMART STRATEGY",
+     "items": [
+      {
+       "t": "Monthly Cash Flow सहज",
+       "on": "Monthly",
+       "s": 46
+      },
+      {
+       "t": "आम्दानी बढ्दा थप Principal",
+       "on": "Principal",
+       "s": 46
+      },
+      {
+       "t": "Loan छिटो घट्छ, ब्याज बचत",
+       "on": "Strategy",
+       "s": 46
+      }
+     ],
+     "note": "Prepayment शुल्क, सर्त र ब्याजदर बैंकअनुसार फरक हुन्छ"
+    }
+   }
+  },
+  {
+   "id": "s22",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर याद राख्नुहोस्, यो नीतिले घर किन्न सहज बनाएको हो, घर सस्तो बनाएको होइन।",
+   "data": {
+    "media": "icons/house_key_gold",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "EASIER TO BUY",
+       "s": 80,
+       "tone": "pos",
+       "on": "सहज"
+      },
+      {
+       "t": "NOT CHEAPER",
+       "s": 80,
+       "tone": "neg",
+       "on": "सस्तो"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s23",
+   "type": "card",
+   "transition": "none",
+   "narration": "कम EMI देखेर निर्णय गर्नुभन्दा आफ्नो आम्दानी, भविष्यको खर्च र Total Interest सबैको हिसाब गर्नुहोस्।",
+   "data": {
+    "media": "scenes/ph_parents_planning",
+    "panel": {
+     "kind": "checklist",
+     "title": "निर्णयअघि हिसाब गर्नुहोस्",
+     "items": [
+      {
+       "t": "आम्दानी (Income)",
+       "on": "आम्दानी",
+       "s": 44
+      },
+      {
+       "t": "भविष्यको खर्च",
+       "on": "भविष्य",
+       "s": 44
+      },
+      {
+       "t": "Total Interest",
+       "on": "Total",
+       "s": 44
+      },
+      {
+       "t": "Repayment क्षमता",
+       "on": "हिसाब",
+       "s": 44
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s24",
+   "type": "card",
+   "transition": "none",
+   "narration": "किनकि घर आफ्नो हुनु जति महत्त्वपूर्ण छ, आर्थिक स्वतन्त्रता कायम राख्नु पनि त्यति नै महत्त्वपूर्ण छ।",
+   "data": {
+    "media": "scenes/hl_family_planning_laptop",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "OWN YOUR HOME.",
+       "s": 80,
+       "tone": "deep",
+       "on": "घर"
+      },
+      {
+       "t": "PROTECT YOUR",
+       "s": 62,
+       "tone": "ink",
+       "on": "आर्थिक"
+      },
+      {
+       "t": "FINANCIAL FREEDOM.",
+       "s": 70,
+       "tone": "pos",
+       "on": "स्वतन्त्रता"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s25",
+   "type": "card-outro",
+   "transition": "fade",
+   "narration": "Growth Grantha — Finance Beyond the Numbers.",
+   "data": {
+    "line": "FINANCE BEYOND THE NUMBERS",
+    "subtitles": false
+   }
+  }
+ ],
+ "captions": "bottom"
+}

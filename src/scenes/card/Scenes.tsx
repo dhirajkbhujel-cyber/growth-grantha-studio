@@ -1,11 +1,11 @@
 import React from 'react';
 import {AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Art} from '../../components/Art';
-import {CC, CXC, INFO_Y, MC, ramp, tone, toneSoft, X0, X1} from '../../components/card/kit';
+import {CC, CXC, INFO_Y, MC, NOTE_Y_BOTTOM, ramp, tone, toneSoft, X0, X1} from '../../components/card/kit';
 import {EndCard} from '../../components/EndCard';
 import {Logo} from '../../components/Logo';
 import {Sfx, SfxName} from '../../components/ui';
-import {useScene} from '../../lib/context';
+import {useScene, useTimeline} from '../../lib/context';
 import {BRAND, FONT} from '../../theme';
 
 /**
@@ -629,6 +629,7 @@ const PANELS: Record<string, React.FC<{p: P}>> = {stat: Stat, compare: Compare, 
 
 const InfoCard: React.FC<{p: P}> = ({p}) => {
   const f = useCurrentFrame();
+  const tl = useTimeline();
   const Comp = PANELS[p.kind];
   if (!Comp) throw new Error(`card panel kind "${p.kind}" unknown. Known: ${Object.keys(PANELS).join(', ')}`);
   const e = p.keep ? 1 : ramp(f, 0, 10);
@@ -639,7 +640,7 @@ const InfoCard: React.FC<{p: P}> = ({p}) => {
         <Comp p={p} />
       </div>
       {p.note && (
-        <div style={{position: 'absolute', left: X0, width: X1 - X0, top: p.noteY ?? 1580, textAlign: 'center', opacity: ramp(f, 14, 26)}}>
+        <div style={{position: 'absolute', left: X0, width: X1 - X0, top: p.noteY ?? (tl.captions === 'bottom' ? NOTE_Y_BOTTOM : 1580), textAlign: 'center', opacity: ramp(f, 14, 26)}}>
           <Txt s={32} c={CC.muted} w={600}>
             * {p.note}
           </Txt>
@@ -778,12 +779,19 @@ export const CardHook: React.FC = () => {
         </Pop>
         {d.small && (
           <Pop at={at(d.smallCue, 0, tb + 12)}>
-            <Txt s={d.smallSize ?? 60} c="rgba(255,255,255,0.75)" style={{marginTop: 6}}>
+            <Txt s={d.smallSize ?? 60} c={d.smallTone ? tone(d.smallTone) : 'rgba(255,255,255,0.75)'} style={{marginTop: 6}}>
               {d.small}
             </Txt>
           </Pop>
         )}
       </div>
+      {d.note && (
+        <div style={{position: 'absolute', left: X0, width: X1 - X0, top: d.noteY ?? 1400, textAlign: 'center', opacity: ramp(f, tb + 10, tb + 22)}}>
+          <Txt s={30} c="rgba(255,255,255,0.7)" w={600}>
+            * {d.note}
+          </Txt>
+        </div>
+      )}
     </AbsoluteFill>
   );
 };

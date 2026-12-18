@@ -45,12 +45,15 @@ def cutout(rgb: Image.Image, scale: int, mode: str = 'white') -> Image.Image:
         ImageDraw.Draw(m).rounded_rectangle((0, 0, im.width - 1, im.height - 1), radius=14, fill=255)
         im.putalpha(m)
         return im.resize((im.width * scale, im.height * scale), Image.LANCZOS) if scale > 1 else im
-    if mode == 'ai':  # rembg (u2net) for busy/dark/gradient backgrounds; model auto-downloads once
+    if mode in ('ai', 'ai-u2'):  # rembg for busy/dark/gradient backgrounds (isnet; 'ai-u2' = u2net, keeps pale objects better)
         from rembg import remove, new_session
         global _RB
         if '_RB' not in globals():
-            _RB = new_session('isnet-general-use')
-        im = remove(rgb.resize((rgb.width * scale, rgb.height * scale), Image.LANCZOS), session=_RB)
+            _RB = {}
+        name = 'u2net' if mode == 'ai-u2' else 'isnet-general-use'
+        if name not in _RB:
+            _RB[name] = new_session(name)
+        im = remove(rgb.resize((rgb.width * scale, rgb.height * scale), Image.LANCZOS), session=_RB[name])
         bb = im.getchannel('A').point(lambda v: 255 if v > 24 else 0).getbbox()
         return im.crop(bb) if bb else im
     bg = bg_near(a) if mode == 'near' else bg_checker(a) if mode == 'checker' else bg_mask(a)

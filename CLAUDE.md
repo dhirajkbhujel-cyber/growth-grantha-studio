@@ -73,6 +73,8 @@ Reuse the film kit; write only the new scenes. Don't re-explore the codebase, it
   user's face, and `data.stage` (`card` | `full` | `small` | `hidden`) moves it per scene. `data.media` (art/scene) overrides it
   for a scene. Without a camera recording the media card shows library art (`data.media`, carried forward).
   Ask the user for a vertical phone video when they want to be on screen; never fake a presenter (no avatar unless asked).
+- **Subtitles at the bottom (user decision, Dec 2026):** set `"captions": "bottom"` in every new card project.json
+  (dark strip at y 1505, spoken word on gold; notes move to y 1440, so keep info cards above ~1430). `card-hook` takes `note`.
 - Cut between `card` scenes (`"transition": "none"`); panels animate in themselves. Cue every reveal on a spoken word (`on`).
 - Older looks stay available on request: dark navy/gold (`"theme": "dark"`, e.g. `src/scenes/vat`), green/gold documentary
   (`src/scenes/ham` kit), light, cinema.
@@ -83,7 +85,7 @@ Reuse the film kit; write only the new scenes. Don't re-explore the codebase, it
 - Use with `<Art name="characters/owner_thinking" h={300} float={3} />` (`src/components/Art.tsx`). Don't redraw these.
 - New sheets: `scripts/extract_assets.py` (auto cut-out + contact sheet) and named boxes in `scripts/build_asset_library.py`.
   Cut-out modes: `white`, `near` (cream), `checker` (fake-transparency grid), `rect` (keep panel/photo whole),
-  `ai` (rembg isnet model, for dark/gradient studio backgrounds; `pip install rembg onnxruntime`, model from github).
+  `ai` (rembg isnet model, for dark/gradient studio backgrounds; `ai-u2` = u2net, keeps pale buildings; `pip install rembg onnxruntime`, model from github).
   `grid(names, xs, ys)` builds boxes for evenly laid-out sheets; `python3 scripts/build_asset_library.py <sheet.png>...` rebuilds only those.
 - Green/gold documentary kit (palette, `F`, `Kicker`, `Box`, `Note`, `Pill`, `Icon`): exported from `src/scenes/ham/Scenes.tsx`;
   examples: `src/scenes/{poverty,econprofit,custprofit}/Scenes.tsx`.

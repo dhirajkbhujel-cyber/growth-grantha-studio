@@ -35,6 +35,7 @@ export type Timeline = {
   presenter?: {src: string; fromFrame: number} | null;
   /** theme card: "contain" shows scene art whole (cut-outs) instead of filling the card */
   cardFit?: string | null;
+  captions?: string | null;
   brand: {logo?: string | null; handle?: string};
   thumbnail?: Record<string, any>;
   scenes: TimelineScene[];
