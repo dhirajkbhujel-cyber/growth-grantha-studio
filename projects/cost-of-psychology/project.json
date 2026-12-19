@@ -1,0 +1,819 @@
+{
+ "slug": "cost-of-psychology",
+ "topic": "Cost_of_Psychology",
+ "title": "The Economics of Showing Off",
+ "fps": 30,
+ "theme": "card",
+ "palette": "navy",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 4.0,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.016
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "p01",
+   "type": "card",
+   "transition": "none",
+   "narration": "कल्पना गर्नुहोस्, तपाईंको हातमा एउटा विवाहको बिल छ।",
+   "data": {
+    "media": "scenes/psy_wedding_mandap_family",
+    "pill": "THE ECONOMICS OF SHOWING OFF",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "THE SOCIAL INVOICE",
+       "s": 76,
+       "tone": "deep",
+       "on": "कल्पना"
+      },
+      {
+       "t": "विवाहको बिल",
+       "s": 60,
+       "tone": "gold",
+       "on": "बिल"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p02",
+   "type": "card",
+   "transition": "none",
+   "narration": "कुल खर्च — २५ लाख रुपैयाँ।",
+   "data": {
+    "panel": {
+     "kind": "stat",
+     "label": "TOTAL COST",
+     "value": "NPR 25,00,000",
+     "size": 104,
+     "tone": "deep",
+     "on": "२५",
+     "impact": true,
+     "note": "काल्पनिक उदाहरण (Illustrative Example); वास्तविक बिल होइन"
+    }
+   }
+  },
+  {
+   "id": "p03",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर आज यो बिललाई अलि फरक तरिकाले हेरौँ।",
+   "data": {
+    "media": "icons/psy_invoice_blank",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "अब बिल फुटाएर हेरौँ",
+       "s": 70,
+       "tone": "deep",
+       "on": "फरक"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p04",
+   "type": "card",
+   "transition": "none",
+   "narration": "संस्कार र उत्सवको खर्च — १० लाख।",
+   "data": {
+    "media": "icons/psy_mandap",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "THE SOCIAL INVOICE",
+     "rows": [
+      {
+       "l": "Cost of Celebration",
+       "v": "NPR 10,00,000",
+       "tone": "pos",
+       "on": "१०"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p05",
+   "type": "card",
+   "transition": "none",
+   "narration": "अरूले के भन्लान् भन्ने डर, सामाजिक प्रतिष्ठा र देखासिकीको खर्च — १५ लाख।",
+   "data": {
+    "media": "icons/psy_status_thoughts",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "keep": true,
+     "title": "THE SOCIAL INVOICE",
+     "rows": [
+      {
+       "l": "Cost of Celebration",
+       "v": "NPR 10,00,000",
+       "tone": "pos",
+       "pre": true
+      },
+      {
+       "l": "Cost of Psychology",
+       "v": "NPR 15,00,000",
+       "tone": "neg",
+       "on": "१५"
+      }
+     ],
+     "foot": {
+      "l": "TOTAL",
+      "v": "NPR 25,00,000",
+      "tone": "deep",
+      "on": "१५",
+      "d": 12
+     },
+     "note": "काल्पनिक उदाहरण (Illustrative Example); वास्तविक बिल होइन"
+    }
+   }
+  },
+  {
+   "id": "p06",
+   "type": "card",
+   "transition": "none",
+   "narration": "यो दोस्रो खर्च कुनै पार्टी प्यालेसले लगाएको होइन। यो बिल हामी आफैँले आफ्नो मनोविज्ञानबाट सिर्जना गरेका हौँ।",
+   "data": {
+    "media": "icons/psy_brain_wallet",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "Party Palace को बिल",
+       "s": 60,
+       "tone": "muted",
+       "strike": true,
+       "on": "पार्टी"
+      },
+      {
+       "t": "हाम्रै मनोविज्ञानको बिल",
+       "s": 66,
+       "tone": "neg",
+       "on": "मनोविज्ञान"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p07",
+   "type": "card",
+   "transition": "none",
+   "narration": "Let's call it — The Cost of Our Own Psychology.",
+   "data": {
+    "media": "scenes/psy_social_invoice",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "THE COST OF",
+       "s": 56,
+       "tone": "deep",
+       "on": "call"
+      },
+      {
+       "t": "OUR OWN PSYCHOLOGY",
+       "s": 72,
+       "tone": "neg",
+       "on": "Psychology"
+      }
+     ],
+     "note": "चित्र सांकेतिक हो"
+    }
+   }
+  },
+  {
+   "id": "p08",
+   "type": "card",
+   "transition": "none",
+   "narration": "विवाह, व्रतबन्ध, पास्नी, जन्मदिन र चाडपर्व हाम्रा संस्कार हुन्।",
+   "data": {
+    "media": "icons/psy_couple",
+    "fit": "contain",
+    "panel": {
+     "kind": "formula",
+     "title": "हाम्रा संस्कार",
+     "tokens": [
+      {
+       "t": "विवाह",
+       "on": "विवाह"
+      },
+      {
+       "t": "व्रतबन्ध",
+       "on": "व्रतबन्ध"
+      },
+      {
+       "t": "पास्नी",
+       "on": "पास्नी"
+      },
+      {
+       "t": "जन्मदिन",
+       "on": "जन्मदिन"
+      },
+      {
+       "t": "चाडपर्व",
+       "on": "चाडपर्व"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p09",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर जब संस्कारमा प्रतिस्पर्धा मिसिन्छ, तब आवश्यकता उही रहन्छ, खर्च बढ्दै जान्छ।",
+   "data": {
+    "media": "icons/psy_mandap",
+    "fit": "contain",
+    "panel": {
+     "kind": "formula",
+     "tokens": [
+      {
+       "t": "CULTURE",
+       "pre": true
+      },
+      {
+       "t": "+",
+       "on": "प्रतिस्पर्धा"
+      },
+      {
+       "t": "COMPETITION",
+       "tone": "neg",
+       "on": "प्रतिस्पर्धा",
+       "d": 6
+      }
+     ],
+     "result": {
+      "t": "FINANCIAL PRESSURE",
+      "tone": "neg",
+      "on": "बढ्दै",
+      "impact": true
+     }
+    },
+    "arrows": [
+     {
+      "dir": "up",
+      "side": "r",
+      "tone": "neg",
+      "on": "बढ्दै"
+     }
+    ]
+   }
+  },
+  {
+   "id": "p10",
+   "type": "card",
+   "transition": "none",
+   "narration": "अरूले गरे, हामीले पनि गर्नुपर्छ। हाम्रो इज्जतको कुरा हो। जीवनमा एकपटक त हो नि!",
+   "data": {
+    "media": "icons/psy_family_three_gen",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "“अरूले गरे, हामीले पनि...”",
+       "s": 54,
+       "tone": "ink",
+       "on": "अरूले"
+      },
+      {
+       "t": "“इज्जतको कुरा हो”",
+       "s": 54,
+       "tone": "ink",
+       "on": "इज्जतको"
+      },
+      {
+       "t": "“जीवनमा एकपटक त हो नि!”",
+       "s": 54,
+       "tone": "gold",
+       "on": "जीवनमा"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p11",
+   "type": "card",
+   "transition": "none",
+   "narration": "Behavioral Economics मा यस्ता व्यवहारलाई Social Comparison र Conspicuous Consumption सँग जोडेर बुझिन्छ।",
+   "data": {
+    "media": "icons/psy_brain_wallet",
+    "fit": "contain",
+    "pill": "BEHAVIORAL ECONOMICS",
+    "panel": {
+     "kind": "steps",
+     "items": [
+      {
+       "t": "Social Comparison",
+       "on": "Social",
+       "s": 54
+      },
+      {
+       "t": "Conspicuous Consumption",
+       "on": "Conspicuous",
+       "s": 54
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p12",
+   "type": "card",
+   "transition": "none",
+   "narration": "एउटा परिवारको भव्य विवाह अर्को परिवारका लागि नयाँ सामाजिक मापदण्ड बन्छ। अनि हामी आफैँले सिर्जना गरेको प्रतिस्पर्धामा आफैँ फस्दै जान्छौँ।",
+   "data": {
+    "media": "icons/psy_status_thoughts",
+    "fit": "contain",
+    "panel": {
+     "kind": "formula",
+     "dir": "col",
+     "step": 6,
+     "tokens": [
+      {
+       "t": "Social Comparison",
+       "s": 40,
+       "on": "भव्य"
+      },
+      {
+       "t": "↓",
+       "s": 40,
+       "on": "अर्को"
+      },
+      {
+       "t": "Higher Spending",
+       "s": 40,
+       "on": "अर्को",
+       "d": 6
+      },
+      {
+       "t": "↓",
+       "s": 40,
+       "on": "मापदण्ड"
+      },
+      {
+       "t": "Higher Expectations",
+       "s": 40,
+       "on": "मापदण्ड",
+       "d": 4
+      },
+      {
+       "t": "↓",
+       "s": 40,
+       "on": "फस्दै"
+      },
+      {
+       "t": "More Social Pressure",
+       "s": 40,
+       "tone": "neg",
+       "on": "फस्दै",
+       "d": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p13",
+   "type": "card",
+   "transition": "none",
+   "narration": "This is the Social Status Trap.",
+   "data": {
+    "media": "icons/psy_status_thoughts",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "THE SOCIAL STATUS TRAP",
+       "s": 70,
+       "tone": "neg",
+       "on": "Social"
+      },
+      {
+       "t": "Positional Externality",
+       "s": 40,
+       "tone": "muted",
+       "on": "Trap"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p14",
+   "type": "card",
+   "transition": "none",
+   "narration": "अब त्यो अतिरिक्त १५ लाख ऋण लिएर खर्च गरेको मानौँ। १० प्रतिशत ब्याजदरमा पाँच वर्षसम्म मासिक करिब ३२ हजार रुपैयाँ किस्ता।",
+   "data": {
+    "media": "icons/psy_loan_approved",
+    "fit": "contain",
+    "pill": "LOAN STATEMENT",
+    "panel": {
+     "kind": "table",
+     "rows": [
+      {
+       "l": "Additional Loan",
+       "v": "NPR 15 Lakh",
+       "on": "१५"
+      },
+      {
+       "l": "Interest Rate",
+       "v": "10% p.a.",
+       "on": "१०"
+      },
+      {
+       "l": "Loan Period",
+       "v": "5 Years",
+       "on": "पाँच"
+      }
+     ],
+     "foot": {
+      "l": "Monthly EMI",
+      "v": "NPR 31,871",
+      "tone": "neg",
+      "on": "३२"
+     },
+     "note": "Total Repayment NPR 19.12 Lakh (ब्याज 4.12 लाख); काल्पनिक हिसाब"
+    }
+   }
+  },
+  {
+   "id": "p15",
+   "type": "card",
+   "transition": "none",
+   "narration": "पाहुनाका लागि एक दिनको भोज। परिवारका लागि पाँच वर्षको आर्थिक दायित्व।",
+   "data": {
+    "media": "icons/psy_calendar_check",
+    "fit": "contain",
+    "panel": {
+     "kind": "compare",
+     "cols": [
+      {
+       "tag": "पाहुनाका लागि",
+       "tone": "gold",
+       "rows": [
+        {
+         "l": "भोज",
+         "v": "1 दिन",
+         "s": 60
+        }
+       ],
+       "on": "पाहुना"
+      },
+      {
+       "tag": "परिवारका लागि",
+       "tone": "neg",
+       "rows": [
+        {
+         "l": "किस्ता",
+         "v": "60 महिना",
+         "s": 60
+        }
+       ],
+       "on": "परिवार"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p16",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर बैंकको बिलभन्दा पनि ठूलो एउटा अर्को बिल छ। त्यो हो — Opportunity Cost.",
+   "data": {
+    "media": "icons/psy_invoice_blank",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "बैंकको बिलभन्दा ठूलो बिल",
+       "s": 54,
+       "tone": "ink",
+       "on": "बैंकको"
+      },
+      {
+       "t": "OPPORTUNITY COST",
+       "s": 84,
+       "tone": "gold",
+       "on": "Opportunity"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p17",
+   "type": "card",
+   "transition": "none",
+   "narration": "गुमेको बचत, छुटेको लगानी, पछाडि सरेको घर निर्माण, कमजोर शिक्षा कोष र ढिलो हुँदै गएको आर्थिक स्वतन्त्रता।",
+   "data": {
+    "stage": "hidden",
+    "pill": "THE INVISIBLE BILL",
+    "panel": {
+     "kind": "icons",
+     "y": 330,
+     "cols": 2,
+     "artH": 120,
+     "items": [
+      {
+       "art": "icons/psy_savings_jar",
+       "t": "गुमेको बचत",
+       "s": 40,
+       "tone": "neg",
+       "on": "गुमेको"
+      },
+      {
+       "art": "icons/psy_growth_coins",
+       "t": "छुटेको लगानी",
+       "s": 40,
+       "tone": "neg",
+       "on": "छुटेको"
+      },
+      {
+       "art": "icons/psy_house",
+       "t": "घर निर्माण",
+       "s": 40,
+       "tone": "neg",
+       "on": "घर"
+      },
+      {
+       "art": "icons/psy_education_books",
+       "t": "शिक्षा कोष",
+       "s": 40,
+       "tone": "neg",
+       "on": "शिक्षा"
+      },
+      {
+       "art": "icons/psy_freedom_mountain",
+       "t": "आर्थिक स्वतन्त्रता",
+       "s": 40,
+       "tone": "neg",
+       "on": "स्वतन्त्रता"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p18",
+   "type": "card",
+   "transition": "none",
+   "narration": "हामी सन्तानको विवाह भव्य बनाउन खोज्छौँ। तर उनीहरूको आर्थिक भविष्य कति बलियो बनाउँदैछौँ?",
+   "data": {
+    "media": "icons/psy_parents_shield",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "ILLUSTRATIVE 20-YEAR",
+     "titleSize": 44,
+     "rows": [
+      {
+       "l": "Status-driven spending",
+       "v": "NPR 75 Lakh",
+       "tone": "neg",
+       "on": "सन्तानको"
+      },
+      {
+       "l": "Budget-conscious",
+       "v": "NPR 30 Lakh",
+       "tone": "pos",
+       "on": "भव्य"
+      },
+      {
+       "l": "Potential savings",
+       "v": "NPR 45 Lakh",
+       "tone": "deep",
+       "on": "खोज्छौँ"
+      }
+     ],
+     "foot": {
+      "l": "Future Value @ 8%",
+      "v": "≈ NPR 1.10 Crore",
+      "tone": "pos",
+      "on": "भविष्य"
+     },
+     "note": "*20 वर्ष मासिक बराबर बचत, 8% वार्षिक प्रतिफल मानिएको, ग्यारेन्टी होइन"
+    }
+   }
+  },
+  {
+   "id": "p19",
+   "type": "card",
+   "transition": "none",
+   "narration": "समाजले हाम्रो कार्यक्रमको भव्यता देख्छ, त्यसपछिको बैंक ब्यालेन्स देख्दैन। हाम्रो प्रतिष्ठा देख्छ, ऋणको किस्ता देख्दैन।",
+   "data": {
+    "media": "icons/psy_mandap",
+    "fit": "contain",
+    "panel": {
+     "kind": "compare",
+     "cols": [
+      {
+       "tag": "समाजले देख्छ",
+       "tone": "pos",
+       "rows": [
+        {
+         "l": "",
+         "v": "भव्यता",
+         "s": 52,
+         "on": "भव्यता"
+        },
+        {
+         "l": "",
+         "v": "प्रतिष्ठा",
+         "s": 52,
+         "on": "प्रतिष्ठा"
+        }
+       ],
+       "on": "भव्यता"
+      },
+      {
+       "tag": "देख्दैन",
+       "tone": "neg",
+       "rows": [
+        {
+         "l": "",
+         "v": "Bank Balance",
+         "s": 46,
+         "on": "ब्यालेन्स"
+        },
+        {
+         "l": "",
+         "v": "ऋणको किस्ता",
+         "s": 52,
+         "on": "ऋणको"
+        }
+       ],
+       "on": "ब्यालेन्स"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p20",
+   "type": "card",
+   "transition": "none",
+   "narration": "त्यसैले सामाजिक कार्यक्रमका लागि पहिल्यै बजेट बनाऔँ। छुट्टै बचत कोष तयार गरौँ। र खर्चको मापदण्ड समाजको अपेक्षाले होइन, आफ्नो आर्थिक क्षमताले निर्धारण गरौँ।",
+   "data": {
+    "media": "icons/psy_budget_checklist",
+    "fit": "contain",
+    "pill": "FINANCIAL DISCIPLINE",
+    "panel": {
+     "kind": "checklist",
+     "items": [
+      {
+       "t": "Event Budget: पहिल्यै बजेट",
+       "on": "बजेट",
+       "s": 44
+      },
+      {
+       "t": "Sinking Fund: छुट्टै बचत कोष",
+       "on": "बचत",
+       "s": 44
+      },
+      {
+       "t": "Affordability: आफ्नो क्षमता",
+       "on": "क्षमताले",
+       "s": 44
+      },
+      {
+       "t": "समाजको अपेक्षा होइन",
+       "cross": true,
+       "on": "अपेक्षाले",
+       "s": 44
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p21",
+   "type": "card",
+   "transition": "none",
+   "narration": "किनकि संस्कार महँगो हुनैपर्छ भन्ने छैन। हाम्रो मनोविज्ञानले त्यसलाई महँगो बनाउन सक्छ।",
+   "data": {
+    "media": "icons/psy_couple",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "संस्कार महँगो हुनैपर्छ? होइन",
+       "s": 56,
+       "tone": "pos",
+       "on": "संस्कार"
+      },
+      {
+       "t": "मनोविज्ञानले महँगो बनाउँछ",
+       "s": 60,
+       "tone": "neg",
+       "on": "मनोविज्ञान"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p22",
+   "type": "card",
+   "transition": "none",
+   "narration": "Personal Finance is not just about managing money. It is about managing the mind that spends it.",
+   "data": {
+    "media": "icons/psy_brain_wallet",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "Not just managing money.",
+       "s": 54,
+       "tone": "ink",
+       "on": "Personal"
+      },
+      {
+       "t": "Managing the mind",
+       "s": 72,
+       "tone": "gold",
+       "on": "mind"
+      },
+      {
+       "t": "that spends it.",
+       "s": 54,
+       "tone": "deep",
+       "on": "spends"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p23",
+   "type": "card",
+   "transition": "none",
+   "narration": "संस्कारलाई निरन्तरता दिऔँ, आर्थिक बोझलाई होइन।",
+   "data": {
+    "media": "icons/psy_scale_money_family",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "संस्कारलाई निरन्तरता",
+       "s": 66,
+       "tone": "pos",
+       "on": "संस्कारलाई"
+      },
+      {
+       "t": "आर्थिक बोझलाई होइन",
+       "s": 62,
+       "tone": "neg",
+       "strike": true,
+       "on": "बोझलाई"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "p24",
+   "type": "card-outro",
+   "transition": "fade",
+   "narration": "Growth Grantha. Financial Discipline Begins with Psychological Discipline.",
+   "data": {
+    "line": "FINANCIAL DISCIPLINE BEGINS WITH PSYCHOLOGICAL DISCIPLINE",
+    "endAt": 130
+   }
+  }
+ ]
+}

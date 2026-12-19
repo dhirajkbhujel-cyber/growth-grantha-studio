@@ -1682,5 +1682,97 @@
  "scenes/fd_records_or_dashboard": [
   370,
   102
+ ],
+ "scenes/psy_social_invoice": [
+  2048,
+  3072
+ ],
+ "scenes/psy_wedding_mandap_family": [
+  2048,
+  800
+ ],
+ "icons/psy_couple": [
+  816,
+  650
+ ],
+ "icons/psy_family_three_gen": [
+  924,
+  570
+ ],
+ "icons/psy_mandap": [
+  780,
+  620
+ ],
+ "icons/psy_invoice_blank": [
+  580,
+  580
+ ],
+ "icons/psy_loan_approved": [
+  586,
+  550
+ ],
+ "icons/psy_cash_coins": [
+  604,
+  500
+ ],
+ "icons/psy_calculator": [
+  412,
+  440
+ ],
+ "icons/psy_brain_wallet": [
+  664,
+  560
+ ],
+ "icons/psy_status_thoughts": [
+  700,
+  564
+ ],
+ "icons/psy_savings_jar": [
+  374,
+  466
+ ],
+ "icons/psy_growth_coins": [
+  474,
+  440
+ ],
+ "icons/psy_house": [
+  606,
+  400
+ ],
+ "icons/psy_education_books": [
+  434,
+  390
+ ],
+ "icons/psy_parents_shield": [
+  390,
+  450
+ ],
+ "icons/psy_freedom_mountain": [
+  650,
+  480
+ ],
+ "icons/psy_calendar_check": [
+  446,
+  328
+ ],
+ "icons/psy_budget_checklist": [
+  414,
+  358
+ ],
+ "icons/psy_piggy_bank": [
+  400,
+  328
+ ],
+ "icons/psy_target": [
+  440,
+  358
+ ],
+ "icons/psy_scale_money_family": [
+  580,
+  368
+ ],
+ "icons/psy_growth_plant": [
+  560,
+  338
  ]
 }

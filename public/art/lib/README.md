@@ -302,3 +302,10 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
 - `scenes/ph_ford_cars`, `scenes/ph_ford_financing_doc`, `scenes/ph_ford_assembly_robots`, `scenes/ph_cfo_laptop_desk`, `scenes/fd_one_ford_icons`
 - `scenes/fd_ford_hq_car`, `scenes/fd_capital_debt`, `scenes/fd_accounting_to_leadership`, `scenes/fd_accounting_leadership_puzzle`, `scenes/fd_robots_car`
 - `scenes/fd_rev_profit`, `scenes/fd_dashboard_monitor`, `scenes/fd_chess_target`, `scenes/fd_gear_calc_coins` (₹ coins), `scenes/fd_scale_cart_chart`, `scenes/fd_records_or_dashboard`
+
+## Cost of Psychology / Social Invoice (user's sheets `_sheets/psy_*.png`, Dec 2026)
+- `scenes/psy_social_invoice` (whole poster, text baked in), `scenes/psy_wedding_mandap_family` (top band: couple at mandap)
+- icons: `icons/psy_couple`, `icons/psy_family_three_gen`, `icons/psy_mandap`, `icons/psy_invoice_blank`, `icons/psy_loan_approved`,
+  `icons/psy_cash_coins` (₹), `icons/psy_calculator`, `icons/psy_brain_wallet`, `icons/psy_status_thoughts`, `icons/psy_savings_jar` (₹),
+  `icons/psy_growth_coins`, `icons/psy_house`, `icons/psy_education_books`, `icons/psy_parents_shield`, `icons/psy_freedom_mountain`,
+  `icons/psy_calendar_check`, `icons/psy_budget_checklist`, `icons/psy_piggy_bank` (₹), `icons/psy_target`, `icons/psy_scale_money_family`, `icons/psy_growth_plant`

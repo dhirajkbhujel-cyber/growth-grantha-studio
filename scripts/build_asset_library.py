@@ -235,6 +235,15 @@ FD_CLIP = {'fd_ford_hq_car': (222, 160, 408, 300), 'fd_capital_debt': (1008, 445
            'fd_accounting_leadership_puzzle': (612, 1030, 805, 1185), 'fd_robots_car': (420, 455, 605, 690)}
 FD_SB24 = {'fd_rev_profit': (12, 195, 190, 300), 'fd_dashboard_monitor': (775, 465, 955, 570), 'fd_chess_target': (395, 475, 575, 570),
            'fd_gear_calc_coins': (12, 465, 190, 570), 'fd_scale_cart_chart': (205, 715, 385, 815), 'fd_records_or_dashboard': (770, 755, 955, 806)}
+# Cost of Psychology (user's sheets, Dec 2026): wedding invoice poster + checker-background icon sheet
+PSY_POSTER = {'psy_social_invoice': (0, 0, 1024, 1536), 'psy_wedding_mandap_family': (0, 0, 1024, 400)}
+PSY_ICON = {'psy_couple': (0, 0, 408, 325), 'psy_family_three_gen': (380, 25, 842, 310), 'psy_mandap': (850, 0, 1240, 310),
+            'psy_invoice_blank': (1240, 25, 1530, 315), 'psy_loan_approved': (5, 335, 298, 610), 'psy_cash_coins': (300, 350, 602, 600),
+            'psy_calculator': (602, 370, 808, 590), 'psy_brain_wallet': (818, 330, 1150, 610), 'psy_status_thoughts': (1155, 330, 1505, 612),
+            'psy_savings_jar': (25, 612, 212, 845), 'psy_growth_coins': (225, 615, 462, 835), 'psy_house': (475, 625, 778, 825),
+            'psy_education_books': (785, 640, 1002, 835), 'psy_parents_shield': (1008, 615, 1203, 840), 'psy_freedom_mountain': (1205, 620, 1530, 860),
+            'psy_calendar_check': (5, 860, 228, 1024), 'psy_budget_checklist': (265, 845, 472, 1024), 'psy_piggy_bank': (495, 860, 695, 1024),
+            'psy_target': (715, 845, 935, 1024), 'psy_scale_money_family': (945, 840, 1235, 1024), 'psy_growth_plant': (1250, 855, 1530, 1024)}
 SHEETS = {
     'characters.png': [('characters', CHAR)],
     'icons.png': [('icons', ICON)],
@@ -262,6 +271,8 @@ SHEETS = {
     'hl_icons.png': [('icons', HL_ICON)],
     'hl_photos_a.png': [('scenes', HL_PHOTO_A)],
     'hl_photos_b.png': [('scenes', HL_PHOTO_B)],
+    'psy_invoice.png': [('scenes', PSY_POSTER)],
+    'psy_icons.png': [('icons', PSY_ICON)],
     'ford_storyboard.png': [('scenes', FD_PHOTO)],
     'ford_clipart.png': [('scenes', FD_CLIP)],
     'ford_storyboard24.png': [('scenes', FD_SB24)],
@@ -270,7 +281,7 @@ SHEETS = {
 # per-asset override (cream objects that 'near' would eat)
 AMODE = {n: 'white' for n in ['receipt_percent', 'warning_notice', 'calendar_plain', 'phone_transfer', 'scale_green', 'invoice_doc', 'invoice_stack', 'report_chart', 'calendar_check2']}
 AMODE.update({n: 'ai-u2' for n in ['house_construction', 'house_coins_down', 'bank_classic_green']})
-MODE = {'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
+MODE = {'psy_invoice.png': 'rect', 'psy_icons.png': 'checker', 'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
 }
 
 
