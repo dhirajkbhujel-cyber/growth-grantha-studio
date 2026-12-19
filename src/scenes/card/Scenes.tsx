@@ -613,7 +613,7 @@ const Timeline: React.FC<{p: P}> = ({p}) => {
               <div style={{position: 'absolute', left: x(it.pos) - 17, top: AY - 17, width: 34, height: 34, borderRadius: 17, background: c, border: '5px solid #fff', boxShadow: CC.shadow, transform: `scale(${0.4 + 0.6 * e})`, boxSizing: 'border-box'}} />
               <div style={{position: 'absolute', left: x(it.pos) - 130, width: 260, textAlign: 'center', top: up ? AY - 168 : AY + 36, opacity: e, transform: `translateY(${(1 - e) * (up ? 14 : -14)}px)`}}>
                 {up && <Txt s={it.ss ?? 30} c={CC.muted} w={700}>{it.sub}</Txt>}
-                <Txt s={36} c={c} w={900}>{it.day ?? `DAY ${it.pos}`}</Txt>
+                {it.day !== '' && <Txt s={36} c={c} w={900}>{it.day ?? `DAY ${it.pos}`}</Txt>}
                 <Txt s={it.s ?? 42} c={CC.ink} w={800} style={{lineHeight: 1.1}}>{it.label}</Txt>
                 {!up && <Txt s={it.ss ?? 28} c={CC.muted} w={700}>{it.sub}</Txt>}
               </div>
@@ -756,12 +756,12 @@ export const CardHook: React.FC = () => {
   const media = (d.media as string) ?? 'scenes/owner_dilemma';
   const panel = media.startsWith('scenes/');
   return (
-    <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 30%, #145C34 0%, #0A3A20 55%, #06261A 100%)'}}>
+    <AbsoluteFill style={{background: CC.hookBg}}>
       <S name="whoosh_rev" at={2} v={0.1} />
       <S name="impact" at={tb} v={0.16} />
       <div style={{position: 'absolute', left: CXC - 270, top: 210 - (1 - ramp(f, 0, 16)) * 60, width: 540, transform: `rotate(${-6 + 2 * ramp(f, 0, 40)}deg)`, opacity: ramp(f, 0, 10)}}>
         <div style={{background: '#FFF', borderRadius: 26, padding: 12, boxShadow: '0 30px 70px rgba(0,0,0,0.5)'}}>
-          <div style={{height: 560, borderRadius: 18, overflow: 'hidden', background: 'radial-gradient(circle at 50% 42%, #FFFFFF 0%, #DDEFE3 80%)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+          <div style={{height: 560, borderRadius: 18, overflow: 'hidden', background: CC.stageBg, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
             <Img src={staticFile(`art/lib/${media}.png`)} style={panel ? {width: '100%', height: '100%', objectFit: 'cover'} : {width: '82%', height: '82%', objectFit: 'contain'}} />
           </div>
         </div>
@@ -816,7 +816,7 @@ export const CardOutro: React.FC = () => {
         </Pop>
         <div style={{width: 420 * ramp(f, 20, 44), height: 4, borderRadius: 2, background: CC.gold, margin: '22px auto'}} />
         <Pop at={24} from={0.9}>
-          <Txt s={40} c={CC.green} w={700}>
+          <Txt s={40} c={CC.accent2} w={700}>
             {d.line ?? 'FINANCE BEYOND THE NUMBERS'}
           </Txt>
         </Pop>

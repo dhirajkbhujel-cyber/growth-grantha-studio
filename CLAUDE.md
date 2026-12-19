@@ -76,6 +76,8 @@ Reuse the film kit; write only the new scenes. Don't re-explore the codebase, it
 - **Subtitles at the bottom (user decision, Dec 2026):** set `"captions": "bottom"` in every new card project.json
   (dark strip at y 1505, spoken word on gold; notes move to y 1440, so keep info cards above ~1430). `card-hook` takes `note`.
 - Cut between `card` scenes (`"transition": "none"`); panels animate in themselves. Cue every reveal on a spoken word (`on`).
+- **Palette:** `"palette": "navy"` (project.json) switches the card style to premium corporate white / navy #142D4E / gold #B39554
+  (green/red stay for +/-), e.g. `projects/ford-transformation`. Timeline items take `day: ""` to hide the DAY line.
 - Older looks stay available on request: dark navy/gold (`"theme": "dark"`, e.g. `src/scenes/vat`), green/gold documentary
   (`src/scenes/ham` kit), light, cinema.
 

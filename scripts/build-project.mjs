@@ -209,6 +209,7 @@ const timeline = {
   presenter: continuous && fs.existsSync(path.join(pub, 'presenter.mp4')) ? {src: `projects/${slug}/presenter.mp4`, fromFrame: voices[0].fromFrame} : null,
   brand: proj.brand ?? {},
   theme: proj.theme ?? 'dark',
+  palette: proj.palette ?? null, // theme card: "navy" = white / navy / gold corporate look
   captions: proj.captions ?? null, // theme card: "bottom" = subtitles in a strip at the bottom of the video
   cardFit: proj.cardFit ?? null, // theme card: "contain" = show scene art whole in the media card
   thumbnail: proj.thumbnail ?? null,

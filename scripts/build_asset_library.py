@@ -228,6 +228,13 @@ HL_PHOTO_A = grid(['ph_family_new_home', 'ph_couple_keys_handover', 'ph_couple_b
                    'ph_desk_calculator_keys', 'ph_parents_planning'], [(0, 507), (517, 1022), (1031, 1536)], [(0, 506), (516, 1024)])
 HL_PHOTO_B = grid(['hl_family_dream_house', 'hl_couple_signing_loan', 'hl_house_two_stacks', 'hl_calendar_coins_compare',
                    'hl_loan_path_house', 'hl_family_planning_laptop'], [(10, 509), (519, 1020), (1030, 1536)], [(8, 506), (516, 1016)])
+# Ford case study (user's sheets, Dec 2026): photos from the 8-panel storyboard, art from the clip-art bundle and the 24-panel storyboard
+FD_PHOTO = {'ph_ford_cars': (12, 330, 505, 470), 'ph_ford_financing_doc': (270, 545, 505, 820),
+            'ph_ford_assembly_robots': (250, 905, 505, 1125), 'ph_cfo_laptop_desk': (348, 1235, 505, 1520), 'fd_one_ford_icons': (540, 675, 1000, 835)}
+FD_CLIP = {'fd_ford_hq_car': (222, 160, 408, 300), 'fd_capital_debt': (1008, 445, 1195, 690), 'fd_accounting_to_leadership': (218, 1015, 410, 1185),
+           'fd_accounting_leadership_puzzle': (612, 1030, 805, 1185), 'fd_robots_car': (420, 455, 605, 690)}
+FD_SB24 = {'fd_rev_profit': (12, 195, 190, 300), 'fd_dashboard_monitor': (775, 465, 955, 570), 'fd_chess_target': (395, 475, 575, 570),
+           'fd_gear_calc_coins': (12, 465, 190, 570), 'fd_scale_cart_chart': (205, 715, 385, 815), 'fd_records_or_dashboard': (770, 755, 955, 806)}
 SHEETS = {
     'characters.png': [('characters', CHAR)],
     'icons.png': [('icons', ICON)],
@@ -255,12 +262,15 @@ SHEETS = {
     'hl_icons.png': [('icons', HL_ICON)],
     'hl_photos_a.png': [('scenes', HL_PHOTO_A)],
     'hl_photos_b.png': [('scenes', HL_PHOTO_B)],
+    'ford_storyboard.png': [('scenes', FD_PHOTO)],
+    'ford_clipart.png': [('scenes', FD_CLIP)],
+    'ford_storyboard24.png': [('scenes', FD_SB24)],
 }
 # cut-out mode per sheet (default 'white'): 'near' = match the sheet's cream background, 'rect' = keep whole panel
 # per-asset override (cream objects that 'near' would eat)
 AMODE = {n: 'white' for n in ['receipt_percent', 'warning_notice', 'calendar_plain', 'phone_transfer', 'scale_green', 'invoice_doc', 'invoice_stack', 'report_chart', 'calendar_check2']}
 AMODE.update({n: 'ai-u2' for n in ['house_construction', 'house_coins_down', 'bank_classic_green']})
-MODE = {'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
+MODE = {'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
 }
 
 

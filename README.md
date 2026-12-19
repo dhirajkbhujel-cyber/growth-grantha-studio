@@ -85,6 +85,8 @@ A whole video is written in `project.json` with three scene types; every reveal 
 Tones: `pos` (green), `neg` (red), `gold`, `deep`, `ink`, `muted`. Overlays: `badges[{t, sub, side: l|r, tone, light}]`,
 `arrows[{dir: up|down, side, tone}]`, `stickers[{art, side, w}]`, `say[{t, s, tone}]` (big words, e.g. over `stage: full`).
 
+Palette: project `"palette": "navy"` = white / navy / gold corporate look (default mint).
+
 Subtitles: project `"captions": "bottom"` puts them in a strip at the bottom of the frame (default for new videos); otherwise they sit inside the media card.
 Second picture in one scene: `data.mediaNext: {media, fit, on}` crossfades on a spoken word.
 Media fit: scene art fills the card (cover); for cut-out art set `"cardFit": "contain"` (project) or `data.fit` (scene).

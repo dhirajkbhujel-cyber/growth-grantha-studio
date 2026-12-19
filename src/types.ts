@@ -36,6 +36,8 @@ export type Timeline = {
   /** theme card: "contain" shows scene art whole (cut-outs) instead of filling the card */
   cardFit?: string | null;
   captions?: string | null;
+  /** theme card: colour palette, "mint" (default) or "navy" (white / navy / gold) */
+  palette?: string | null;
   brand: {logo?: string | null; handle?: string};
   thumbnail?: Record<string, any>;
   scenes: TimelineScene[];

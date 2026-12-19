@@ -13,7 +13,7 @@ import {FONT} from '../../theme';
  */
 
 // ------------------------------------------------------------ palette + geometry
-export const CC = {
+const MINT = {
   bg1: '#F3FAF5',
   bg2: '#E2F1E7',
   ink: '#10261A',
@@ -28,7 +28,46 @@ export const CC = {
   card: '#FFFFFF',
   line: 'rgba(16,38,26,0.09)',
   shadow: '0 22px 50px rgba(12,79,43,0.14), 0 4px 12px rgba(12,79,43,0.08)',
-} as const;
+  stripe: 'rgba(22,128,74,0.07)', // background light stripes
+  stageBg: 'radial-gradient(circle at 50% 42%, #FFFFFF 0%, #DDEFE3 70%, #CBE6D4 100%)', // behind cut-out art
+  frame: '#16804A', // media card border
+  frameGlow: 'rgba(22,128,74,0.35)',
+  capBg: 'rgba(12,38,24,0.9)', // bottom subtitle strip
+  capHi: '#F5C542', // spoken word
+  hookBg: 'radial-gradient(ellipse at 50% 30%, #145C34 0%, #0A3A20 55%, #06261A 100%)',
+  accent2: '#16804A', // outro sub line
+};
+/** project.json "palette": "navy" = premium corporate (white, navy #142D4E, gold #B39554; green/red stay for +/-) */
+const NAVY: typeof MINT = {
+  bg1: '#FFFFFF',
+  bg2: '#EDF1F6',
+  ink: '#142D4E',
+  muted: '#5B6B80',
+  green: '#1E8A4C',
+  deep: '#142D4E',
+  soft: '#E9EEF5',
+  red: '#D6332A',
+  redSoft: '#FCE9E7',
+  gold: '#B39554',
+  goldSoft: '#F6F0E2',
+  card: '#FFFFFF',
+  line: 'rgba(20,45,78,0.10)',
+  shadow: '0 22px 50px rgba(20,45,78,0.14), 0 4px 12px rgba(20,45,78,0.08)',
+  stripe: 'rgba(20,45,78,0.045)',
+  stageBg: 'radial-gradient(circle at 50% 42%, #FFFFFF 0%, #EEF2F7 70%, #DDE5EF 100%)',
+  frame: '#142D4E',
+  frameGlow: 'rgba(179,149,84,0.45)',
+  capBg: 'rgba(20,45,78,0.93)',
+  capHi: '#E3C77E',
+  hookBg: 'radial-gradient(ellipse at 50% 30%, #23466F 0%, #142D4E 55%, #0B1C33 100%)',
+  accent2: '#B39554',
+};
+export const PALETTES: Record<string, typeof MINT> = {mint: MINT, navy: NAVY};
+/** card colours; switched per video by applyPalette (project.json "palette") before anything renders */
+export const CC: typeof MINT = {...MINT};
+export const applyPalette = (name?: string | null) => {
+  Object.assign(CC, PALETTES[name ?? 'mint'] ?? MINT);
+};
 export type Tone = 'pos' | 'neg' | 'ink' | 'gold' | 'muted' | 'deep';
 export const tone = (t?: Tone | string) =>
   t === 'neg' ? CC.red : t === 'gold' ? CC.gold : t === 'muted' ? CC.muted : t === 'ink' ? CC.ink : t === 'deep' ? CC.deep : t && t.startsWith('#') ? t : CC.green;
@@ -78,7 +117,7 @@ export const CardBackground: React.FC = () => {
     <AbsoluteFill style={{background: `linear-gradient(180deg, ${CC.bg1} 0%, ${CC.bg2} 100%)`}}>
       {/* soft blurred vertical light stripes */}
       {[90, 300, 520, 760, 980].map((x, i) => (
-        <div key={x} style={{position: 'absolute', left: x + drift * (i % 2 ? 1 : -1) - 70, top: -100, width: 140, height: 2200, background: i % 2 ? 'rgba(255,255,255,0.75)' : 'rgba(22,128,74,0.07)', filter: 'blur(38px)'}} />
+        <div key={x} style={{position: 'absolute', left: x + drift * (i % 2 ? 1 : -1) - 70, top: -100, width: 140, height: 2200, background: i % 2 ? 'rgba(255,255,255,0.75)' : CC.stripe, filter: 'blur(38px)'}} />
       ))}
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 35%, rgba(255,255,255,0.65) 0%, rgba(255,255,255,0) 60%)'}} />
     </AbsoluteFill>
@@ -94,7 +133,7 @@ const MediaFill: React.FC<{media: string | null; presenter: {src: string; fromFr
     return panel ? (
       <Img src={src} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
     ) : (
-      <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 42%, #FFFFFF 0%, #DDEFE3 70%, #CBE6D4 100%)', alignItems: 'center', justifyContent: 'center'}}>
+      <AbsoluteFill style={{background: CC.stageBg, alignItems: 'center', justifyContent: 'center'}}>
         <Img src={src} style={{width: fit === 'contain' ? '94%' : '82%', height: '82%', objectFit: 'contain', filter: 'drop-shadow(0 18px 26px rgba(12,79,43,0.25))'}} />
       </AbsoluteFill>
     );
@@ -106,7 +145,7 @@ const MediaFill: React.FC<{media: string | null; presenter: {src: string; fromFr
       </Sequence>
     );
   }
-  return <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 42%, #FFFFFF 0%, #DDEFE3 80%)'}} />;
+  return <AbsoluteFill style={{background: CC.stageBg}} />;
 };
 
 /** which media each scene shows: data.media (art / photo) wins, else the camera, else the previous scene's art */
@@ -163,7 +202,7 @@ export const CardStage: React.FC = () => {
           borderRadius: rect.r,
           overflow: 'hidden',
           opacity: rect.o,
-          boxShadow: full ? undefined : `0 0 0 5px ${CC.green}, 0 0 40px rgba(22,128,74,0.35), ${CC.shadow}`,
+          boxShadow: full ? undefined : `0 0 0 5px ${CC.frame}, 0 0 40px ${CC.frameGlow}, ${CC.shadow}`,
         }}
       >
         {mp < 1 && (
@@ -179,8 +218,8 @@ export const CardStage: React.FC = () => {
             <MediaFill media={nx.media} fit={nx.fit} presenter={tl.presenter} />
           </AbsoluteFill>
         )}
-        {/* caption scrim */}
-        <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0) 62%, rgba(0,0,0,0.42) 100%)'}} />
+        {/* caption scrim (only when the captions sit inside the media card) */}
+        {tl.captions !== 'bottom' && <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0) 62%, rgba(0,0,0,0.42) 100%)'}} />}
       </div>
     </AbsoluteFill>
   );
@@ -246,11 +285,11 @@ export const CardCaptions: React.FC = () => {
     const bs = 46;
     return (
       <div style={{position: 'absolute', left: X0, width: X1 - X0, top: CAP_BOTTOM_Y, display: 'flex', justifyContent: 'center', opacity: enter, transform: `translateY(${(1 - enter) * 10}px)`}}>
-        <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: `4px ${bs * 0.2}px`, background: 'rgba(12,38,24,0.9)', borderRadius: 22, padding: '10px 20px 6px', boxShadow: '0 10px 30px rgba(12,79,43,0.25)'}}>
+        <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: `4px ${bs * 0.2}px`, background: CC.capBg, borderRadius: 22, padding: '10px 20px 6px', boxShadow: '0 10px 30px rgba(12,79,43,0.25)'}}>
           {l.map((w, k) => {
             const on = ms >= w.startMs - 40 && ms < (l[k + 1] ? l[k + 1].startMs - 40 : w.endMs + 300);
             return (
-              <span key={k} style={{fontFamily: FONT, fontWeight: 700, fontSize: bs, lineHeight: 1.3, color: on ? CC.ink : '#FFFFFF', padding: `${bs * 0.08}px ${bs * 0.16}px 0`, borderRadius: bs * 0.2, background: on ? '#F5C542' : 'transparent'}}>
+              <span key={k} style={{fontFamily: FONT, fontWeight: 700, fontSize: bs, lineHeight: 1.3, color: on ? CC.ink : '#FFFFFF', padding: `${bs * 0.08}px ${bs * 0.16}px 0`, borderRadius: bs * 0.2, background: on ? CC.capHi : 'transparent'}}>
                 {cleanW(w.text)}
               </span>
             );

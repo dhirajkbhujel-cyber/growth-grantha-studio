@@ -1,0 +1,853 @@
+{
+ "slug": "ford-transformation",
+ "topic": "Ford_Financial_Transformation",
+ "title": "Financial Transformation: The Ford Story",
+ "fps": 30,
+ "theme": "card",
+ "palette": "navy",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 4.0,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.016
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "card",
+   "transition": "none",
+   "narration": "व्यवसायको बिक्री घट्दा पनि नाफा बढाउन सकिन्छ?",
+   "data": {
+    "media": "scenes/fd_rev_profit",
+    "fit": "contain",
+    "pill": "FINANCE BEYOND THE NUMBERS",
+    "panel": {
+     "kind": "lines",
+     "title": "HOW?",
+     "titleSize": 84,
+     "tone": "gold",
+     "titleCue": {
+      "on": "सकिन्छ"
+     },
+     "series": [
+      {
+       "label": "REVENUE",
+       "shape": "down",
+       "tone": "neg",
+       "on": "बिक्री"
+      },
+      {
+       "label": "PROFIT",
+       "shape": "up",
+       "tone": "pos",
+       "on": "नाफा"
+      }
+     ]
+    },
+    "arrows": [
+     {
+      "dir": "down",
+      "side": "l",
+      "tone": "neg",
+      "on": "घट्दा"
+     },
+     {
+      "dir": "up",
+      "side": "r",
+      "tone": "pos",
+      "on": "बढाउन"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "type": "card",
+   "transition": "none",
+   "narration": "सुन्दा अचम्म लाग्न सक्छ। तर विश्वप्रसिद्ध मोटर कम्पनी Ford ले यो सम्भव बनाएर देखाएको थियो।",
+   "data": {
+    "media": "scenes/fd_ford_hq_car",
+    "fit": "contain",
+    "pill": "CASE STUDY",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "FORD MOTOR COMPANY",
+       "s": 68,
+       "tone": "deep",
+       "on": "Ford"
+      },
+      {
+       "t": "A Financial Transformation Story",
+       "s": 46,
+       "tone": "gold",
+       "on": "सम्भव"
+      }
+     ],
+     "note": "चित्रहरू सांकेतिक (illustrative) हुन्, ऐतिहासिक फोटो होइनन्"
+    }
+   }
+  },
+  {
+   "id": "s03",
+   "type": "card",
+   "transition": "none",
+   "narration": "सन् २००८ मा Ford Motor Company १४ अर्ब ८० करोड अमेरिकी डलर घाटामा थियो।",
+   "data": {
+    "media": "scenes/ph_ford_cars",
+    "fit": "contain",
+    "pill": "2008",
+    "panel": {
+     "kind": "stat",
+     "label": "NET LOSS",
+     "on": "१४",
+     "prefix": "−$",
+     "count": 14.8,
+     "dec": 1,
+     "suffix": " BILLION",
+     "size": 96,
+     "tone": "neg",
+     "sub": "करिब 14.8 अर्ब अमेरिकी डलर घाटा",
+     "subCue": {
+      "on": "घाटामा"
+     },
+     "impact": true,
+     "note": "स्रोत: Ford 2009 Full-Year Results (SEC filing, 28 Jan 2010)"
+    },
+    "arrows": [
+     {
+      "dir": "down",
+      "side": "r",
+      "tone": "neg",
+      "on": "घाटामा"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "type": "card",
+   "transition": "none",
+   "narration": "विश्वव्यापी आर्थिक संकट, उच्च सञ्चालन खर्च र कमजोर वित्तीय अवस्थाका कारण कम्पनी ठूलो चुनौतीको सामना गरिरहेको थियो।",
+   "data": {
+    "media": "scenes/ph_ford_assembly_robots",
+    "pill": "THE PROBLEM",
+    "panel": {
+     "kind": "icons",
+     "cols": 3,
+     "artH": 110,
+     "items": [
+      {
+       "art": "icons/chart_down_red",
+       "t": "Global Financial Crisis",
+       "s": 32,
+       "on": "विश्वव्यापी"
+      },
+      {
+       "art": "icons/gears",
+       "t": "High Operating Costs",
+       "s": 32,
+       "on": "उच्च"
+      },
+      {
+       "art": "icons/warning_notice",
+       "t": "Financial Pressure",
+       "s": 32,
+       "on": "कमजोर"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s05",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर Ford ले वित्तीय संकट आउनुअघि नै आफ्नो वित्तीय स्रोत सुरक्षित गर्ने रणनीति अपनाएको थियो।",
+   "data": {
+    "media": "scenes/ph_ford_financing_doc",
+    "pill": "PROACTIVE FINANCIAL PLANNING",
+    "panel": {
+     "kind": "timeline",
+     "title": "संकट आउनुअघि नै तयारी",
+     "titleSize": 48,
+     "h": 360,
+     "items": [
+      {
+       "pos": 10,
+       "label": "2006",
+       "sub": "Financial Preparation",
+       "tone": "pos",
+       "up": true,
+       "pre": true,
+       "day": "",
+       "s": 60,
+       "ss": 32
+      },
+      {
+       "pos": 80,
+       "label": "2008",
+       "sub": "Financial Crisis",
+       "tone": "neg",
+       "up": true,
+       "on": "संकट",
+       "day": "",
+       "s": 60,
+       "ss": 32
+      }
+     ],
+     "gap": {
+      "from": 10,
+      "to": 80,
+      "label": "वित्तीय स्रोत सुरक्षित",
+      "tone": "gold",
+      "on": "सुरक्षित",
+      "below": true
+     }
+    }
+   }
+  },
+  {
+   "id": "s06",
+   "type": "card",
+   "transition": "none",
+   "narration": "कम्पनीले One Ford Strategy अन्तर्गत आफ्नो वित्तीय तथा व्यावसायिक संरचनामा व्यापक परिवर्तन गर्‍यो।",
+   "data": {
+    "media": "scenes/fd_one_ford_icons",
+    "fit": "contain",
+    "pill": "THE TRANSFORMATION STRATEGY",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "ONE FORD STRATEGY",
+       "s": 76,
+       "tone": "deep",
+       "on": "One"
+      },
+      {
+       "t": "FINANCIAL TRANSFORMATION",
+       "s": 52,
+       "tone": "gold",
+       "on": "परिवर्तन"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s07",
+   "type": "card",
+   "transition": "none",
+   "narration": "पहिलो — Financial Planning and Liquidity Management। व्यवसाय सञ्चालन र पुनर्संरचनाका लागि आवश्यक वित्तीय स्रोत सुनिश्चित गरियो।",
+   "data": {
+    "media": "scenes/ph_cfo_laptop_desk",
+    "pill": "01",
+    "panel": {
+     "kind": "stat",
+     "title": "FINANCIAL PLANNING & LIQUIDITY MANAGEMENT",
+     "titleSize": 46,
+     "titleCue": {
+      "on": "Financial"
+     },
+     "value": "Cash सुनिश्चित",
+     "size": 84,
+     "tone": "pos",
+     "on": "सुनिश्चित",
+     "chips": [
+      {
+       "t": "Cash Inflow",
+       "tone": "pos",
+       "on": "वित्तीय"
+      },
+      {
+       "t": "Cash Outflow",
+       "tone": "neg",
+       "on": "वित्तीय",
+       "d": 6
+      },
+      {
+       "t": "Reserve",
+       "tone": "deep",
+       "on": "सुनिश्चित"
+      }
+     ]
+    },
+    "badges": [
+     {
+      "t": "01",
+      "side": "l",
+      "tone": "gold",
+      "on": "पहिलो"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s08",
+   "type": "card",
+   "transition": "none",
+   "narration": "दोस्रो — Cost Optimization। उत्पादन तथा सञ्चालन खर्चको समीक्षा गरियो।",
+   "data": {
+    "media": "scenes/fd_robots_car",
+    "fit": "contain",
+    "pill": "02",
+    "panel": {
+     "kind": "checklist",
+     "title": "COST OPTIMIZATION",
+     "titleCue": {
+      "on": "Cost"
+     },
+     "items": [
+      {
+       "t": "उत्पादन खर्च समीक्षा",
+       "on": "उत्पादन",
+       "s": 46
+      },
+      {
+       "t": "सञ्चालन खर्च समीक्षा",
+       "on": "सञ्चालन",
+       "s": 46
+      }
+     ]
+    },
+    "badges": [
+     {
+      "t": "02",
+      "side": "l",
+      "tone": "gold",
+      "on": "दोस्रो"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "type": "card",
+   "transition": "none",
+   "narration": "सन् २००९ मा मात्रै कम्पनीले आफ्नो Automotive Business को Structural Cost पाँच अर्ब दस करोड डलरले घटायो।",
+   "data": {
+    "media": "scenes/ph_ford_assembly_robots",
+    "pill": "2009",
+    "panel": {
+     "kind": "stat",
+     "label": "AUTOMOTIVE STRUCTURAL COST",
+     "on": "पाँच",
+     "prefix": "$",
+     "count": 5.1,
+     "dec": 1,
+     "suffix": " BILLION",
+     "size": 100,
+     "tone": "pos",
+     "sub": "घटाइयो (Reduction)",
+     "subCue": {
+      "on": "घटायो"
+     },
+     "impact": true,
+     "note": "स्रोत: Ford 2009 Full-Year Results (SEC filing, 28 Jan 2010)"
+    },
+    "arrows": [
+     {
+      "dir": "down",
+      "side": "r",
+      "tone": "pos",
+      "on": "घटायो"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "type": "card",
+   "transition": "none",
+   "narration": "तेस्रो — Strategic Financial Decision Making। कम्पनीले आफ्नो मुख्य व्यवसायमा ध्यान केन्द्रित गर्‍यो।",
+   "data": {
+    "media": "scenes/fd_chess_target",
+    "fit": "contain",
+    "pill": "03",
+    "panel": {
+     "kind": "compare",
+     "title": "STRATEGIC FINANCIAL DECISION MAKING",
+     "titleSize": 44,
+     "titleCue": {
+      "on": "Strategic"
+     },
+     "cols": [
+      {
+       "tag": "CORE BUSINESS",
+       "tone": "pos",
+       "rows": [
+        {
+         "l": "ध्यान",
+         "v": "केन्द्रित",
+         "s": 48
+        }
+       ],
+       "on": "मुख्य"
+      },
+      {
+       "tag": "NON-CORE",
+       "tone": "muted",
+       "rows": [
+        {
+         "l": "प्राथमिकता",
+         "v": "कम",
+         "s": 48
+        }
+       ],
+       "on": "केन्द्रित"
+      }
+     ]
+    },
+    "badges": [
+     {
+      "t": "03",
+      "side": "l",
+      "tone": "gold",
+      "on": "तेस्रो"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "type": "card",
+   "transition": "none",
+   "narration": "वित्तीय स्रोतको प्राथमिकता निर्धारण गर्‍यो र ऋण पुनर्संरचना गर्‍यो।",
+   "data": {
+    "media": "scenes/fd_capital_debt",
+    "fit": "contain",
+    "panel": {
+     "kind": "steps",
+     "items": [
+      {
+       "t": "CAPITAL ALLOCATION",
+       "on": "प्राथमिकता",
+       "s": 52
+      },
+      {
+       "t": "DEBT RESTRUCTURING",
+       "on": "ऋण",
+       "s": 52
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s12",
+   "type": "card",
+   "transition": "none",
+   "narration": "चौथो — Financial Performance Monitoring। व्यवसायको वित्तीय अवस्था, जोखिम र कार्ययोजनाको नियमित समीक्षा गर्ने प्रणाली स्थापित गरियो।",
+   "data": {
+    "media": "scenes/fd_dashboard_monitor",
+    "fit": "contain",
+    "pill": "04",
+    "panel": {
+     "kind": "icons",
+     "title": "FINANCIAL PERFORMANCE MONITORING",
+     "titleSize": 44,
+     "titleCue": {
+      "on": "Financial"
+     },
+     "cols": 3,
+     "artH": 96,
+     "items": [
+      {
+       "art": "icons/report_chart",
+       "t": "वित्तीय अवस्था",
+       "s": 34,
+       "on": "अवस्था"
+      },
+      {
+       "art": "icons/shield_check",
+       "t": "जोखिम",
+       "s": 34,
+       "on": "जोखिम"
+      },
+      {
+       "art": "icons/checklist",
+       "t": "कार्ययोजना",
+       "s": 34,
+       "on": "कार्ययोजना"
+      }
+     ]
+    },
+    "badges": [
+     {
+      "t": "04",
+      "side": "l",
+      "tone": "gold",
+      "on": "चौथो"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s13",
+   "type": "card",
+   "transition": "none",
+   "narration": "अनि परिणाम के भयो?",
+   "data": {
+    "stage": "small",
+    "media": "scenes/ph_cfo_laptop_desk",
+    "panel": {
+     "kind": "text",
+     "y": 700,
+     "lines": [
+      {
+       "t": "THE RESULT?",
+       "s": 120,
+       "tone": "deep",
+       "on": "परिणाम"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s14",
+   "type": "card",
+   "transition": "none",
+   "narration": "सन् २००८ मा १४ अर्ब ८० करोड डलर घाटामा रहेको कम्पनीले सन् २००९ मा दुई अर्ब ७० करोड डलर खुद नाफा कमायो।",
+   "data": {
+    "stage": "hidden",
+    "pill": "FROM LOSS TO PROFIT",
+    "panel": {
+     "kind": "bars",
+     "y": 320,
+     "title": "NET INCOME (US$ BILLION)",
+     "titleSize": 48,
+     "h": 560,
+     "w": 220,
+     "items": [
+      {
+       "label": "2008",
+       "value": -14.8,
+       "text": "−$14.8B LOSS",
+       "tone": "neg",
+       "on": "१४"
+      },
+      {
+       "label": "2009",
+       "value": 2.7,
+       "text": "+$2.7B PROFIT",
+       "tone": "pos",
+       "on": "दुई"
+      }
+     ],
+     "note": "स्रोत: Ford 2009 Full-Year Results (SEC filing, 28 Jan 2010); Net income attributable to Ford"
+    }
+   }
+  },
+  {
+   "id": "s15",
+   "type": "card",
+   "transition": "none",
+   "narration": "अझ रोचक कुरा, यस अवधिमा कम्पनीको आम्दानी करिब १४ प्रतिशतले घटेको थियो।",
+   "data": {
+    "media": "scenes/fd_rev_profit",
+    "fit": "contain",
+    "pill": "REVENUE",
+    "panel": {
+     "kind": "compare",
+     "cols": [
+      {
+       "tag": "2008",
+       "tone": "deep",
+       "rows": [
+        {
+         "l": "Revenue",
+         "v": "$138.1B",
+         "s": 54
+        }
+       ],
+       "pre": true
+      },
+      {
+       "tag": "2009",
+       "tone": "neg",
+       "rows": [
+        {
+         "l": "Revenue",
+         "v": "$118.3B",
+         "s": 54
+        }
+       ],
+       "foot": {
+        "l": "घट्यो",
+        "v": "−14%"
+       },
+       "on": "आम्दानी"
+      }
+     ],
+     "note": "स्रोत: Ford 2009 Full-Year Results (SEC filing, 28 Jan 2010)"
+    },
+    "arrows": [
+     {
+      "dir": "down",
+      "side": "r",
+      "tone": "neg",
+      "on": "घटेको"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s16",
+   "type": "card",
+   "transition": "none",
+   "narration": "यसले हामीलाई एउटा महत्त्वपूर्ण व्यावसायिक शिक्षा दिन्छ।",
+   "data": {
+    "media": "scenes/fd_scale_cart_chart",
+    "fit": "contain",
+    "pill": "THE CFO PERSPECTIVE",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "BUSINESS LESSON",
+       "s": 84,
+       "tone": "gold",
+       "on": "शिक्षा"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s17",
+   "type": "card",
+   "transition": "none",
+   "narration": "व्यवसाय सफल बनाउन बिक्री बढाउनु मात्र पर्याप्त हुँदैन।",
+   "data": {
+    "media": "scenes/fd_scale_cart_chart",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "BUSINESS SUCCESS",
+       "s": 72,
+       "tone": "deep",
+       "on": "सफल"
+      },
+      {
+       "t": "IS MORE THAN SALES GROWTH",
+       "s": 52,
+       "tone": "gold",
+       "on": "पर्याप्त"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s18",
+   "type": "card",
+   "transition": "none",
+   "narration": "उपलब्ध वित्तीय स्रोतको प्रभावकारी उपयोग, खर्च व्यवस्थापन, नगद प्रवाहको नियन्त्रण र तथ्यमा आधारित व्यावसायिक निर्णय पनि उत्तिकै आवश्यक हुन्छ।",
+   "data": {
+    "media": "scenes/fd_accounting_to_leadership",
+    "fit": "contain",
+    "pill": "FINANCIAL TRANSFORMATION",
+    "panel": {
+     "kind": "icons",
+     "cols": 2,
+     "artH": 90,
+     "items": [
+      {
+       "art": "icons/coins_stack",
+       "t": "Capital Efficiency",
+       "s": 36,
+       "on": "प्रभावकारी"
+      },
+      {
+       "art": "icons/gears",
+       "t": "Cost Management",
+       "s": 36,
+       "on": "खर्च"
+      },
+      {
+       "art": "icons/cash_cycle_gold",
+       "t": "Cash Flow Control",
+       "s": 36,
+       "on": "नगद"
+      },
+      {
+       "art": "icons/target_arrow",
+       "t": "Data-Driven Decisions",
+       "s": 36,
+       "on": "तथ्यमा"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s19",
+   "type": "card",
+   "transition": "none",
+   "narration": "यही हो Financial Transformation को शक्ति।",
+   "data": {
+    "media": "scenes/fd_accounting_to_leadership",
+    "fit": "contain",
+    "panel": {
+     "kind": "formula",
+     "dir": "col",
+     "tokens": [
+      {
+       "t": "FROM ACCOUNTING",
+       "pre": true
+      },
+      {
+       "t": "↓",
+       "on": "Financial"
+      },
+      {
+       "t": "TO FINANCIAL LEADERSHIP",
+       "tone": "gold",
+       "on": "Transformation"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s20",
+   "type": "card",
+   "transition": "none",
+   "narration": "अब एकपटक आफ्नो व्यवसायलाई हेरौँ।",
+   "data": {
+    "media": "scenes/ph_cfo_laptop_desk",
+    "pill": "YOUR BUSINESS",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "अब तपाईंको व्यवसाय?",
+       "s": 80,
+       "tone": "deep",
+       "on": "आफ्नो"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s21",
+   "type": "card",
+   "transition": "none",
+   "narration": "तपाईंको व्यवसायमा Accounting भइरहेको होला। तर के वित्तीय तथ्याङ्कलाई व्यावसायिक निर्णयमा प्रयोग गरिरहनुभएको छ?",
+   "data": {
+    "media": "scenes/fd_records_or_dashboard",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "ARE YOU JUST",
+       "s": 50,
+       "tone": "muted",
+       "on": "Accounting"
+      },
+      {
+       "t": "RECORDING NUMBERS?",
+       "s": 66,
+       "tone": "deep",
+       "on": "Accounting",
+       "d": 8
+      },
+      {
+       "t": "OR MAKING BETTER DECISIONS?",
+       "s": 52,
+       "tone": "gold",
+       "on": "निर्णयमा"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s22",
+   "type": "card",
+   "transition": "none",
+   "narration": "तपाईंको व्यवसायलाई Accounting मात्र होइन, Strategic Financial Leadership पनि आवश्यक छ।",
+   "data": {
+    "media": "scenes/fd_accounting_leadership_puzzle",
+    "fit": "contain",
+    "pill": "GROWTH GRANTHA",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "BEYOND ACCOUNTING",
+       "s": 68,
+       "tone": "deep",
+       "on": "Accounting"
+      },
+      {
+       "t": "STRATEGIC FINANCIAL LEADERSHIP",
+       "s": 50,
+       "tone": "gold",
+       "on": "Strategic"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s23",
+   "type": "card",
+   "transition": "none",
+   "narration": "आफ्नै पूर्णकालीन CFO नियुक्त गर्न नसके पनि Growth Grantha मार्फत CFO स्तरको वित्तीय विश्लेषण, रणनीति र निर्णयका लागि आवश्यक व्यावसायिक सहयोग प्राप्त गर्नुहोस्।",
+   "data": {
+    "media": "scenes/fd_dashboard_monitor",
+    "fit": "contain",
+    "pill": "VIRTUAL CFO",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "CFO EXPERTISE.",
+       "s": 80,
+       "tone": "deep",
+       "on": "CFO"
+      },
+      {
+       "t": "WITHOUT A FULL-TIME CFO.",
+       "s": 56,
+       "tone": "gold",
+       "on": "Growth"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s24",
+   "type": "card-outro",
+   "transition": "fade",
+   "narration": "Growth Grantha — Your Financial Transformation Partner.",
+   "data": {
+    "line": "YOUR FINANCIAL TRANSFORMATION PARTNER.",
+    "endAt": 110
+   }
+  }
+ ]
+}

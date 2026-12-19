@@ -297,3 +297,8 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
 - `scenes/phone_to_schedule`
 - `scenes/future_to_present`
 - `scenes/owner_balancing`
+
+## Ford case study (user's sheets `_sheets/ford_*.png`, Dec 2026; illustrative, contain the Ford logo: use only for the Ford story)
+- `scenes/ph_ford_cars`, `scenes/ph_ford_financing_doc`, `scenes/ph_ford_assembly_robots`, `scenes/ph_cfo_laptop_desk`, `scenes/fd_one_ford_icons`
+- `scenes/fd_ford_hq_car`, `scenes/fd_capital_debt`, `scenes/fd_accounting_to_leadership`, `scenes/fd_accounting_leadership_puzzle`, `scenes/fd_robots_car`
+- `scenes/fd_rev_profit`, `scenes/fd_dashboard_monitor`, `scenes/fd_chess_target`, `scenes/fd_gear_calc_coins` (₹ coins), `scenes/fd_scale_cart_chart`, `scenes/fd_records_or_dashboard`

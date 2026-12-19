@@ -1618,5 +1618,69 @@
  "scenes/hl_family_planning_laptop": [
   1012,
   1000
+ ],
+ "scenes/ph_ford_cars": [
+  986,
+  280
+ ],
+ "scenes/ph_ford_financing_doc": [
+  470,
+  550
+ ],
+ "scenes/ph_ford_assembly_robots": [
+  510,
+  440
+ ],
+ "scenes/ph_cfo_laptop_desk": [
+  314,
+  570
+ ],
+ "scenes/fd_one_ford_icons": [
+  920,
+  320
+ ],
+ "scenes/fd_ford_hq_car": [
+  372,
+  280
+ ],
+ "scenes/fd_capital_debt": [
+  374,
+  490
+ ],
+ "scenes/fd_accounting_to_leadership": [
+  384,
+  340
+ ],
+ "scenes/fd_accounting_leadership_puzzle": [
+  386,
+  310
+ ],
+ "scenes/fd_robots_car": [
+  370,
+  470
+ ],
+ "scenes/fd_rev_profit": [
+  356,
+  210
+ ],
+ "scenes/fd_dashboard_monitor": [
+  360,
+  210
+ ],
+ "scenes/fd_chess_target": [
+  360,
+  190
+ ],
+ "scenes/fd_gear_calc_coins": [
+  356,
+  210
+ ],
+ "scenes/fd_scale_cart_chart": [
+  360,
+  200
+ ],
+ "scenes/fd_records_or_dashboard": [
+  370,
+  102
  ]
 }
