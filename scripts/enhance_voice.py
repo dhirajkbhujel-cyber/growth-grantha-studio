@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Make the recorded voice-over loud and clear while keeping it natural.
 
-  python3 scripts/enhance_voice.py <slug> [--strength gentle|normal|strong]
+  python3 scripts/enhance_voice.py <slug> [--strength gentle|normal|strong|creator|premium]
 
 For every public/projects/<slug>/voice/*.mp3 it keeps the untouched import as
 <name>.raw.mp3 (so it can always be redone) and writes an enhanced <name>.mp3:
@@ -28,8 +28,9 @@ STRENGTH = {  # (mud cut dB, presence boost dB, comp ratio)
     "normal": (-3.0, 3.0, 2.5),
     "strong": (-4.0, 4.5, 3.2),
     "creator": (0, 0, 0),  # own chain below: warm, bold, close-mic "content creator" sound
+    "premium": (0, 0, 0),  # own chain below: deep, bold "brand film / trailer" narration
 }
-TARGET = {"creator": (-14, 7)}  # (LUFS, LRA); others -16 / 11
+TARGET = {"creator": (-14, 7), "premium": (-14, 5)}  # (LUFS, LRA); others -16 / 11
 
 
 def creator_chain(denoise: bool) -> str:
@@ -46,6 +47,29 @@ def creator_chain(denoise: bool) -> str:
         "deesser=i=0.3:m=0.5:f=0.5",
         "acompressor=threshold=-22dB:ratio=2.5:attack=15:release=140:knee=6:makeup=2",
         "acompressor=threshold=-12dB:ratio=4:attack=3:release=60:knee=3",
+    ]
+    return ",".join(parts)
+
+
+def premium_chain(denoise: bool) -> str:
+    """Brand-film narrator: more chest and weight, de-mud, forward presence, silky air, harmonic
+    excitement, heavier two-stage compression + soft clip (dense, bold), and a very short room
+    so the voice sounds expensive instead of dry. Still the user's own voice: no pitch or tempo change."""
+    parts = ["highpass=f=65:p=2"]
+    if denoise:
+        parts.append("afftdn=nr=6:nf=-50:tn=1")
+    parts += [
+        "bass=g=4:f=130:w=0.7",
+        "equalizer=f=330:t=q:w=1.3:g=-2.5",
+        "equalizer=f=900:t=q:w=1.5:g=-1",
+        "equalizer=f=3300:t=q:w=1.2:g=3",
+        "treble=g=3.5:f=9500:w=0.6",
+        "deesser=i=0.4:m=0.5:f=0.5",
+        "acompressor=threshold=-26dB:ratio=3:attack=10:release=120:knee=6:makeup=3",
+        "acompressor=threshold=-14dB:ratio=5:attack=2:release=50:knee=3",
+        "aexciter=amount=1.2:drive=5:blend=0:freq=2800:ceil=16000",
+        "asoftclip=type=tanh:threshold=0.9",
+        "aecho=1.0:0.9:23|41|67:0.07|0.05|0.03",
     ]
     return ",".join(parts)
 
@@ -68,6 +92,8 @@ def noise_floor_db(src: Path) -> float:
 def chain(strength: str, denoise: bool) -> str:
     if strength == "creator":
         return creator_chain(denoise)
+    if strength == "premium":
+        return premium_chain(denoise)
     mud, pres, ratio = STRENGTH[strength]
     parts = ["highpass=f=80:p=2"]
     if denoise:

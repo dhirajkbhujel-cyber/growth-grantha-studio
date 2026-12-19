@@ -84,7 +84,8 @@ Reuse the film kit; write only the new scenes. Don't re-explore the codebase, it
   `scripts/prep_brandfilm_assets.py <bundle.zip>`: keyframes upscaled, clip art + poses cut out).
 - `src/scenes/brand/BrandFilm.tsx` draws one absolute-time shot list (seconds, voice at 0 with `leadSec: 0`); project.json scenes
   are `brand-line` (narration only). Cue words via `useWord()`. Captions use the bottom strip; no watermark/progress bar.
-- Score: `python3 scripts/make_brand_audio.py <slug>` (reuses make_film_audio.py instruments + ducking) -> `score.mp3`.
+- Score: `python3 scripts/make_brand_audio.py <slug>` (reuses make_film_audio.py instruments + ducking; warm pads, brand piano/bell
+  motif, soft 84 bpm groove, hall reverb) -> `score.mp3`. Voice: `enhance_voice.py <slug> --strength premium` (bold trailer narrator).
 - Ends with the logo lockup and then `<EndCard>`.
 
 ## Cartoon asset library (user's own art, reuse it)
