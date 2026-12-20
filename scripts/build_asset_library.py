@@ -244,6 +244,22 @@ PSY_ICON = {'psy_couple': (0, 0, 408, 325), 'psy_family_three_gen': (380, 25, 84
             'psy_education_books': (785, 640, 1002, 835), 'psy_parents_shield': (1008, 615, 1203, 840), 'psy_freedom_mountain': (1205, 620, 1530, 860),
             'psy_calendar_check': (5, 860, 228, 1024), 'psy_budget_checklist': (265, 845, 472, 1024), 'psy_piggy_bank': (495, 860, 695, 1024),
             'psy_target': (715, 845, 935, 1024), 'psy_scale_money_family': (945, 840, 1235, 1024), 'psy_growth_plant': (1250, 855, 1530, 1024)}
+# Digital Service Tax (user's sheets, Dec 2026): 20-panel storyboard (kept whole) + asset sheet on white (platform logos supplied by the user)
+DST_SB = grid(['dst_sb%02d' % i for i in range(1, 21)], [(3, 416), (421, 835), (840, 1252), (1258, 1670)],
+              [(3, 210), (218, 455), (462, 648), (655, 812), (818, 940)])
+DST_AS = {'dst_phone': (30, 10, 118, 172), 'dst_logo_facebook': (135, 52, 222, 138), 'dst_logo_instagram': (232, 52, 320, 138),
+          'dst_logo_youtube': (328, 52, 422, 138), 'dst_logo_google': (428, 52, 518, 138), 'dst_logo_netflix': (522, 52, 608, 138),
+          'dst_nepal_map': (618, 22, 868, 140), 'dst_intl_company': (895, 8, 1198, 168), 'dst_digital_transaction': (1222, 38, 1512, 160),
+          'dst_economic_act': (18, 182, 232, 362), 'dst_timeline': (232, 212, 638, 322), 'dst_calculator': (648, 195, 782, 352),
+          'dst_fin_statement': (802, 178, 1115, 372), 'dst_rev30_card': (1142, 192, 1330, 352), 'dst_rev31_card': (1335, 192, 1525, 352),
+          'dst_threshold_bar': (8, 382, 382, 532), 'dst_netflix_invoice': (396, 372, 710, 542), 'dst_vat_dst_coins': (718, 398, 1122, 532),
+          'dst_consumer_phone': (1128, 375, 1302, 532), 'dst_corporate_office': (1318, 378, 1532, 532),
+          'dst_cloud_hosting': (18, 542, 182, 692), 'dst_business_software': (182, 548, 338, 692), 'dst_data_flow': (365, 555, 898, 692),
+          'dst_id_signals': (912, 562, 1292, 668), 'dst_ird_nepal': (1298, 535, 1532, 692), 'dst_world_usa_nepal': (8, 702, 372, 882),
+          'dst_tax_gap': (396, 698, 694, 878), 'dst_nepal_dst_card': (708, 702, 892, 862), 'dst_foreign_tax_card': (896, 702, 1080, 862),
+          'dst_gauge_2767': (1082, 702, 1298, 862), 'dst_etr_table': (1294, 722, 1532, 842), 'dst_persp_legal': (22, 892, 158, 1012),
+          'dst_persp_financial': (182, 888, 318, 1012), 'dst_persp_economic': (342, 888, 482, 1012), 'dst_gov_revenue': (528, 888, 712, 1014),
+          'dst_business_case': (736, 888, 874, 1022), 'dst_consumer_group': (906, 888, 1054, 1022), 'dst_gg_wordmark': (1096, 895, 1528, 1004)}
 SHEETS = {
     'characters.png': [('characters', CHAR)],
     'icons.png': [('icons', ICON)],
@@ -276,12 +292,14 @@ SHEETS = {
     'ford_storyboard.png': [('scenes', FD_PHOTO)],
     'ford_clipart.png': [('scenes', FD_CLIP)],
     'ford_storyboard24.png': [('scenes', FD_SB24)],
+    'dst_storyboard.png': [('scenes', DST_SB)],
+    'dst_assets.png': [('scenes', DST_AS)],
 }
 # cut-out mode per sheet (default 'white'): 'near' = match the sheet's cream background, 'rect' = keep whole panel
 # per-asset override (cream objects that 'near' would eat)
 AMODE = {n: 'white' for n in ['receipt_percent', 'warning_notice', 'calendar_plain', 'phone_transfer', 'scale_green', 'invoice_doc', 'invoice_stack', 'report_chart', 'calendar_check2']}
 AMODE.update({n: 'ai-u2' for n in ['house_construction', 'house_coins_down', 'bank_classic_green']})
-MODE = {'psy_invoice.png': 'rect', 'psy_icons.png': 'checker', 'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
+MODE = {'dst_storyboard.png': 'rect', 'dst_assets.png': 'rect', 'psy_invoice.png': 'rect', 'psy_icons.png': 'checker', 'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
 }
 
 

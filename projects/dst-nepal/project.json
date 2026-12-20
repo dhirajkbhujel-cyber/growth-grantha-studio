@@ -1,0 +1,1391 @@
+{
+ "slug": "dst-nepal",
+ "topic": "Digital_Service_Tax_Nepal",
+ "title": "Digital Service Tax: Nepal's Digital Taxation Model",
+ "fps": 30,
+ "theme": "card",
+ "palette": "navy",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 3.0,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.016
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "d01",
+   "type": "card",
+   "transition": "none",
+   "narration": "Facebook, Google र Netflix बाट नेपालले कसरी कर उठाउँछ?",
+   "data": {
+    "stage": "hidden",
+    "pill": "DIGITAL SERVICE TAX",
+    "panel": {
+     "kind": "icons",
+     "y": 260,
+     "cols": 3,
+     "artH": 230,
+     "items": [
+      {
+       "art": "scenes/dst_logo_facebook",
+       "t": "Facebook",
+       "on": "Facebook"
+      },
+      {
+       "art": "scenes/dst_logo_google",
+       "t": "Google",
+       "on": "Google"
+      },
+      {
+       "art": "scenes/dst_logo_netflix",
+       "t": "Netflix",
+       "on": "Netflix"
+      }
+     ]
+    },
+    "say": [
+     {
+      "t": "नेपालले कसरी",
+      "s": 96,
+      "tone": "deep",
+      "on": "नेपालले"
+     },
+     {
+      "t": "कर उठाउँछ?",
+      "s": 110,
+      "tone": "gold",
+      "on": "कसरी"
+     }
+    ],
+    "sayY": 760
+   }
+  },
+  {
+   "id": "d02",
+   "type": "card",
+   "transition": "none",
+   "narration": "Facebook चलाउँदा हामी पैसा तिर्दैनौँ, YouTube मा अधिकांश भिडियो निःशुल्क हेर्छौँ।",
+   "data": {
+    "media": "scenes/dst_phone",
+    "fit": "contain",
+    "stickers": [
+     {
+      "art": "scenes/dst_logo_facebook",
+      "side": "l",
+      "w": 150
+     },
+     {
+      "art": "scenes/dst_logo_youtube",
+      "side": "r",
+      "w": 150
+     }
+    ],
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "FREE TO USE.",
+       "s": 88,
+       "tone": "deep",
+       "on": "तिर्दैनौँ"
+      },
+      {
+       "t": "Facebook  •  YouTube  =  NPR 0",
+       "s": 46,
+       "tone": "muted",
+       "on": "निःशुल्क"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d03",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर यी डिजिटल प्लेटफर्महरूले विज्ञापन, Subscription र अन्य सेवाबाट नेपालमा करोडौँको कारोबार गर्छन्।",
+   "data": {
+    "media": "scenes/dst_digital_transaction",
+    "fit": "contain",
+    "panel": {
+     "kind": "formula",
+     "tokens": [
+      {
+       "t": "विज्ञापन",
+       "on": "विज्ञापन"
+      },
+      {
+       "t": "+"
+      },
+      {
+       "t": "Subscription",
+       "on": "Subscription"
+      },
+      {
+       "t": "+"
+      },
+      {
+       "t": "अन्य सेवा",
+       "on": "अन्य"
+      }
+     ],
+     "result": {
+      "t": "BUT A BILLION-RUPEE ECONOMY.",
+      "on": "करोडौँको",
+      "impact": true
+     }
+    }
+   }
+  },
+  {
+   "id": "d04",
+   "type": "card",
+   "transition": "none",
+   "narration": "अब प्रश्न उठ्छ—नेपालमा भौतिक उपस्थिति नै नभएका विदेशी कम्पनीलाई नेपाल सरकारले कसरी कर लगाउँछ?",
+   "data": {
+    "media": "scenes/dst_intl_company",
+    "fit": "contain",
+    "panel": {
+     "kind": "steps",
+     "title": "THE BIG QUESTIONS",
+     "items": [
+      {
+       "t": "Taxing Rights?",
+       "on": "लगाउँछ"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d05",
+   "type": "card",
+   "transition": "none",
+   "narration": "उनीहरूको वास्तविक कारोबार कसरी पत्ता लगाउँछ? अनि एउटै आम्दानीमा दुई देशले कर लगाउँदा के हुन्छ?",
+   "data": {
+    "media": "scenes/dst_nepal_map",
+    "fit": "contain",
+    "panel": {
+     "kind": "steps",
+     "keep": true,
+     "title": "THE BIG QUESTIONS",
+     "items": [
+      {
+       "t": "Taxing Rights?",
+       "pre": true
+      },
+      {
+       "t": "Revenue Verification?",
+       "on": "पत्ता"
+      },
+      {
+       "t": "Double Taxation?",
+       "on": "देशले"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d06",
+   "type": "card",
+   "transition": "none",
+   "narration": "यिनै प्रश्नसँग जोडिएको छ—Digital Service Tax, अर्थात् DST।",
+   "data": {
+    "media": "scenes/dst_ird_nepal",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "DIGITAL SERVICE TAX",
+       "s": 80,
+       "tone": "deep",
+       "on": "Digital"
+      },
+      {
+       "t": "NEPAL'S DIGITAL TAXATION MODEL",
+       "s": 38,
+       "tone": "gold",
+       "on": "DST"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d07",
+   "type": "card",
+   "transition": "none",
+   "narration": "नेपालले आर्थिक ऐन, २०७९ मार्फत पहिलोपटक २ प्रतिशत विद्युतीय सेवा कर लागू गर्‍यो।",
+   "data": {
+    "media": "scenes/dst_economic_act",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "DST: KEY MILESTONES",
+     "rows": [
+      {
+       "l": "2079 BS",
+       "v": "DST Introduced",
+       "tone": "deep",
+       "on": "२०७९"
+      },
+      {
+       "l": "DST Rate",
+       "v": "2%",
+       "tone": "gold",
+       "on": "प्रतिशत"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d08",
+   "type": "card",
+   "transition": "none",
+   "narration": "सुरुमा वार्षिक कारोबारको सीमा २० लाख रुपैयाँ थियो, जसलाई पछि ३० लाख पुर्‍याइयो।",
+   "data": {
+    "panel": {
+     "kind": "table",
+     "keep": true,
+     "title": "DST: KEY MILESTONES",
+     "rows": [
+      {
+       "l": "2079 BS",
+       "v": "DST Introduced",
+       "tone": "deep",
+       "pre": true
+      },
+      {
+       "l": "DST Rate",
+       "v": "2%",
+       "tone": "gold",
+       "pre": true
+      },
+      {
+       "l": "Initial Threshold",
+       "v": "NPR 20 Lakhs",
+       "tone": "ink",
+       "on": "२०"
+      },
+      {
+       "l": "Revised Threshold",
+       "v": "NPR 30 Lakhs",
+       "tone": "pos",
+       "on": "३०"
+      }
+     ],
+     "note": "स्रोत: आर्थिक ऐन २०७९; ३० लाख सीमा: आर्थिक ऐन २०८१"
+    }
+   }
+  },
+  {
+   "id": "d09",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर नेपालको DST प्रणालीमा केही रोचक विशेषता छन्।",
+   "data": {
+    "media": "scenes/dst_ird_nepal",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "NEPAL'S DST",
+       "s": 76,
+       "tone": "deep",
+       "on": "नेपालको"
+      },
+      {
+       "t": "रोचक विशेषताहरू",
+       "s": 60,
+       "tone": "gold",
+       "on": "रोचक"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d10",
+   "type": "card",
+   "transition": "none",
+   "narration": "पहिलो, यो कर नाफामा होइन, कारोबारमा लाग्छ।",
+   "data": {
+    "media": "scenes/dst_fin_statement",
+    "fit": "contain",
+    "pill": "FEATURE 1",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "Tax on Profit",
+       "s": 64,
+       "tone": "muted",
+       "on": "नाफामा",
+       "strike": true
+      },
+      {
+       "t": "TAX ON REVENUE",
+       "s": 84,
+       "tone": "deep",
+       "on": "कारोबारमा"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d11",
+   "type": "card",
+   "transition": "none",
+   "narration": "अर्थात् कम्पनी घाटामा भए पनि कर तिर्नुपर्ने हुन सक्छ।",
+   "data": {
+    "stage": "hidden",
+    "pill": "ILLUSTRATIVE SCENARIO",
+    "panel": {
+     "kind": "table",
+     "y": 250,
+     "title": "TAX ON REVENUE, NOT PROFIT",
+     "rows": [
+      {
+       "l": "Revenue",
+       "v": "NPR 1 Crore",
+       "tone": "ink",
+       "on": "अर्थात्"
+      },
+      {
+       "l": "Operating Expenses",
+       "v": "NPR 1.10 Crore",
+       "tone": "ink",
+       "on": "कम्पनी"
+      },
+      {
+       "l": "Operating Loss",
+       "v": "(NPR 10 Lakhs)",
+       "tone": "neg",
+       "on": "घाटामा"
+      },
+      {
+       "l": "DST @ 2%",
+       "v": "NPR 2 Lakhs",
+       "tone": "gold",
+       "on": "कर"
+      }
+     ],
+     "note": "1,00,00,000 × 2% = 2,00,000 (Illustrative Scenario)",
+     "foot": {
+      "l": "Loss after DST",
+      "v": "(NPR 12 Lakhs)",
+      "tone": "neg",
+      "on": "तिर्नुपर्ने"
+     }
+    },
+    "say": [
+     {
+      "t": "NO PROFIT. STILL TAXABLE.",
+      "s": 72,
+      "tone": "neg",
+      "on": "सक्छ"
+     }
+    ],
+    "sayY": 1180
+   }
+  },
+  {
+   "id": "d12",
+   "type": "card",
+   "transition": "none",
+   "narration": "दोस्रो, वार्षिक करयोग्य कारोबार ३० लाखसम्म भए कर शून्य हुन्छ।",
+   "data": {
+    "media": "scenes/dst_threshold_bar",
+    "fit": "contain",
+    "pill": "FEATURE 2: THRESHOLD EFFECT",
+    "panel": {
+     "kind": "compare",
+     "cols": [
+      {
+       "tag": "SCENARIO A",
+       "tone": "pos",
+       "on": "३०",
+       "rows": [
+        {
+         "l": "Annual Taxable Revenue",
+         "v": "NPR 30,00,000",
+         "s": 46
+        }
+       ],
+       "foot": {
+        "l": "DST Payable",
+        "v": "NPR 0",
+        "on": "शून्य"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d13",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर ३१ लाख पुग्यो भने अतिरिक्त एक लाखमा मात्र होइन, सम्पूर्ण ३१ लाखमा कर लाग्छ।",
+   "data": {
+    "pill": "FEATURE 2: THRESHOLD EFFECT",
+    "panel": {
+     "kind": "compare",
+     "keep": true,
+     "cols": [
+      {
+       "tag": "SCENARIO A",
+       "tone": "pos",
+       "pre": true,
+       "rows": [
+        {
+         "l": "Annual Taxable Revenue",
+         "v": "NPR 30,00,000",
+         "s": 46
+        }
+       ],
+       "foot": {
+        "l": "DST Payable",
+        "v": "NPR 0",
+        "pre": true
+       }
+      },
+      {
+       "tag": "SCENARIO B",
+       "tone": "neg",
+       "on": "३१",
+       "rows": [
+        {
+         "l": "Annual Taxable Revenue",
+         "v": "NPR 31,00,000",
+         "s": 46
+        },
+        {
+         "l": "31,00,000 × 2%",
+         "v": "",
+         "s": 10
+        }
+       ],
+       "foot": {
+        "l": "DST Payable",
+        "v": "NPR 62,000",
+        "on": "सम्पूर्ण"
+       }
+      }
+     ],
+     "note": "Entire Taxable Turnover, Not Just the Excess."
+    }
+   }
+  },
+  {
+   "id": "d14",
+   "type": "card",
+   "transition": "none",
+   "narration": "तेस्रो, कम्पनीले DST ग्राहकबाट छुट्टै उठाउन पाउँदैन।",
+   "data": {
+    "media": "scenes/dst_consumer_phone",
+    "fit": "contain",
+    "pill": "FEATURE 3",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "ग्राहकबाट DST उठाउने",
+       "s": 60,
+       "tone": "neg",
+       "on": "ग्राहकबाट",
+       "strike": true
+      },
+      {
+       "t": "SERVICE PROVIDER BORNE",
+       "s": 70,
+       "tone": "deep",
+       "on": "पाउँदैन"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d15",
+   "type": "card",
+   "transition": "none",
+   "narration": "मानौँ तपाईंले Netflix को एक हजार रुपैयाँको Subscription खरिद गर्नुभयो।",
+   "data": {
+    "media": "scenes/dst_logo_netflix",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "ILLUSTRATIVE SUBSCRIPTION INVOICE",
+     "rows": [
+      {
+       "l": "Subscription Price",
+       "v": "NPR 1,000",
+       "tone": "ink",
+       "on": "हजार"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d16",
+   "type": "card",
+   "transition": "none",
+   "narration": "१३ प्रतिशत VAT सहित तपाईंले एक हजार एक सय तीस रुपैयाँ तिर्नुहुन्छ।",
+   "data": {
+    "panel": {
+     "kind": "table",
+     "keep": true,
+     "title": "ILLUSTRATIVE SUBSCRIPTION INVOICE",
+     "rows": [
+      {
+       "l": "Subscription Price",
+       "v": "NPR 1,000",
+       "tone": "ink",
+       "pre": true
+      },
+      {
+       "l": "VAT @ 13%",
+       "v": "NPR 130",
+       "tone": "deep",
+       "on": "१३"
+      }
+     ],
+     "foot": {
+      "l": "Total Customer Payment",
+      "v": "NPR 1,130",
+      "tone": "gold",
+      "on": "तीस"
+     }
+    }
+   }
+  },
+  {
+   "id": "d17",
+   "type": "card",
+   "transition": "none",
+   "narration": "Netflix ले १३० रुपैयाँ VAT र आफ्नो आम्दानीबाट २० रुपैयाँ DST सरकारलाई बुझाउँछ।",
+   "data": {
+    "media": "scenes/dst_vat_dst_coins",
+    "fit": "contain",
+    "stage": "small",
+    "panel": {
+     "kind": "table",
+     "y": 640,
+     "title": "WHERE DOES YOUR MONEY GO?",
+     "rows": [
+      {
+       "l": "VAT 1,000 × 13% (Customer Borne)",
+       "v": "NPR 130",
+       "tone": "deep",
+       "on": "१३०"
+      },
+      {
+       "l": "DST 1,000 × 2% (Provider Borne)",
+       "v": "NPR 20",
+       "tone": "gold",
+       "on": "२०"
+      },
+      {
+       "l": "Service Provider Retains",
+       "v": "NPR 980",
+       "tone": "pos",
+       "on": "सरकारलाई"
+      }
+     ],
+     "foot": {
+      "l": "Government Revenue 130 + 20",
+      "v": "NPR 150",
+      "tone": "deep",
+      "on": "बुझाउँछ"
+     },
+     "note": "Illustrative; tax thresholds assumed exceeded."
+    }
+   }
+  },
+  {
+   "id": "d18",
+   "type": "card",
+   "transition": "none",
+   "narration": "चौथो, निश्चित व्यावसायिक प्रयोजनका लागि खरिद गरिएका डिजिटल सेवामा DST लाग्दैन।",
+   "data": {
+    "media": "scenes/dst_corporate_office",
+    "fit": "contain",
+    "pill": "FEATURE 4",
+    "panel": {
+     "kind": "compare",
+     "cols": [
+      {
+       "tag": "B2C",
+       "tone": "pos",
+       "on": "चौथो",
+       "rows": [
+        {
+         "l": "Subscription, Media, Apps",
+         "v": "DST Applicable",
+         "s": 42
+        }
+       ]
+      },
+      {
+       "tag": "QUALIFYING B2B",
+       "tone": "neg",
+       "on": "व्यावसायिक",
+       "rows": [
+        {
+         "l": "Cloud Hosting, Business Software",
+         "v": "DST Not Applicable",
+         "s": 42
+        }
+       ]
+      }
+     ],
+     "note": "B2C subject to threshold; other VAT/Income Tax may apply."
+    }
+   }
+  },
+  {
+   "id": "d19",
+   "type": "card",
+   "transition": "none",
+   "narration": "अझ रोचक कुरा, नेपाली प्रयोगकर्ताबाट सङ्कलन गरिएको तथ्याङ्क बिक्रीबाट प्राप्त निश्चित आम्दानीसमेत करको दायरामा पर्छ।",
+   "data": {
+    "media": "scenes/dst_phone",
+    "fit": "contain",
+    "panel": {
+     "kind": "formula",
+     "dir": "col",
+     "tokens": [
+      {
+       "t": "USER ACTIVITY",
+       "on": "प्रयोगकर्ताबाट"
+      },
+      {
+       "t": "↓"
+      },
+      {
+       "t": "DATA",
+       "on": "तथ्याङ्क"
+      },
+      {
+       "t": "↓"
+      },
+      {
+       "t": "MONETIZATION",
+       "on": "बिक्रीबाट"
+      }
+     ],
+     "result": {
+      "t": "TAXABLE REVENUE",
+      "on": "दायरामा"
+     }
+    }
+   }
+  },
+  {
+   "id": "d20",
+   "type": "card",
+   "transition": "none",
+   "narration": "अर्थात्, डिजिटल संसारमा तपाईंको Data पनि आर्थिक मूल्य भएको सम्पत्ति हो।",
+   "data": {
+    "media": "scenes/dst_data_flow",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "DATA HAS",
+       "s": 72,
+       "tone": "deep",
+       "on": "Data"
+      },
+      {
+       "t": "ECONOMIC VALUE.",
+       "s": 84,
+       "tone": "gold",
+       "on": "मूल्य"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d21",
+   "type": "card",
+   "transition": "none",
+   "narration": "विदेशी कम्पनीहरूले Billing Address, IP Address र भुक्तानीका माध्यमलगायतका आधारमा नेपालसँग सम्बन्धित कारोबार पहिचान गरी कर विवरण बुझाउँछन्।",
+   "data": {
+    "media": "scenes/dst_ird_nepal",
+    "fit": "contain",
+    "stage": "small",
+    "panel": {
+     "kind": "table",
+     "y": 640,
+     "title": "CROSS-BORDER DIGITAL TAXATION",
+     "rows": [
+      {
+       "l": "Billing Address",
+       "v": "Nepal",
+       "tone": "deep",
+       "on": "Billing"
+      },
+      {
+       "l": "IP Address",
+       "v": "Nepal",
+       "tone": "deep",
+       "on": "IP"
+      },
+      {
+       "l": "Payment Card",
+       "v": "Nepali Bank",
+       "tone": "deep",
+       "on": "भुक्तानीका"
+      },
+      {
+       "l": "Country Information",
+       "v": "NP",
+       "tone": "deep",
+       "on": "नेपालसँग"
+      }
+     ],
+     "foot": {
+      "l": "Tax Declaration →",
+      "v": "IRD, Nepal",
+      "tone": "gold",
+      "on": "बुझाउँछन्"
+     }
+    }
+   }
+  },
+  {
+   "id": "d22",
+   "type": "card",
+   "transition": "none",
+   "narration": "उपलब्ध प्रकाशित तथ्याङ्कअनुसार आर्थिक वर्ष २०८२/८३ सम्म नेपालले अनुमानित १९ करोड रुपैयाँ DST सङ्कलन गरेको छ।",
+   "data": {
+    "media": "scenes/dst_gov_revenue",
+    "fit": "contain",
+    "panel": {
+     "kind": "stat",
+     "label": "ESTIMATED CUMULATIVE DST",
+     "value": "NPR 19+ CRORES",
+     "size": 96,
+     "tone": "deep",
+     "on": "१९",
+     "sub": "Period: FY 2079/80 to FY 2082/83",
+     "note": "Provisional estimates; subject to official reconciliation."
+    }
+   }
+  },
+  {
+   "id": "d23",
+   "type": "card",
+   "transition": "none",
+   "narration": "उपलब्ध डिजिटल VAT समेत जोड्दा यो रकम एक अर्ब रुपैयाँभन्दा बढी हुन्छ।",
+   "data": {
+    "panel": {
+     "kind": "stat",
+     "label": "DST + AVAILABLE DIGITAL VAT",
+     "value": "NPR 100+ CRORES",
+     "size": 96,
+     "tone": "pos",
+     "on": "अर्ब",
+     "sub": "Period: FY 2079/80 to FY 2082/83",
+     "note": "Provisional estimates; subject to official reconciliation."
+    }
+   }
+  },
+  {
+   "id": "d24",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर कर सङ्कलनको तथ्याङ्कले मात्र सम्पूर्ण वास्तविकता देखाउँदैन।",
+   "data": {
+    "media": "scenes/dst_calculator",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "Collection ≠ Full Picture",
+       "s": 64,
+       "tone": "deep",
+       "on": "सम्पूर्ण"
+      },
+      {
+       "t": "सम्पूर्ण वास्तविकता?",
+       "s": 58,
+       "tone": "gold",
+       "on": "देखाउँदैन"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d25",
+   "type": "card",
+   "transition": "none",
+   "narration": "विदेशी कम्पनीले वास्तविक कारोबारभन्दा कम कारोबार घोषणा गर्‍यो भने नेपालले कसरी पत्ता लगाउने?",
+   "data": {
+    "stage": "hidden",
+    "pill": "HYPOTHETICAL SCENARIO",
+    "panel": {
+     "kind": "table",
+     "y": 250,
+     "title": "REVENUE RECONCILIATION",
+     "rows": [
+      {
+       "l": "Actual Taxable Revenue",
+       "v": "NPR 500 Crores",
+       "tone": "ink",
+       "on": "वास्तविक"
+      },
+      {
+       "l": "Declared Revenue",
+       "v": "NPR 300 Crores",
+       "tone": "ink",
+       "on": "घोषणा"
+      },
+      {
+       "l": "Revenue Difference",
+       "v": "NPR 200 Crores",
+       "tone": "neg",
+       "on": "भने"
+      },
+      {
+       "l": "Actual DST (500 × 2%)",
+       "v": "NPR 10 Crores",
+       "tone": "deep",
+       "on": "नेपालले"
+      },
+      {
+       "l": "Declared DST (300 × 2%)",
+       "v": "NPR 6 Crores",
+       "tone": "deep",
+       "on": "कसरी"
+      }
+     ],
+     "foot": {
+      "l": "Potential Tax Gap (10 − 6)",
+      "v": "NPR 4 Crores",
+      "tone": "neg",
+      "on": "पत्ता"
+     },
+     "note": "काल्पनिक उदाहरण; कुनै कम्पनीसँग सम्बन्धित छैन।"
+    }
+   }
+  },
+  {
+   "id": "d26",
+   "type": "card",
+   "transition": "none",
+   "narration": "अमेरिकाबाट भुक्तानी गरिएको विज्ञापन नेपालमा देखाइयो भने त्यसबाट सिर्जना भएको आम्दानीमा नेपालको कर अधिकार कति?",
+   "data": {
+    "media": "scenes/dst_world_usa_nepal",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "WHERE IS THE ECONOMIC VALUE CREATED?",
+     "titleCue": {
+      "on": "अधिकार"
+     },
+     "rows": [
+      {
+       "l": "Advertiser",
+       "v": "USA",
+       "tone": "deep",
+       "on": "अमेरिकाबाट"
+      },
+      {
+       "l": "Payment",
+       "v": "Outside Nepal",
+       "tone": "gold",
+       "on": "भुक्तानी"
+      },
+      {
+       "l": "Audience",
+       "v": "Nepal",
+       "tone": "pos",
+       "on": "नेपालमा"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d27",
+   "type": "card",
+   "transition": "none",
+   "narration": "अर्को महत्त्वपूर्ण चुनौती हो—Double Taxation।",
+   "data": {
+    "media": "scenes/dst_intl_company",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "DOUBLE TAXATION",
+       "s": 88,
+       "tone": "neg",
+       "on": "Double"
+      },
+      {
+       "t": "दोहोरो कर",
+       "s": 56,
+       "tone": "deep",
+       "on": "Taxation"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d28",
+   "type": "card",
+   "transition": "none",
+   "narration": "मानौँ एउटा अमेरिकी डिजिटल कम्पनीले नेपालबाट १०० करोड कारोबार र ३० करोड नाफा कमायो।",
+   "data": {
+    "stage": "small",
+    "pill": "ILLUSTRATIVE",
+    "panel": {
+     "kind": "table",
+     "y": 640,
+     "title": "CORPORATE INCOME STATEMENT (NPR CRORES)",
+     "rows": [
+      {
+       "l": "Revenue",
+       "v": "100",
+       "tone": "ink",
+       "on": "१००"
+      },
+      {
+       "l": "Operating Expenses",
+       "v": "70",
+       "tone": "ink",
+       "on": "३०"
+      },
+      {
+       "l": "Profit Margin",
+       "v": "30%",
+       "tone": "gold",
+       "on": "कमायो"
+      }
+     ],
+     "foot": {
+      "l": "Profit Before DST & Income Tax (100 − 70)",
+      "v": "30",
+      "tone": "pos",
+      "on": "नाफा"
+     }
+    }
+   }
+  },
+  {
+   "id": "d29",
+   "type": "card",
+   "transition": "none",
+   "narration": "नेपालले कारोबारमा दुई करोड DST लिन्छ।",
+   "data": {
+    "media": "scenes/dst_nepal_dst_card",
+    "fit": "contain",
+    "stage": "small",
+    "pill": "TWO COUNTRIES, TWO TAX BASES",
+    "panel": {
+     "kind": "compare",
+     "y": 640,
+     "cols": [
+      {
+       "tag": "NEPAL (DST)",
+       "tone": "gold",
+       "on": "नेपालले",
+       "rows": [
+        {
+         "l": "Tax Base",
+         "v": "Revenue",
+         "s": 44
+        },
+        {
+         "l": "100 Crores × 2%",
+         "v": "",
+         "s": 10
+        }
+       ],
+       "foot": {
+        "l": "DST",
+        "v": "NPR 2 Cr",
+        "on": "दुई"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d30",
+   "type": "card",
+   "transition": "none",
+   "narration": "अमेरिकाले नाफामा २१ प्रतिशत आयकर लगाउँदा, कुनै कर राहत नपाए कुल कर आठ करोड तीस लाख पुग्छ।",
+   "data": {
+    "media": "scenes/dst_foreign_tax_card",
+    "fit": "contain",
+    "stage": "small",
+    "pill": "TWO COUNTRIES, TWO TAX BASES",
+    "panel": {
+     "kind": "compare",
+     "y": 640,
+     "keep": true,
+     "cols": [
+      {
+       "tag": "NEPAL (DST)",
+       "tone": "gold",
+       "pre": true,
+       "rows": [
+        {
+         "l": "Tax Base",
+         "v": "Revenue",
+         "s": 44
+        },
+        {
+         "l": "100 Crores × 2%",
+         "v": "",
+         "s": 10
+        }
+       ],
+       "foot": {
+        "l": "DST",
+        "v": "NPR 2 Cr",
+        "pre": true
+       }
+      },
+      {
+       "tag": "USA (CORPORATE TAX)",
+       "tone": "deep",
+       "on": "अमेरिकाले",
+       "rows": [
+        {
+         "l": "Tax Base",
+         "v": "Profit",
+         "s": 44
+        },
+        {
+         "l": "30 Crores × 21%",
+         "v": "",
+         "s": 10
+        }
+       ],
+       "foot": {
+        "l": "Income Tax",
+        "v": "NPR 6.30 Cr",
+        "on": "२१"
+       }
+      }
+     ],
+     "note": "Hypothetical: no tax credit or DST deduction assumed."
+    },
+    "say": [
+     {
+      "t": "Total Tax = 2 + 6.30",
+      "s": 52,
+      "tone": "deep",
+      "on": "कुल"
+     },
+     {
+      "t": "= NPR 8.30 Crores",
+      "s": 80,
+      "tone": "neg",
+      "on": "आठ",
+      "impact": true
+     }
+    ],
+    "sayY": 1110
+   }
+  },
+  {
+   "id": "d31",
+   "type": "card",
+   "transition": "none",
+   "narration": "अर्थात् नाफाको करिब २८ प्रतिशत।",
+   "data": {
+    "media": "scenes/dst_gauge_2767",
+    "fit": "contain",
+    "badges": [
+     {
+      "t": "21%",
+      "sub": "US Tax",
+      "side": "l",
+      "tone": "deep",
+      "on": "नाफाको"
+     },
+     {
+      "t": "+6.67",
+      "sub": "pp extra",
+      "side": "r",
+      "tone": "neg",
+      "on": "प्रतिशत"
+     }
+    ],
+    "panel": {
+     "kind": "formula",
+     "title": "EFFECTIVE TAX RATE",
+     "tokens": [
+      {
+       "t": "8.30",
+       "on": "अर्थात्"
+      },
+      {
+       "t": "÷"
+      },
+      {
+       "t": "30",
+       "on": "नाफाको"
+      },
+      {
+       "t": "×"
+      },
+      {
+       "t": "100",
+       "on": "नाफाको",
+       "d": 6
+      }
+     ],
+     "result": {
+      "t": "= 27.67%",
+      "sub": "करिब २८% of profit",
+      "on": "करिब",
+      "impact": true
+     }
+    }
+   }
+  },
+  {
+   "id": "d32",
+   "type": "card",
+   "transition": "none",
+   "narration": "नेपालले DST लागेको आयमा पुनः नेपाली आयकर नलगाउने व्यवस्था गरेको छ।",
+   "data": {
+    "stage": "hidden",
+    "pill": "DOMESTIC VS INTERNATIONAL TAX RELIEF",
+    "panel": {
+     "kind": "checklist",
+     "y": 260,
+     "title": "DOMESTIC (NEPAL)",
+     "items": [
+      {
+       "t": "DST-taxed income",
+       "on": "लागेको"
+      },
+      {
+       "t": "Additional Nepali Income Tax: Not Applicable",
+       "on": "नलगाउने"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d33",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर अन्तर्राष्ट्रिय दोहोरो करको भार हट्ने सुनिश्चितता छैन।",
+   "data": {
+    "stage": "hidden",
+    "pill": "DOMESTIC VS INTERNATIONAL TAX RELIEF",
+    "panel": {
+     "kind": "checklist",
+     "y": 260,
+     "keep": true,
+     "title": "DOMESTIC (NEPAL)  vs  INTERNATIONAL",
+     "items": [
+      {
+       "t": "DST-taxed income",
+       "pre": true
+      },
+      {
+       "t": "Additional Nepali Income Tax: Not Applicable",
+       "pre": true
+      },
+      {
+       "t": "Foreign Tax Credit: Not Automatically Guaranteed",
+       "on": "अन्तर्राष्ट्रिय",
+       "cross": true
+      },
+      {
+       "t": "DST Expense Deduction: Depends on Foreign Tax Law",
+       "on": "सुनिश्चितता",
+       "cross": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d34",
+   "type": "card",
+   "transition": "none",
+   "narration": "सामान्य रूपमा हेर्दा DST केवल दुई प्रतिशतको कर हो।",
+   "data": {
+    "stage": "hidden",
+    "panel": {
+     "kind": "stat",
+     "y": 420,
+     "label": "DIGITAL SERVICE TAX",
+     "value": "2%",
+     "size": 260,
+     "tone": "gold",
+     "on": "दुई",
+     "impact": true,
+     "sub": "केवल दुई प्रतिशत?"
+    }
+   }
+  },
+  {
+   "id": "d35",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर कानुनी दृष्टिकोणबाट हेर्दा यो कर लगाउने अधिकारको विषय हो। वित्तीय दृष्टिकोणबाट हेर्दा करको वास्तविक भारको विषय हो। अनि आर्थिक दृष्टिकोणबाट हेर्दा डिजिटल अर्थतन्त्रबाट सिर्जना भएको मूल्यको बाँडफाँटको विषय हो।",
+   "data": {
+    "stage": "hidden",
+    "pill": "BEYOND THE TAX RATE",
+    "panel": {
+     "kind": "icons",
+     "y": 300,
+     "cols": 1,
+     "artH": 200,
+     "items": [
+      {
+       "art": "scenes/dst_persp_legal",
+       "t": "Taxing Rights & Jurisdiction",
+       "on": "कानुनी"
+      },
+      {
+       "art": "scenes/dst_persp_financial",
+       "t": "Profitability & Effective Tax Burden",
+       "on": "वित्तीय"
+      },
+      {
+       "art": "scenes/dst_persp_economic",
+       "t": "Digital Value Creation & Revenue Allocation",
+       "on": "आर्थिक"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d36",
+   "type": "card",
+   "transition": "none",
+   "narration": "सरकारका लागि राजस्व, कम्पनीका लागि कर दायित्व र उपभोक्ताका लागि सेवाको मूल्यमा पर्न सक्ने प्रभाव।",
+   "data": {
+    "stage": "hidden",
+    "pill": "ONE TAX. MULTIPLE PERSPECTIVES.",
+    "panel": {
+     "kind": "icons",
+     "y": 420,
+     "cols": 3,
+     "artH": 260,
+     "items": [
+      {
+       "art": "scenes/dst_gov_revenue",
+       "on": "सरकारका"
+      },
+      {
+       "art": "scenes/dst_business_case",
+       "on": "कम्पनीका"
+      },
+      {
+       "art": "scenes/dst_consumer_group",
+       "on": "उपभोक्ताका"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d37",
+   "type": "card",
+   "transition": "none",
+   "narration": "एउटै कर, तर फरक–फरक दृष्टिकोण।",
+   "data": {
+    "stage": "hidden",
+    "say": [
+     {
+      "t": "ONE TAX.",
+      "s": 110,
+      "tone": "deep",
+      "on": "एउटै"
+     },
+     {
+      "t": "MULTIPLE PERSPECTIVES.",
+      "s": 76,
+      "tone": "gold",
+      "on": "फरक"
+     }
+    ],
+    "sayY": 620
+   }
+  },
+  {
+   "id": "d38",
+   "type": "card",
+   "transition": "none",
+   "narration": "किनकि वित्तीय संसार बुझ्न अंकहरू हेर्नु मात्र पर्याप्त हुँदैन, ती अंकपछाडिको वास्तविकता पनि बुझ्नुपर्छ।",
+   "data": {
+    "stage": "hidden",
+    "say": [
+     {
+      "t": "अंक हेर्नु मात्र पर्याप्त हुँदैन,",
+      "s": 64,
+      "tone": "deep",
+      "on": "अंकहरू"
+     },
+     {
+      "t": "अंकपछाडिको वास्तविकता",
+      "s": 78,
+      "tone": "gold",
+      "on": "अंकपछाडिको"
+     },
+     {
+      "t": "पनि बुझ्नुपर्छ।",
+      "s": 64,
+      "tone": "deep",
+      "on": "बुझ्नुपर्छ"
+     }
+    ],
+    "sayY": 640
+   }
+  },
+  {
+   "id": "d39",
+   "type": "card-outro",
+   "transition": "fade",
+   "narration": "GROWTH GRANTHA, FINANCE BEYOND THE NUMBERS",
+   "data": {
+    "line": "FINANCE BEYOND THE NUMBERS",
+    "endAt": 9999,
+    "subtitles": false
+   }
+  }
+ ]
+}

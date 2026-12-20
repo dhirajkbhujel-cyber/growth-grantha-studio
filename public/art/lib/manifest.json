@@ -1774,5 +1774,237 @@
  "icons/psy_growth_plant": [
   560,
   338
+ ],
+ "scenes/dst_sb01": [
+  826,
+  414
+ ],
+ "scenes/dst_sb02": [
+  828,
+  414
+ ],
+ "scenes/dst_sb03": [
+  824,
+  414
+ ],
+ "scenes/dst_sb04": [
+  824,
+  414
+ ],
+ "scenes/dst_sb05": [
+  826,
+  474
+ ],
+ "scenes/dst_sb06": [
+  828,
+  474
+ ],
+ "scenes/dst_sb07": [
+  824,
+  474
+ ],
+ "scenes/dst_sb08": [
+  824,
+  474
+ ],
+ "scenes/dst_sb09": [
+  826,
+  372
+ ],
+ "scenes/dst_sb10": [
+  828,
+  372
+ ],
+ "scenes/dst_sb11": [
+  824,
+  372
+ ],
+ "scenes/dst_sb12": [
+  824,
+  372
+ ],
+ "scenes/dst_sb13": [
+  826,
+  314
+ ],
+ "scenes/dst_sb14": [
+  828,
+  314
+ ],
+ "scenes/dst_sb15": [
+  824,
+  314
+ ],
+ "scenes/dst_sb16": [
+  824,
+  314
+ ],
+ "scenes/dst_sb17": [
+  826,
+  244
+ ],
+ "scenes/dst_sb18": [
+  828,
+  244
+ ],
+ "scenes/dst_sb19": [
+  824,
+  244
+ ],
+ "scenes/dst_sb20": [
+  824,
+  244
+ ],
+ "scenes/dst_phone": [
+  176,
+  324
+ ],
+ "scenes/dst_logo_facebook": [
+  174,
+  172
+ ],
+ "scenes/dst_logo_instagram": [
+  176,
+  172
+ ],
+ "scenes/dst_logo_youtube": [
+  188,
+  172
+ ],
+ "scenes/dst_logo_google": [
+  180,
+  172
+ ],
+ "scenes/dst_logo_netflix": [
+  172,
+  172
+ ],
+ "scenes/dst_nepal_map": [
+  500,
+  236
+ ],
+ "scenes/dst_intl_company": [
+  606,
+  320
+ ],
+ "scenes/dst_digital_transaction": [
+  580,
+  244
+ ],
+ "scenes/dst_economic_act": [
+  428,
+  360
+ ],
+ "scenes/dst_timeline": [
+  812,
+  220
+ ],
+ "scenes/dst_calculator": [
+  268,
+  314
+ ],
+ "scenes/dst_fin_statement": [
+  626,
+  388
+ ],
+ "scenes/dst_rev30_card": [
+  376,
+  320
+ ],
+ "scenes/dst_rev31_card": [
+  380,
+  320
+ ],
+ "scenes/dst_threshold_bar": [
+  748,
+  300
+ ],
+ "scenes/dst_netflix_invoice": [
+  628,
+  340
+ ],
+ "scenes/dst_vat_dst_coins": [
+  808,
+  268
+ ],
+ "scenes/dst_consumer_phone": [
+  348,
+  314
+ ],
+ "scenes/dst_corporate_office": [
+  428,
+  308
+ ],
+ "scenes/dst_cloud_hosting": [
+  328,
+  300
+ ],
+ "scenes/dst_business_software": [
+  312,
+  288
+ ],
+ "scenes/dst_data_flow": [
+  1066,
+  274
+ ],
+ "scenes/dst_id_signals": [
+  760,
+  212
+ ],
+ "scenes/dst_ird_nepal": [
+  468,
+  314
+ ],
+ "scenes/dst_world_usa_nepal": [
+  728,
+  360
+ ],
+ "scenes/dst_tax_gap": [
+  596,
+  360
+ ],
+ "scenes/dst_nepal_dst_card": [
+  368,
+  320
+ ],
+ "scenes/dst_foreign_tax_card": [
+  368,
+  320
+ ],
+ "scenes/dst_gauge_2767": [
+  432,
+  320
+ ],
+ "scenes/dst_etr_table": [
+  476,
+  240
+ ],
+ "scenes/dst_persp_legal": [
+  272,
+  240
+ ],
+ "scenes/dst_persp_financial": [
+  272,
+  248
+ ],
+ "scenes/dst_persp_economic": [
+  280,
+  248
+ ],
+ "scenes/dst_gov_revenue": [
+  368,
+  252
+ ],
+ "scenes/dst_business_case": [
+  276,
+  268
+ ],
+ "scenes/dst_consumer_group": [
+  296,
+  268
+ ],
+ "scenes/dst_gg_wordmark": [
+  864,
+  218
  ]
 }

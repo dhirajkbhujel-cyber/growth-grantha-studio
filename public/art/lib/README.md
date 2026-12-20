@@ -309,3 +309,13 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   `icons/psy_cash_coins` (₹), `icons/psy_calculator`, `icons/psy_brain_wallet`, `icons/psy_status_thoughts`, `icons/psy_savings_jar` (₹),
   `icons/psy_growth_coins`, `icons/psy_house`, `icons/psy_education_books`, `icons/psy_parents_shield`, `icons/psy_freedom_mountain`,
   `icons/psy_calendar_check`, `icons/psy_budget_checklist`, `icons/psy_piggy_bank` (₹), `icons/psy_target`, `icons/psy_scale_money_family`, `icons/psy_growth_plant`
+
+## Digital Service Tax (user's sheets `_sheets/dst_*.png`, Dec 2026; platform logos supplied by the user)
+- storyboard panels kept whole: `scenes/dst_sb01` … `scenes/dst_sb20`
+- art: `scenes/dst_phone`, `scenes/dst_logo_{facebook,instagram,youtube,google,netflix}`, `scenes/dst_nepal_map`, `scenes/dst_intl_company`,
+  `scenes/dst_digital_transaction`, `scenes/dst_economic_act`, `scenes/dst_timeline`, `scenes/dst_calculator`, `scenes/dst_fin_statement`,
+  `scenes/dst_rev30_card`, `scenes/dst_rev31_card`, `scenes/dst_threshold_bar`, `scenes/dst_netflix_invoice`, `scenes/dst_vat_dst_coins`,
+  `scenes/dst_consumer_phone`, `scenes/dst_corporate_office`, `scenes/dst_cloud_hosting`, `scenes/dst_business_software`, `scenes/dst_data_flow`,
+  `scenes/dst_id_signals`, `scenes/dst_ird_nepal`, `scenes/dst_world_usa_nepal`, `scenes/dst_tax_gap`, `scenes/dst_nepal_dst_card`,
+  `scenes/dst_foreign_tax_card`, `scenes/dst_gauge_2767`, `scenes/dst_etr_table`, `scenes/dst_persp_{legal,financial,economic}`,
+  `scenes/dst_gov_revenue`, `scenes/dst_business_case`, `scenes/dst_consumer_group`, `scenes/dst_gg_wordmark`
