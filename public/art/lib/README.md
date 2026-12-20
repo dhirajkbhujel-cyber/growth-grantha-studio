@@ -319,3 +319,12 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   `scenes/dst_id_signals`, `scenes/dst_ird_nepal`, `scenes/dst_world_usa_nepal`, `scenes/dst_tax_gap`, `scenes/dst_nepal_dst_card`,
   `scenes/dst_foreign_tax_card`, `scenes/dst_gauge_2767`, `scenes/dst_etr_table`, `scenes/dst_persp_{legal,financial,economic}`,
   `scenes/dst_gov_revenue`, `scenes/dst_business_case`, `scenes/dst_consumer_group`, `scenes/dst_gg_wordmark`
+
+## Ram & Shyam home loan (user's sheets `_sheets/rs_*.png`, Dec 2026; Ram = navy shirt, Shyam = mustard shirt)
+- characters/people: `scenes/rs_ram_shyam`, `scenes/rs_ram`, `scenes/rs_shyam`, `scenes/rs_family`, `scenes/rs_banker_desk`
+- icons: `scenes/rs_house_modern`, `scenes/rs_bank`, `scenes/rs_loan_doc_check`, `scenes/rs_calculator`, `scenes/rs_calendar`, `scenes/rs_clock`,
+  `scenes/rs_wallet`, `scenes/rs_cash_stacks`, `scenes/rs_jar_{future,emergency,education}`, `scenes/rs_growth_coins`, `scenes/rs_rate_updown`,
+  `scenes/rs_{grocery,electricity,water,bus,books,hospital,medicine}`, `scenes/rs_invest_board`, `scenes/rs_card_{house_coins,bank_rate,calendar_clock}`, `scenes/rs_scale_rate_time`
+- story panels (numbers baked in): `scenes/rs_loan_docs_pair`, `scenes/rs_two_houses`, `scenes/rs_bank_approval`, `scenes/rs_ram_emi_slip` (77,530),
+  `scenes/rs_shyam_emi_slip` (73,376), `scenes/rs_calc_4154`, `scenes/rs_years_20_30`, `scenes/rs_stack_186`, `scenes/rs_stack_264`, `scenes/rs_budget_man`,
+  `scenes/rs_think_1cr_90` / `scenes/rs_loan_approved_90` (show 90.30 L; exact is 90.29 L), `scenes/rs_invest_path`, `scenes/rs_spend_path`, `scenes/rs_life_timeline`

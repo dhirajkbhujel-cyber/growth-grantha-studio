@@ -2006,5 +2006,185 @@
  "scenes/dst_gg_wordmark": [
   864,
   218
+ ],
+ "scenes/rs_ram_shyam": [
+  896,
+  584
+ ],
+ "scenes/rs_ram": [
+  476,
+  584
+ ],
+ "scenes/rs_shyam": [
+  440,
+  584
+ ],
+ "scenes/rs_family": [
+  754,
+  584
+ ],
+ "scenes/rs_house_modern": [
+  740,
+  560
+ ],
+ "scenes/rs_bank": [
+  648,
+  528
+ ],
+ "scenes/rs_banker_desk": [
+  684,
+  460
+ ],
+ "scenes/rs_loan_doc_check": [
+  440,
+  408
+ ],
+ "scenes/rs_calculator": [
+  292,
+  352
+ ],
+ "scenes/rs_calendar": [
+  380,
+  332
+ ],
+ "scenes/rs_clock": [
+  340,
+  332
+ ],
+ "scenes/rs_wallet": [
+  388,
+  332
+ ],
+ "scenes/rs_cash_stacks": [
+  720,
+  388
+ ],
+ "scenes/rs_jar_future": [
+  300,
+  352
+ ],
+ "scenes/rs_jar_emergency": [
+  292,
+  340
+ ],
+ "scenes/rs_jar_education": [
+  292,
+  340
+ ],
+ "scenes/rs_growth_coins": [
+  544,
+  380
+ ],
+ "scenes/rs_rate_updown": [
+  504,
+  360
+ ],
+ "scenes/rs_grocery": [
+  392,
+  252
+ ],
+ "scenes/rs_electricity": [
+  272,
+  236
+ ],
+ "scenes/rs_water": [
+  240,
+  236
+ ],
+ "scenes/rs_bus": [
+  368,
+  224
+ ],
+ "scenes/rs_books": [
+  312,
+  232
+ ],
+ "scenes/rs_hospital": [
+  320,
+  236
+ ],
+ "scenes/rs_medicine": [
+  232,
+  224
+ ],
+ "scenes/rs_invest_board": [
+  524,
+  272
+ ],
+ "scenes/rs_card_house_coins": [
+  512,
+  312
+ ],
+ "scenes/rs_card_bank_rate": [
+  512,
+  312
+ ],
+ "scenes/rs_card_calendar_clock": [
+  512,
+  312
+ ],
+ "scenes/rs_scale_rate_time": [
+  644,
+  332
+ ],
+ "scenes/rs_loan_docs_pair": [
+  976,
+  544
+ ],
+ "scenes/rs_two_houses": [
+  1168,
+  448
+ ],
+ "scenes/rs_bank_approval": [
+  936,
+  524
+ ],
+ "scenes/rs_ram_emi_slip": [
+  556,
+  472
+ ],
+ "scenes/rs_shyam_emi_slip": [
+  532,
+  472
+ ],
+ "scenes/rs_calc_4154": [
+  354,
+  460
+ ],
+ "scenes/rs_years_20_30": [
+  728,
+  400
+ ],
+ "scenes/rs_stack_186": [
+  420,
+  520
+ ],
+ "scenes/rs_stack_264": [
+  436,
+  520
+ ],
+ "scenes/rs_budget_man": [
+  1124,
+  528
+ ],
+ "scenes/rs_think_1cr_90": [
+  892,
+  528
+ ],
+ "scenes/rs_loan_approved_90": [
+  996,
+  508
+ ],
+ "scenes/rs_invest_path": [
+  664,
+  428
+ ],
+ "scenes/rs_spend_path": [
+  488,
+  428
+ ],
+ "scenes/rs_life_timeline": [
+  1988,
+  452
  ]
 }

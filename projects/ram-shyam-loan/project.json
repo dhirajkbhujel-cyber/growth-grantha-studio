@@ -1,0 +1,1290 @@
+{
+ "slug": "ram-shyam-loan",
+ "topic": "Ram_Shyam_Home_Loan",
+ "title": "किस्ता चार हजार कम, तर तिर्नुपर्ने रकम ७८ लाख बढी!",
+ "fps": 30,
+ "theme": "card",
+ "palette": "navy",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.25,
+  "endHoldSec": 4.0,
+  "transitionFrames": 12,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.045,
+  "duckedVolume": 0.016
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 1
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "r01",
+   "type": "card",
+   "transition": "none",
+   "narration": "महिनाको किस्ता चार हजार कम, तर तिर्नुपर्ने रकम ७८ लाख बढी!",
+   "data": {
+    "stage": "hidden",
+    "pill": "HOME LOAN",
+    "panel": {
+     "kind": "compare",
+     "y": 250,
+     "cols": [
+      {
+       "tag": "किस्ता कम!",
+       "tone": "pos",
+       "art": "scenes/rs_wallet",
+       "artH": 170,
+       "on": "महिनाको",
+       "rows": [
+        {
+         "l": "हरेक महिना",
+         "v": "NPR 4,154",
+         "s": 62
+        }
+       ]
+      },
+      {
+       "tag": "तर भुक्तानी बढी!",
+       "tone": "neg",
+       "art": "scenes/rs_cash_stacks",
+       "artH": 170,
+       "on": "तिर्नुपर्ने",
+       "rows": [
+        {
+         "l": "कुल रकममा",
+         "v": "NPR 78 लाख",
+         "s": 62
+        }
+       ]
+      }
+     ]
+    },
+    "say": [
+     {
+      "t": "किस्ता कम, तर",
+      "s": 70,
+      "tone": "deep",
+      "on": "तर"
+     },
+     {
+      "t": "७८ लाख बढी!",
+      "s": 120,
+      "tone": "neg",
+      "on": "७८",
+      "impact": true
+     }
+    ],
+    "sayY": 900
+   }
+  },
+  {
+   "id": "r02",
+   "type": "card",
+   "transition": "none",
+   "narration": "राम र श्याम दुई साथी हुन्।",
+   "data": {
+    "media": "scenes/rs_ram_shyam",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "राम  |  श्याम",
+       "s": 96,
+       "tone": "deep",
+       "on": "राम"
+      },
+      {
+       "t": "दुई साथी",
+       "s": 54,
+       "tone": "gold",
+       "on": "साथी"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "r03",
+   "type": "card",
+   "transition": "none",
+   "narration": "दुवैको महिनाको कमाइ दुई लाख रुपैयाँ छ।",
+   "data": {
+    "panel": {
+     "kind": "compare",
+     "cols": [
+      {
+       "tag": "राम",
+       "tone": "deep",
+       "pre": false,
+       "rows": [
+        {
+         "l": "मासिक कमाइ",
+         "v": "NPR 2,00,000",
+         "s": 46
+        }
+       ],
+       "on": "कमाइ"
+      },
+      {
+       "tag": "श्याम",
+       "tone": "gold",
+       "pre": false,
+       "rows": [
+        {
+         "l": "मासिक कमाइ",
+         "v": "NPR 2,00,000",
+         "s": 46
+        }
+       ],
+       "on": "कमाइ"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "r04",
+   "type": "card",
+   "transition": "none",
+   "narration": "दुवैले घर बनाउन बैंकबाट एक–एक करोड रुपैयाँ ऋण लिए।",
+   "data": {
+    "media": "scenes/rs_two_houses",
+    "fit": "contain",
+    "mediaNext": {
+     "media": "scenes/rs_bank_approval",
+     "fit": "contain",
+     "on": "बैंकबाट"
+    },
+    "panel": {
+     "kind": "compare",
+     "keep": true,
+     "cols": [
+      {
+       "tag": "राम",
+       "tone": "deep",
+       "pre": true,
+       "rows": [
+        {
+         "l": "मासिक कमाइ",
+         "v": "NPR 2,00,000",
+         "s": 46
+        }
+       ],
+       "foot": {
+        "l": "ऋण रकम",
+        "v": "NPR 1 करोड",
+        "on": "करोड"
+       }
+      },
+      {
+       "tag": "श्याम",
+       "tone": "gold",
+       "pre": true,
+       "rows": [
+        {
+         "l": "मासिक कमाइ",
+         "v": "NPR 2,00,000",
+         "s": 46
+        }
+       ],
+       "foot": {
+        "l": "ऋण रकम",
+        "v": "NPR 1 करोड",
+        "on": "करोड"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "r05",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर ऋण लिँदा गरेको फरक निर्णयले उनीहरूले बैंकलाई तिर्नुपर्ने रकममा ७८ लाख रुपैयाँको अन्तर पार्‍यो।",
+   "data": {
+    "media": "scenes/rs_loan_docs_pair",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "एउटै ऋण।",
+       "s": 64,
+       "tone": "deep",
+       "on": "ऋण"
+      },
+      {
+       "t": "फरक निर्णय।",
+       "s": 64,
+       "tone": "gold",
+       "on": "फरक"
+      },
+      {
+       "t": "७८ लाखको अन्तर!",
+       "s": 80,
+       "tone": "neg",
+       "on": "७८"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "r06",
+   "type": "card",
+   "transition": "none",
+   "narration": "पत्याउन गाह्रो भयो? आउनुहोस्, हिसाब हेरौँ।",
+   "data": {
+    "media": "scenes/rs_calculator",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "पत्याउन गाह्रो?",
+       "s": 70,
+       "tone": "deep",
+       "on": "पत्याउन"
+      },
+      {
+       "t": "हिसाब हेरौँ!",
+       "s": 84,
+       "tone": "gold",
+       "on": "हिसाब"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "r07",
+   "type": "card",
+   "transition": "whip",
+   "narration": "रामले ७ प्रतिशत ब्याजदरमा २० वर्षका लागि ऋण लिए। उनको महिनाको किस्ता ७७ हजार ५३० रुपैयाँ भयो।",
+   "data": {
+    "media": "scenes/rs_ram",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "रामको ऋण",
+     "tone": "deep",
+     "rows": [
+      {
+       "l": "ऋण रकम",
+       "v": "NPR 1,00,00,000",
+       "tone": "deep",
+       "on": "रामले"
+      },
+      {
+       "l": "ब्याजदर",
+       "v": "7%",
+       "tone": "deep",
+       "on": "प्रतिशत"
+      },
+      {
+       "l": "ऋण अवधि",
+       "v": "20 वर्ष",
+       "tone": "deep",
+       "on": "२०"
+      }
+     ],
+     "foot": {
+      "l": "मासिक किस्ता",
+      "v": "NPR 77,530",
+      "tone": "deep",
+      "on": "७७"
+     }
+    }
+   }
+  },
+  {
+   "id": "r08",
+   "type": "card",
+   "transition": "none",
+   "narration": "श्यामले चाहिँ ८ प्रतिशत ब्याजदरमा ३० वर्षका लागि ऋण लिए। उनको महिनाको किस्ता ७३ हजार ३७६ रुपैयाँ भयो।",
+   "data": {
+    "media": "scenes/rs_shyam",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "श्यामको ऋण",
+     "tone": "gold",
+     "rows": [
+      {
+       "l": "ऋण रकम",
+       "v": "NPR 1,00,00,000",
+       "tone": "gold",
+       "on": "श्यामले"
+      },
+      {
+       "l": "ब्याजदर",
+       "v": "8%",
+       "tone": "gold",
+       "on": "प्रतिशत"
+      },
+      {
+       "l": "ऋण अवधि",
+       "v": "30 वर्ष",
+       "tone": "gold",
+       "on": "३०"
+      }
+     ],
+     "foot": {
+      "l": "मासिक किस्ता",
+      "v": "NPR 73,376",
+      "tone": "gold",
+      "on": "७३"
+     }
+    }
+   }
+  },
+  {
+   "id": "r09",
+   "type": "card",
+   "transition": "none",
+   "narration": "रामको भन्दा आफ्नो किस्ता चार हजार कम भएको देखेर श्याम दङ्ग परे।",
+   "data": {
+    "media": "scenes/rs_shyam_emi_slip",
+    "fit": "contain",
+    "panel": {
+     "kind": "formula",
+     "tokens": [
+      {
+       "t": "77,530",
+       "on": "रामको"
+      },
+      {
+       "t": "−"
+      },
+      {
+       "t": "73,376",
+       "on": "आफ्नो"
+      }
+     ],
+     "result": {
+      "t": "= NPR 4,154",
+      "sub": "महिनाको किस्ता कम!",
+      "on": "चार",
+      "tone": "pos"
+     }
+    }
+   }
+  },
+  {
+   "id": "r10",
+   "type": "card",
+   "transition": "whip",
+   "narration": "तर ऋण चुक्ता गर्दासम्म दुवैले कति पैसा तिर्छन्?",
+   "data": {
+    "media": "scenes/rs_years_20_30",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "किस्ता मात्र होइन,",
+       "s": 62,
+       "tone": "deep",
+       "on": "चुक्ता"
+      },
+      {
+       "t": "पूरै अवधिको हिसाब!",
+       "s": 72,
+       "tone": "gold",
+       "on": "कति"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "r11",
+   "type": "card",
+   "transition": "none",
+   "narration": "रामले महिनाको ७७ हजार ५३० रुपैयाँका दरले २४० किस्ता तिर्छन्।",
+   "data": {
+    "media": "scenes/rs_ram_emi_slip",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "राम: २० वर्ष",
+     "tone": "deep",
+     "rows": [
+      {
+       "l": "20 × 12",
+       "v": "240 किस्ता",
+       "tone": "deep",
+       "on": "२४०"
+      },
+      {
+       "l": "77,530 × 240",
+       "v": "NPR 1,86,07,200",
+       "tone": "deep",
+       "on": "तिर्छन्"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "r12",
+   "type": "card",
+   "transition": "none",
+   "narration": "जम्मा एक करोड ८६ लाख रुपैयाँ।",
+   "data": {
+    "media": "scenes/rs_stack_186",
+    "fit": "contain",
+    "panel": {
+     "kind": "split",
+     "title": "रामको कुल भुक्तानी",
+     "on": "जम्मा",
+     "parts": [
+      {
+       "pct": 53.7,
+       "label": "साँवा 1 Cr",
+       "tone": "deep"
+      },
+      {
+       "pct": 46.3,
+       "label": "ब्याज ≈ 86 L",
+       "tone": "gold"
+      }
+     ],
+     "result": {
+      "t": "NPR 1.86 करोड",
+      "sub": "कुल भुक्तानी"
+     }
+    }
+   }
+  },
+  {
+   "id": "r13",
+   "type": "card",
+   "transition": "none",
+   "narration": "श्यामले महिनाको ७३ हजार ३७६ रुपैयाँका दरले ३६० किस्ता तिर्छन्।",
+   "data": {
+    "media": "scenes/rs_shyam_emi_slip",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "श्याम: ३० वर्ष",
+     "tone": "gold",
+     "rows": [
+      {
+       "l": "30 × 12",
+       "v": "360 किस्ता",
+       "tone": "gold",
+       "on": "३६०"
+      },
+      {
+       "l": "73,376 × 360",
+       "v": "NPR 2,64,15,360",
+       "tone": "gold",
+       "on": "तिर्छन्"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "r14",
+   "type": "card",
+   "transition": "none",
+   "narration": "जम्मा दुई करोड ६४ लाख रुपैयाँ।",
+   "data": {
+    "media": "scenes/rs_stack_264",
+    "fit": "contain",
+    "panel": {
+     "kind": "split",
+     "title": "श्यामको कुल भुक्तानी",
+     "on": "जम्मा",
+     "parts": [
+      {
+       "pct": 37.9,
+       "label": "साँवा 1 Cr",
+       "tone": "deep"
+      },
+      {
+       "pct": 62.1,
+       "label": "ब्याज ≈ 1.64 Cr",
+       "tone": "neg"
+      }
+     ],
+     "result": {
+      "t": "NPR 2.64 करोड",
+      "sub": "ब्याज नै साँवाभन्दा बढी!"
+     }
+    }
+   }
+  },
+  {
+   "id": "r15",
+   "type": "card",
+   "transition": "whip",
+   "narration": "महिनाको किस्ता चार हजार कम, तर ऋण चुक्ता गर्दासम्म ७८ लाख रुपैयाँ बढी!",
+   "data": {
+    "stage": "hidden",
+    "pill": "कुल भुक्तानी",
+    "panel": {
+     "kind": "bars",
+     "y": 250,
+     "h": 420,
+     "items": [
+      {
+       "label": "राम",
+       "value": 1.86,
+       "text": "1.86 Cr",
+       "tone": "deep",
+       "on": "महिनाको"
+      },
+      {
+       "label": "श्याम",
+       "value": 2.64,
+       "text": "2.64 Cr",
+       "tone": "gold",
+       "on": "चुक्ता"
+      }
+     ],
+     "note": "ब्याजदर र अवधि दुवै फरक; ७८ लाख थप नगद भुक्तानी हो।"
+    },
+    "say": [
+     {
+      "t": "2.64 − 1.86 ≈",
+      "s": 54,
+      "tone": "deep",
+      "on": "७८"
+     },
+     {
+      "t": "NPR 78 लाख बढी!",
+      "s": 108,
+      "tone": "neg",
+      "on": "७८",
+      "impact": true
+     },
+     {
+      "t": "किस्ता कम, कुल भुक्तानी बढी।",
+      "s": 46,
+      "tone": "ink",
+      "on": "बढी"
+     }
+    ],
+    "sayY": 900
+   }
+  },
+  {
+   "id": "r16",
+   "type": "card",
+   "transition": "whip",
+   "narration": "अब बुझौँ, यति ठूलो फरक कसरी पर्‍यो?",
+   "data": {
+    "media": "scenes/rs_rate_updown",
+    "fit": "contain",
+    "panel": {
+     "kind": "formula",
+     "tokens": [
+      {
+       "t": "ब्याजदर",
+       "on": "बुझौँ"
+      },
+      {
+       "t": "+"
+      },
+      {
+       "t": "ऋण अवधि",
+       "on": "ठूलो"
+      }
+     ],
+     "result": {
+      "t": "= कुल ब्याजमा ठूलो प्रभाव",
+      "on": "कसरी"
+     }
+    }
+   }
+  },
+  {
+   "id": "r17",
+   "type": "card",
+   "transition": "none",
+   "narration": "एक करोड रुपैयाँ २५ वर्षका लागि ऋण लिँदा ब्याजदर ७ प्रतिशतको सट्टा ८ प्रतिशत भयो भने झन्डै साढे १९ लाख रुपैयाँ बढी ब्याज तिर्नुपर्छ।",
+   "data": {
+    "stage": "hidden",
+    "pill": "१ प्रतिशत बिन्दुको फरक",
+    "panel": {
+     "kind": "compare",
+     "y": 250,
+     "title": "1 करोड, 25 वर्ष",
+     "cols": [
+      {
+       "tag": "7%",
+       "tone": "deep",
+       "on": "७",
+       "rows": [
+        {
+         "l": "मासिक किस्ता",
+         "v": "70,678",
+         "s": 50
+        }
+       ],
+       "foot": {
+        "l": "कुल ब्याज",
+        "v": "112.03 L",
+        "on": "भयो"
+       }
+      },
+      {
+       "tag": "8%",
+       "tone": "gold",
+       "on": "८",
+       "rows": [
+        {
+         "l": "मासिक किस्ता",
+         "v": "77,182",
+         "s": 50
+        }
+       ],
+       "foot": {
+        "l": "कुल ब्याज",
+        "v": "131.54 L",
+        "on": "भने"
+       }
+      }
+     ]
+    },
+    "say": [
+     {
+      "t": "131.54 − 112.03",
+      "s": 52,
+      "tone": "deep",
+      "on": "झन्डै"
+     },
+     {
+      "t": "+ NPR 19.51 लाख",
+      "s": 96,
+      "tone": "neg",
+      "on": "साढे",
+      "impact": true
+     },
+     {
+      "t": "अतिरिक्त ब्याज",
+      "s": 46,
+      "tone": "ink",
+      "on": "ब्याज",
+      "n": 2
+     }
+    ],
+    "sayY": 960
+   }
+  },
+  {
+   "id": "r18",
+   "type": "card",
+   "transition": "none",
+   "narration": "त्यस्तै, ८ प्रतिशत ब्याजदरमा ऋण तिर्ने अवधि २० वर्षबाट ३० वर्ष बनाउँदा ६३ लाख रुपैयाँभन्दा बढी ब्याज थपिन्छ।",
+   "data": {
+    "stage": "hidden",
+    "pill": "१० वर्ष बढी",
+    "panel": {
+     "kind": "compare",
+     "y": 250,
+     "title": "1 करोड, 8%",
+     "cols": [
+      {
+       "tag": "20 वर्ष",
+       "tone": "deep",
+       "on": "२०",
+       "rows": [
+        {
+         "l": "मासिक किस्ता",
+         "v": "83,644",
+         "s": 50
+        }
+       ],
+       "foot": {
+        "l": "कुल ब्याज",
+        "v": "100.75 L",
+        "on": "३०"
+       }
+      },
+      {
+       "tag": "30 वर्ष",
+       "tone": "gold",
+       "on": "३०",
+       "rows": [
+        {
+         "l": "मासिक किस्ता",
+         "v": "73,376",
+         "s": 50
+        }
+       ],
+       "foot": {
+        "l": "कुल ब्याज",
+        "v": "164.16 L",
+        "on": "बनाउँदा"
+       }
+      }
+     ],
+     "note": "दुई उदाहरणको आधार फरक; यी फरकहरू जोड्न मिल्दैन।"
+    },
+    "say": [
+     {
+      "t": "164.16 − 100.75",
+      "s": 52,
+      "tone": "deep",
+      "on": "बनाउँदा"
+     },
+     {
+      "t": "+ NPR 63.41 लाख",
+      "s": 96,
+      "tone": "neg",
+      "on": "६३",
+      "impact": true
+     },
+     {
+      "t": "किस्ता घट्यो, ब्याज बढ्यो",
+      "s": 46,
+      "tone": "ink",
+      "on": "थपिन्छ"
+     }
+    ],
+    "sayY": 960
+   }
+  },
+  {
+   "id": "r19",
+   "type": "card",
+   "transition": "whip",
+   "narration": "त्यसो भए सकेसम्म थोरै वर्षका लागि ऋण लिनु राम्रो हो त? त्यो पनि होइन।",
+   "data": {
+    "media": "scenes/rs_scale_rate_time",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "थोरै वर्ष = राम्रो?",
+       "s": 64,
+       "tone": "deep",
+       "on": "थोरै"
+      },
+      {
+       "t": "त्यो पनि होइन!",
+       "s": 76,
+       "tone": "neg",
+       "on": "होइन"
+      },
+      {
+       "t": "ब्याज बचाउने कि घर चलाउने? सन्तुलन चाहिन्छ।",
+       "s": 40,
+       "tone": "gold",
+       "on": "होइन",
+       "d": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "r20",
+   "type": "card",
+   "transition": "whip",
+   "narration": "मानौँ तपाईंको महिनाको कमाइ दुई लाख रुपैयाँ छ।",
+   "data": {
+    "media": "scenes/rs_family",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "मासिक बजेट",
+     "rows": [
+      {
+       "l": "खुद कमाइ",
+       "v": "NPR 2,00,000",
+       "tone": "pos",
+       "on": "कमाइ"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "r21",
+   "type": "card",
+   "transition": "none",
+   "narration": "घर चलाउन ८० हजार लाग्छ।",
+   "data": {
+    "media": "scenes/rs_grocery",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "keep": true,
+     "title": "मासिक बजेट",
+     "rows": [
+      {
+       "l": "खुद कमाइ",
+       "v": "NPR 2,00,000",
+       "tone": "pos",
+       "pre": true
+      },
+      {
+       "l": "घरखर्च",
+       "v": "− 80,000",
+       "tone": "neg",
+       "on": "८०"
+      }
+     ],
+     "note": "2,00,000 − 80,000 = 1,20,000"
+    }
+   }
+  },
+  {
+   "id": "r22",
+   "type": "card",
+   "transition": "none",
+   "narration": "भविष्यका लागि ३० हजार बचत गर्नुहुन्छ। भैपरी आउने खर्चका लागि अर्को २० हजार छुट्याउनुहुन्छ।",
+   "data": {
+    "media": "scenes/rs_jar_future",
+    "fit": "contain",
+    "mediaNext": {
+     "media": "scenes/rs_jar_emergency",
+     "fit": "contain",
+     "on": "भैपरी"
+    },
+    "panel": {
+     "kind": "table",
+     "keep": true,
+     "title": "मासिक बजेट",
+     "rows": [
+      {
+       "l": "खुद कमाइ",
+       "v": "NPR 2,00,000",
+       "tone": "pos",
+       "pre": true
+      },
+      {
+       "l": "घरखर्च",
+       "v": "− 80,000",
+       "tone": "neg",
+       "pre": true
+      },
+      {
+       "l": "भविष्यको बचत",
+       "v": "− 30,000",
+       "tone": "gold",
+       "on": "३०"
+      },
+      {
+       "l": "भैपरी आउने खर्च",
+       "v": "− 20,000",
+       "tone": "gold",
+       "on": "२०"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "r23",
+   "type": "card",
+   "transition": "none",
+   "narration": "अब तपाईंलाई ऋणको किस्ता तिर्न ७० हजार रुपैयाँ बाँकी रहन्छ।",
+   "data": {
+    "media": "scenes/rs_budget_man",
+    "fit": "contain",
+    "panel": {
+     "kind": "split",
+     "title": "२ लाखको बाँडफाँट",
+     "on": "अब",
+     "parts": [
+      {
+       "pct": 40,
+       "label": "घरखर्च 40%",
+       "tone": "ink"
+      },
+      {
+       "pct": 15,
+       "label": "बचत 15%",
+       "tone": "gold"
+      },
+      {
+       "pct": 10,
+       "label": "भैपरी 10%",
+       "tone": "muted"
+      },
+      {
+       "pct": 35,
+       "label": "किस्ता 35%",
+       "tone": "pos"
+      }
+     ],
+     "result": {
+      "t": "NPR 70,000",
+      "sub": "किस्ता तिर्न बाँकी"
+     }
+    }
+   }
+  },
+  {
+   "id": "r24",
+   "type": "card",
+   "transition": "none",
+   "narration": "महिनाको ७० हजार किस्ता तिर्न सक्ने हो भने ७ प्रतिशत ब्याजदरमा २० वर्षका लागि करिब ९० लाख रुपैयाँ ऋण लिन सक्नुहुन्छ।",
+   "data": {
+    "media": "scenes/rs_house_modern",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "कति ऋण धान्न सकिन्छ?",
+     "rows": [
+      {
+       "l": "मासिक किस्ता",
+       "v": "NPR 70,000",
+       "tone": "deep",
+       "on": "७०"
+      },
+      {
+       "l": "ब्याजदर",
+       "v": "7%",
+       "tone": "deep",
+       "on": "प्रतिशत"
+      },
+      {
+       "l": "ऋण अवधि",
+       "v": "20 वर्ष",
+       "tone": "deep",
+       "on": "२०"
+      }
+     ],
+     "foot": {
+      "l": "धान्न सकिने ऋण",
+      "v": "≈ NPR 90.3 लाख",
+      "tone": "pos",
+      "on": "९०"
+     }
+    }
+   }
+  },
+  {
+   "id": "r25",
+   "type": "card",
+   "transition": "none",
+   "narration": "बैंकले एक करोड दिन्छ भन्दैमा एक करोड नै ऋण लिनुपर्छ भन्ने छैन नि!",
+   "data": {
+    "media": "scenes/rs_bank_approval",
+    "fit": "contain",
+    "panel": {
+     "kind": "compare",
+     "cols": [
+      {
+       "tag": "बैंकले दिन सक्ने",
+       "tone": "neg",
+       "on": "बैंकले",
+       "rows": [
+        {
+         "l": "ऋण",
+         "v": "NPR 1 करोड",
+         "s": 50
+        }
+       ]
+      },
+      {
+       "tag": "आफूले धान्न सक्ने",
+       "tone": "pos",
+       "on": "छैन",
+       "rows": [
+        {
+         "l": "ऋण",
+         "v": "NPR 90.3 लाख",
+         "s": 50
+        }
+       ]
+      }
+     ],
+     "note": "ऋण पाउनु र ऋण धान्न सक्नु फरक कुरा हुन्।"
+    }
+   }
+  },
+  {
+   "id": "r26",
+   "type": "card",
+   "transition": "whip",
+   "narration": "त्यसैले ऋण लिनुअघि तीनवटा कुरा राम्ररी केलाउनुहोस्। पहिलो, आफूलाई वास्तवमा कति ऋण चाहिएको हो? दोस्रो, सकेसम्म कम ब्याजदरमा ऋण कहाँ पाइन्छ? तेस्रो, घरखर्च र बचतमा असर नपारी कति वर्षमा ऋण तिरिसक्न सकिन्छ?",
+   "data": {
+    "stage": "hidden",
+    "pill": "ऋण लिनुअघि ३ प्रश्न",
+    "panel": {
+     "kind": "icons",
+     "y": 260,
+     "cols": 1,
+     "artH": 210,
+     "items": [
+      {
+       "art": "scenes/rs_card_house_coins",
+       "t": "१. कति ऋण?",
+       "sub": "वास्तवमा कति चाहिएको?",
+       "on": "पहिलो"
+      },
+      {
+       "art": "scenes/rs_card_bank_rate",
+       "t": "२. कति ब्याजदर?",
+       "sub": "कम ब्याजदर कहाँ?",
+       "on": "दोस्रो"
+      },
+      {
+       "art": "scenes/rs_card_calendar_clock",
+       "t": "३. कति वर्ष?",
+       "sub": "घरखर्च र बचत नबिगारी",
+       "on": "तेस्रो"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "r27",
+   "type": "card",
+   "transition": "whip",
+   "narration": "अर्को कुरा पनि छ। लामो समयका लागि ऋण लिएर महिनैपिच्छे बचेको पैसा राम्रो ठाउँमा लगानी गर्नुभयो भने फाइदा पनि हुन सक्छ।",
+   "data": {
+    "media": "scenes/rs_invest_path",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "ब्याज बचत",
+       "s": 66,
+       "tone": "deep",
+       "on": "अर्को"
+      },
+      {
+       "t": "बनाम",
+       "s": 44,
+       "tone": "muted",
+       "on": "लामो"
+      },
+      {
+       "t": "लगानीबाट सम्भावित आम्दानी",
+       "s": 60,
+       "tone": "pos",
+       "on": "लगानी"
+      }
+     ],
+     "note": "लगानीको प्रतिफल ग्यारेन्टी हुँदैन।"
+    }
+   }
+  },
+  {
+   "id": "r28",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर बचेको पैसा त्यसै खर्च गर्नुभयो भने कम किस्ताको ऋण नै महँगो पर्न सक्छ।",
+   "data": {
+    "media": "scenes/rs_spend_path",
+    "fit": "contain",
+    "panel": {
+     "kind": "compare",
+     "title": "बचेको पैसा कहाँ जान्छ?",
+     "cols": [
+      {
+       "tag": "बचत र लगानी?",
+       "tone": "pos",
+       "on": "बचेको",
+       "art": "scenes/rs_growth_coins",
+       "artH": 130
+      },
+      {
+       "tag": "अनावश्यक खर्च?",
+       "tone": "neg",
+       "on": "खर्च",
+       "art": "scenes/rs_grocery",
+       "artH": 130,
+       "rows": [
+        {
+         "l": "कम किस्ता",
+         "v": "महँगो!",
+         "s": 50
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "r29",
+   "type": "card",
+   "transition": "whip",
+   "narration": "याद राख्नुहोस्, ऋण लिने निर्णय आज गरिन्छ, तर त्यसको असर जीवनका आगामी २०–३० वर्षसम्म पर्न सक्छ।",
+   "data": {
+    "media": "scenes/rs_life_timeline",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "आजको निर्णय।",
+       "s": 84,
+       "tone": "deep",
+       "on": "आज"
+      },
+      {
+       "t": "भोलिको आर्थिक अवस्था।",
+       "s": 70,
+       "tone": "gold",
+       "on": "असर"
+      },
+      {
+       "t": "२०–३० वर्षसम्म",
+       "s": 56,
+       "tone": "neg",
+       "on": "आगामी"
+      }
+     ]
+    },
+    "say": []
+   }
+  },
+  {
+   "id": "r30",
+   "type": "card",
+   "transition": "none",
+   "narration": "हामी दिनहुँ पैसासँग जोडिएका अनेकौँ निर्णय गर्छौँ। तर ती निर्णयले हाम्रो भविष्यमा कस्तो असर पार्छ भन्ने हिसाब सधैँ गर्दैनौँ।",
+   "data": {
+    "stage": "hidden",
+    "pill": "दैनिक आर्थिक निर्णय",
+    "panel": {
+     "kind": "icons",
+     "y": 250,
+     "cols": 3,
+     "artH": 170,
+     "items": [
+      {
+       "art": "scenes/rs_house_modern",
+       "t": "घर ऋण",
+       "on": "दिनहुँ"
+      },
+      {
+       "art": "scenes/rs_wallet",
+       "t": "तलब",
+       "on": "पैसासँग"
+      },
+      {
+       "art": "scenes/rs_grocery",
+       "t": "किनमेल",
+       "on": "जोडिएका"
+      },
+      {
+       "art": "scenes/rs_bank",
+       "t": "बैंकिङ",
+       "on": "अनेकौँ"
+      },
+      {
+       "art": "scenes/rs_jar_future",
+       "t": "बचत",
+       "on": "निर्णय"
+      },
+      {
+       "art": "scenes/rs_growth_coins",
+       "t": "लगानी",
+       "on": "गर्छौँ"
+      }
+     ]
+    },
+    "say": [
+     {
+      "t": "हिसाब सधैँ गर्दैनौँ।",
+      "s": 72,
+      "tone": "neg",
+      "on": "सधैँ"
+     }
+    ],
+    "sayY": 1180
+   }
+  },
+  {
+   "id": "r31",
+   "type": "card",
+   "transition": "none",
+   "narration": "यस्तै हिसाब बुझ्न र पैसासँग जोडिएका निर्णय सोचविचार गरेर लिन Growth Grantha सँग जोडिनुहोस्।",
+   "data": {
+    "stage": "hidden",
+    "pill": "GROWTH GRANTHA",
+    "panel": {
+     "kind": "checklist",
+     "y": 300,
+     "title": "दैनिक जीवनका आर्थिक निर्णय",
+     "items": [
+      {
+       "t": "सरल भाषा",
+       "on": "यस्तै"
+      },
+      {
+       "t": "स्पष्ट हिसाब",
+       "on": "बुझ्न"
+      },
+      {
+       "t": "गहिरो बुझाइ",
+       "on": "सोचविचार"
+      }
+     ],
+     "button": {
+      "t": "Follow Growth Grantha",
+      "tone": "deep",
+      "on": "जोडिनुहोस्"
+     }
+    }
+   }
+  },
+  {
+   "id": "r32",
+   "type": "card",
+   "transition": "none",
+   "narration": "किनकि हिसाब जान्नु र हिसाबको अर्थ बुझ्नु फरक कुरा हो।",
+   "data": {
+    "stage": "hidden",
+    "say": [
+     {
+      "t": "हिसाब जान्नु",
+      "s": 90,
+      "tone": "deep",
+      "on": "हिसाब"
+     },
+     {
+      "t": "≠",
+      "s": 80,
+      "tone": "gold",
+      "on": "र"
+     },
+     {
+      "t": "हिसाबको अर्थ बुझ्नु",
+      "s": 90,
+      "tone": "gold",
+      "on": "अर्थ"
+     }
+    ],
+    "sayY": 620
+   }
+  },
+  {
+   "id": "r33",
+   "type": "card-outro",
+   "transition": "fade",
+   "narration": "GROWTH GRANTHA, FINANCE BEYOND THE NUMBERS",
+   "data": {
+    "line": "FINANCE BEYOND THE NUMBERS",
+    "endAt": 75,
+    "subtitles": false
+   }
+  }
+ ]
+}

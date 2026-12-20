@@ -260,6 +260,22 @@ DST_AS = {'dst_phone': (30, 10, 118, 172), 'dst_logo_facebook': (135, 52, 222, 1
           'dst_gauge_2767': (1082, 702, 1298, 862), 'dst_etr_table': (1294, 722, 1532, 842), 'dst_persp_legal': (22, 892, 158, 1012),
           'dst_persp_financial': (182, 888, 318, 1012), 'dst_persp_economic': (342, 888, 482, 1012), 'dst_gov_revenue': (528, 888, 712, 1014),
           'dst_business_case': (736, 888, 874, 1022), 'dst_consumer_group': (906, 888, 1054, 1022), 'dst_gg_wordmark': (1096, 895, 1528, 1004)}
+# Ram & Shyam home-loan story (user's sheets, Dec 2026): Ram = navy shirt, Shyam = mustard shirt; icons sheet + story panels (kept whole)
+RS_ICON = {'rs_ram_shyam': (0, 0, 448, 292), 'rs_ram': (0, 0, 238, 292), 'rs_shyam': (228, 0, 448, 292), 'rs_family': (455, 0, 832, 292),
+           'rs_house_modern': (838, 8, 1208, 288), 'rs_bank': (1212, 8, 1536, 272), 'rs_banker_desk': (0, 298, 342, 528),
+           'rs_loan_doc_check': (338, 308, 558, 512), 'rs_calculator': (782, 322, 928, 498), 'rs_calendar': (952, 328, 1142, 494),
+           'rs_clock': (1158, 328, 1328, 494), 'rs_wallet': (1342, 328, 1536, 494), 'rs_cash_stacks': (28, 518, 388, 712),
+           'rs_jar_future': (398, 522, 548, 698), 'rs_jar_emergency': (558, 528, 704, 698), 'rs_jar_education': (716, 528, 862, 698),
+           'rs_growth_coins': (912, 512, 1184, 702), 'rs_rate_updown': (1232, 518, 1484, 698), 'rs_grocery': (28, 712, 224, 838),
+           'rs_electricity': (232, 716, 368, 834), 'rs_water': (398, 716, 518, 834), 'rs_bus': (532, 722, 716, 834), 'rs_books': (728, 722, 884, 838),
+           'rs_hospital': (898, 716, 1058, 834), 'rs_medicine': (1082, 722, 1198, 834), 'rs_invest_board': (1232, 708, 1494, 844),
+           'rs_card_house_coins': (28, 862, 284, 1018), 'rs_card_bank_rate': (298, 862, 554, 1018), 'rs_card_calendar_clock': (568, 862, 824, 1018),
+           'rs_scale_rate_time': (852, 852, 1174, 1018)}
+RS_PANEL = {'rs_loan_docs_pair': (0, 0, 488, 272), 'rs_two_houses': (478, 28, 1062, 252), 'rs_bank_approval': (1068, 0, 1536, 262),
+            'rs_ram_emi_slip': (0, 282, 278, 518), 'rs_shyam_emi_slip': (282, 282, 548, 518), 'rs_calc_4154': (545, 288, 722, 518),
+            'rs_years_20_30': (748, 302, 1112, 502), 'rs_stack_186': (1112, 262, 1322, 522), 'rs_stack_264': (1318, 262, 1536, 522),
+            'rs_budget_man': (0, 528, 562, 792), 'rs_think_1cr_90': (572, 528, 1018, 792), 'rs_loan_approved_90': (1038, 538, 1536, 792),
+            'rs_invest_path': (0, 798, 332, 1012), 'rs_spend_path': (298, 798, 542, 1012), 'rs_life_timeline': (542, 798, 1536, 1024)}
 SHEETS = {
     'characters.png': [('characters', CHAR)],
     'icons.png': [('icons', ICON)],
@@ -294,12 +310,14 @@ SHEETS = {
     'ford_storyboard24.png': [('scenes', FD_SB24)],
     'dst_storyboard.png': [('scenes', DST_SB)],
     'dst_assets.png': [('scenes', DST_AS)],
+    'rs_icons.png': [('scenes', RS_ICON)],
+    'rs_panels.png': [('scenes', RS_PANEL)],
 }
 # cut-out mode per sheet (default 'white'): 'near' = match the sheet's cream background, 'rect' = keep whole panel
 # per-asset override (cream objects that 'near' would eat)
 AMODE = {n: 'white' for n in ['receipt_percent', 'warning_notice', 'calendar_plain', 'phone_transfer', 'scale_green', 'invoice_doc', 'invoice_stack', 'report_chart', 'calendar_check2']}
 AMODE.update({n: 'ai-u2' for n in ['house_construction', 'house_coins_down', 'bank_classic_green']})
-MODE = {'dst_storyboard.png': 'rect', 'dst_assets.png': 'rect', 'psy_invoice.png': 'rect', 'psy_icons.png': 'checker', 'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
+MODE = {'rs_icons.png': 'rect', 'rs_panels.png': 'rect', 'dst_storyboard.png': 'rect', 'dst_assets.png': 'rect', 'psy_invoice.png': 'rect', 'psy_icons.png': 'checker', 'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
 }
 
 
