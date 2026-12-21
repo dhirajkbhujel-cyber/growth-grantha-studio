@@ -1,0 +1,826 @@
+{
+ "slug": "six-mindsets",
+ "topic": "Six_Financial_Mindsets",
+ "title": "6 Financial Mindsets That Build Wealth",
+ "fps": 30,
+ "theme": "card",
+ "palette": "navy",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.15,
+  "endHoldSec": 3.0,
+  "transitionFrames": 12,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "audio/music/gg-inspire-84bpm.mp3",
+  "volume": 0.04,
+  "duckedVolume": 0.014
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 1
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "g01",
+   "type": "card",
+   "transition": "none",
+   "narration": "धेरै कमाउने सबै धनी हुँदैनन्।",
+   "data": {
+    "stage": "hidden",
+    "panel": {
+     "kind": "compare",
+     "y": 230,
+     "cols": [
+      {
+       "tag": "PERSON A",
+       "tone": "neg",
+       "art": "scenes/gm_rich_suit_thinking",
+       "artH": 200,
+       "on": "धेरै",
+       "rows": [
+        {
+         "l": "Income",
+         "v": "रु. 1,00,000",
+         "s": 44
+        },
+        {
+         "l": "Expenses",
+         "v": "रु. 95,000",
+         "s": 40
+        }
+       ],
+       "foot": {
+        "l": "Savings",
+        "v": "रु. 5,000",
+        "on": "धनी"
+       }
+      },
+      {
+       "tag": "PERSON B",
+       "tone": "pos",
+       "art": "scenes/gm_saver_green",
+       "artH": 200,
+       "on": "सबै",
+       "rows": [
+        {
+         "l": "Income",
+         "v": "रु. 50,000",
+         "s": 44
+        },
+        {
+         "l": "Expenses",
+         "v": "रु. 30,000",
+         "s": 40
+        }
+       ],
+       "foot": {
+        "l": "Savings",
+        "v": "रु. 20,000",
+        "on": "हुँदैनन्"
+       }
+      }
+     ]
+    },
+    "say": [
+     {
+      "t": "DOUBLE INCOME.",
+      "s": 60,
+      "tone": "deep",
+      "on": "सबै"
+     },
+     {
+      "t": "BUT 4X LESS SAVINGS.",
+      "s": 64,
+      "tone": "neg",
+      "on": "धनी"
+     }
+    ],
+    "sayY": 1210
+   }
+  },
+  {
+   "id": "g02",
+   "type": "card",
+   "transition": "none",
+   "narration": "किनकि Wealth Creation आम्दानीको मात्र होइन, सही Financial Decision को परिणाम हो।",
+   "data": {
+    "media": "scenes/gm_host_explaining",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "WEALTH CREATION",
+       "s": 72,
+       "tone": "deep",
+       "on": "Wealth"
+      },
+      {
+       "t": "आम्दानी मात्र होइन,",
+       "s": 48,
+       "tone": "muted",
+       "on": "आम्दानीको",
+       "strike": false
+      },
+      {
+       "t": "सही FINANCIAL DECISION",
+       "s": 62,
+       "tone": "pos",
+       "on": "Financial"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g03",
+   "type": "card",
+   "transition": "none",
+   "narration": "सम्पत्ति निर्माण गर्न यी ६ वटा Mindset विकास गर्नुपर्छ।",
+   "data": {
+    "stage": "hidden",
+    "panel": {
+     "kind": "icons",
+     "y": 250,
+     "cols": 3,
+     "artH": 180,
+     "title": "6 FINANCIAL MINDSETS",
+     "titleCue": {
+      "on": "Mindset"
+     },
+     "items": [
+      {
+       "art": "scenes/gm_i_time",
+       "t": "Long Term",
+       "on": "सम्पत्ति"
+      },
+      {
+       "art": "scenes/gm_i_education",
+       "t": "Invest in Yourself",
+       "on": "निर्माण"
+      },
+      {
+       "art": "scenes/gm_i_assets",
+       "t": "Assets, Not Status",
+       "on": "गर्न"
+      },
+      {
+       "art": "scenes/gm_i_expense",
+       "t": "Lifestyle Control",
+       "on": "यी"
+      },
+      {
+       "art": "scenes/gm_i_value",
+       "t": "Create Value",
+       "on": "वटा"
+      },
+      {
+       "art": "scenes/gm_i_growth",
+       "t": "Stay Consistent",
+       "on": "Mindset"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g04",
+   "type": "card",
+   "transition": "whip",
+   "narration": "१. Think Long Term. महिनाको ५ हजार लगानी गर्दा १० वर्षमा १० लाख, तर ३० वर्षमा १ करोड १३ लाख पुग्न सक्छ।",
+   "data": {
+    "pill": "MINDSET 1",
+    "media": "scenes/gm_tree_growth",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "THINK LONG TERM",
+     "titleCue": {
+      "on": "Think"
+     },
+     "rows": [
+      {
+       "l": "मासिक लगानी",
+       "v": "रु. 5,000",
+       "tone": "deep",
+       "on": "महिनाको"
+      },
+      {
+       "l": "10 वर्ष (लगानी 6 लाख)",
+       "v": "रु. 10,24,225",
+       "tone": "deep",
+       "on": "१०"
+      },
+      {
+       "l": "20 वर्ष (लगानी 12 लाख)",
+       "v": "रु. 37,96,844",
+       "tone": "deep",
+       "on": "तर"
+      }
+     ],
+     "foot": {
+      "l": "30 वर्ष (लगानी 18 लाख)",
+      "v": "रु. 1,13,02,440",
+      "tone": "pos",
+      "on": "करोड"
+     },
+     "note": "10% वार्षिक प्रतिफल मानिएको, ग्यारेन्टी होइन"
+    }
+   }
+  },
+  {
+   "id": "g05",
+   "type": "card",
+   "transition": "none",
+   "narration": "समय तीन गुणा, सम्पत्ति एघार गुणा! यही हो Power of Compounding.",
+   "data": {
+    "media": "scenes/gm_ch_growth",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "3X TIME",
+       "s": 84,
+       "tone": "deep",
+       "on": "समय"
+      },
+      {
+       "t": "11X WEALTH",
+       "s": 100,
+       "tone": "pos",
+       "on": "सम्पत्ति"
+      },
+      {
+       "t": "POWER OF COMPOUNDING",
+       "s": 48,
+       "tone": "gold",
+       "on": "Power"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g06",
+   "type": "card",
+   "transition": "whip",
+   "narration": "२. Invest in Yourself. २० हजार खर्च गरेर नयाँ Skill सिक्दा मासिक आम्दानी ५ हजार बढ्यो भने चार महिनामै लगानी उठ्छ।",
+   "data": {
+    "pill": "MINDSET 2",
+    "media": "scenes/gm_learner_skill",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "title": "INVEST IN YOURSELF",
+     "titleCue": {
+      "on": "Invest"
+     },
+     "rows": [
+      {
+       "l": "Skill Cost",
+       "v": "रु. 20,000",
+       "tone": "neg",
+       "on": "२०"
+      },
+      {
+       "l": "थप मासिक आम्दानी",
+       "v": "रु. 5,000",
+       "tone": "pos",
+       "on": "५"
+      },
+      {
+       "l": "थप वार्षिक आम्दानी (5,000 × 12)",
+       "v": "रु. 60,000",
+       "tone": "pos",
+       "on": "भने"
+      }
+     ],
+     "foot": {
+      "l": "Payback: 20,000 ÷ 5,000",
+      "v": "4 महिना",
+      "tone": "deep",
+      "on": "चार"
+     }
+    }
+   }
+  },
+  {
+   "id": "g07",
+   "type": "card",
+   "transition": "none",
+   "narration": "पैसा बढाउनुअघि पैसा कमाउने क्षमता बढाउनुपर्छ।",
+   "data": {
+    "media": "scenes/gm_payback_card",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "YOUR SKILLS ARE",
+       "s": 64,
+       "tone": "deep",
+       "on": "पैसा"
+      },
+      {
+       "t": "YOUR HUMAN CAPITAL.",
+       "s": 72,
+       "tone": "pos",
+       "on": "क्षमता"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g08",
+   "type": "card",
+   "transition": "whip",
+   "narration": "३. Buy Assets, Not Status. आजको एक लाख अनावश्यक खर्च, भविष्यको ६ लाख ७३ हजार बराबरको सम्पत्ति हुन सक्थ्यो।",
+   "data": {
+    "pill": "MINDSET 3",
+    "media": "scenes/gm_phone_vs_coins",
+    "fit": "contain",
+    "panel": {
+     "kind": "compare",
+     "title": "BUY ASSETS, NOT STATUS",
+     "titleCue": {
+      "on": "Buy"
+     },
+     "cols": [
+      {
+       "tag": "STATUS",
+       "tone": "neg",
+       "on": "आजको",
+       "rows": [
+        {
+         "l": "अनावश्यक खर्च",
+         "v": "रु. 1,00,000",
+         "s": 46
+        }
+       ]
+      },
+      {
+       "tag": "INVESTMENT",
+       "tone": "pos",
+       "on": "भविष्यको",
+       "rows": [
+        {
+         "l": "20 वर्षपछि",
+         "v": "रु. 6,72,750",
+         "s": 46
+        }
+       ]
+      }
+     ],
+     "note": "1,00,000 × (1.10)^20; 10% वार्षिक प्रतिफल मानिएको, ग्यारेन्टी होइन"
+    }
+   }
+  },
+  {
+   "id": "g09",
+   "type": "card",
+   "transition": "none",
+   "narration": "यही हो Opportunity Cost. धनी देखिनुभन्दा धनी बन्न प्राथमिकता दिनुपर्छ।",
+   "data": {
+    "media": "scenes/gm_invest_growth",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "OPPORTUNITY COST",
+       "s": 76,
+       "tone": "gold",
+       "on": "Opportunity"
+      },
+      {
+       "t": "LOOK RICH  vs  BUILD WEALTH",
+       "s": 54,
+       "tone": "deep",
+       "on": "धनी"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g10",
+   "type": "card",
+   "transition": "whip",
+   "narration": "४. Control Lifestyle Inflation. Salary दोब्बर भयो, बचत बढेन भने Saving Rate आधा घट्छ।",
+   "data": {
+    "pill": "MINDSET 4",
+    "stage": "small",
+    "media": "scenes/gm_host_surprised",
+    "fit": "contain",
+    "panel": {
+     "kind": "compare",
+     "y": 640,
+     "title": "CONTROL LIFESTYLE INFLATION",
+     "titleCue": {
+      "on": "Control"
+     },
+     "cols": [
+      {
+       "tag": "पहिले",
+       "tone": "pos",
+       "on": "Salary",
+       "rows": [
+        {
+         "l": "Income",
+         "v": "रु. 50,000",
+         "s": 40
+        },
+        {
+         "l": "Savings",
+         "v": "रु. 5,000",
+         "s": 40
+        }
+       ],
+       "foot": {
+        "l": "Saving Rate",
+        "v": "10%",
+        "on": "Salary"
+       }
+      },
+      {
+       "tag": "पछि (Salary दोब्बर)",
+       "tone": "neg",
+       "on": "दोब्बर",
+       "rows": [
+        {
+         "l": "Income",
+         "v": "रु. 1,00,000",
+         "s": 40
+        },
+        {
+         "l": "Savings",
+         "v": "रु. 5,000",
+         "s": 40
+        }
+       ],
+       "foot": {
+        "l": "Saving Rate",
+        "v": "5%",
+        "on": "आधा"
+       }
+      }
+     ]
+    },
+    "say": [
+     {
+      "t": "SALARY +100%   SAVING RATE −50%",
+      "s": 50,
+      "tone": "neg",
+      "on": "घट्छ"
+     }
+    ],
+    "sayY": 1320
+   }
+  },
+  {
+   "id": "g11",
+   "type": "card",
+   "transition": "none",
+   "narration": "Income बढेसँगै Lifestyle होइन, Investment पनि बढ्नुपर्छ।",
+   "data": {
+    "media": "scenes/gm_i_investment",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "Income ↑",
+       "s": 64,
+       "tone": "deep",
+       "on": "Income"
+      },
+      {
+       "t": "Lifestyle ↑",
+       "s": 56,
+       "tone": "muted",
+       "on": "Lifestyle",
+       "strike": true
+      },
+      {
+       "t": "Investment ↑",
+       "s": 76,
+       "tone": "pos",
+       "on": "Investment"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g12",
+   "type": "card",
+   "transition": "whip",
+   "narration": "५. Create Value. एक लाख मानिसलाई सय रुपैयाँको उपयोगी Service दिन सक्दा एक करोडको Revenue सिर्जना हुन्छ।",
+   "data": {
+    "pill": "MINDSET 5",
+    "stage": "small",
+    "media": "scenes/gm_entrepreneur_customers",
+    "fit": "contain",
+    "panel": {
+     "kind": "table",
+     "y": 640,
+     "title": "MONTHLY REVENUE (रु. 100/ग्राहक)",
+     "titleCue": {
+      "on": "Create"
+     },
+     "rows": [
+      {
+       "l": "100 ग्राहक",
+       "v": "रु. 10,000",
+       "tone": "ink",
+       "on": "लाख"
+      },
+      {
+       "l": "1,000 ग्राहक",
+       "v": "रु. 1 लाख",
+       "tone": "ink",
+       "on": "मानिसलाई"
+      },
+      {
+       "l": "10,000 ग्राहक",
+       "v": "रु. 10 लाख",
+       "tone": "ink",
+       "on": "सय"
+      }
+     ],
+     "foot": {
+      "l": "1,00,000 ग्राहक",
+      "v": "रु. 1 करोड",
+      "tone": "pos",
+      "on": "करोडको"
+     },
+     "note": "Revenue is not profit. Operating costs must be deducted."
+    }
+   }
+  },
+  {
+   "id": "g13",
+   "type": "card",
+   "transition": "none",
+   "narration": "पैसा कमाउने उपायभन्दा समस्या समाधान गर्ने उपाय खोज्नुपर्छ।",
+   "data": {
+    "media": "scenes/gm_entrepreneur_bulb",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "SOLVE PROBLEMS.",
+       "s": 64,
+       "tone": "deep",
+       "on": "समस्या"
+      },
+      {
+       "t": "CREATE VALUE.",
+       "s": 64,
+       "tone": "gold",
+       "on": "समाधान"
+      },
+      {
+       "t": "SCALE THE SOLUTION.",
+       "s": 64,
+       "tone": "pos",
+       "on": "खोज्नुपर्छ"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g14",
+   "type": "card",
+   "transition": "whip",
+   "narration": "६. Stay Consistent. २५ वर्षको उमेरदेखि मासिक ५ हजार लगानी गर्ने व्यक्तिले ३५ वर्षदेखि मासिक १० हजार लगानी गर्ने व्यक्तिभन्दा बढी सम्पत्ति निर्माण गर्न सक्छ।",
+   "data": {
+    "pill": "MINDSET 6",
+    "stage": "hidden",
+    "panel": {
+     "kind": "compare",
+     "y": 230,
+     "title": "STAY CONSISTENT",
+     "titleCue": {
+      "on": "Stay"
+     },
+     "cols": [
+      {
+       "tag": "PERSON A",
+       "tone": "pos",
+       "on": "२५",
+       "rows": [
+        {
+         "l": "सुरु उमेर",
+         "v": "25",
+         "s": 44
+        },
+        {
+         "l": "मासिक",
+         "v": "रु. 5,000",
+         "s": 40
+        },
+        {
+         "l": "30 वर्ष, कुल लगानी",
+         "v": "18 लाख",
+         "s": 40
+        }
+       ],
+       "foot": {
+        "l": "55 वर्षमा",
+        "v": "≈ रु. 1.13 करोड",
+        "on": "बढी"
+       }
+      },
+      {
+       "tag": "PERSON B",
+       "tone": "deep",
+       "on": "३५",
+       "rows": [
+        {
+         "l": "सुरु उमेर",
+         "v": "35",
+         "s": 44
+        },
+        {
+         "l": "मासिक",
+         "v": "रु. 10,000",
+         "s": 40
+        },
+        {
+         "l": "20 वर्ष, कुल लगानी",
+         "v": "24 लाख",
+         "s": 40
+        }
+       ],
+       "foot": {
+        "l": "55 वर्षमा",
+        "v": "≈ रु. 75.94 लाख",
+        "on": "व्यक्तिभन्दा"
+       }
+      }
+     ],
+     "note": "10% वार्षिक प्रतिफल मानिएको, ग्यारेन्टी होइन"
+    },
+    "say": [
+     {
+      "t": "6 लाख कम लगानी, ≈ 37 लाख बढी सम्पत्ति!",
+      "s": 52,
+      "tone": "pos",
+      "on": "निर्माण"
+     }
+    ],
+    "sayY": 1250
+   }
+  },
+  {
+   "id": "g15",
+   "type": "card",
+   "transition": "none",
+   "narration": "किनकि Investment मा रकमसँगै समय पनि महत्वपूर्ण हुन्छ।",
+   "data": {
+    "media": "scenes/gm_ch_timeline",
+    "fit": "contain",
+    "panel": {
+     "kind": "formula",
+     "tokens": [
+      {
+       "t": "रकम",
+       "on": "रकमसँगै"
+      },
+      {
+       "t": "+"
+      },
+      {
+       "t": "समय",
+       "on": "समय"
+      }
+     ],
+     "result": {
+      "t": "= WEALTH",
+      "on": "महत्वपूर्ण",
+      "tone": "pos"
+     }
+    }
+   }
+  },
+  {
+   "id": "g16",
+   "type": "card",
+   "transition": "none",
+   "narration": "यी लगानीका उदाहरणहरू १० प्रतिशत अनुमानित वार्षिक Return मा आधारित छन्।",
+   "data": {
+    "media": "scenes/gm_ch_saving_rate",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "10% अनुमानित वार्षिक Return",
+       "s": 56,
+       "tone": "deep",
+       "on": "१०"
+      },
+      {
+       "t": "ग्यारेन्टी होइन; कर, शुल्क र मुद्रास्फीति समावेश छैन।",
+       "s": 36,
+       "tone": "muted",
+       "on": "आधारित"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g17",
+   "type": "card",
+   "transition": "whip",
+   "narration": "याद राख्नुपर्छ — Income ले कमाइ देखाउँछ, Net Worth ले वास्तविक आर्थिक हैसियत।",
+   "data": {
+    "pill": "KEY TAKEAWAY",
+    "media": "scenes/gm_ch_networth",
+    "fit": "contain",
+    "panel": {
+     "kind": "formula",
+     "title": "NET WORTH = ASSETS − LIABILITIES",
+     "titleCue": {
+      "on": "Net"
+     },
+     "tokens": [
+      {
+       "t": "80 लाख",
+       "on": "Net"
+      },
+      {
+       "t": "−"
+      },
+      {
+       "t": "50 लाख",
+       "on": "वास्तविक"
+      }
+     ],
+     "result": {
+      "t": "= रु. 30 लाख",
+      "sub": "HIGH INCOME ≠ HIGH NET WORTH",
+      "on": "हैसियत",
+      "tone": "pos"
+     }
+    }
+   }
+  },
+  {
+   "id": "g18",
+   "type": "card",
+   "transition": "none",
+   "narration": "पैसा कमाउने मात्र होइन, पैसाको विज्ञान बुझ्न Growth Grantha लाई Follow गर्नुहोस्।",
+   "data": {
+    "media": "scenes/gm_brand_icons",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "पैसा कमाउने मात्र होइन,",
+       "s": 54,
+       "tone": "deep",
+       "on": "पैसा"
+      },
+      {
+       "t": "पैसाको विज्ञान बुझ्न",
+       "s": 66,
+       "tone": "gold",
+       "on": "विज्ञान"
+      },
+      {
+       "t": "Follow Growth Grantha",
+       "s": 56,
+       "tone": "pos",
+       "on": "Follow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g19",
+   "type": "card-outro",
+   "transition": "fade",
+   "narration": "GROWTH GRANTHA, FINANCE BEYOND THE NUMBERS. Learn. Earn. Invest. Grow.",
+   "data": {
+    "line": "FINANCE BEYOND THE NUMBERS",
+    "endAt": 110,
+    "subtitles": false
+   }
+  }
+ ]
+}

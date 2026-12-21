@@ -2394,5 +2394,205 @@
  "scenes/mf_tagline_money_work": [
   1124,
   380
+ ],
+ "scenes/gm_hook_title": [
+  540,
+  188
+ ],
+ "scenes/gm_rich_suit_thinking": [
+  256,
+  274
+ ],
+ "scenes/gm_saver_green": [
+  248,
+  274
+ ],
+ "scenes/gm_personA_card": [
+  292,
+  554
+ ],
+ "scenes/gm_personB_card": [
+  292,
+  554
+ ],
+ "scenes/gm_tree_chart": [
+  580,
+  528
+ ],
+ "scenes/gm_learner_skill": [
+  388,
+  360
+ ],
+ "scenes/gm_payback_card": [
+  268,
+  240
+ ],
+ "scenes/gm_phone_status": [
+  300,
+  380
+ ],
+ "scenes/gm_invest_growth": [
+  292,
+  432
+ ],
+ "scenes/gm_lifestyle_man": [
+  280,
+  528
+ ],
+ "scenes/gm_entrepreneur_bulb": [
+  308,
+  408
+ ],
+ "scenes/gm_customers_table": [
+  388,
+  320
+ ],
+ "scenes/gm_networth_card": [
+  640,
+  480
+ ],
+ "scenes/gm_host": [
+  264,
+  440
+ ],
+ "scenes/gm_host_thinking": [
+  156,
+  188
+ ],
+ "scenes/gm_host_surprised": [
+  148,
+  188
+ ],
+ "scenes/gm_host_happy": [
+  156,
+  188
+ ],
+ "scenes/gm_host_explaining": [
+  180,
+  188
+ ],
+ "scenes/gm_personA": [
+  156,
+  256
+ ],
+ "scenes/gm_personB": [
+  172,
+  256
+ ],
+ "scenes/gm_learner": [
+  156,
+  256
+ ],
+ "scenes/gm_entrepreneur": [
+  168,
+  256
+ ],
+ "scenes/gm_i_expense": [
+  120,
+  128
+ ],
+ "scenes/gm_i_savings": [
+  124,
+  128
+ ],
+ "scenes/gm_i_investment": [
+  128,
+  128
+ ],
+ "scenes/gm_i_assets": [
+  132,
+  128
+ ],
+ "scenes/gm_i_status_phone": [
+  116,
+  152
+ ],
+ "scenes/gm_i_skill": [
+  128,
+  152
+ ],
+ "scenes/gm_i_education": [
+  132,
+  152
+ ],
+ "scenes/gm_i_time": [
+  128,
+  152
+ ],
+ "scenes/gm_i_compounding": [
+  140,
+  152
+ ],
+ "scenes/gm_i_customers": [
+  132,
+  148
+ ],
+ "scenes/gm_i_business": [
+  128,
+  148
+ ],
+ "scenes/gm_i_value": [
+  124,
+  148
+ ],
+ "scenes/gm_i_growth": [
+  116,
+  148
+ ],
+ "scenes/gm_i_scale": [
+  108,
+  148
+ ],
+ "scenes/gm_i_networth": [
+  92,
+  148
+ ],
+ "scenes/gm_ch_growth": [
+  240,
+  200
+ ],
+ "scenes/gm_ch_before_after": [
+  220,
+  200
+ ],
+ "scenes/gm_ch_saving_rate": [
+  200,
+  200
+ ],
+ "scenes/gm_ch_customer_scale": [
+  240,
+  200
+ ],
+ "scenes/gm_ch_timeline": [
+  220,
+  200
+ ],
+ "scenes/gm_ch_networth": [
+  200,
+  200
+ ],
+ "scenes/gm_tree_growth": [
+  428,
+  200
+ ],
+ "scenes/gm_learner_laptop": [
+  428,
+  232
+ ],
+ "scenes/gm_phone_vs_coins": [
+  452,
+  436
+ ],
+ "scenes/gm_entrepreneur_customers": [
+  574,
+  300
+ ],
+ "scenes/gm_personAB_heads": [
+  468,
+  180
+ ],
+ "scenes/gm_brand_icons": [
+  536,
+  280
  ]
 }

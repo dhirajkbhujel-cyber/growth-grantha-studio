@@ -297,6 +297,24 @@ MF_D = {'mf_step5_banner': (262, 22, 1272, 128), 'mf_formula_freedom': (352, 138
         'mf_bars_income_expense': (398, 278, 838, 542), 'mf_clock_freedom': (878, 248, 1402, 412), 'mf_money_sleep_green': (0, 552, 372, 768),
         'mf_money_working': (498, 552, 898, 788), 'mf_sleep_to_work': (0, 552, 898, 792), 'mf_man_dreaming': (928, 425, 1502, 802),
         'mf_tagline_money_work': (0, 812, 562, 1002)}
+# 6 Financial Mindsets (user's storyboard + asset sheet, Dec 2026): navy-suit host, Person A (green sweater) / Person B (glasses)
+GM_STORY = {'gm_hook_title': (48, 78, 318, 172), 'gm_rich_suit_thinking': (40, 165, 168, 302), 'gm_saver_green': (198, 165, 322, 302),
+            'gm_personA_card': (22, 165, 168, 442), 'gm_personB_card': (182, 165, 328, 442), 'gm_tree_chart': (362, 198, 652, 462),
+            'gm_learner_skill': (688, 208, 882, 388), 'gm_payback_card': (878, 212, 1012, 332), 'gm_phone_status': (18, 702, 168, 892),
+            'gm_invest_growth': (182, 706, 328, 922), 'gm_lifestyle_man': (452, 618, 592, 882), 'gm_entrepreneur_bulb': (684, 688, 838, 892),
+            'gm_customers_table': (822, 702, 1016, 862), 'gm_networth_card': (372, 1192, 692, 1432)}
+GM_ASSETS = {'gm_host': (5, 38, 137, 258), 'gm_host_thinking': (138, 38, 216, 132), 'gm_host_surprised': (214, 38, 288, 132),
+             'gm_host_happy': (284, 38, 362, 132), 'gm_host_explaining': (358, 38, 448, 132), 'gm_personA': (138, 138, 216, 266),
+             'gm_personB': (214, 138, 300, 266), 'gm_learner': (294, 138, 372, 266), 'gm_entrepreneur': (368, 138, 452, 266),
+             'gm_i_expense': (552, 38, 612, 102), 'gm_i_savings': (626, 38, 688, 102), 'gm_i_investment': (698, 38, 762, 102),
+             'gm_i_assets': (772, 38, 838, 102), 'gm_i_status_phone': (476, 106, 534, 182), 'gm_i_skill': (550, 106, 614, 182),
+             'gm_i_education': (626, 106, 692, 182), 'gm_i_time': (700, 106, 764, 182), 'gm_i_compounding': (770, 106, 840, 182),
+             'gm_i_customers': (472, 184, 538, 258), 'gm_i_business': (550, 184, 614, 258), 'gm_i_value': (622, 184, 684, 258),
+             'gm_i_growth': (690, 184, 748, 258), 'gm_i_scale': (748, 184, 802, 258), 'gm_i_networth': (800, 184, 846, 258),
+             'gm_ch_growth': (858, 38, 978, 138), 'gm_ch_before_after': (982, 38, 1092, 138), 'gm_ch_saving_rate': (1094, 38, 1194, 138),
+             'gm_ch_customer_scale': (858, 158, 978, 258), 'gm_ch_timeline': (982, 158, 1092, 258), 'gm_ch_networth': (1094, 158, 1194, 258),
+             'gm_tree_growth': (268, 372, 482, 472), 'gm_learner_laptop': (498, 382, 712, 498), 'gm_phone_vs_coins': (726, 384, 952, 602),
+             'gm_entrepreneur_customers': (5, 758, 292, 908), 'gm_personAB_heads': (328, 758, 562, 848), 'gm_brand_icons': (928, 922, 1196, 1062)}
 SHEETS = {
     'characters.png': [('characters', CHAR)],
     'icons.png': [('icons', ICON)],
@@ -338,12 +356,14 @@ SHEETS = {
     'mf_b.png': [('scenes', MF_B)],
     'mf_c.png': [('scenes', MF_C)],
     'mf_d.png': [('scenes', MF_D)],
+    'gm_story.png': [('scenes', GM_STORY)],
+    'gm_assets.png': [('scenes', GM_ASSETS)],
 }
 # cut-out mode per sheet (default 'white'): 'near' = match the sheet's cream background, 'rect' = keep whole panel
 # per-asset override (cream objects that 'near' would eat)
 AMODE = {n: 'white' for n in ['receipt_percent', 'warning_notice', 'calendar_plain', 'phone_transfer', 'scale_green', 'invoice_doc', 'invoice_stack', 'report_chart', 'calendar_check2']}
 AMODE.update({n: 'ai-u2' for n in ['house_construction', 'house_coins_down', 'bank_classic_green']})
-MODE = {'mf_a.png': 'rect', 'mf_a_clean.png': 'rect', 'mf_b.png': 'rect', 'mf_c.png': 'rect', 'mf_d.png': 'rect', 'rs_icons.png': 'rect', 'rs_panels.png': 'rect', 'dst_storyboard.png': 'rect', 'dst_assets.png': 'rect', 'psy_invoice.png': 'rect', 'psy_icons.png': 'checker', 'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
+MODE = {'gm_story.png': 'rect', 'gm_assets.png': 'rect', 'mf_a.png': 'rect', 'mf_a_clean.png': 'rect', 'mf_b.png': 'rect', 'mf_c.png': 'rect', 'mf_d.png': 'rect', 'rs_icons.png': 'rect', 'rs_panels.png': 'rect', 'dst_storyboard.png': 'rect', 'dst_assets.png': 'rect', 'psy_invoice.png': 'rect', 'psy_icons.png': 'checker', 'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
 }
 
 
