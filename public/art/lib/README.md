@@ -328,3 +328,13 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
 - story panels (numbers baked in): `scenes/rs_loan_docs_pair`, `scenes/rs_two_houses`, `scenes/rs_bank_approval`, `scenes/rs_ram_emi_slip` (77,530),
   `scenes/rs_shyam_emi_slip` (73,376), `scenes/rs_calc_4154`, `scenes/rs_years_20_30`, `scenes/rs_stack_186`, `scenes/rs_stack_264`, `scenes/rs_budget_man`,
   `scenes/rs_think_1cr_90` / `scenes/rs_loan_approved_90` (show 90.30 L; exact is 90.29 L), `scenes/rs_invest_path`, `scenes/rs_spend_path`, `scenes/rs_life_timeline`
+
+## Simple Money Formula (user's sheets `_sheets/mf_*.png`, Dec 2026; office worker in white shirt + navy tie)
+- worker: `scenes/mf_worker_laptop`, `scenes/mf_worker_shocked` (from `mf_a_clean.png`, speech bubbles removed), `scenes/mf_pose_{point,think,cheer,present}`, `scenes/mf_worker_income`
+- money character: `scenes/mf_money_sleeping`, `scenes/mf_money_sleep_green`, `scenes/mf_money_working`, `scenes/mf_sleep_to_work`
+- text art: `scenes/mf_bubble_you_work`, `scenes/mf_bubble_money_sleeps`, `scenes/mf_title_formula`, `scenes/mf_step{1..5}_banner`, `scenes/mf_reinvest_tagline`,
+  `scenes/mf_formula_freedom`, `scenes/mf_tagline_money_work`
+- icons: `scenes/mf_bulb`, `scenes/mf_journey`, `scenes/mf_c_{work,chart,property,relax}`, `scenes/mf_share_chart`, `scenes/mf_skill_knowledge_effort`, `scenes/mf_cash_stack`,
+  `scenes/mf_shop`, `scenes/mf_house`, `scenes/mf_income_split`, `scenes/mf_jars`, `scenes/mf_wallet_calc_bank`, `scenes/mf_assets_row`, `scenes/mf_asset_{shares,fd,business,rental}`,
+  `scenes/mf_reinvest_cycle`, `scenes/mf_growth_bars`, `scenes/mf_wealth_jar`, `scenes/mf_shield`, `scenes/mf_{earn_skill,save_discipline,grow_art}`,
+  `scenes/mf_bars_income_expense`, `scenes/mf_clock_freedom`, `scenes/mf_man_cheer`, `scenes/mf_man_dreaming` (blue-shirt man)

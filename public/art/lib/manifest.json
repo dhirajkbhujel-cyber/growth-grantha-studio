@@ -2186,5 +2186,213 @@
  "scenes/rs_life_timeline": [
   1988,
   452
+ ],
+ "scenes/mf_worker_laptop": [
+  1200,
+  664
+ ],
+ "scenes/mf_bubble_you_work": [
+  712,
+  240
+ ],
+ "scenes/mf_money_sleeping": [
+  584,
+  408
+ ],
+ "scenes/mf_bubble_money_sleeps": [
+  660,
+  396
+ ],
+ "scenes/mf_worker_shocked": [
+  660,
+  588
+ ],
+ "scenes/mf_pose_point": [
+  440,
+  412
+ ],
+ "scenes/mf_pose_think": [
+  360,
+  412
+ ],
+ "scenes/mf_pose_cheer": [
+  512,
+  412
+ ],
+ "scenes/mf_pose_present": [
+  520,
+  412
+ ],
+ "scenes/mf_bulb": [
+  288,
+  340
+ ],
+ "scenes/mf_title_formula": [
+  884,
+  344
+ ],
+ "scenes/mf_journey": [
+  2240,
+  332
+ ],
+ "scenes/mf_c_work": [
+  348,
+  324
+ ],
+ "scenes/mf_c_chart": [
+  352,
+  324
+ ],
+ "scenes/mf_c_property": [
+  340,
+  324
+ ],
+ "scenes/mf_c_relax": [
+  352,
+  324
+ ],
+ "scenes/mf_share_chart": [
+  328,
+  324
+ ],
+ "scenes/mf_step1_banner": [
+  1320,
+  180
+ ],
+ "scenes/mf_skill_knowledge_effort": [
+  1040,
+  312
+ ],
+ "scenes/mf_cash_stack": [
+  448,
+  272
+ ],
+ "scenes/mf_shop": [
+  348,
+  256
+ ],
+ "scenes/mf_house": [
+  460,
+  264
+ ],
+ "scenes/mf_step2_banner": [
+  1940,
+  188
+ ],
+ "scenes/mf_worker_income": [
+  1428,
+  668
+ ],
+ "scenes/mf_income_split": [
+  1588,
+  1020
+ ],
+ "scenes/mf_jars": [
+  640,
+  1008
+ ],
+ "scenes/mf_wallet_calc_bank": [
+  1348,
+  368
+ ],
+ "scenes/mf_step3_banner": [
+  2032,
+  208
+ ],
+ "scenes/mf_assets_row": [
+  2508,
+  808
+ ],
+ "scenes/mf_asset_shares": [
+  468,
+  560
+ ],
+ "scenes/mf_asset_fd": [
+  480,
+  560
+ ],
+ "scenes/mf_asset_business": [
+  488,
+  560
+ ],
+ "scenes/mf_asset_rental": [
+  520,
+  560
+ ],
+ "scenes/mf_step4_banner": [
+  2260,
+  328
+ ],
+ "scenes/mf_reinvest_tagline": [
+  1920,
+  248
+ ],
+ "scenes/mf_reinvest_cycle": [
+  480,
+  340
+ ],
+ "scenes/mf_growth_bars": [
+  640,
+  620
+ ],
+ "scenes/mf_wealth_jar": [
+  620,
+  648
+ ],
+ "scenes/mf_shield": [
+  392,
+  452
+ ],
+ "scenes/mf_earn_skill": [
+  508,
+  648
+ ],
+ "scenes/mf_save_discipline": [
+  600,
+  648
+ ],
+ "scenes/mf_grow_art": [
+  560,
+  648
+ ],
+ "scenes/mf_step5_banner": [
+  2020,
+  212
+ ],
+ "scenes/mf_formula_freedom": [
+  1672,
+  188
+ ],
+ "scenes/mf_man_cheer": [
+  748,
+  786
+ ],
+ "scenes/mf_bars_income_expense": [
+  880,
+  528
+ ],
+ "scenes/mf_clock_freedom": [
+  1048,
+  328
+ ],
+ "scenes/mf_money_sleep_green": [
+  744,
+  432
+ ],
+ "scenes/mf_money_working": [
+  800,
+  472
+ ],
+ "scenes/mf_sleep_to_work": [
+  1796,
+  480
+ ],
+ "scenes/mf_man_dreaming": [
+  1148,
+  754
+ ],
+ "scenes/mf_tagline_money_work": [
+  1124,
+  380
  ]
 }

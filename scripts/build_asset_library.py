@@ -276,6 +276,27 @@ RS_PANEL = {'rs_loan_docs_pair': (0, 0, 488, 272), 'rs_two_houses': (478, 28, 10
             'rs_years_20_30': (748, 302, 1112, 502), 'rs_stack_186': (1112, 262, 1322, 522), 'rs_stack_264': (1318, 262, 1536, 522),
             'rs_budget_man': (0, 528, 562, 792), 'rs_think_1cr_90': (572, 528, 1018, 792), 'rs_loan_approved_90': (1038, 538, 1536, 792),
             'rs_invest_path': (0, 798, 332, 1012), 'rs_spend_path': (298, 798, 542, 1012), 'rs_life_timeline': (542, 798, 1536, 1024)}
+# Simple Money Formula (user's sheets, Dec 2026): office worker in white shirt + tie, sleeping/working money bundle, step banners 01-05.
+# Coins with the Indian rupee sign are left out; mf_d's man (blue shirt) differs from the office worker.
+MF_A = {'mf_bubble_you_work': (392, 18, 748, 138), 'mf_money_sleeping': (592, 118, 884, 322),
+        'mf_bubble_money_sleeps': (862, 0, 1192, 198), 'mf_pose_point': (18, 342, 238, 548),
+        'mf_pose_think': (282, 342, 462, 548), 'mf_pose_cheer': (472, 342, 728, 548), 'mf_pose_present': (738, 342, 998, 548),
+        'mf_bulb': (948, 328, 1092, 498), 'mf_title_formula': (1082, 356, 1524, 528), 'mf_journey': (28, 562, 1148, 728),
+        'mf_c_work': (28, 566, 202, 728), 'mf_c_chart': (492, 566, 668, 728), 'mf_c_property': (728, 566, 898, 728), 'mf_c_relax': (966, 566, 1142, 728),
+        'mf_share_chart': (1178, 586, 1342, 748), 'mf_step1_banner': (8, 748, 668, 838), 'mf_skill_knowledge_effort': (28, 848, 548, 1004),
+        'mf_cash_stack': (828, 748, 1052, 884), 'mf_shop': (1108, 756, 1282, 884), 'mf_house': (1288, 752, 1518, 884)}
+MF_A2 = {'mf_worker_laptop': (0, 0, 600, 332), 'mf_worker_shocked': (1150, 28, 1480, 322)}  # from mf_a_clean.png (speech bubbles whited out)
+MF_B = {'mf_step2_banner': (178, 18, 1148, 112), 'mf_worker_income': (8, 98, 722, 432), 'mf_income_split': (418, 112, 1212, 622),
+        'mf_jars': (892, 118, 1212, 622), 'mf_wallet_calc_bank': (58, 438, 732, 622), 'mf_step3_banner': (122, 658, 1138, 762),
+        'mf_assets_row': (38, 788, 1292, 1192), 'mf_asset_shares': (268, 798, 502, 1078), 'mf_asset_fd': (512, 798, 752, 1078),
+        'mf_asset_business': (758, 798, 1002, 1078), 'mf_asset_rental': (1022, 798, 1282, 1078)}
+MF_C = {'mf_step4_banner': (202, 28, 1332, 192), 'mf_reinvest_tagline': (282, 198, 1242, 322), 'mf_reinvest_cycle': (1002, 312, 1242, 482),
+        'mf_growth_bars': (1192, 352, 1512, 662), 'mf_wealth_jar': (92, 678, 402, 1002), 'mf_shield': (422, 742, 618, 968),
+        'mf_earn_skill': (668, 688, 922, 1012), 'mf_save_discipline': (928, 688, 1228, 1012), 'mf_grow_art': (1232, 688, 1512, 1012)}
+MF_D = {'mf_step5_banner': (262, 22, 1272, 128), 'mf_formula_freedom': (352, 138, 1188, 232), 'mf_man_cheer': (28, 135, 402, 528),
+        'mf_bars_income_expense': (398, 278, 838, 542), 'mf_clock_freedom': (878, 248, 1402, 412), 'mf_money_sleep_green': (0, 552, 372, 768),
+        'mf_money_working': (498, 552, 898, 788), 'mf_sleep_to_work': (0, 552, 898, 792), 'mf_man_dreaming': (928, 425, 1502, 802),
+        'mf_tagline_money_work': (0, 812, 562, 1002)}
 SHEETS = {
     'characters.png': [('characters', CHAR)],
     'icons.png': [('icons', ICON)],
@@ -312,12 +333,17 @@ SHEETS = {
     'dst_assets.png': [('scenes', DST_AS)],
     'rs_icons.png': [('scenes', RS_ICON)],
     'rs_panels.png': [('scenes', RS_PANEL)],
+    'mf_a.png': [('scenes', MF_A)],
+    'mf_a_clean.png': [('scenes', MF_A2)],
+    'mf_b.png': [('scenes', MF_B)],
+    'mf_c.png': [('scenes', MF_C)],
+    'mf_d.png': [('scenes', MF_D)],
 }
 # cut-out mode per sheet (default 'white'): 'near' = match the sheet's cream background, 'rect' = keep whole panel
 # per-asset override (cream objects that 'near' would eat)
 AMODE = {n: 'white' for n in ['receipt_percent', 'warning_notice', 'calendar_plain', 'phone_transfer', 'scale_green', 'invoice_doc', 'invoice_stack', 'report_chart', 'calendar_check2']}
 AMODE.update({n: 'ai-u2' for n in ['house_construction', 'house_coins_down', 'bank_classic_green']})
-MODE = {'rs_icons.png': 'rect', 'rs_panels.png': 'rect', 'dst_storyboard.png': 'rect', 'dst_assets.png': 'rect', 'psy_invoice.png': 'rect', 'psy_icons.png': 'checker', 'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
+MODE = {'mf_a.png': 'rect', 'mf_a_clean.png': 'rect', 'mf_b.png': 'rect', 'mf_c.png': 'rect', 'mf_d.png': 'rect', 'rs_icons.png': 'rect', 'rs_panels.png': 'rect', 'dst_storyboard.png': 'rect', 'dst_assets.png': 'rect', 'psy_invoice.png': 'rect', 'psy_icons.png': 'checker', 'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
 }
 
 

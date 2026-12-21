@@ -1,0 +1,466 @@
+{
+ "slug": "money-formula",
+ "topic": "Simple_Money_Formula",
+ "title": "The Simple Money Formula",
+ "fps": 30,
+ "theme": "card",
+ "palette": "navy",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.15,
+  "endHoldSec": 3.0,
+  "transitionFrames": 12,
+  "cutBeforeWordSec": 0.25
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 1
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "m01",
+   "type": "card",
+   "transition": "none",
+   "narration": "तपाईं दिनभर पैसाका लागि काम गर्नुहुन्छ।",
+   "data": {
+    "media": "scenes/mf_worker_laptop",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "YOU WORK.",
+       "s": 110,
+       "tone": "deep",
+       "on": "तपाईं",
+       "d": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "m02",
+   "type": "card",
+   "transition": "none",
+   "narration": "तर कहिल्यै सोच्नुभएको छ, तपाईंको पैसा चाहिँ कसका लागि काम गर्छ?",
+   "data": {
+    "media": "scenes/mf_money_sleeping",
+    "fit": "contain",
+    "mediaNext": {
+     "media": "scenes/mf_worker_shocked",
+     "fit": "contain",
+     "on": "कसका"
+    },
+    "panel": {
+     "kind": "text",
+     "keep": true,
+     "lines": [
+      {
+       "t": "YOU WORK.",
+       "s": 80,
+       "tone": "deep",
+       "pre": true
+      },
+      {
+       "t": "YOUR MONEY SLEEPS?",
+       "s": 84,
+       "tone": "neg",
+       "on": "पैसा"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "m03",
+   "type": "card",
+   "transition": "whip",
+   "narration": "धन निर्माण गर्ने एउटा Simple Money Formula छ।",
+   "data": {
+    "media": "scenes/mf_bulb",
+    "fit": "contain",
+    "panel": {
+     "kind": "icons",
+     "title": "THE SIMPLE MONEY FORMULA",
+     "titleCue": {
+      "on": "Simple"
+     },
+     "cols": 5,
+     "artH": 130,
+     "items": [
+      {
+       "art": "scenes/mf_c_work",
+       "t": "Work",
+       "on": "धन"
+      },
+      {
+       "art": "scenes/mf_cash_stack",
+       "t": "Income",
+       "on": "निर्माण"
+      },
+      {
+       "art": "scenes/mf_c_chart",
+       "t": "Invest",
+       "on": "एउटा"
+      },
+      {
+       "art": "scenes/mf_c_property",
+       "t": "Assets",
+       "on": "Simple"
+      },
+      {
+       "art": "scenes/mf_c_relax",
+       "t": "Freedom",
+       "on": "Formula"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "m04",
+   "type": "card",
+   "transition": "whip",
+   "narration": "Step One — Work to Income. आफ्नो Skill, Knowledge र मेहनतबाट पैसा कमाउनुहोस्।",
+   "data": {
+    "pill": "STEP 01",
+    "media": "scenes/mf_c_work",
+    "fit": "contain",
+    "mediaNext": {
+     "media": "scenes/mf_worker_income",
+     "fit": "contain",
+     "on": "कमाउनुहोस्"
+    },
+    "panel": {
+     "kind": "formula",
+     "title": "WORK → INCOME",
+     "titleCue": {
+      "on": "Work"
+     },
+     "tokens": [
+      {
+       "t": "Skill",
+       "on": "Skill"
+      },
+      {
+       "t": "+"
+      },
+      {
+       "t": "Knowledge",
+       "on": "Knowledge"
+      },
+      {
+       "t": "+"
+      },
+      {
+       "t": "मेहनत",
+       "on": "मेहनतबाट"
+      }
+     ],
+     "result": {
+      "t": "= INCOME (रु.)",
+      "on": "कमाउनुहोस्",
+      "tone": "pos"
+     }
+    }
+   }
+  },
+  {
+   "id": "m05",
+   "type": "card",
+   "transition": "whip",
+   "narration": "Step Two — Income to Investment. कमाएको सबै पैसा खर्च नगर्नुहोस्। केही बचाउनुहोस् र सही ठाउँमा Invest गर्नुहोस्।",
+   "data": {
+    "pill": "STEP 02",
+    "media": "scenes/mf_jars",
+    "fit": "contain",
+    "panel": {
+     "kind": "checklist",
+     "title": "INCOME → INVESTMENT",
+     "titleCue": {
+      "on": "Income"
+     },
+     "items": [
+      {
+       "t": "सबै पैसा खर्च",
+       "on": "खर्च",
+       "cross": true
+      },
+      {
+       "t": "केही बचाउनुहोस्",
+       "on": "बचाउनुहोस्"
+      },
+      {
+       "t": "सही ठाउँमा Invest",
+       "on": "Invest",
+       "n": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "m06",
+   "type": "card",
+   "transition": "whip",
+   "narration": "Step Three — Investment to Assets. पैसाले सामान मात्र होइन, थप आम्दानी दिन सक्ने Assets पनि जोड्नुहोस्। जस्तै, Shares, Fixed Deposits, Business र Rental Property.",
+   "data": {
+    "pill": "STEP 03",
+    "media": "scenes/mf_c_property",
+    "fit": "contain",
+    "panel": {
+     "kind": "icons",
+     "title": "INVESTMENT → ASSETS",
+     "titleCue": {
+      "on": "Investment"
+     },
+     "cols": 4,
+     "artH": 190,
+     "items": [
+      {
+       "art": "scenes/mf_asset_shares",
+       "on": "Shares"
+      },
+      {
+       "art": "scenes/mf_asset_fd",
+       "on": "Fixed"
+      },
+      {
+       "art": "scenes/mf_asset_business",
+       "on": "Business"
+      },
+      {
+       "art": "scenes/mf_asset_rental",
+       "on": "Rental"
+      }
+     ],
+     "note": "उदाहरण मात्र; कुनै पनि लगानीको प्रतिफल ग्यारेन्टी हुँदैन।"
+    }
+   }
+  },
+  {
+   "id": "m07",
+   "type": "card",
+   "transition": "whip",
+   "narration": "Step Four — Assets to Wealth. आफ्नो लगानीबाट आएको Return फेरि Invest गर्नुहोस्। यसरी तपाईंको सम्पत्ति बिस्तारै बढ्दै जान्छ।",
+   "data": {
+    "pill": "STEP 04",
+    "media": "scenes/mf_reinvest_cycle",
+    "fit": "contain",
+    "panel": {
+     "kind": "formula",
+     "title": "ASSETS → WEALTH",
+     "titleCue": {
+      "on": "Assets"
+     },
+     "tokens": [
+      {
+       "t": "Return",
+       "on": "Return"
+      },
+      {
+       "t": "→"
+      },
+      {
+       "t": "Reinvest",
+       "on": "फेरि"
+      },
+      {
+       "t": "→"
+      },
+      {
+       "t": "Grow",
+       "on": "यसरी"
+      }
+     ],
+     "result": {
+      "t": "REINVEST. GROW. REPEAT.",
+      "on": "बढ्दै",
+      "tone": "pos"
+     },
+     "note": "चित्र सांकेतिक; वृद्धि ग्यारेन्टी होइन।"
+    }
+   }
+  },
+  {
+   "id": "m08",
+   "type": "card",
+   "transition": "whip",
+   "narration": "Step Five — Wealth to Financial Freedom. जब तपाईंको सम्पत्तिबाट आउने आम्दानीले तपाईंको जीवन खर्च धान्न थाल्छ, तब पैसाकै लागि काम गर्नुपर्ने बाध्यता कम हुँदै जान्छ।",
+   "data": {
+    "pill": "STEP 05",
+    "media": "scenes/mf_bars_income_expense",
+    "fit": "contain",
+    "mediaNext": {
+     "media": "scenes/mf_clock_freedom",
+     "fit": "contain",
+     "on": "तब"
+    },
+    "panel": {
+     "kind": "formula",
+     "title": "WEALTH → FREEDOM",
+     "titleCue": {
+      "on": "Wealth"
+     },
+     "tokens": [
+      {
+       "t": "Asset Income",
+       "on": "सम्पत्तिबाट"
+      },
+      {
+       "t": "≥"
+      },
+      {
+       "t": "Living Expenses",
+       "on": "जीवन"
+      }
+     ],
+     "result": {
+      "t": "काम गर्नुपर्ने बाध्यता कम",
+      "on": "बाध्यता",
+      "tone": "pos"
+     }
+    }
+   }
+  },
+  {
+   "id": "m09",
+   "type": "card",
+   "transition": "none",
+   "narration": "यही हो Financial Freedom.",
+   "data": {
+    "media": "scenes/mf_man_dreaming",
+    "fit": "contain",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "FINANCIAL",
+       "s": 80,
+       "tone": "deep",
+       "on": "यही"
+      },
+      {
+       "t": "FREEDOM",
+       "s": 110,
+       "tone": "pos",
+       "on": "Financial"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "m10",
+   "type": "card",
+   "transition": "whip",
+   "narration": "याद राख्नुहोस्, पैसा कमाउनु एउटा सीप हो। पैसा जोगाउनु एउटा अनुशासन हो। अनि पैसाबाट पैसा कमाउनु धन निर्माणको कला हो।",
+   "data": {
+    "stage": "hidden",
+    "pill": "याद राख्नुहोस्",
+    "panel": {
+     "kind": "icons",
+     "y": 260,
+     "cols": 1,
+     "artH": 260,
+     "items": [
+      {
+       "art": "scenes/mf_earn_skill",
+       "t": "कमाउनु = सीप",
+       "on": "कमाउनु"
+      },
+      {
+       "art": "scenes/mf_save_discipline",
+       "t": "जोगाउनु = अनुशासन",
+       "on": "अनुशासन"
+      },
+      {
+       "art": "scenes/mf_grow_art",
+       "t": "बढाउनु = कला",
+       "on": "कला"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "m11",
+   "type": "card",
+   "transition": "whip",
+   "narration": "Don't just work for money. Make your money work for you.",
+   "data": {
+    "media": "scenes/mf_money_sleep_green",
+    "fit": "contain",
+    "mediaNext": {
+     "media": "scenes/mf_money_working",
+     "fit": "contain",
+     "on": "Make"
+    },
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "Don't just work for money.",
+       "s": 52,
+       "tone": "muted",
+       "on": "Don't"
+      },
+      {
+       "t": "MAKE YOUR MONEY",
+       "s": 80,
+       "tone": "deep",
+       "on": "Make"
+      },
+      {
+       "t": "WORK FOR YOU.",
+       "s": 92,
+       "tone": "neg",
+       "on": "Make",
+       "d": 22
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "m12",
+   "type": "card",
+   "transition": "none",
+   "narration": "पैसाको सही ज्ञान, समृद्ध जीवनको आधार।",
+   "data": {
+    "stage": "hidden",
+    "say": [
+     {
+      "t": "पैसाको सही ज्ञान,",
+      "s": 84,
+      "tone": "deep",
+      "on": "पैसाको"
+     },
+     {
+      "t": "समृद्ध जीवनको आधार।",
+      "s": 84,
+      "tone": "gold",
+      "on": "समृद्ध"
+     }
+    ],
+    "sayY": 700
+   }
+  },
+  {
+   "id": "m13",
+   "type": "card-outro",
+   "transition": "fade",
+   "narration": "Follow Growth Grantha. Learn. Earn. Invest. Grow.",
+   "data": {
+    "line": "LEARN. EARN. INVEST. GROW.",
+    "endAt": 105,
+    "subtitles": false
+   }
+  }
+ ]
+}
