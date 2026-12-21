@@ -340,6 +340,6 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   `scenes/mf_bars_income_expense`, `scenes/mf_clock_freedom`, `scenes/mf_man_cheer`, `scenes/mf_man_dreaming` (blue-shirt man)
 
 ## 6 Financial Mindsets (`gm_story.png`, `gm_assets.png`)
-- `scenes/gm_*` / `icons/gm_*`: storyboard panels and asset crops from the user's sheets (rect mode), e.g.
+- `scenes/gm_*` (50): storyboard panels and asset crops from the user's sheets (rect mode), e.g.
   `gm_rich_suit_thinking`, `gm_saver_green`, `gm_entrepreneur_customers`; full list in `GM_STORY` / `GM_ASSETS`
   in `scripts/build_asset_library.py`. Used in `projects/six-mindsets`.
