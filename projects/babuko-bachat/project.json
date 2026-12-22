@@ -1,0 +1,166 @@
+{
+ "fps": 30,
+ "theme": "cinema",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.5,
+  "transitionFrames": 14,
+  "cutBeforeWordSec": 0.3
+ },
+ "music": {
+  "file": "projects/babuko-bachat/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1.0,
+  "transition": 1
+ },
+ "brand": {
+  "logo": null,
+  "handle": "@growthgrantha"
+ },
+ "slug": "babuko-bachat",
+ "topic": "BabukoBachat",
+ "title": "बुबाको २० लाख बचत — Negative Real Return",
+ "scenes": [
+  {
+   "id": "b01",
+   "type": "bb-retire",
+   "narration": "६० वर्षको उमेरमा बुबाले जागिरबाट अवकाश लिनुभयो।",
+   "transition": "none",
+   "data": {
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "b02",
+   "type": "bb-savings",
+   "narration": "जीवनभर आफ्ना इच्छा र रहरहरू थाती राखेर २० लाख रुपैयाँ बचाउनुभएको थियो।",
+   "transition": "fade",
+   "data": {
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "b03",
+   "type": "bb-dream",
+   "narration": "बुबाले सोच्नुभयो, अब यो पैसा बैंकमा राख्छु। ब्याजले घर खर्च चलाउँछु। छोराछोरीलाई आर्थिक बोझ बन्नुपर्दैन।",
+   "transition": "fade",
+   "data": {
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "b04",
+   "type": "bb-change",
+   "narration": "तर समय बदलियो। बैंकको ब्याजदर घट्यो। औषधि महँगियो। चामल, तेल, तरकारी सबैको मूल्य बढ्यो।",
+   "transition": "whip",
+   "data": {
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "b05",
+   "type": "bb-question",
+   "narration": "एक साँझ बुबाले आफ्नो बैंकको पासबुक हेर्दै भन्नुभयो, “पैसा त बढिरहेको छ, तर किन पहिलेजस्तो घर खर्च चलाउन पुग्दैन?”",
+   "transition": "fade",
+   "data": {
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "b06",
+   "type": "bb-truth",
+   "narration": "बुबाको यो प्रश्नभित्र वित्तीय व्यवस्थापनको एउटा गहिरो सत्य लुकेको थियो।",
+   "transition": "whip",
+   "data": {
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "b07",
+   "type": "bb-rates",
+   "narration": "मानौँ, बैंकले वार्षिक ४ प्रतिशत ब्याज दिन्छ, तर बजारमा महँगी ६ प्रतिशतले बढ्छ।",
+   "transition": "slide",
+   "data": {
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "b08",
+   "type": "bb-nominal",
+   "narration": "२० लाख रुपैयाँ बैंकमा राख्दा एक वर्षमा ८० हजार रुपैयाँ ब्याज प्राप्त हुन्छ। बैंक खातामा २० लाख ८० हजार रुपैयाँ देखिन्छ।",
+   "transition": "slide",
+   "data": {
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "b09",
+   "type": "bb-real",
+   "narration": "तर महँगीलाई समायोजन गर्दा त्यो पैसाको वास्तविक क्रयशक्ति आजको १९ लाख ६२ हजार रुपैयाँ बराबर मात्र हुन्छ।",
+   "transition": "slide",
+   "data": {
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "b10",
+   "type": "bb-loss",
+   "narration": "अर्थात्, ब्याज कमाउँदा पनि कर कट्टी गर्नुअघि नै करिब ३८ हजार रुपैयाँ बराबरको क्रयशक्ति गुमेको हुन्छ।",
+   "transition": "slide",
+   "data": {
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "b11",
+   "type": "bb-term",
+   "narration": "यसैलाई वित्तीय भाषामा Negative Real Return भनिन्छ।",
+   "transition": "whip",
+   "data": {
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "b12",
+   "type": "bb-plan",
+   "narration": "त्यसैले आर्थिक योजना बनाउँदा ब्याजदर मात्र होइन, मुद्रास्फीति, लगानीको जोखिम र भविष्यको खर्चलाई पनि ध्यान दिनुपर्छ।",
+   "transition": "slide",
+   "data": {
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "b13",
+   "type": "bb-gen",
+   "narration": "बुबाको पुस्ताले हामीलाई पैसा बचाउन सिकायो। अब हाम्रो पुस्ताले त्यो पैसाको मूल्य जोगाउन पनि सिक्नुपर्छ।",
+   "transition": "fade",
+   "data": {
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "b14",
+   "type": "bb-final",
+   "narration": "याद राख्नुहोस्, पैसा सुरक्षित राख्नु र पैसाको मूल्य सुरक्षित राख्नु एउटै कुरा होइन।",
+   "transition": "fade",
+   "data": {
+    "hideWatermark": true,
+    "subtitles": false
+   }
+  },
+  {
+   "id": "b15",
+   "type": "bb-outro",
+   "narration": "Growth Grantha. Beyond Knowledge. Towards Real Growth.",
+   "transition": "fade",
+   "data": {
+    "hideWatermark": true,
+    "subtitles": false
+   }
+  }
+ ]
+}
