@@ -1,0 +1,903 @@
+{
+ "fps": 30,
+ "theme": "cinema",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 3.0,
+  "transitionFrames": 12,
+  "cutBeforeWordSec": 0.3
+ },
+ "music": {
+  "file": "projects/job-vs-business/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1.0,
+  "transition": 0.6
+ },
+ "brand": {
+  "logo": null,
+  "handle": "@growthgrantha"
+ },
+ "slug": "job-vs-business",
+ "topic": "JobVsBusiness",
+ "title": "Job vs Business — एउटा realistic financial case study",
+ "scenes": [
+  {
+   "id": "j01",
+   "type": "dk-panel",
+   "narration": "दुई जना साथी थिए। दुवैको उमेर २५ वर्ष। दुवैको मनमा एउटै प्रश्न थियो— जागिर गर्ने कि बिजनेस सुरु गर्ने?",
+   "transition": "none",
+   "data": {
+    "img": "scenes/jb_age25_friends",
+    "ar": 1.095,
+    "items": [
+     {
+      "k": "count",
+      "to": 25,
+      "on": "२५",
+      "n": 1,
+      "y": 1010,
+      "pre": "AGE ",
+      "size": 120
+     },
+     {
+      "k": "text",
+      "text": "JOB",
+      "on": "जागिर",
+      "n": 1,
+      "y": 1180,
+      "c": "#F3CF7A",
+      "size": 76,
+      "x": 330,
+      "w": 420
+     },
+     {
+      "k": "text",
+      "text": "vs",
+      "on": "जागिर",
+      "n": 1,
+      "y": 1180,
+      "c": "#9AA6BD",
+      "size": 56,
+      "w": 200
+     },
+     {
+      "k": "text",
+      "text": "BUSINESS",
+      "on": "बिजनेस",
+      "n": 1,
+      "y": 1180,
+      "c": "#F3CF7A",
+      "size": 76,
+      "x": 750,
+      "w": 420
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j02",
+   "type": "dk-panel",
+   "narration": "एक जनाले जागिर रोज्यो। महिनाको ४० हजारबाट सुरु गर्‍यो।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/jb_job_first_step",
+    "ar": 1.084,
+    "next": {
+     "img": "scenes/jb_salary_credited",
+     "ar": 0.96,
+     "on": "४०"
+    },
+    "items": [
+     {
+      "k": "chip",
+      "text": "PERSON A  •  JOB",
+      "on": "एक",
+      "y": 1010,
+      "c": "#F3CF7A"
+     },
+     {
+      "k": "count",
+      "to": 40000,
+      "on": "४०",
+      "n": 1,
+      "y": 1150,
+      "pre": "Rs. ",
+      "post": " / महिना",
+      "size": 96,
+      "sfx": "cash"
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j03",
+   "type": "dk-panel",
+   "narration": "हरेक महिना निश्चित तलब आउँथ्यो। खर्च चल्थ्यो, केही बचत पनि हुन्थ्यो।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/jb_money_flow",
+    "ar": 1.12,
+    "items": [
+     {
+      "k": "text",
+      "text": "निश्चित तलब",
+      "on": "निश्चित",
+      "n": 1,
+      "y": 1000,
+      "c": "#2FBF71",
+      "size": 66
+     },
+     {
+      "k": "flow",
+      "on": "खर्च",
+      "y": 1180,
+      "rows": [
+       [
+        "खर्च",
+        30000,
+        "#D2555A",
+        "खर्च"
+       ],
+       [
+        "बचत",
+        7000,
+        "#2FBF71",
+        "बचत"
+       ],
+       [
+        "लगानी",
+        3000,
+        "#F3CF7A",
+        "बचत"
+       ]
+      ]
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j04",
+   "type": "dk-panel",
+   "narration": "अर्को साथीले पाँच लाख रुपैयाँ लगानी गरेर सानो बिजनेस सुरु गर्‍यो।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/jb_business_start",
+    "ar": 1.185,
+    "items": [
+     {
+      "k": "chip",
+      "text": "PERSON B  •  BUSINESS",
+      "on": "अर्को",
+      "y": 1010,
+      "c": "#F3CF7A"
+     },
+     {
+      "k": "count",
+      "to": 500000,
+      "on": "पाँच",
+      "n": 1,
+      "y": 1150,
+      "pre": "Rs. ",
+      "size": 110,
+      "sfx": "coin"
+     },
+     {
+      "k": "text",
+      "text": "लगानी (Capital)",
+      "on": "लगानी",
+      "n": 1,
+      "y": 1260,
+      "c": "#9AA6BD",
+      "size": 46,
+      "caret": false
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j05",
+   "type": "dk-panel",
+   "narration": "पहिलो वर्षमै फरक देखियो। जागिर गर्ने साथीको आम्दानी निश्चित थियो।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/jb_job_building_wealth",
+    "ar": 1.161,
+    "items": [
+     {
+      "k": "text",
+      "text": "YEAR 1",
+      "on": "पहिलो",
+      "n": 1,
+      "y": 1010,
+      "c": "#F3CF7A",
+      "size": 84
+     },
+     {
+      "k": "text",
+      "text": "JOB: आम्दानी निश्चित ✓",
+      "on": "निश्चित",
+      "n": 1,
+      "y": 1150,
+      "c": "#2FBF71",
+      "size": 58
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j06",
+   "type": "dk-panel",
+   "narration": "तर बिजनेस गर्ने साथीको पहिलो छ महिना नाफा नै भएन।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/jb_six_months_no_profit",
+    "ar": 1.153,
+    "items": [
+     {
+      "k": "count",
+      "to": 0,
+      "on": "छ",
+      "n": 1,
+      "y": 1030,
+      "pre": "नाफा: Rs. ",
+      "size": 84,
+      "c": "#D2555A",
+      "fmt": "inr",
+      "sfx": "impact"
+     },
+     {
+      "k": "text",
+      "text": "६ महिना • NO PROFIT",
+      "on": "नाफा",
+      "n": 1,
+      "y": 1160,
+      "c": "#D2555A",
+      "size": 58
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j07",
+   "type": "dk-panel",
+   "narration": "कहिले भाडाको चिन्ता, कहिले कर्मचारीको तलब, कहिले ग्राहक नआउने डर।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/jb_business_expenses",
+    "ar": 1.233,
+    "items": [
+     {
+      "k": "drain",
+      "on": "भाडाको",
+      "y": 1040,
+      "steps": [
+       [
+        "भाडा",
+        "भाडाको"
+       ],
+       [
+        "कर्मचारी तलब",
+        "कर्मचारीको"
+       ],
+       [
+        "ग्राहक कम",
+        "ग्राहक"
+       ]
+      ]
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j08",
+   "type": "dk-panel",
+   "narration": "तीन वर्षपछि जागिर गर्ने साथीको तलब बढेर ६५ हजार पुग्यो।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/jb_year3_salary",
+    "ar": 1.185,
+    "items": [
+     {
+      "k": "text",
+      "text": "AGE 25  →  AGE 28",
+      "on": "तीन",
+      "n": 1,
+      "y": 1010,
+      "c": "#F3CF7A",
+      "size": 66
+     },
+     {
+      "k": "count",
+      "to": 65000,
+      "on": "६५",
+      "n": 1,
+      "y": 1150,
+      "frm": 40000,
+      "pre": "Rs. 40K → Rs. ",
+      "size": 84,
+      "fmt": "inr",
+      "sfx": "ding"
+     },
+     {
+      "k": "text",
+      "text": "JOB: तलब बढ्यो",
+      "on": "तलब",
+      "n": 1,
+      "y": 1260,
+      "c": "#2FBF71",
+      "size": 48,
+      "caret": false
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j09",
+   "type": "dk-panel",
+   "narration": "उता बिजनेस पनि विस्तारै चल्न थाल्यो। कुनै महिना ३० हजार नाफा, कुनै महिना डेढ लाख। तर अर्को महिना कति कमाइ हुन्छ भन्ने निश्चित थिएन।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/jb_business_profit_chart",
+    "ar": 1.265,
+    "items": [
+     {
+      "k": "bars",
+      "on": "कुनै",
+      "y": 1330,
+      "h": 330,
+      "vals": [
+       30000,
+       150000,
+       60000,
+       95000,
+       40000
+      ],
+      "labels": [
+       "महिना १",
+       "महिना २",
+       "महिना ३",
+       "महिना ४",
+       "महिना ५"
+      ],
+      "cues": [
+       [
+        "३०",
+        1
+       ],
+       [
+        "डेढ",
+        1
+       ],
+       [
+        "अर्को",
+        1
+       ],
+       [
+        "कति",
+        1
+       ],
+       [
+        "निश्चित",
+        1
+       ]
+      ]
+     },
+     {
+      "k": "text",
+      "text": "Rs. 30,000 – Rs. 1,50,000",
+      "on": "डेढ",
+      "n": 1,
+      "y": 920,
+      "c": "#F3CF7A",
+      "size": 64
+     },
+     {
+      "k": "text",
+      "text": "अर्को महिना ?",
+      "on": "अर्को",
+      "n": 1,
+      "y": 1450,
+      "c": "#D2555A",
+      "size": 52,
+      "caret": false
+     }
+    ],
+    "imgW": 640,
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j10",
+   "type": "dk-panel",
+   "narration": "अब सात वर्षपछि सोच्नुस्।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/jb_7years_side_by_side",
+    "ar": 0.852,
+    "items": [
+     {
+      "k": "count",
+      "to": 7,
+      "on": "सात",
+      "n": 1,
+      "y": 1060,
+      "post": " YEARS",
+      "size": 130,
+      "sfx": "impact"
+     },
+     {
+      "k": "text",
+      "text": "AGE 32",
+      "on": "वर्षपछि",
+      "n": 1,
+      "y": 1200,
+      "c": "#9AA6BD",
+      "size": 56,
+      "caret": false
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j11",
+   "type": "dk-panel",
+   "narration": "जागिर गर्ने साथीको तलब एक लाखभन्दा माथि पुगिसकेको हुन सक्छ। उसले नियमित बचत र लगानी पनि गरिरहेको हुन सक्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/jb_job_building_wealth",
+    "ar": 1.161,
+    "items": [
+     {
+      "k": "count",
+      "to": 100000,
+      "on": "लाखभन्दा",
+      "n": 1,
+      "y": 1010,
+      "frm": 65000,
+      "pre": "Rs. ",
+      "post": "+",
+      "size": 96,
+      "sfx": "ding"
+     },
+     {
+      "k": "checks",
+      "y": 1120,
+      "items": [
+       [
+        "Stable income",
+        true,
+        "तलब"
+       ],
+       [
+        "नियमित बचत",
+        true,
+        "बचत"
+       ],
+       [
+        "Investment portfolio",
+        true,
+        "लगानी"
+       ]
+      ]
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j12",
+   "type": "dk-panel",
+   "narration": "बिजनेस सफल भयो भने अर्को साथीको कमाइ त्योभन्दा धेरै हुन सक्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/jb_business_success",
+    "ar": 0.872,
+    "items": [
+     {
+      "k": "text",
+      "text": "IF SUCCESSFUL",
+      "on": "सफल",
+      "n": 1,
+      "y": 1010,
+      "c": "#2FBF71",
+      "size": 66
+     },
+     {
+      "k": "text",
+      "text": "Higher potential income ↑",
+      "on": "धेरै",
+      "n": 1,
+      "y": 1120,
+      "c": "#F3CF7A",
+      "size": 56
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j13",
+   "type": "dk-panel",
+   "narration": "तर सफल नभएको भए?",
+   "transition": "fade",
+   "data": {
+    "black": true,
+    "items": [
+     {
+      "k": "text",
+      "text": "तर सफल नभएको भए?",
+      "on": "तर",
+      "n": 1,
+      "y": 900,
+      "c": "#F5F5F5",
+      "size": 84,
+      "cps": 14
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j14",
+   "type": "dk-panel",
+   "narration": "उसले पाँच लाख मात्रै होइन, आफ्नो धेरै वर्षको समय पनि गुमाएको हुन सक्छ।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/jb_business_risk",
+    "ar": 0.815,
+    "items": [
+     {
+      "k": "count",
+      "to": 500000,
+      "on": "पाँच",
+      "n": 1,
+      "y": 1010,
+      "pre": "− Rs. ",
+      "size": 92,
+      "c": "#D2555A",
+      "sfx": "impact"
+     },
+     {
+      "k": "text",
+      "text": "+ धेरै वर्षको समय",
+      "on": "समय",
+      "n": 1,
+      "y": 1130,
+      "c": "#D2555A",
+      "size": 60
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j15",
+   "type": "dk-panel",
+   "narration": "त्यसैले प्रश्न “Job राम्रो कि Business?” होइन।",
+   "transition": "whip",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "JOB vs BUSINESS",
+      "on": "प्रश्न",
+      "n": 1,
+      "y": 760,
+      "c": "#F5F5F5",
+      "size": 92
+     },
+     {
+      "k": "text",
+      "text": "WHICH IS BETTER?",
+      "on": "प्रश्न",
+      "n": 1,
+      "y": 880,
+      "c": "#F5F5F5",
+      "size": 80,
+      "delay": 12
+     },
+     {
+      "k": "strike",
+      "on": "होइन",
+      "y": 820,
+      "w": 820
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j16",
+   "type": "dk-panel",
+   "narration": "सही प्रश्न हो— तपाईं कति risk लिन सक्नुहुन्छ, र कति uncertainty सहन सक्नुहुन्छ?",
+   "transition": "fade",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "सही प्रश्न",
+      "on": "सही",
+      "n": 1,
+      "y": 520,
+      "c": "#9AA6BD",
+      "size": 56,
+      "caret": false
+     },
+     {
+      "k": "text",
+      "text": "HOW MUCH RISK",
+      "on": "risk",
+      "n": 1,
+      "y": 680,
+      "c": "#F3CF7A",
+      "size": 92
+     },
+     {
+      "k": "text",
+      "text": "CAN YOU AFFORD",
+      "on": "risk",
+      "n": 1,
+      "y": 790,
+      "c": "#F3CF7A",
+      "size": 80,
+      "delay": 10
+     },
+     {
+      "k": "text",
+      "text": "TO TAKE?",
+      "on": "risk",
+      "n": 1,
+      "y": 890,
+      "c": "#F3CF7A",
+      "size": 80,
+      "delay": 20
+     },
+     {
+      "k": "text",
+      "text": "+ कति uncertainty सहन सक्नुहुन्छ?",
+      "on": "uncertainty",
+      "n": 1,
+      "y": 1060,
+      "c": "#F5F5F5",
+      "size": 50
+     },
+     {
+      "k": "gauges",
+      "on": "risk",
+      "y": 1290
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j17",
+   "type": "dk-panel",
+   "narration": "जागिरमा stability बढी हुन्छ, तर income growth सीमित हुन सक्छ। बिजनेसमा earning potential ठूलो हुन्छ, तर risk पनि त्यत्तिकै ठूलो हुन्छ।",
+   "transition": "slide",
+   "data": {
+    "items": [
+     {
+      "k": "split",
+      "y": 330,
+      "cols": [
+       [
+        "JOB",
+        "जागिरमा",
+        [
+         [
+          "Predictable income",
+          true,
+          "stability"
+         ],
+         [
+          "Lower financial risk",
+          true,
+          "stability"
+         ],
+         [
+          "Easier planning",
+          true,
+          "बढी"
+         ],
+         [
+          "Income upside may be limited",
+          false,
+          "सीमित"
+         ]
+        ]
+       ],
+       [
+        "BUSINESS",
+        "बिजनेसमा",
+        [
+         [
+          "Higher earning potential",
+          true,
+          "earning"
+         ],
+         [
+          "Ownership & scalability",
+          true,
+          "potential"
+         ],
+         [
+          "Uncertain income",
+          false,
+          "risk"
+         ],
+         [
+          "Capital at risk",
+          false,
+          "त्यत्तिकै"
+         ],
+         [
+          "Higher financial pressure",
+          false,
+          "ठूलो",
+          2
+         ]
+        ]
+       ]
+      ]
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j18",
+   "type": "dk-panel",
+   "narration": "अन्त्यमा, financial success तपाईंले जागिर गर्नुभयो कि बिजनेस भन्ने कुराले मात्र तय गर्दैन।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/jb_which_path",
+    "ar": 0.818,
+    "items": [
+     {
+      "k": "text",
+      "text": "JOB OR BUSINESS?",
+      "on": "अन्त्यमा",
+      "n": 1,
+      "y": 1010,
+      "c": "#F3CF7A",
+      "size": 84
+     },
+     {
+      "k": "text",
+      "text": "मात्र होइन...",
+      "on": "मात्र",
+      "n": 1,
+      "y": 1130,
+      "c": "#9AA6BD",
+      "size": 54,
+      "caret": false
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j19",
+   "type": "dk-panel",
+   "narration": "तपाईंले कमाएको पैसा कसरी बचाउनुभयो, लगानी गर्नुभयो र बढाउनुभयो— त्यसले तय गर्छ।",
+   "transition": "slide",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "FINANCIAL SUCCESS =",
+      "on": "तपाईंले",
+      "n": 1,
+      "y": 420,
+      "c": "#9AA6BD",
+      "size": 56
+     },
+     {
+      "k": "steps",
+      "y": 700,
+      "steps": [
+       [
+        "बचत",
+        "बचाउनुभयो",
+        "SAVE"
+       ],
+       [
+        "लगानी",
+        "लगानी",
+        "INVEST"
+       ],
+       [
+        "वृद्धि",
+        "बढाउनुभयो",
+        "GROW"
+       ]
+      ]
+     },
+     {
+      "k": "text",
+      "text": "Choose based on your risk capacity,",
+      "on": "तय",
+      "n": 1,
+      "y": 1220,
+      "c": "#F5F5F5",
+      "size": 46,
+      "caret": false
+     },
+     {
+      "k": "text",
+      "text": "not social pressure.",
+      "on": "तय",
+      "n": 1,
+      "y": 1290,
+      "c": "#F3CF7A",
+      "size": 46,
+      "caret": false,
+      "delay": 10
+     }
+    ],
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "j20",
+   "type": "dk-panel",
+   "narration": "Growth Grantha — निर्णय भावनाले होइन, हिसाबले बुझौं।",
+   "transition": "fade",
+   "data": {
+    "subtitles": false,
+    "items": [
+     {
+      "k": "logo",
+      "on": "Growth",
+      "y": 650
+     },
+     {
+      "k": "text",
+      "text": "GROWTH GRANTHA",
+      "on": "Growth",
+      "n": 1,
+      "y": 960,
+      "c": "#F3CF7A",
+      "size": 84,
+      "cps": 22
+     },
+     {
+      "k": "text",
+      "text": "निर्णय भावनाले होइन,",
+      "on": "निर्णय",
+      "n": 1,
+      "y": 1090,
+      "c": "#F5F5F5",
+      "size": 60,
+      "caret": false
+     },
+     {
+      "k": "text",
+      "text": "हिसाबले बुझौं।",
+      "on": "हिसाबले",
+      "n": 1,
+      "y": 1180,
+      "c": "#F3CF7A",
+      "size": 68,
+      "caret": false
+     }
+    ],
+    "hideWatermark": true
+   }
+  }
+ ]
+}

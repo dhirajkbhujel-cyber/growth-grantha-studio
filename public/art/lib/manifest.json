@@ -2594,5 +2594,65 @@
  "scenes/gm_brand_icons": [
   536,
   280
+ ],
+ "scenes/jb_age25_friends": [
+  602,
+  550
+ ],
+ "scenes/jb_job_first_step": [
+  596,
+  550
+ ],
+ "scenes/jb_salary_credited": [
+  528,
+  550
+ ],
+ "scenes/jb_money_flow": [
+  616,
+  550
+ ],
+ "scenes/jb_business_start": [
+  652,
+  550
+ ],
+ "scenes/jb_business_expenses": [
+  614,
+  498
+ ],
+ "scenes/jb_six_months_no_profit": [
+  574,
+  498
+ ],
+ "scenes/jb_year3_salary": [
+  590,
+  498
+ ],
+ "scenes/jb_business_profit_chart": [
+  630,
+  498
+ ],
+ "scenes/jb_job_building_wealth": [
+  578,
+  498
+ ],
+ "scenes/jb_business_success": [
+  614,
+  704
+ ],
+ "scenes/jb_business_risk": [
+  574,
+  704
+ ],
+ "scenes/jb_7years_side_by_side": [
+  600,
+  704
+ ],
+ "scenes/jb_real_comparison": [
+  618,
+  704
+ ],
+ "scenes/jb_which_path": [
+  576,
+  704
  ]
 }

@@ -343,3 +343,9 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
 - `scenes/gm_*` (50): storyboard panels and asset crops from the user's sheets (rect mode), e.g.
   `gm_rich_suit_thinking`, `gm_saver_green`, `gm_entrepreneur_customers`; full list in `GM_STORY` / `GM_ASSETS`
   in `scripts/build_asset_library.py`. Used in `projects/six-mindsets`.
+
+## Job vs Business (`jb_story.png`)
+- `scenes/jb_*` (15): storyboard panels without their header strips (age25_friends, job_first_step, salary_credited,
+  money_flow, business_start, business_expenses, six_months_no_profit, year3_salary, business_profit_chart,
+  job_building_wealth, business_success, business_risk, 7years_side_by_side, real_comparison, which_path).
+  Used in `projects/job-vs-business` with the generic dark scene type `dk-panel` (`src/scenes/film/DarkPanel.tsx`).
