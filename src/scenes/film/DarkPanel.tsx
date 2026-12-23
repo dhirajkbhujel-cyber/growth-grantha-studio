@@ -4,6 +4,7 @@ import {useAt} from '../../components/story/kit';
 import {useScene} from '../../lib/context';
 import {Sfx, type SfxName} from '../../components/ui';
 import {k, rp} from '../../components/film/kit';
+import {EndCard} from '../../components/EndCard';
 import {At, Count, DarkStage, dev, DK, inr, SANS, Typed, usePop} from '../../components/film/Money';
 
 /**
@@ -100,7 +101,7 @@ export const DkPanel: React.FC = () => {
         return (
           <div key={idx} style={{position: 'absolute', left: 190, top: it.y, display: 'flex', flexDirection: 'column', gap: 22}}>
             {(it.items as [string, boolean, string, number?][]).map(([tx, ok, on, n], i) => (
-              <Row key={i} text={tx} ok={ok} p={pop(at(on, n ?? 1) + i * 2)} size={50} />
+              <Row key={i} text={tx} ok={ok} p={pop(at(on, n ?? 1) + i * 6)} size={50} />
             ))}
           </div>
         );
@@ -273,6 +274,49 @@ export const DkPanel: React.FC = () => {
             {it.text}
           </div>
         );
+      case 'donut': {
+        const p = rp(f, t, t + 28, Easing.out(Easing.cubic));
+        const r = 120;
+        const C = 2 * Math.PI * r;
+        const a = (it.pct ?? 80) / 100;
+        return p > 0 ? (
+          <React.Fragment key={idx}>
+            <svg style={{position: 'absolute', left: (it.x ?? 330) - 160, top: it.y - 160}} width={320} height={320} viewBox="0 0 320 320">
+              <circle cx="160" cy="160" r={r} stroke={DK.red} strokeWidth="44" fill="none" opacity={0.85 * p} />
+              <circle cx="160" cy="160" r={r} stroke={DK.green} strokeWidth="44" fill="none" strokeDasharray={`${C * a * p} ${C}`} transform="rotate(-90 160 160)" strokeLinecap="butt" />
+              <text x="160" y="172" textAnchor="middle" fontFamily={SANS} fontWeight="800" fontSize="64" fill={DK.white}>
+                {Math.round((it.pct ?? 80) * p)}%
+              </text>
+              <text x="160" y="214" textAnchor="middle" fontFamily={SANS} fontWeight="700" fontSize="30" fill={DK.dim}>
+                SSF
+              </text>
+            </svg>
+            <div style={{position: 'absolute', left: (it.x ?? 330) + 190, top: it.y - 100, fontFamily: SANS, fontWeight: 800, lineHeight: 1.3, opacity: p}}>
+              <div style={{fontSize: 64, color: DK.green}}>{it.pct ?? 80}% SSF</div>
+              <div style={{fontSize: 64, color: DK.red, opacity: rp(f, cue({on: it.on2 ?? it.on, n: it.n2 ?? 1}), cue({on: it.on2 ?? it.on, n: it.n2 ?? 1}) + 10)}}>{100 - (it.pct ?? 80)}% {it.you ?? 'You'}</div>
+            </div>
+            <Sfx name="pop" at={t} volume={0.18} />
+          </React.Fragment>
+        ) : null;
+      }
+      case 'numlist':
+        return (
+          <div key={idx} style={{position: 'absolute', left: 120, top: it.y, display: 'flex', flexDirection: 'column', gap: 24}}>
+            {(it.items as [number, string, string, number?][]).map(([num, tx, on, n], i) => {
+              const ti = at(on, n ?? 1);
+              const p = pop(ti);
+              return p > 0 ? (
+                <div key={i} style={{display: 'flex', alignItems: 'center', gap: 22, opacity: p, transform: `translateX(${(1 - p) * -50}px)`}}>
+                  <div style={{width: 74, height: 74, borderRadius: 37, background: num === 7 ? DK.green : DK.gold, color: '#0C1220', fontFamily: SANS, fontWeight: 800, fontSize: 44, display: 'flex', alignItems: 'center', justifyContent: 'center', flex: 'none'}}>{num}</div>
+                  <div style={{fontFamily: SANS, fontWeight: 800, fontSize: 52, color: DK.white}}>{tx}</div>
+                  <Sfx name="tick" at={ti} volume={0.18} />
+                </div>
+              ) : null;
+            })}
+          </div>
+        );
+      case 'endcard':
+        return <EndCard key={idx} p={rp(f, D - (it.last ?? 75), D - (it.last ?? 75) + 15)} />;
       default:
         return null;
     }
@@ -281,10 +325,10 @@ export const DkPanel: React.FC = () => {
   return (
     <AbsoluteFill>
       {d.black ? <AbsoluteFill style={{background: '#000'}} /> : <DarkStage glow={[540, 560]} warm={0.16} seed={scene.id} specks={14} />}
-      {d.img && <PicCard img={d.img} ar={d.ar} w={d.imgW ?? 860} maxH={d.imgH ?? 760} o={1 - sw} s={0.96 + 0.04 * pop(0)} />}
-      {d.next && sw > 0 && <PicCard img={d.next.img} ar={d.next.ar} w={d.imgW ?? 860} maxH={d.imgH ?? 760} o={sw} s={0.94 + 0.06 * sw} />}
+      {d.img && <PicCard img={d.img} ar={d.ar} w={d.imgW ?? 860} maxH={d.imgH ?? 760} y={d.imgY ?? 170} o={1 - sw} s={0.96 + 0.04 * pop(0)} />}
+      {d.next && sw > 0 && <PicCard img={d.next.img} ar={d.next.ar} w={d.imgW ?? 860} maxH={d.imgH ?? 760} y={d.imgY ?? 170} o={sw} s={0.94 + 0.06 * sw} />}
       {items.map(render)}
-      {d.footnote && <div style={{position: 'absolute', left: 70, width: 940, top: 1450, textAlign: 'center', fontFamily: SANS, fontWeight: 500, fontSize: 30, color: DK.dim}}>{d.footnote}</div>}
+      {d.footnote && <div style={{position: 'absolute', left: 70, width: 940, top: d.footY ?? 1450, textAlign: 'center', fontFamily: SANS, fontWeight: 500, fontSize: 30, color: DK.dim}}>{d.footnote}</div>}
       {D < 0 && null}
     </AbsoluteFill>
   );

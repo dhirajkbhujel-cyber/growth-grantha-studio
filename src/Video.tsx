@@ -143,9 +143,9 @@ export const GrowthGranthaVideo: React.FC<VideoProps> = ({timeline}) => {
         ))}
         {/* whoosh on each scene cut */}
         {tl.scenes.slice(1).map((s) =>
-          s.transition !== 'none' && tl.theme !== 'brand' && (tl.theme !== 'cinema' || s.transition.startsWith('whip')) ? (
+          s.transition !== 'none' && tl.theme !== 'brand' && (tl.theme !== 'cinema' || s.transition.startsWith('whip') || (tl.sfx as {allTransitions?: boolean} | undefined)?.allTransitions) ? (
             <Sequence key={`w-${s.id}`} from={Math.max(0, s.from - 4)} layout="none">
-              <Sfx name="whoosh" at={0} volume={0.2} />
+              <Sfx name={s.transition.startsWith('whip') ? 'whoosh' : 'swoosh'} at={0} volume={0.2} />
             </Sequence>
           ) : null,
         )}

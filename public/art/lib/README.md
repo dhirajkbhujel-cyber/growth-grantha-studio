@@ -349,3 +349,9 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   money_flow, business_start, business_expenses, six_months_no_profit, year3_salary, business_profit_chart,
   job_building_wealth, business_success, business_risk, 7years_side_by_side, real_comparison, which_path).
   Used in `projects/job-vs-business` with the generic dark scene type `dk-panel` (`src/scenes/film/DarkPanel.tsx`).
+
+## SSF Medical Claim (`ssf_sheet.png`)
+- `scenes/ssf_*` (24): reusable employee poses (standing, question, sick, fist, laptop), doctor, hospital, patient in bed,
+  and the info panels (salary_contribution, hook_title, eligibility, opd_ipd, opd_benefit, ipd_benefit, example, 60months,
+  critical, documents, network_hospital, direct_settlement, portal, claim_steps, attention, key_message).
+  Used in `projects/ssf-medical-claim` (`dk-panel`).

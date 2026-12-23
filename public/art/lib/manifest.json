@@ -2654,5 +2654,101 @@
  "scenes/jb_which_path": [
   576,
   704
+ ],
+ "scenes/ssf_emp_standing": [
+  262,
+  296
+ ],
+ "scenes/ssf_emp_question": [
+  254,
+  296
+ ],
+ "scenes/ssf_emp_sick": [
+  284,
+  296
+ ],
+ "scenes/ssf_emp_fist": [
+  282,
+  296
+ ],
+ "scenes/ssf_emp_laptop": [
+  370,
+  296
+ ],
+ "scenes/ssf_doctor": [
+  284,
+  296
+ ],
+ "scenes/ssf_hospital": [
+  776,
+  308
+ ],
+ "scenes/ssf_patient_bed": [
+  480,
+  368
+ ],
+ "scenes/ssf_salary_contribution": [
+  848,
+  360
+ ],
+ "scenes/ssf_hook_title": [
+  718,
+  372
+ ],
+ "scenes/ssf_eligibility": [
+  760,
+  384
+ ],
+ "scenes/ssf_opd_ipd": [
+  668,
+  392
+ ],
+ "scenes/ssf_opd_benefit": [
+  1008,
+  296
+ ],
+ "scenes/ssf_ipd_benefit": [
+  1060,
+  296
+ ],
+ "scenes/ssf_example": [
+  932,
+  304
+ ],
+ "scenes/ssf_60months": [
+  1116,
+  304
+ ],
+ "scenes/ssf_critical": [
+  672,
+  304
+ ],
+ "scenes/ssf_documents": [
+  1240,
+  308
+ ],
+ "scenes/ssf_network_hospital": [
+  500,
+  296
+ ],
+ "scenes/ssf_direct_settlement": [
+  588,
+  296
+ ],
+ "scenes/ssf_portal": [
+  400,
+  304
+ ],
+ "scenes/ssf_claim_steps": [
+  1536,
+  292
+ ],
+ "scenes/ssf_attention": [
+  674,
+  320
+ ],
+ "scenes/ssf_key_message": [
+  1112,
+  320
  ]
 }

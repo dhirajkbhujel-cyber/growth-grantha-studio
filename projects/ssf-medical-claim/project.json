@@ -1,0 +1,1259 @@
+{
+ "fps": 30,
+ "theme": "cinema",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.0,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/ssf-medical-claim/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1.0,
+  "transition": 0.7,
+  "allTransitions": true
+ },
+ "brand": {
+  "logo": null,
+  "handle": "@growthgrantha"
+ },
+ "slug": "ssf-medical-claim",
+ "topic": "SSFMedicalClaim",
+ "title": "SSF बाट Medical Claim कसरी लिने?",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "dk-panel",
+   "narration": "तपाईंको salary बाट हरेक महिना Social Security Fund अर्थात् SSF मा पैसा जम्मा भइरहेको छ।",
+   "transition": "none",
+   "data": {
+    "img": "scenes/ssf_salary_contribution",
+    "ar": 2.356,
+    "items": [
+     {
+      "k": "text",
+      "text": "हरेक महिना",
+      "on": "हरेक",
+      "n": 1,
+      "y": 930,
+      "c": "#F5F5F5",
+      "size": 70
+     },
+     {
+      "k": "text",
+      "text": "SSF Contribution",
+      "on": "SSF",
+      "n": 1,
+      "y": 1040,
+      "c": "#F3CF7A",
+      "size": 96,
+      "sfx": "pop"
+     },
+     {
+      "k": "text",
+      "text": "Social Security Fund",
+      "on": "Social",
+      "n": 1,
+      "y": 1170,
+      "c": "#9AA6BD",
+      "size": 50
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s02",
+   "type": "dk-panel",
+   "narration": "तर एउटा महत्वपूर्ण प्रश्न— बिरामी हुँदा SSF बाट medical खर्च कसरी claim गर्ने, तपाईंलाई थाहा छ?",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/ssf_emp_sick",
+    "ar": 0.959,
+    "next": {
+     "img": "scenes/ssf_hook_title",
+     "ar": 1.93,
+     "on": "बिरामी",
+     "n": 1
+    },
+    "imgW": 620,
+    "imgH": 560,
+    "items": [
+     {
+      "k": "text",
+      "text": "एउटा महत्वपूर्ण प्रश्न...",
+      "on": "तर",
+      "n": 1,
+      "y": 990,
+      "c": "#9AA6BD",
+      "size": 56
+     },
+     {
+      "k": "text",
+      "text": "बिरामी हुँदा?",
+      "on": "बिरामी",
+      "n": 1,
+      "y": 1110,
+      "c": "#D2555A",
+      "size": 80
+     },
+     {
+      "k": "text",
+      "text": "SSF बाट Medical Claim",
+      "on": "claim",
+      "n": 1,
+      "y": 1240,
+      "c": "#F3CF7A",
+      "size": 76,
+      "cps": 50
+     },
+     {
+      "k": "text",
+      "text": "कसरी लिने?",
+      "on": "claim",
+      "n": 1,
+      "y": 1350,
+      "c": "#F3CF7A",
+      "size": 86,
+      "delay": 14,
+      "cps": 50
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s03",
+   "type": "dk-panel",
+   "narration": "धेरै contributor लाई आफूले पाउने सुविधा नै थाहा हुँदैन।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/ssf_emp_question",
+    "ar": 0.858,
+    "imgW": 520,
+    "imgH": 560,
+    "items": [
+     {
+      "k": "text",
+      "text": "Contribution गरिन्छ...",
+      "on": "धेरै",
+      "n": 1,
+      "y": 1010,
+      "c": "#F5F5F5",
+      "size": 66
+     },
+     {
+      "k": "text",
+      "text": "तर Benefit थाहा छ?",
+      "on": "सुविधा",
+      "n": 1,
+      "y": 1140,
+      "c": "#F3CF7A",
+      "size": 76
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s04",
+   "type": "dk-panel",
+   "narration": "सबैभन्दा पहिले eligibility बुझौं। सामान्य health treatment benefit लिनका लागि, उपचार हुनुभन्दा अगाडि कम्तीमा तीन महिनाको नियमित contribution SSF मा जम्मा भएको हुनुपर्छ।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/ssf_eligibility",
+    "ar": 1.979,
+    "items": [
+     {
+      "k": "text",
+      "text": "पहिले ELIGIBILITY",
+      "on": "eligibility",
+      "n": 1,
+      "y": 910,
+      "c": "#F3CF7A",
+      "size": 76,
+      "sfx": "ding"
+     },
+     {
+      "k": "count",
+      "to": 3,
+      "on": "तीन",
+      "n": 1,
+      "y": 1120,
+      "post": " MONTHS",
+      "size": 150,
+      "sfx": "pop"
+     },
+     {
+      "k": "text",
+      "text": "Minimum Regular Contribution",
+      "on": "नियमित",
+      "n": 1,
+      "y": 1260,
+      "c": "#F5F5F5",
+      "size": 54
+     },
+     {
+      "k": "text",
+      "text": "Treatment अघि",
+      "on": "उपचार",
+      "n": 1,
+      "y": 1360,
+      "c": "#2FBF71",
+      "size": 56
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s05",
+   "type": "dk-panel",
+   "narration": "अब कति सुविधा पाइन्छ?",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/ssf_opd_ipd",
+    "ar": 1.704,
+    "items": [
+     {
+      "k": "text",
+      "text": "कति Medical Benefit?",
+      "on": "कति",
+      "n": 1,
+      "y": 1090,
+      "c": "#F3CF7A",
+      "size": 80
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s06",
+   "type": "dk-panel",
+   "narration": "अस्पतालमा भर्ना नभई उपचार गराउँदा, अर्थात् OPD treatment मा, एक आर्थिक वर्षमा अधिकतम २५ हजार रुपैयाँसम्मको eligible treatment cost मा SSF ले ८० प्रतिशतसम्म बेहोर्ने व्यवस्था छ। बाँकी २० प्रतिशत contributor ले आफैं व्यहोर्नुपर्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/ssf_doctor",
+    "ar": 0.959,
+    "next": {
+     "img": "scenes/ssf_opd_benefit",
+     "ar": 3.405,
+     "on": "OPD",
+     "n": 1
+    },
+    "imgW": 860,
+    "imgH": 420,
+    "items": [
+     {
+      "k": "text",
+      "text": "OPD  (भर्ना नभई उपचार)",
+      "on": "OPD",
+      "n": 1,
+      "y": 870,
+      "c": "#F3CF7A",
+      "size": 64
+     },
+     {
+      "k": "text",
+      "text": "Annual Limit",
+      "on": "आर्थिक",
+      "n": 1,
+      "y": 980,
+      "c": "#9AA6BD",
+      "size": 48
+     },
+     {
+      "k": "count",
+      "to": 25000,
+      "on": "२५",
+      "n": 1,
+      "y": 1080,
+      "pre": "Rs. ",
+      "size": 110,
+      "sfx": "pop"
+     },
+     {
+      "k": "donut",
+      "on": "८०",
+      "on2": "२०",
+      "y": 1370,
+      "pct": 80,
+      "you": "You"
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s07",
+   "type": "dk-panel",
+   "narration": "अब अस्पतालमै भर्ना हुनुपर्‍यो भने— IPD treatment मा एक आर्थिक वर्षमा अधिकतम एक लाख रुपैयाँसम्मको eligible treatment cost मा पनि सामान्यतया ८० प्रतिशत SSF र २० प्रतिशत contributor को हिस्सा हुन्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/ssf_patient_bed",
+    "ar": 1.304,
+    "next": {
+     "img": "scenes/ssf_ipd_benefit",
+     "ar": 3.581,
+     "on": "IPD",
+     "n": 1
+    },
+    "imgW": 860,
+    "imgH": 420,
+    "items": [
+     {
+      "k": "text",
+      "text": "Hospital Admission?",
+      "on": "अस्पतालमै",
+      "n": 1,
+      "y": 870,
+      "c": "#F5F5F5",
+      "size": 60
+     },
+     {
+      "k": "text",
+      "text": "IPD",
+      "on": "IPD",
+      "n": 1,
+      "y": 970,
+      "c": "#F3CF7A",
+      "size": 90
+     },
+     {
+      "k": "count",
+      "to": 100000,
+      "on": "लाख",
+      "n": 1,
+      "y": 1100,
+      "pre": "Rs. ",
+      "size": 110,
+      "sfx": "pop"
+     },
+     {
+      "k": "text",
+      "text": "Annual Limit",
+      "on": "लाख",
+      "n": 1,
+      "y": 1190,
+      "c": "#9AA6BD",
+      "size": 46
+     },
+     {
+      "k": "donut",
+      "on": "८०",
+      "on2": "२०",
+      "y": 1420,
+      "pct": 80,
+      "you": "Contributor"
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s08",
+   "type": "dk-panel",
+   "narration": "उदाहरणका लागि— तपाईंको eligible OPD bill १० हजार रुपैयाँ आयो भने, applicable limit भित्र हुँदा करिब ८ हजार रुपैयाँ SSF बाट र २ हजार रुपैयाँ तपाईंले व्यहोर्नुपर्ने हुन सक्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/ssf_example",
+    "ar": 3.066,
+    "items": [
+     {
+      "k": "text",
+      "text": "EXAMPLE",
+      "on": "उदाहरणका",
+      "n": 1,
+      "y": 890,
+      "c": "#F3CF7A",
+      "size": 70
+     },
+     {
+      "k": "count",
+      "to": 10000,
+      "on": "१०",
+      "n": 1,
+      "y": 1010,
+      "pre": "OPD Bill = Rs. ",
+      "size": 84,
+      "c": "#F5F5F5",
+      "sfx": "cash"
+     },
+     {
+      "k": "count",
+      "to": 8000,
+      "on": "८",
+      "n": 1,
+      "y": 1170,
+      "pre": "SSF ≈ Rs. ",
+      "size": 96,
+      "c": "#2FBF71",
+      "sfx": "ding"
+     },
+     {
+      "k": "count",
+      "to": 2000,
+      "on": "२",
+      "n": 1,
+      "y": 1300,
+      "pre": "You ≈ Rs. ",
+      "size": 96,
+      "c": "#D2555A",
+      "sfx": "pop"
+     },
+     {
+      "k": "text",
+      "text": "(Limit भित्र भएमा)",
+      "on": "applicable",
+      "n": 1,
+      "y": 1410,
+      "c": "#9AA6BD",
+      "size": 44
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s09",
+   "type": "dk-panel",
+   "narration": "तर सुविधा यतिमै सीमित छैन। यदि तपाईंले ६० महिनासम्म नियमित contribution गर्नुभएको छ र ठूलो उपचार आवश्यक पर्‍यो भने—",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/ssf_60months",
+    "ar": 3.671,
+    "items": [
+     {
+      "k": "text",
+      "text": "तर यति मात्रै होइन...",
+      "on": "तर",
+      "n": 1,
+      "y": 890,
+      "c": "#F5F5F5",
+      "size": 64
+     },
+     {
+      "k": "count",
+      "to": 60,
+      "on": "६०",
+      "n": 1,
+      "y": 1100,
+      "post": " MONTHS",
+      "size": 140,
+      "dur": 34,
+      "sfx": "pop"
+     },
+     {
+      "k": "text",
+      "text": "Regular Contribution",
+      "on": "नियमित",
+      "n": 1,
+      "y": 1240,
+      "c": "#F3CF7A",
+      "size": 60
+     },
+     {
+      "k": "text",
+      "text": "+ ठूलो उपचार",
+      "on": "ठूलो",
+      "n": 1,
+      "y": 1350,
+      "c": "#9AA6BD",
+      "size": 54
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s10",
+   "type": "dk-panel",
+   "narration": "एक लाख रुपैयाँभन्दा माथि दश लाख रुपैयाँसम्मको treatment cost मा ५० प्रतिशतसम्म कोषबाट सुविधा उपलब्ध हुन सक्ने व्यवस्था छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/ssf_60months",
+    "ar": 3.671,
+    "items": [
+     {
+      "k": "text",
+      "text": "Rs. 1 Lakh  →",
+      "on": "एक",
+      "n": 1,
+      "y": 910,
+      "c": "#F5F5F5",
+      "size": 70
+     },
+     {
+      "k": "text",
+      "text": "Rs. 10 LAKH",
+      "on": "दश",
+      "n": 1,
+      "y": 1030,
+      "c": "#F3CF7A",
+      "size": 120,
+      "sfx": "impact"
+     },
+     {
+      "k": "text",
+      "text": "Treatment Cost",
+      "on": "treatment",
+      "n": 1,
+      "y": 1150,
+      "c": "#9AA6BD",
+      "size": 48
+     },
+     {
+      "k": "count",
+      "to": 50,
+      "on": "५०",
+      "n": 1,
+      "y": 1310,
+      "pre": "Up to ",
+      "post": "% Support",
+      "size": 100,
+      "c": "#2FBF71",
+      "sfx": "ding"
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s11",
+   "type": "dk-panel",
+   "narration": "नेपाल सरकारले घोषणा गरेका केही घातक रोगको उपचारमा पनि निश्चित eligibility पूरा गरेपछि दश लाख रुपैयाँसम्मको सुविधा रहेको छ। यस्तो सुविधा लिन आवश्यक contribution period र अन्य condition पनि लागू हुन्छन्।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/ssf_critical",
+    "ar": 2.211,
+    "imgW": 720,
+    "imgH": 460,
+    "items": [
+     {
+      "k": "text",
+      "text": "Critical Disease Benefit",
+      "on": "घातक",
+      "n": 1,
+      "y": 890,
+      "c": "#F5F5F5",
+      "size": 64
+     },
+     {
+      "k": "text",
+      "text": "Up to Rs. 10 LAKH",
+      "on": "दश",
+      "n": 1,
+      "y": 1010,
+      "c": "#F3CF7A",
+      "size": 96,
+      "sfx": "pop"
+     },
+     {
+      "k": "text",
+      "text": "Conditions Apply",
+      "on": "यस्तो",
+      "n": 1,
+      "y": 1150,
+      "c": "#D2555A",
+      "size": 56
+     },
+     {
+      "k": "checks",
+      "y": 1220,
+      "items": [
+       [
+        "Contribution Period",
+        true,
+        "period"
+       ],
+       [
+        "Eligibility",
+        true,
+        "period"
+       ],
+       [
+        "Other Conditions",
+        true,
+        "period"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s12",
+   "type": "dk-panel",
+   "narration": "अब claim कसरी गर्ने? सबैभन्दा सजिलो तरीका— SSF सँग सम्झौता भएको hospital मा उपचार गराउनु।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/ssf_hospital",
+    "ar": 2.519,
+    "next": {
+     "img": "scenes/ssf_network_hospital",
+     "ar": 1.689,
+     "on": "SSF",
+     "n": 1
+    },
+    "imgW": 860,
+    "imgH": 480,
+    "items": [
+     {
+      "k": "text",
+      "text": "HOW TO CLAIM?",
+      "on": "claim",
+      "n": 1,
+      "y": 930,
+      "c": "#F3CF7A",
+      "size": 96,
+      "sfx": "pop"
+     },
+     {
+      "k": "text",
+      "text": "सबैभन्दा सजिलो:",
+      "on": "सबैभन्दा",
+      "n": 1,
+      "y": 1090,
+      "c": "#9AA6BD",
+      "size": 54
+     },
+     {
+      "k": "checks",
+      "y": 1170,
+      "items": [
+       [
+        "SSF Network Hospital",
+        true,
+        "सम्झौता"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s13",
+   "type": "dk-panel",
+   "narration": "Eligible treatment भएमा SSF को हिस्सा hospital बाट direct settlement हुन सक्छ। त्यसैले treatment अघि सम्भव भएसम्म hospital SSF network मा छ कि छैन verify गर्नुहोस्।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/ssf_direct_settlement",
+    "ar": 1.986,
+    "imgW": 760,
+    "imgH": 460,
+    "items": [
+     {
+      "k": "text",
+      "text": "DIRECT SETTLEMENT",
+      "on": "direct",
+      "n": 1,
+      "y": 910,
+      "c": "#F3CF7A",
+      "size": 80,
+      "sfx": "ding"
+     },
+     {
+      "k": "text",
+      "text": "(Cashless)",
+      "on": "settlement",
+      "n": 1,
+      "y": 1010,
+      "c": "#F5F5F5",
+      "size": 54
+     },
+     {
+      "k": "text",
+      "text": "पहिले Hospital Verify गर्नुहोस्",
+      "on": "त्यसैले",
+      "n": 1,
+      "y": 1190,
+      "c": "#2FBF71",
+      "size": 58
+     },
+     {
+      "k": "checks",
+      "y": 1280,
+      "items": [
+       [
+        "SSF network मा छ?",
+        true,
+        "network"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s14",
+   "type": "dk-panel",
+   "narration": "अब सबैभन्दा महत्वपूर्ण कुरा— Documents। Treatment गर्दा original bill सुरक्षित राख्नुहोस्।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/ssf_documents",
+    "ar": 4.026,
+    "items": [
+     {
+      "k": "text",
+      "text": "DOCUMENTS!",
+      "on": "Documents",
+      "n": 1,
+      "y": 870,
+      "c": "#F3CF7A",
+      "size": 120,
+      "sfx": "impact"
+     },
+     {
+      "k": "checks",
+      "y": 1030,
+      "items": [
+       [
+        "Original Bill",
+        true,
+        "original"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s15",
+   "type": "dk-panel",
+   "narration": "OPD वा emergency ticket, doctor's prescription, medical report, test report तथा treatment सम्बन्धी supporting documents सुरक्षित राख्नुहोस्।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/ssf_documents",
+    "ar": 4.026,
+    "items": [
+     {
+      "k": "checks",
+      "y": 850,
+      "items": [
+       [
+        "OPD / Emergency Ticket",
+        true,
+        "OPD"
+       ],
+       [
+        "Doctor's Prescription",
+        true,
+        "doctor"
+       ],
+       [
+        "Medical Report",
+        true,
+        "medical"
+       ],
+       [
+        "Test Report",
+        true,
+        "test"
+       ],
+       [
+        "Supporting Documents",
+        true,
+        "supporting"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s16",
+   "type": "dk-panel",
+   "narration": "Hospital मा admit भएको हो भने discharge summary पनि आवश्यक पर्न सक्छ। Claim को nature अनुसार employer recommendation, SSF card वा अन्य supporting documents पनि मागिन सक्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/ssf_patient_bed",
+    "ar": 1.304,
+    "imgW": 600,
+    "imgH": 400,
+    "items": [
+     {
+      "k": "text",
+      "text": "Admitted?",
+      "on": "Hospital",
+      "n": 1,
+      "y": 830,
+      "c": "#F5F5F5",
+      "size": 64
+     },
+     {
+      "k": "checks",
+      "y": 910,
+      "items": [
+       [
+        "Discharge Summary",
+        true,
+        "discharge"
+       ]
+      ]
+     },
+     {
+      "k": "text",
+      "text": "Case अनुसार थप Documents",
+      "on": "nature",
+      "n": 1,
+      "y": 1070,
+      "c": "#F3CF7A",
+      "size": 60
+     },
+     {
+      "k": "checks",
+      "y": 1150,
+      "items": [
+       [
+        "Employer Recommendation",
+        true,
+        "employer"
+       ],
+       [
+        "SSF Card",
+        true,
+        "card"
+       ],
+       [
+        "Other Supporting Docs",
+        true,
+        "अन्य"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s17",
+   "type": "dk-panel",
+   "narration": "Online claim गर्नुपर्ने भए— SSF को Contributor Portal मा login गर्नुहोस्। त्यहाँ Claim Application मा जानुहोस्। Submission Number लिनुहोस्।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/ssf_portal",
+    "ar": 1.316,
+    "next": {
+     "img": "scenes/ssf_emp_laptop",
+     "ar": 1.25,
+     "on": "login",
+     "n": 1
+    },
+    "imgW": 600,
+    "imgH": 460,
+    "items": [
+     {
+      "k": "text",
+      "text": "ONLINE CLAIM",
+      "on": "Online",
+      "n": 1,
+      "y": 870,
+      "c": "#F3CF7A",
+      "size": 86,
+      "sfx": "pop"
+     },
+     {
+      "k": "numlist",
+      "y": 970,
+      "items": [
+       [
+        1,
+        "Login: Contributor Portal",
+        "login"
+       ],
+       [
+        2,
+        "Claim Application",
+        "Application"
+       ],
+       [
+        3,
+        "Submission Number लिनुहोस्",
+        "Submission"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s18",
+   "type": "dk-panel",
+   "narration": "Applicable scheme वा benefit select गर्नुहोस्। आवश्यक details भर्नुहोस्। Supporting documents upload गर्नुहोस्। र claim submit गर्नुहोस्।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/ssf_claim_steps",
+    "ar": 5.26,
+    "items": [
+     {
+      "k": "numlist",
+      "y": 730,
+      "items": [
+       [
+        4,
+        "Benefit Select गर्नुहोस्",
+        "Applicable"
+       ],
+       [
+        5,
+        "Details भर्नुहोस्",
+        "details"
+       ],
+       [
+        6,
+        "Documents Upload",
+        "upload"
+       ],
+       [
+        7,
+        "SUBMIT  ✓",
+        "claim"
+       ]
+      ]
+     },
+     {
+      "k": "text",
+      "text": "CLAIM SUBMITTED",
+      "on": "submit",
+      "delay": 12,
+      "y": 1370,
+      "c": "#2FBF71",
+      "size": 72,
+      "sfx": "ding"
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s19",
+   "type": "dk-panel",
+   "narration": "एउटा कुरा ध्यान दिनुस्— हरेक medical case मा एउटै document आवश्यक नहुन सक्छ। त्यसैले ठूलो claim वा special treatment claim गर्नु अघि hospital वा SSF बाट required documents confirm गर्नु राम्रो हुन्छ।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/ssf_attention",
+    "ar": 2.106,
+    "imgW": 720,
+    "imgH": 420,
+    "items": [
+     {
+      "k": "text",
+      "text": "IMPORTANT",
+      "on": "एउटा",
+      "n": 1,
+      "y": 830,
+      "c": "#D2555A",
+      "size": 96,
+      "sfx": "notify"
+     },
+     {
+      "k": "text",
+      "text": "Documents Case अनुसार फरक",
+      "on": "हरेक",
+      "n": 1,
+      "y": 970,
+      "c": "#F5F5F5",
+      "size": 58
+     },
+     {
+      "k": "text",
+      "text": "Claim अघि Confirm गर्नुहोस्",
+      "on": "त्यसैले",
+      "n": 1,
+      "y": 1100,
+      "c": "#F3CF7A",
+      "size": 64
+     },
+     {
+      "k": "checks",
+      "y": 1190,
+      "items": [
+       [
+        "Hospital वा SSF बाट",
+        true,
+        "hospital"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s20",
+   "type": "dk-panel",
+   "narration": "Claim processing मा समस्या आयो भने SSF को medical claim section, official contact number, email वा toll-free service मार्फत पनि जानकारी लिन सकिन्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/ssf_emp_question",
+    "ar": 0.858,
+    "imgW": 480,
+    "imgH": 500,
+    "items": [
+     {
+      "k": "text",
+      "text": "समस्या आयो भने?",
+      "on": "समस्या",
+      "n": 1,
+      "y": 910,
+      "c": "#F5F5F5",
+      "size": 66
+     },
+     {
+      "k": "checks",
+      "y": 1010,
+      "items": [
+       [
+        "Medical Claim Section",
+        true,
+        "section"
+       ],
+       [
+        "Official Contact Number",
+        true,
+        "contact"
+       ],
+       [
+        "Email",
+        true,
+        "email"
+       ],
+       [
+        "Toll-free Service",
+        true,
+        "toll"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s21",
+   "type": "dk-panel",
+   "narration": "अब सबैभन्दा महत्वपूर्ण कुरा— SSF लाई केवल salary बाट काटिने पैसा भनेर नहेर्नुस्।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/ssf_salary_contribution",
+    "ar": 2.356,
+    "items": [
+     {
+      "k": "text",
+      "text": "सबैभन्दा महत्वपूर्ण कुरा...",
+      "on": "अब",
+      "n": 1,
+      "y": 890,
+      "c": "#9AA6BD",
+      "size": 56
+     },
+     {
+      "k": "text",
+      "text": "SSF = Deduction",
+      "on": "SSF",
+      "n": 1,
+      "y": 1030,
+      "c": "#F5F5F5",
+      "size": 90
+     },
+     {
+      "k": "strike",
+      "on": "काटिने",
+      "y": 1025,
+      "w": 700
+     },
+     {
+      "k": "text",
+      "text": "मात्र होइन!",
+      "on": "पैसा",
+      "n": 1,
+      "y": 1170,
+      "c": "#F3CF7A",
+      "size": 90
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s22",
+   "type": "dk-panel",
+   "narration": "तपाईंले हरेक महिना contribution गरिरहनुभएको छ भने, तपाईंलाई के सुविधा छ, eligibility के हो, कति limit छ र claim कसरी गर्ने भन्ने पनि थाहा हुनुपर्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/ssf_emp_fist",
+    "ar": 0.953,
+    "imgW": 480,
+    "imgH": 440,
+    "items": [
+     {
+      "k": "text",
+      "text": "हरेक महिना Contributing",
+      "on": "हरेक",
+      "n": 1,
+      "y": 830,
+      "c": "#F5F5F5",
+      "size": 60
+     },
+     {
+      "k": "steps",
+      "y": 930,
+      "steps": [
+       [
+        "BENEFIT",
+        "सुविधा",
+        "के सुविधा"
+       ],
+       [
+        "LIMIT",
+        "limit",
+        "कति"
+       ]
+      ]
+     },
+     {
+      "k": "checks",
+      "y": 1240,
+      "items": [
+       [
+        "Eligibility",
+        true,
+        "eligibility"
+       ],
+       [
+        "Claim Process",
+        true,
+        "claim"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s23",
+   "type": "dk-panel",
+   "narration": "किनकि— Benefit भएर पनि claim गर्न नजान्नु भनेको, आफ्नै अधिकारको सुविधा प्रयोग नगर्नु हो।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/ssf_key_message",
+    "ar": 3.475,
+    "items": [
+     {
+      "k": "text",
+      "text": "किनकि...",
+      "on": "किनकि",
+      "n": 1,
+      "y": 850,
+      "c": "#9AA6BD",
+      "size": 60
+     },
+     {
+      "k": "text",
+      "text": "Benefit छ।",
+      "on": "Benefit",
+      "n": 1,
+      "y": 970,
+      "c": "#2FBF71",
+      "size": 90
+     },
+     {
+      "k": "text",
+      "text": "Claim गर्न जान्नुपर्छ।",
+      "on": "नजान्नु",
+      "n": 1,
+      "y": 1100,
+      "c": "#F3CF7A",
+      "size": 80
+     },
+     {
+      "k": "text",
+      "text": "Know Your Benefits.",
+      "on": "अधिकारको",
+      "n": 1,
+      "y": 1230,
+      "c": "#F5F5F5",
+      "size": 56
+     }
+    ],
+    "subtitles": false,
+    "imgY": 300
+   }
+  },
+  {
+   "id": "s24",
+   "type": "dk-panel",
+   "narration": "Growth Grantha — Finance Beyond the Numbers.",
+   "transition": "fade",
+   "data": {
+    "hideWatermark": true,
+    "items": [
+     {
+      "k": "logo",
+      "on": "Growth",
+      "y": 640
+     },
+     {
+      "k": "text",
+      "text": "GROWTH GRANTHA",
+      "on": "Growth",
+      "n": 1,
+      "y": 950,
+      "c": "#F3CF7A",
+      "size": 86,
+      "cps": 22
+     },
+     {
+      "k": "text",
+      "text": "FINANCE BEYOND THE NUMBERS",
+      "on": "Finance",
+      "n": 1,
+      "y": 1060,
+      "c": "#F5F5F5",
+      "size": 52
+     },
+     {
+      "k": "endcard",
+      "last": 100
+     }
+    ],
+    "subtitles": false
+   }
+  }
+ ]
+}
