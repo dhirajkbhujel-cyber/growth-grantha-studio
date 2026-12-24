@@ -319,7 +319,27 @@ JB_STORY = {'jb_age25_friends': (2, 44, 303, 319), 'jb_job_first_step': (312, 44
 
 SSF_SHEET = {'ssf_emp_standing': (14, 40, 145, 188), 'ssf_emp_question': (148, 40, 275, 188), 'ssf_emp_sick': (278, 40, 420, 188), 'ssf_emp_fist': (424, 40, 565, 188), 'ssf_emp_laptop': (570, 40, 755, 188), 'ssf_doctor': (758, 40, 900, 188), 'ssf_hospital': (902, 38, 1290, 192), 'ssf_patient_bed': (1292, 8, 1532, 192), 'ssf_salary_contribution': (8, 198, 432, 378), 'ssf_hook_title': (438, 196, 797, 382), 'ssf_eligibility': (808, 196, 1188, 388), 'ssf_opd_ipd': (1198, 196, 1532, 392), 'ssf_opd_benefit': (8, 394, 512, 542), 'ssf_ipd_benefit': (518, 394, 1048, 542), 'ssf_example': (1066, 394, 1532, 546), 'ssf_60months': (8, 552, 566, 704), 'ssf_critical': (572, 552, 908, 704), 'ssf_documents': (912, 552, 1532, 706), 'ssf_network_hospital': (8, 710, 258, 858), 'ssf_direct_settlement': (266, 710, 560, 858), 'ssf_portal': (562, 710, 762, 862), 'ssf_claim_steps': (764, 716, 1532, 862), 'ssf_attention': (8, 862, 345, 1022), 'ssf_key_message': (566, 862, 1122, 1022)}
 
+CFO_PEOPLE = grid(['cfo_exec_report', 'cfo_woman_arms', 'cfo_exec_folder', 'cfo_ops_gear', 'cfo_sales_briefcase', 'cfo_woman_calc',
+                   'cfo_invoices_clock', 'cfo_handshake_contract', 'cfo_laptop_dash', 'cfo_wallet_cash', 'cfo_receipts', 'cfo_target'],
+                  [(4, 358), (366, 720), (728, 1082), (1090, 1444)], [(4, 356), (366, 718), (728, 1082)])
+CFO_CHARTS = grid(['cfo_ch_revenue', 'cfo_ch_margin', 'cfo_ch_receivables', 'cfo_ch_opcost', 'cfo_ch_cashflow', 'cfo_ch_ageing'],
+                  [(100, 700), (830, 1460)], [(20, 330), (360, 640), (680, 980)])
+CFO_BADGES = grid(['cfo_b_finance_problem', 'cfo_b_leadership_problem', 'cfo_b_business_performance', 'cfo_b_revenue_collection',
+                   'cfo_b_cost_productivity', 'cfo_b_growth_profit', 'cfo_b_integrity', 'cfo_b_risk_control', 'cfo_b_explain_variance',
+                   'cfo_b_owning_cause', 'cfo_b_shared_acc', 'cfo_b_action_plan'],
+                  [(8, 478), (488, 960), (970, 1442)], [(46, 278), (296, 528), (550, 780), (800, 1036)])
+CFO_BOARD = grid(['cfo_bd_meeting', 'cfo_bd_cfo_reading', 'cfo_bd_sales_talk', 'cfo_bd_ops_talk', 'cfo_bd_team_discuss', 'cfo_bd_team_aligned'],
+                 [(8, 508), (522, 1010), (1028, 1528)], [(138, 488), (530, 882)])
+CFO_CARDS = grid(['cfo_c_revenue', 'cfo_c_margin', 'cfo_c_receivables', 'cfo_c_opcost', 'cfo_c_cashflow', 'cfo_c_ageing', 'cfo_c_cost_prod',
+                  'cfo_c_action_plan', 'cfo_c_hierarchy'], [(12, 484), (494, 956), (966, 1438)], [(32, 362), (374, 690), (708, 1054)])
+
+
 SHEETS = {
+    'cfo_people.png': [('scenes', CFO_PEOPLE)],
+    'cfo_charts.png': [('scenes', CFO_CHARTS)],
+    'cfo_badges.png': [('scenes', CFO_BADGES)],
+    'cfo_board.png': [('scenes', CFO_BOARD)],
+    'cfo_cards.png': [('scenes', CFO_CARDS)],
     'ssf_sheet.png': [('scenes', SSF_SHEET)],
     'jb_story.png': [('scenes', JB_STORY)],
     'characters.png': [('characters', CHAR)],
@@ -369,7 +389,7 @@ SHEETS = {
 # per-asset override (cream objects that 'near' would eat)
 AMODE = {n: 'white' for n in ['receipt_percent', 'warning_notice', 'calendar_plain', 'phone_transfer', 'scale_green', 'invoice_doc', 'invoice_stack', 'report_chart', 'calendar_check2']}
 AMODE.update({n: 'ai-u2' for n in ['house_construction', 'house_coins_down', 'bank_classic_green']})
-MODE = {'ssf_sheet.png': 'rect', 'jb_story.png': 'rect', 'gm_story.png': 'rect', 'gm_assets.png': 'rect', 'mf_a.png': 'rect', 'mf_a_clean.png': 'rect', 'mf_b.png': 'rect', 'mf_c.png': 'rect', 'mf_d.png': 'rect', 'rs_icons.png': 'rect', 'rs_panels.png': 'rect', 'dst_storyboard.png': 'rect', 'dst_assets.png': 'rect', 'psy_invoice.png': 'rect', 'psy_icons.png': 'checker', 'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
+MODE = {'cfo_people.png': 'rect', 'cfo_charts.png': 'rect', 'cfo_badges.png': 'rect', 'cfo_board.png': 'rect', 'cfo_cards.png': 'rect', 'ssf_sheet.png': 'rect', 'jb_story.png': 'rect', 'gm_story.png': 'rect', 'gm_assets.png': 'rect', 'mf_a.png': 'rect', 'mf_a_clean.png': 'rect', 'mf_b.png': 'rect', 'mf_c.png': 'rect', 'mf_d.png': 'rect', 'rs_icons.png': 'rect', 'rs_panels.png': 'rect', 'dst_storyboard.png': 'rect', 'dst_assets.png': 'rect', 'psy_invoice.png': 'rect', 'psy_icons.png': 'checker', 'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
 }
 
 

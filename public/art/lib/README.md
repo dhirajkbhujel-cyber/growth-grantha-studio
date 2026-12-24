@@ -355,3 +355,9 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   and the info panels (salary_contribution, hook_title, eligibility, opd_ipd, opd_benefit, ipd_benefit, example, 60months,
   critical, documents, network_hospital, direct_settlement, portal, claim_steps, attention, key_message).
   Used in `projects/ssf-medical-claim` (`dk-panel`).
+
+## CFO Perspective (`cfo_people/charts/badges/board/cards.png`)
+- `scenes/cfo_*` (45): executives (report, folder, ops gear, sales briefcase, women with arms crossed / calculator), props
+  (invoices+clock, handshake contract, laptop dashboard, wallet, receipts, target), dark chart tiles `cfo_ch_*`, gold title
+  badges `cfo_b_*` (finance/leadership problem, explaining variance, owning the cause, shared accountability, action plan, ...),
+  boardroom panels `cfo_bd_*`, chart cards `cfo_c_*` (incl. accountability hierarchy). Used in `projects/cfo-perspective`.

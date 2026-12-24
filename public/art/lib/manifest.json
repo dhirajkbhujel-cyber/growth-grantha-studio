@@ -2750,5 +2750,185 @@
  "scenes/ssf_key_message": [
   1112,
   320
+ ],
+ "scenes/cfo_exec_report": [
+  708,
+  704
+ ],
+ "scenes/cfo_woman_arms": [
+  708,
+  704
+ ],
+ "scenes/cfo_exec_folder": [
+  708,
+  704
+ ],
+ "scenes/cfo_ops_gear": [
+  708,
+  704
+ ],
+ "scenes/cfo_sales_briefcase": [
+  708,
+  704
+ ],
+ "scenes/cfo_woman_calc": [
+  708,
+  704
+ ],
+ "scenes/cfo_invoices_clock": [
+  708,
+  704
+ ],
+ "scenes/cfo_handshake_contract": [
+  708,
+  704
+ ],
+ "scenes/cfo_laptop_dash": [
+  708,
+  708
+ ],
+ "scenes/cfo_wallet_cash": [
+  708,
+  708
+ ],
+ "scenes/cfo_receipts": [
+  708,
+  708
+ ],
+ "scenes/cfo_target": [
+  708,
+  708
+ ],
+ "scenes/cfo_ch_revenue": [
+  1200,
+  620
+ ],
+ "scenes/cfo_ch_margin": [
+  1260,
+  620
+ ],
+ "scenes/cfo_ch_receivables": [
+  1200,
+  560
+ ],
+ "scenes/cfo_ch_opcost": [
+  1260,
+  560
+ ],
+ "scenes/cfo_ch_cashflow": [
+  1200,
+  600
+ ],
+ "scenes/cfo_ch_ageing": [
+  1260,
+  600
+ ],
+ "scenes/cfo_b_finance_problem": [
+  940,
+  464
+ ],
+ "scenes/cfo_b_leadership_problem": [
+  944,
+  464
+ ],
+ "scenes/cfo_b_business_performance": [
+  944,
+  464
+ ],
+ "scenes/cfo_b_revenue_collection": [
+  940,
+  464
+ ],
+ "scenes/cfo_b_cost_productivity": [
+  944,
+  464
+ ],
+ "scenes/cfo_b_growth_profit": [
+  944,
+  464
+ ],
+ "scenes/cfo_b_integrity": [
+  940,
+  460
+ ],
+ "scenes/cfo_b_risk_control": [
+  944,
+  460
+ ],
+ "scenes/cfo_b_explain_variance": [
+  944,
+  460
+ ],
+ "scenes/cfo_b_owning_cause": [
+  940,
+  472
+ ],
+ "scenes/cfo_b_shared_acc": [
+  944,
+  472
+ ],
+ "scenes/cfo_b_action_plan": [
+  944,
+  472
+ ],
+ "scenes/cfo_bd_meeting": [
+  1000,
+  700
+ ],
+ "scenes/cfo_bd_cfo_reading": [
+  976,
+  700
+ ],
+ "scenes/cfo_bd_sales_talk": [
+  1000,
+  700
+ ],
+ "scenes/cfo_bd_ops_talk": [
+  1000,
+  704
+ ],
+ "scenes/cfo_bd_team_discuss": [
+  976,
+  704
+ ],
+ "scenes/cfo_bd_team_aligned": [
+  1000,
+  704
+ ],
+ "scenes/cfo_c_revenue": [
+  944,
+  660
+ ],
+ "scenes/cfo_c_margin": [
+  924,
+  660
+ ],
+ "scenes/cfo_c_receivables": [
+  944,
+  660
+ ],
+ "scenes/cfo_c_opcost": [
+  944,
+  632
+ ],
+ "scenes/cfo_c_cashflow": [
+  924,
+  632
+ ],
+ "scenes/cfo_c_ageing": [
+  944,
+  632
+ ],
+ "scenes/cfo_c_cost_prod": [
+  944,
+  692
+ ],
+ "scenes/cfo_c_action_plan": [
+  924,
+  692
+ ],
+ "scenes/cfo_c_hierarchy": [
+  944,
+  692
  ]
 }

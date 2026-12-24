@@ -1,0 +1,1602 @@
+{
+ "fps": 30,
+ "theme": "cinema",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.5,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/cfo-perspective/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1.0,
+  "transition": 0.7,
+  "allTransitions": true
+ },
+ "brand": {
+  "logo": null,
+  "handle": "@growthgrantha"
+ },
+ "slug": "cfo-perspective",
+ "topic": "CFOPerspective",
+ "title": "Business Performance को जिम्मेवारी कसले लिन्छ?",
+ "scenes": [
+  {
+   "id": "c01",
+   "type": "dk-panel",
+   "narration": "CFO ले हिसाबको जिम्मेवारी लिन्छ, तर Business Performance को जिम्मेवारी कसले लिन्छ?",
+   "transition": "none",
+   "data": {
+    "img": "scenes/cfo_bd_meeting",
+    "ar": 1.429,
+    "items": [
+     {
+      "k": "text",
+      "text": "CFO",
+      "on": "CFO",
+      "n": 1,
+      "y": 976.8194541637508,
+      "c": "#F5F5F5",
+      "size": 120,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "Business Performance",
+      "on": "Business",
+      "n": 1,
+      "y": 1116.8194541637508,
+      "c": "#F5F5F5",
+      "size": 74,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "WHO IS RESPONSIBLE?",
+      "on": "कसले",
+      "n": 1,
+      "y": 1246.8194541637508,
+      "c": "#F3CF7A",
+      "size": 84,
+      "sfx": "impact",
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c02",
+   "type": "dk-panel",
+   "narration": "यदि Boardroom मा वित्तीय नतिजाको जिम्मेवारी लिने व्यक्ति CFO मात्र हो भने, त्यो Finance Problem होइन, Leadership Problem हो।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/cfo_b_finance_problem",
+    "ar": 2.026,
+    "next": {
+     "img": "scenes/cfo_b_leadership_problem",
+     "ar": 2.034,
+     "on": "Leadership",
+     "n": 1
+    },
+    "imgW": 820,
+    "items": [
+     {
+      "k": "text",
+      "text": "CFO मात्र जिम्मेवार?",
+      "on": "CFO",
+      "n": 1,
+      "y": 820,
+      "c": "#F5F5F5",
+      "size": 66,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "FINANCE PROBLEM",
+      "on": "Finance",
+      "n": 1,
+      "y": 960,
+      "c": "#F5F5F5",
+      "size": 92,
+      "cps": 48
+     },
+     {
+      "k": "strike",
+      "on": "होइन",
+      "y": 955,
+      "w": 820
+     },
+     {
+      "k": "text",
+      "text": "LEADERSHIP PROBLEM",
+      "on": "Leadership",
+      "n": 1,
+      "y": 1100,
+      "c": "#F3CF7A",
+      "size": 92,
+      "sfx": "impact",
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c03",
+   "type": "dk-panel",
+   "narration": "कल्पना गर्नुहोस्, एउटा कम्पनीको Management Review Meeting चलिरहेको छ।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/cfo_bd_team_discuss",
+    "ar": 1.386,
+    "items": [
+     {
+      "k": "text",
+      "text": "कल्पना गर्नुहोस्...",
+      "on": "कल्पना",
+      "n": 1,
+      "y": 995.4906204906206,
+      "c": "#9AA6BD",
+      "size": 58,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "MANAGEMENT REVIEW MEETING",
+      "on": "Management",
+      "n": 1,
+      "y": 1115.4906204906206,
+      "c": "#F3CF7A",
+      "size": 72,
+      "sfx": "pop",
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c04",
+   "type": "dk-panel",
+   "narration": "Revenue बजेटभन्दा कम भयो। Profit Margin घट्दै गयो। Receivables बढ्दै गए। Operating Costs नियन्त्रणभन्दा बाहिर गए। Cash Flow मा दबाब बढ्दै गयो।",
+   "transition": "whip",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "WARNING SIGNS",
+      "on": "Revenue",
+      "n": 1,
+      "y": 250,
+      "c": "#EF4444",
+      "size": 72,
+      "delay": -4,
+      "cps": 48
+     },
+     {
+      "k": "kpis",
+      "y": 380,
+      "cards": [
+       [
+        "Revenue",
+        "bva",
+        "Revenue"
+       ],
+       [
+        "Profit Margin",
+        "down",
+        "Profit"
+       ],
+       [
+        "Receivables",
+        "bars",
+        "Receivables"
+       ],
+       [
+        "Operating Costs",
+        "up",
+        "Operating"
+       ],
+       [
+        "Cash Flow",
+        "down",
+        "Cash"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "c05",
+   "type": "dk-panel",
+   "narration": "अनि सबैले जवाफ CFO सँग खोज्छन्।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/cfo_bd_cfo_reading",
+    "ar": 1.394,
+    "items": [
+     {
+      "k": "text",
+      "text": "सबैको प्रश्न...",
+      "on": "सबैले",
+      "n": 1,
+      "y": 991.9296987087519,
+      "c": "#9AA6BD",
+      "size": 60,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "CFO सँग?",
+      "on": "CFO",
+      "n": 1,
+      "y": 1111.9296987087519,
+      "c": "#F3CF7A",
+      "size": 110,
+      "sfx": "pop",
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c06",
+   "type": "dk-panel",
+   "narration": "तर प्रश्न यो हो—यी नतिजा Finance Department का निर्णयबाट आएका हुन् वा Business Leadership का निर्णयबाट?",
+   "transition": "slide",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "यी नतिजा कसको निर्णयबाट?",
+      "on": "प्रश्न",
+      "n": 1,
+      "y": 360,
+      "c": "#9AA6BD",
+      "size": 60,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "FINANCE DEPARTMENT",
+      "on": "Finance",
+      "n": 1,
+      "y": 560,
+      "c": "#7FA8F5",
+      "size": 84,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "VS",
+      "on": "वा",
+      "n": 1,
+      "y": 760,
+      "c": "#F5F5F5",
+      "size": 90,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "BUSINESS LEADERSHIP",
+      "on": "Business",
+      "n": 1,
+      "y": 960,
+      "c": "#E3A33A",
+      "size": 84,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "chip",
+      "text": "  ?  ",
+      "on": "निर्णयबाट",
+      "n": 2,
+      "y": 1220,
+      "c": "#F3CF7A"
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "c07",
+   "type": "dk-panel",
+   "narration": "Finance Team को जिम्मेवारी वित्तीय तथ्याङ्कको शुद्धता, विश्लेषण, नियन्त्रण र समयमै Reporting गर्नु हो। तर ती तथ्याङ्क पछाडिको व्यावसायिक नतिजाको जिम्मेवारी सम्बन्धित Business Leaders को हो।",
+   "transition": "whip",
+   "data": {
+    "items": [
+     {
+      "k": "split",
+      "y": 300,
+      "h": 760,
+      "cols": [
+       [
+        "FINANCE TEAM",
+        "Finance",
+        [
+         [
+          "Financial Integrity",
+          true,
+          "शुद्धता"
+         ],
+         [
+          "Analysis",
+          true,
+          "विश्लेषण"
+         ],
+         [
+          "Control",
+          true,
+          "नियन्त्रण"
+         ],
+         [
+          "Reporting",
+          true,
+          "Reporting"
+         ]
+        ]
+       ],
+       [
+        "BUSINESS LEADERS",
+        "तर",
+        [
+         [
+          "Business Decisions",
+          true,
+          "पछाडिको"
+         ],
+         [
+          "Execution",
+          true,
+          "व्यावसायिक"
+         ],
+         [
+          "Performance",
+          true,
+          "नतिजाको"
+         ],
+         [
+          "Accountability",
+          true,
+          "Leaders"
+         ]
+        ]
+       ]
+      ]
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "c08",
+   "type": "dk-panel",
+   "narration": "Revenue बजेटभन्दा कम हुँदा CFO ले कति कम भयो भनेर देखाउन सक्छन्।",
+   "transition": "slide",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "REVENUE",
+      "on": "Revenue",
+      "n": 1,
+      "y": 280,
+      "c": "#F3CF7A",
+      "size": 80,
+      "cps": 48
+     },
+     {
+      "k": "cbars",
+      "y": 420,
+      "h": 420,
+      "bars": [
+       [
+        "Budget",
+        1.0,
+        "#D4AF37",
+        "बजेटभन्दा"
+       ],
+       [
+        "Actual",
+        0.55,
+        "#EF4444",
+        "कम"
+       ]
+      ]
+     },
+     {
+      "k": "text",
+      "text": "CFO → Explains Revenue Variance",
+      "on": "CFO",
+      "n": 1,
+      "y": 1070,
+      "c": "#F5F5F5",
+      "size": 58,
+      "sfx": "ding",
+      "cps": 48
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "c09",
+   "type": "dk-panel",
+   "narration": "तर Sales Target किन पूरा भएन? ग्राहक किन गुमे? बजारमा हाम्रो Performance किन कमजोर भयो?",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/cfo_sales_briefcase",
+    "ar": 1.006,
+    "imgW": 480,
+    "imgH": 480,
+    "items": [
+     {
+      "k": "text",
+      "text": "किन?",
+      "on": "Sales",
+      "n": 1,
+      "y": 852.1371769383697,
+      "c": "#F3CF7A",
+      "size": 90,
+      "cps": 48
+     },
+     {
+      "k": "checks",
+      "y": 962.1371769383697,
+      "items": [
+       [
+        "Missed Targets",
+        false,
+        "पूरा"
+       ],
+       [
+        "Customer Loss",
+        false,
+        "गुमे"
+       ],
+       [
+        "Weak Market Performance",
+        false,
+        "कमजोर"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c10",
+   "type": "dk-panel",
+   "narration": "यी प्रश्नको जवाफ Sales Leadership सँग हुनुपर्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/cfo_bd_sales_talk",
+    "ar": 1.429,
+    "items": [
+     {
+      "k": "text",
+      "text": "SALES HEAD",
+      "on": "Sales",
+      "n": 1,
+      "y": 976.8194541637508,
+      "c": "#F3CF7A",
+      "size": 96,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "→ Owns Sales Performance",
+      "on": "Leadership",
+      "n": 1,
+      "y": 1096.8194541637508,
+      "c": "#F5F5F5",
+      "size": 62,
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c11",
+   "type": "dk-panel",
+   "narration": "Receivables बढ्दा Finance ले Outstanding Amount, Ageing र Cash Flow Risk देखाउन सक्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/cfo_invoices_clock",
+    "ar": 1.006,
+    "imgW": 400,
+    "imgH": 400,
+    "items": [
+     {
+      "k": "text",
+      "text": "RECEIVABLES AGEING",
+      "on": "Receivables",
+      "n": 1,
+      "y": 772.6143141153082,
+      "c": "#F3CF7A",
+      "size": 70,
+      "cps": 48
+     },
+     {
+      "k": "hbars",
+      "y": 862.6143141153082,
+      "rows": [
+       [
+        "Current",
+        1.0,
+        "#D4AF37",
+        "Outstanding"
+       ],
+       [
+        "Overdue",
+        0.68,
+        "#F59E0B",
+        "Ageing"
+       ],
+       [
+        "Long Outstanding",
+        0.45,
+        "#EF4444",
+        "Cash"
+       ]
+      ]
+     },
+     {
+      "k": "text",
+      "text": "Finance → Measures & Monitors Risk",
+      "on": "Risk",
+      "n": 1,
+      "y": 1252.6143141153082,
+      "c": "#F5F5F5",
+      "size": 54,
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c12",
+   "type": "dk-panel",
+   "narration": "तर ग्राहकलाई दिइएको Credit Terms, Collection Commitment र ग्राहकसँगको व्यावसायिक सम्बन्धको जिम्मेवारी Sales तथा Business Team ले पनि लिनुपर्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/cfo_handshake_contract",
+    "ar": 1.006,
+    "imgW": 440,
+    "imgH": 440,
+    "items": [
+     {
+      "k": "checks",
+      "y": 812.375745526839,
+      "items": [
+       [
+        "Credit Terms",
+        true,
+        "Credit"
+       ],
+       [
+        "Collection Commitment",
+        true,
+        "Collection"
+       ],
+       [
+        "Customer Relationship",
+        true,
+        "सम्बन्धको"
+       ]
+      ]
+     },
+     {
+      "k": "text",
+      "text": "Business → Owns Customer Commitments",
+      "on": "Sales",
+      "n": 1,
+      "y": 1122.375745526839,
+      "c": "#F3CF7A",
+      "size": 54,
+      "sfx": "ding",
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c13",
+   "type": "dk-panel",
+   "narration": "Operating Costs बढ्दा CFO ले Budget Variance र त्यसको Profitability मा परेको प्रभाव देखाउन सक्छन्।",
+   "transition": "whip",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "OPERATING COST vs PRODUCTIVITY",
+      "on": "Operating",
+      "n": 1,
+      "y": 280,
+      "c": "#F3CF7A",
+      "size": 58,
+      "cps": 48
+     },
+     {
+      "k": "line",
+      "on": "Operating",
+      "y": 380,
+      "h": 460,
+      "series": [
+       {
+        "pts": [
+         0.2,
+         0.38,
+         0.55,
+         0.72,
+         0.92
+        ],
+        "c": "#EF4444",
+        "label": "Cost ▲",
+        "on": "Operating"
+       },
+       {
+        "pts": [
+         0.6,
+         0.5,
+         0.4,
+         0.28,
+         0.15
+        ],
+        "c": "#22C55E",
+        "label": "Productivity ▼",
+        "on": "Budget"
+       }
+      ]
+     },
+     {
+      "k": "text",
+      "text": "Budget Variance → Profitability Impact",
+      "on": "Profitability",
+      "n": 1,
+      "y": 960,
+      "c": "#F5F5F5",
+      "size": 52,
+      "cps": 48
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "c14",
+   "type": "dk-panel",
+   "narration": "तर लागत किन बढ्यो? Resources को सही प्रयोग भयो कि भएन? Productivity किन कमजोर भयो?",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/cfo_ops_gear",
+    "ar": 1.006,
+    "imgW": 440,
+    "imgH": 440,
+    "items": [
+     {
+      "k": "text",
+      "text": "COST MANAGEMENT",
+      "on": "लागत",
+      "n": 1,
+      "y": 812.375745526839,
+      "c": "#F3CF7A",
+      "size": 68,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "RESOURCE UTILIZATION",
+      "on": "Resources",
+      "n": 1,
+      "y": 922.375745526839,
+      "c": "#F5F5F5",
+      "size": 68,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "PRODUCTIVITY",
+      "on": "Productivity",
+      "n": 1,
+      "y": 1032.375745526839,
+      "c": "#F3CF7A",
+      "size": 68,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "EFFICIENCY",
+      "on": "कमजोर",
+      "n": 1,
+      "y": 1142.375745526839,
+      "c": "#F5F5F5",
+      "size": 68,
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c15",
+   "type": "dk-panel",
+   "narration": "यी प्रश्नको जवाफ Operations Leadership सँग हुनुपर्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/cfo_bd_ops_talk",
+    "ar": 1.42,
+    "items": [
+     {
+      "k": "text",
+      "text": "OPERATIONS HEAD",
+      "on": "Operations",
+      "n": 1,
+      "y": 980.6338028169015,
+      "c": "#F3CF7A",
+      "size": 90,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "→ Owns Cost & Productivity",
+      "on": "Leadership",
+      "n": 1,
+      "y": 1100.6338028169016,
+      "c": "#F5F5F5",
+      "size": 62,
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c16",
+   "type": "dk-panel",
+   "narration": "त्यसैले, Sales Head ले Revenue र Collection को जिम्मेवारी लिनुपर्छ।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/cfo_sales_briefcase",
+    "ar": 1.006,
+    "imgW": 440,
+    "imgH": 440,
+    "items": [
+     {
+      "k": "text",
+      "text": "त्यसैले...",
+      "on": "त्यसैले",
+      "n": 1,
+      "y": 812.375745526839,
+      "c": "#9AA6BD",
+      "size": 52,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "SALES HEAD",
+      "on": "Sales",
+      "n": 1,
+      "y": 902.375745526839,
+      "c": "#F3CF7A",
+      "size": 96,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "checks",
+      "y": 1012.375745526839,
+      "items": [
+       [
+        "Revenue",
+        true,
+        "Revenue"
+       ],
+       [
+        "Collection",
+        true,
+        "Collection"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c17",
+   "type": "dk-panel",
+   "narration": "Operations Head ले Productivity, Cost Management र Efficiency को जिम्मेवारी लिनुपर्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/cfo_ops_gear",
+    "ar": 1.006,
+    "imgW": 440,
+    "imgH": 440,
+    "items": [
+     {
+      "k": "text",
+      "text": "OPERATIONS HEAD",
+      "on": "Operations",
+      "n": 1,
+      "y": 812.375745526839,
+      "c": "#F3CF7A",
+      "size": 90,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "checks",
+      "y": 922.375745526839,
+      "items": [
+       [
+        "Productivity",
+        true,
+        "Productivity"
+       ],
+       [
+        "Cost Management",
+        true,
+        "Cost"
+       ],
+       [
+        "Efficiency",
+        true,
+        "Efficiency"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c18",
+   "type": "dk-panel",
+   "narration": "Business Head ले Growth, Business Model र Profitability को जिम्मेवारी लिनुपर्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/cfo_exec_folder",
+    "ar": 1.006,
+    "imgW": 440,
+    "imgH": 440,
+    "items": [
+     {
+      "k": "text",
+      "text": "BUSINESS HEAD",
+      "on": "Business",
+      "n": 1,
+      "y": 812.375745526839,
+      "c": "#F3CF7A",
+      "size": 90,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "checks",
+      "y": 922.375745526839,
+      "items": [
+       [
+        "Growth",
+        true,
+        "Growth"
+       ],
+       [
+        "Business Model",
+        true,
+        "Model"
+       ],
+       [
+        "Profitability",
+        true,
+        "Profitability"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c19",
+   "type": "dk-panel",
+   "narration": "CFO ले Financial Planning, Analysis, Risk Management, Internal Control र Strategic Financial Guidance को जिम्मेवारी लिनुपर्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/cfo_exec_report",
+    "ar": 1.006,
+    "imgW": 420,
+    "imgH": 420,
+    "items": [
+     {
+      "k": "text",
+      "text": "CFO",
+      "on": "CFO",
+      "n": 1,
+      "y": 792.4950298210736,
+      "c": "#F3CF7A",
+      "size": 100,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "checks",
+      "y": 892.4950298210736,
+      "items": [
+       [
+        "Financial Planning",
+        true,
+        "Planning"
+       ],
+       [
+        "Analysis",
+        true,
+        "Analysis"
+       ],
+       [
+        "Risk Management",
+        true,
+        "Risk"
+       ],
+       [
+        "Internal Control",
+        true,
+        "Internal"
+       ],
+       [
+        "Strategic Guidance",
+        true,
+        "Strategic"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c20",
+   "type": "dk-panel",
+   "narration": "र CEO ले यी सबै Leadership Functions बीच समन्वय गर्दै समग्र Business Performance को नेतृत्व गर्नुपर्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/cfo_c_hierarchy",
+    "ar": 1.364,
+    "imgW": 780,
+    "items": [
+     {
+      "k": "text",
+      "text": "CEO",
+      "on": "CEO",
+      "n": 1,
+      "y": 946.8475073313782,
+      "c": "#F3CF7A",
+      "size": 110,
+      "sfx": "impact",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "सबै Functions बीच समन्वय",
+      "on": "समन्वय",
+      "n": 1,
+      "y": 1076.8475073313782,
+      "c": "#F5F5F5",
+      "size": 60,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "→ Overall Business Performance",
+      "on": "नेतृत्व",
+      "n": 1,
+      "y": 1176.8475073313782,
+      "c": "#F3CF7A",
+      "size": 58,
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c21",
+   "type": "dk-panel",
+   "narration": "Variance बुझाउनु र Variance सिर्जना गर्ने निर्णयको जिम्मेवारी लिनु फरक कुरा हुन्।",
+   "transition": "fade",
+   "data": {
+    "items": [
+     {
+      "k": "pic",
+      "img": "scenes/cfo_b_explain_variance",
+      "ar": 2.052,
+      "on": "Variance",
+      "y": 250,
+      "w": 640,
+      "x": 540
+     },
+     {
+      "k": "text",
+      "text": "Finance",
+      "on": "बुझाउनु",
+      "n": 1,
+      "y": 650,
+      "c": "#7FA8F5",
+      "size": 60,
+      "cps": 48
+     },
+     {
+      "k": "chip",
+      "text": "≠  फरक",
+      "on": "फरक",
+      "y": 730,
+      "c": "#EF4444"
+     },
+     {
+      "k": "pic",
+      "img": "scenes/cfo_b_owning_cause",
+      "ar": 1.992,
+      "on": "सिर्जना",
+      "y": 800,
+      "w": 640,
+      "x": 540
+     },
+     {
+      "k": "text",
+      "text": "Business Leadership",
+      "on": "जिम्मेवारी",
+      "n": 1,
+      "y": 1200,
+      "c": "#E3A33A",
+      "size": 60,
+      "cps": 48
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "c22",
+   "type": "dk-panel",
+   "narration": "एउटा प्रभावकारी Management Meeting मा CFO ले मात्र सबै Financial Results प्रस्तुत गरेर अरू Leadership Team सदस्यहरू चुपचाप बस्ने होइन।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/cfo_bd_meeting",
+    "ar": 1.429,
+    "items": [
+     {
+      "k": "text",
+      "text": "EFFECTIVE MEETING",
+      "on": "प्रभावकारी",
+      "n": 1,
+      "y": 976.8194541637508,
+      "c": "#F3CF7A",
+      "size": 76,
+      "cps": 48
+     },
+     {
+      "k": "checks",
+      "y": 1076.8194541637508,
+      "items": [
+       [
+        "CFO मात्र Results प्रस्तुत",
+        false,
+        "प्रस्तुत"
+       ],
+       [
+        "बाँकी Team चुपचाप",
+        false,
+        "चुपचाप"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c23",
+   "type": "dk-panel",
+   "narration": "सम्बन्धित Business Leaders ले आफ्नो Performance को विश्लेषण गर्नुपर्छ। आफ्ना निर्णयहरूको वित्तीय प्रभाव बुझाउनुपर्छ। र Performance सुधार गर्न स्पष्ट Action Plan प्रस्तुत गर्नुपर्छ।",
+   "transition": "slide",
+   "data": {
+    "items": [
+     {
+      "k": "pic",
+      "img": "scenes/cfo_b_action_plan",
+      "ar": 2.0,
+      "on": "सम्बन्धित",
+      "y": 260,
+      "w": 560,
+      "x": 540
+     },
+     {
+      "k": "chain",
+      "y": 560,
+      "steps": [
+       [
+        "PERFORMANCE REVIEW",
+        "Performance"
+       ],
+       [
+        "ROOT CAUSE ANALYSIS",
+        "विश्लेषण"
+       ],
+       [
+        "FINANCIAL IMPACT",
+        "वित्तीय"
+       ],
+       [
+        "CORRECTIVE ACTION PLAN",
+        "Action"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "c24",
+   "type": "dk-panel",
+   "narration": "Finance ले उनीहरूको विश्लेषणलाई चुनौती दिनुपर्छ, Assumptions परीक्षण गर्नुपर्छ र निर्णयका वित्तीय जोखिमहरू देखाउनुपर्छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/cfo_laptop_dash",
+    "ar": 1.0,
+    "imgW": 440,
+    "imgH": 440,
+    "items": [
+     {
+      "k": "text",
+      "text": "STRATEGIC CFO",
+      "on": "Finance",
+      "n": 1,
+      "y": 815.0,
+      "c": "#F3CF7A",
+      "size": 76,
+      "cps": 48
+     },
+     {
+      "k": "checks",
+      "y": 915.0,
+      "items": [
+       [
+        "Challenge the Analysis",
+        true,
+        "चुनौती"
+       ],
+       [
+        "Test Assumptions",
+        true,
+        "Assumptions"
+       ],
+       [
+        "Identify Financial Risks",
+        true,
+        "जोखिमहरू"
+       ],
+       [
+        "Enable Better Decisions",
+        true,
+        "देखाउनुपर्छ"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c25",
+   "type": "dk-panel",
+   "narration": "जब यस्तो संस्कृति विकास हुन्छ, Management Meeting केवल Numbers को समीक्षा गर्ने बैठक रहँदैन। त्यो Business Decisions, Accountability र Performance Improvement को बैठक बन्छ।",
+   "transition": "slide",
+   "data": {
+    "items": [
+     {
+      "k": "split",
+      "y": 300,
+      "h": 700,
+      "cols": [
+       [
+        "TRADITIONAL",
+        "जब",
+        [
+         [
+          "Numbers",
+          false,
+          "Numbers"
+         ],
+         [
+          "Variance Explanation",
+          false,
+          "समीक्षा"
+         ],
+         [
+          "Blame",
+          false,
+          "रहँदैन"
+         ]
+        ]
+       ],
+       [
+        "MATURE",
+        "त्यो",
+        [
+         [
+          "Decisions",
+          true,
+          "Decisions"
+         ],
+         [
+          "Accountability",
+          true,
+          "Accountability"
+         ],
+         [
+          "Action Plans",
+          true,
+          "Performance"
+         ],
+         [
+          "Performance Improvement",
+          true,
+          "Improvement"
+         ]
+        ]
+       ]
+      ]
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "c26",
+   "type": "dk-panel",
+   "narration": "वित्तीय रूपमा परिपक्व संस्था त्यो होइन, जहाँ उत्कृष्ट CFO मात्र हुन्छन्।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/cfo_woman_arms",
+    "ar": 1.006,
+    "imgW": 440,
+    "imgH": 440,
+    "items": [
+     {
+      "k": "text",
+      "text": "FINANCIAL MATURITY",
+      "on": "परिपक्व",
+      "n": 1,
+      "y": 812.375745526839,
+      "c": "#F3CF7A",
+      "size": 80,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "≠ उत्कृष्ट CFO मात्र",
+      "on": "उत्कृष्ट",
+      "n": 1,
+      "y": 942.375745526839,
+      "c": "#EF4444",
+      "size": 70,
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c27",
+   "type": "dk-panel",
+   "narration": "त्यो संस्था हो, जहाँ हरेक Leadership Team Member ले आफ्ना निर्णयहरूको वित्तीय प्रभाव बुझ्छन् र त्यसको जिम्मेवारी लिन्छन्।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/cfo_bd_team_aligned",
+    "ar": 1.42,
+    "items": [
+     {
+      "k": "text",
+      "text": "हरेक Leader",
+      "on": "हरेक",
+      "n": 1,
+      "y": 980.6338028169015,
+      "c": "#F5F5F5",
+      "size": 74,
+      "cps": 48
+     },
+     {
+      "k": "checks",
+      "y": 1080.6338028169016,
+      "items": [
+       [
+        "Financial Impact बुझ्छ",
+        true,
+        "प्रभाव"
+       ],
+       [
+        "Ownership लिन्छ",
+        true,
+        "लिन्छन्"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "c28",
+   "type": "dk-panel",
+   "narration": "किनकि Financial Performance कुनै एउटा Department को KPI होइन। यो सम्पूर्ण Leadership Team को साझा जिम्मेवारी हो।",
+   "transition": "whip",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "एउटा Department को KPI होइन",
+      "on": "Department",
+      "n": 1,
+      "y": 250,
+      "c": "#9AA6BD",
+      "size": 54,
+      "cps": 48
+     },
+     {
+      "k": "hub",
+      "on": "Financial",
+      "y": 760,
+      "r": 340,
+      "text": "FINANCIAL PERFORMANCE",
+      "nodes": [
+       [
+        "CEO",
+        "सम्पूर्ण"
+       ],
+       [
+        "SALES",
+        "सम्पूर्ण"
+       ],
+       [
+        "OPERATIONS",
+        "Leadership"
+       ],
+       [
+        "BUSINESS",
+        "Leadership"
+       ],
+       [
+        "CFO",
+        "Team"
+       ]
+      ]
+     },
+     {
+      "k": "pic",
+      "img": "scenes/cfo_b_shared_acc",
+      "ar": 2.0,
+      "on": "साझा",
+      "y": 1170,
+      "w": 640,
+      "x": 540
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "c29",
+   "type": "dk-panel",
+   "narration": "Finance is a department. Financial performance is everyone's responsibility.",
+   "transition": "fade",
+   "data": {
+    "black": true,
+    "items": [
+     {
+      "k": "text",
+      "text": "FINANCE IS A",
+      "on": "Finance",
+      "n": 1,
+      "y": 620,
+      "c": "#F5F5F5",
+      "size": 84,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "DEPARTMENT.",
+      "on": "Finance",
+      "n": 1,
+      "y": 720,
+      "c": "#F5F5F5",
+      "size": 100,
+      "delay": 10,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "FINANCIAL PERFORMANCE IS",
+      "on": "performance",
+      "n": 1,
+      "y": 940,
+      "c": "#F3CF7A",
+      "size": 72,
+      "sfx": "impact",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "EVERYONE'S",
+      "on": "everyone",
+      "n": 1,
+      "y": 1050,
+      "c": "#F3CF7A",
+      "size": 120,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "RESPONSIBILITY.",
+      "on": "responsibility",
+      "n": 1,
+      "y": 1180,
+      "c": "#F3CF7A",
+      "size": 100,
+      "cps": 48
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "c30",
+   "type": "dk-panel",
+   "narration": "तपाईंको संस्थामा Financial Performance को जिम्मेवारी कसले लिन्छ? केवल CFO ले? वा सम्पूर्ण Leadership Team ले?",
+   "transition": "fade",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "कसले लिन्छ?",
+      "on": "कसले",
+      "n": 1,
+      "y": 420,
+      "c": "#F5F5F5",
+      "size": 80,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "ONLY CFO?",
+      "on": "केवल",
+      "n": 1,
+      "y": 640,
+      "c": "#7FA8F5",
+      "size": 100,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "OR",
+      "on": "वा",
+      "n": 1,
+      "y": 800,
+      "c": "#9AA6BD",
+      "size": 70,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "ENTIRE LEADERSHIP TEAM?",
+      "on": "सम्पूर्ण",
+      "n": 1,
+      "y": 940,
+      "c": "#F3CF7A",
+      "size": 80,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "chip",
+      "text": "  ?  ",
+      "on": "Team",
+      "y": 1180,
+      "c": "#F3CF7A",
+      "delay": 8
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "c31",
+   "type": "dk-panel",
+   "narration": "Growth Grantha. Finance Beyond the Numbers. The CFO Perspective.",
+   "transition": "fade",
+   "data": {
+    "hideWatermark": true,
+    "items": [
+     {
+      "k": "logo",
+      "on": "Growth",
+      "y": 600
+     },
+     {
+      "k": "text",
+      "text": "GROWTH GRANTHA",
+      "on": "Growth",
+      "n": 1,
+      "y": 900,
+      "c": "#F3CF7A",
+      "size": 86,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "FINANCE BEYOND THE NUMBERS",
+      "on": "Finance",
+      "n": 1,
+      "y": 1010,
+      "c": "#F5F5F5",
+      "size": 52,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "THE CFO PERSPECTIVE",
+      "on": "CFO",
+      "n": 1,
+      "y": 1110,
+      "c": "#F3CF7A",
+      "size": 58,
+      "cps": 48
+     },
+     {
+      "k": "endcard",
+      "last": 110
+     }
+    ],
+    "subtitles": false
+   }
+  }
+ ]
+}

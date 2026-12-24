@@ -111,7 +111,7 @@ export const DkPanel: React.FC = () => {
             {(it.cols as [string, string, [string, boolean, string, number?][]][]).map(([head, on, rows], ci) => {
               const p = pop(at(on));
               return (
-                <div key={ci} style={{flex: 1, padding: '28px 24px 34px', borderRadius: 30, background: 'linear-gradient(180deg, rgba(24,35,58,0.95), rgba(12,18,32,0.95))', border: `3px solid ${ci ? '#E3A33A' : '#5B8DEF'}`, opacity: 0.25 + 0.75 * p, minHeight: 860}}>
+                <div key={ci} style={{flex: 1, padding: '28px 24px 34px', borderRadius: 30, background: 'linear-gradient(180deg, rgba(24,35,58,0.95), rgba(12,18,32,0.95))', border: `3px solid ${ci ? '#E3A33A' : '#5B8DEF'}`, opacity: 0.25 + 0.75 * p, minHeight: it.h ?? 860}}>
                   <div style={{textAlign: 'center', fontFamily: SANS, fontWeight: 800, fontSize: 64, color: ci ? '#E3A33A' : '#7FA8F5', marginBottom: 26}}>{head}</div>
                   <div style={{display: 'flex', flexDirection: 'column', gap: 26}}>
                     {rows.map(([tx, ok, won, n], i) => (
@@ -315,6 +315,184 @@ export const DkPanel: React.FC = () => {
             })}
           </div>
         );
+      case 'pic': {
+        const p = pop(t);
+        const w = it.w ?? 600;
+        return p > 0 ? (
+          <div key={idx} style={{position: 'absolute', left: (it.x ?? 540) - w / 2, top: it.y, width: w, height: w / it.ar, borderRadius: it.r ?? 24, overflow: 'hidden', border: it.border === false ? 'none' : `3px solid ${DK.gold}88`, boxShadow: '0 20px 50px rgba(0,0,0,0.6)', opacity: p, transform: `scale(${0.9 + 0.1 * p})`}}>
+            <Img src={art(it.img)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+            {sfx}
+          </div>
+        ) : null;
+      }
+      case 'line': {
+        const W = it.w ?? 860, H = it.h ?? 420, X = 540 - W / 2, Y = it.y;
+        const series = it.series as {pts: number[]; c: string; label?: string; on: string; n?: number}[];
+        return (
+          <React.Fragment key={idx}>
+            <svg style={{position: 'absolute', left: 0, top: 0}} width={1080} height={1920}>
+              <line x1={X} y1={Y} x2={X} y2={Y + H} stroke={DK.white} strokeWidth="4" opacity={pop(t)} />
+              <line x1={X} y1={Y + H} x2={X + W} y2={Y + H} stroke={DK.white} strokeWidth="4" opacity={pop(t)} />
+              {series.map((sr, si) => {
+                const ts = at(sr.on, sr.n ?? 1);
+                const p = rp(f, ts, ts + 30, Easing.inOut(Easing.cubic));
+                const P = sr.pts.map((v, i) => [X + 40 + (i * (W - 80)) / (sr.pts.length - 1), Y + H - 30 - v * (H - 60)]);
+                const len = P.slice(1).reduce((a, q, i) => a + Math.hypot(q[0] - P[i][0], q[1] - P[i][1]), 0);
+                return p > 0 ? (
+                  <g key={si}>
+                    <polyline points={P.map((q) => q.join(',')).join(' ')} fill="none" stroke={sr.c} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" strokeDasharray={len} strokeDashoffset={len * (1 - p)} style={{filter: `drop-shadow(0 0 10px ${sr.c}88)`}} />
+                    {P.map((q, i) => (i / (P.length - 1) <= p + 0.001 ? <circle key={i} cx={q[0]} cy={q[1]} r="13" fill={sr.c} stroke="#FFF" strokeWidth="4" /> : null))}
+                    {sr.label && p > 0.9 && <text x={P[P.length - 1][0] - 10} y={P[P.length - 1][1] + (sr.pts[sr.pts.length - 1] > sr.pts[0] ? -34 : 54)} textAnchor="end" fontFamily={SANS} fontWeight="800" fontSize="40" fill={sr.c}>{sr.label}</text>}
+                  </g>
+                ) : null;
+              })}
+            </svg>
+            {series.map((sr, si) => <Sfx key={si} name="rise" at={at(sr.on, sr.n ?? 1)} volume={0.12} />)}
+          </React.Fragment>
+        );
+      }
+      case 'cbars': {
+        const bars = it.bars as [string, number, string, string, number?][];
+        const H = it.h ?? 380, bw = it.bw ?? 220, gap = it.gap ?? 90;
+        const x0 = 540 - (bars.length * bw + (bars.length - 1) * gap) / 2;
+        return (
+          <React.Fragment key={idx}>
+            <div style={{position: 'absolute', left: x0 - 50, top: it.y + H, width: bars.length * (bw + gap) - gap + 100, height: 4, background: DK.white, opacity: pop(t)}} />
+            {bars.map(([lb, v, c, on, n], i) => {
+              const ti = at(on, n ?? 1);
+              const p = rp(f, ti, ti + 18, Easing.out(Easing.back(1.2)));
+              const h = v * H * p;
+              return (
+                <React.Fragment key={i}>
+                  <div style={{position: 'absolute', left: x0 + i * (bw + gap), top: it.y + H - h, width: bw, height: h, borderRadius: '10px 10px 0 0', background: `linear-gradient(180deg, ${c}, ${c}99)`, boxShadow: `0 0 30px ${c}44`}} />
+                  {lb && <div style={{position: 'absolute', left: x0 + i * (bw + gap) - 40, top: it.y + H + 14, width: bw + 80, textAlign: 'center', fontFamily: SANS, fontWeight: 700, fontSize: 40, color: DK.white, opacity: p}}>{lb}</div>}
+                  <Sfx name="pop" at={ti} volume={0.14} />
+                </React.Fragment>
+              );
+            })}
+          </React.Fragment>
+        );
+      }
+      case 'hbars': {
+        const rows = it.rows as [string, number, string, string, number?][];
+        return (
+          <div key={idx} style={{position: 'absolute', left: 80, top: it.y, width: 920}}>
+            {rows.map(([lb, v, c, on, n], i) => {
+              const ti = at(on, n ?? 1);
+              const p = rp(f, ti, ti + 20, Easing.out(Easing.cubic));
+              return (
+                <div key={i} style={{display: 'flex', alignItems: 'center', height: 110, opacity: p > 0 ? 1 : 0}}>
+                  <div style={{width: 330, textAlign: 'right', paddingRight: 24, fontFamily: SANS, fontWeight: 700, fontSize: 40, color: DK.white, borderRight: `4px solid ${DK.white}`, height: 100, display: 'flex', alignItems: 'center', justifyContent: 'flex-end'}}>{lb}</div>
+                  <div style={{width: 560 * v * p, height: 64, background: c, borderRadius: '0 10px 10px 0', boxShadow: `0 0 24px ${c}55`}} />
+                  <Sfx name="tick" at={ti} volume={0.16} />
+                </div>
+              );
+            })}
+          </div>
+        );
+      }
+      case 'chain': {
+        const steps = it.steps as [string, string, number?][];
+        return (
+          <div key={idx} style={{position: 'absolute', left: 140, top: it.y, width: 800, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+            {steps.map(([tx, on, n], i) => {
+              const ti = at(on, n ?? 1);
+              const p = pop(ti);
+              const last = i === steps.length - 1;
+              return (
+                <React.Fragment key={i}>
+                  {i > 0 && <div style={{width: 6, height: 50 * rp(f, ti - 6, ti + 4), background: DK.gold, margin: '4px 0'}} />}
+                  <div style={{width: 760, padding: '26px 20px', borderRadius: 22, textAlign: 'center', fontFamily: SANS, fontWeight: 800, fontSize: 50, color: last ? '#0C1220' : DK.goldL, background: last ? `linear-gradient(90deg, ${DK.gold}, ${DK.goldL})` : 'rgba(20,34,56,0.95)', border: `3px solid ${DK.gold}`, opacity: p, transform: `scale(${0.85 + 0.15 * p})`, boxShadow: '0 16px 40px rgba(0,0,0,0.5)'}}>{tx}</div>
+                  <Sfx name="pop" at={ti} volume={0.15} />
+                </React.Fragment>
+              );
+            })}
+          </div>
+        );
+      }
+      case 'hub': {
+        const nodes = it.nodes as [string, string, number?][];
+        const cy = it.y, R = it.r ?? 330;
+        const pc = pop(t);
+        return (
+          <React.Fragment key={idx}>
+            <svg style={{position: 'absolute', left: 0, top: 0}} width={1080} height={1920}>
+              {nodes.map(([, on, n], i) => {
+                const a = -Math.PI / 2 + (i * 2 * Math.PI) / nodes.length;
+                const p = rp(f, at(on, n ?? 1), at(on, n ?? 1) + 12);
+                return <line key={i} x1={540} y1={cy} x2={540 + Math.cos(a) * R * p} y2={cy + Math.sin(a) * R * p} stroke={DK.gold} strokeWidth="5" opacity="0.8" />;
+              })}
+            </svg>
+            <At x={540} y={cy} s={pc}>
+              <div style={{width: 300, height: 300, borderRadius: 150, background: 'radial-gradient(circle, #24365A, #0C1220)', border: `6px solid ${DK.gold}`, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', fontFamily: SANS, fontWeight: 800, fontSize: 44, lineHeight: 1.1, color: DK.goldL, boxShadow: '0 0 60px rgba(212,175,55,0.35)'}}>{it.text}</div>
+            </At>
+            {nodes.map(([lb, on, n], i) => {
+              const a = -Math.PI / 2 + (i * 2 * Math.PI) / nodes.length;
+              const ti = at(on, n ?? 1);
+              return (
+                <React.Fragment key={i}>
+                  <At x={540 + Math.cos(a) * R} y={cy + Math.sin(a) * R} s={pop(ti + 8)}>
+                    <div style={{padding: '18px 28px', borderRadius: 20, background: '#142238', border: `3px solid ${DK.gold}`, fontFamily: SANS, fontWeight: 800, fontSize: 40, color: DK.white, whiteSpace: 'nowrap'}}>{lb}</div>
+                  </At>
+                  <Sfx name="tick" at={ti + 8} volume={0.15} />
+                </React.Fragment>
+              );
+            })}
+          </React.Fragment>
+        );
+      }
+      case 'kpis': {
+        const cards = it.cards as [string, string, string, number?][];
+        const mini = (type: string, p: number) => {
+          const W = 380, H = 170;
+          if (type === 'bva') {
+            return (
+              <svg width={W} height={H}>
+                <line x1="20" y1={H - 6} x2={W - 20} y2={H - 6} stroke="#FFF" strokeWidth="3" />
+                <rect x="70" y={H - 6 - 150 * p} width="100" height={150 * p} fill={DK.gold} rx="6" />
+                <rect x="220" y={H - 6 - 85 * p} width="100" height={85 * p} fill={DK.red} rx="6" />
+              </svg>
+            );
+          }
+          if (type === 'bars') {
+            return (
+              <svg width={W} height={H}>
+                <line x1="20" y1={H - 6} x2={W - 20} y2={H - 6} stroke="#FFF" strokeWidth="3" />
+                {[0.3, 0.5, 0.72, 0.95].map((v, i) => (
+                  <rect key={i} x={45 + i * 82} y={H - 6 - 150 * v * rp(p, i * 0.15, i * 0.15 + 0.5)} width="60" height={150 * v * rp(p, i * 0.15, i * 0.15 + 0.5)} fill={DK.red} rx="5" />
+                ))}
+              </svg>
+            );
+          }
+          const up = type === 'up';
+          const P = [0, 1, 2, 3, 4].map((i) => [40 + i * 75, up ? H - 25 - i * 30 : 25 + i * 30]);
+          const len = 4 * Math.hypot(75, 30);
+          return (
+            <svg width={W} height={H}>
+              <line x1="20" y1={H - 6} x2={W - 20} y2={H - 6} stroke="#FFF" strokeWidth="3" />
+              <polyline points={P.map((q) => q.join(',')).join(' ')} fill="none" stroke={DK.red} strokeWidth="7" strokeLinecap="round" strokeDasharray={len} strokeDashoffset={len * (1 - p)} />
+              {P.map((q, i) => (i / 4 <= p + 0.001 ? <circle key={i} cx={q[0]} cy={q[1]} r="9" fill={DK.red} /> : null))}
+            </svg>
+          );
+        };
+        return (
+          <div key={idx} style={{position: 'absolute', left: 60, top: it.y, width: 960, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: 28}}>
+            {cards.map(([title, type, on, n], i) => {
+              const ti = at(on, n ?? 1);
+              const p = pop(ti);
+              const q = rp(f, ti + 4, ti + 30, Easing.inOut(Easing.cubic));
+              return (
+                <div key={i} style={{width: 460, height: 300, borderRadius: 26, background: 'linear-gradient(180deg, #172742, #0E1828)', border: `3px solid ${DK.gold}99`, opacity: p, transform: `translateY(${(1 - p) * 40}px)`, display: 'flex', flexDirection: 'column', alignItems: 'center', paddingTop: 18, boxShadow: '0 18px 44px rgba(0,0,0,0.55)', position: 'relative'}}>
+                  <div style={{fontFamily: SANS, fontWeight: 800, fontSize: 42, color: DK.goldL}}>{title}</div>
+                  <div style={{position: 'absolute', right: 22, top: 16, fontSize: 40, fontWeight: 800, color: DK.red, fontFamily: SANS}}>{type === 'up' || type === 'bars' ? '▲' : '▼'}</div>
+                  <div style={{marginTop: 26}}>{mini(type, q)}</div>
+                  <Sfx name="pop" at={ti} volume={0.16} />
+                </div>
+              );
+            })}
+          </div>
+        );
+      }
       case 'endcard':
         return <EndCard key={idx} p={rp(f, D - (it.last ?? 75), D - (it.last ?? 75) + 15)} />;
       default:
