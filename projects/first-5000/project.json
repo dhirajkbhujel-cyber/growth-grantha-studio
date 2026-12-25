@@ -1,0 +1,959 @@
+{
+ "slug": "first-5000",
+ "topic": "First5000",
+ "title": "महिनाको एक लाख चाहिन्छ? पहिले पाँच हजार कमाउनुस्",
+ "fps": 30,
+ "theme": "card",
+ "palette": "navy",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.5,
+  "transitionFrames": 12,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/first-5000/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0.7
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "cardFit": "contain",
+ "scenes": [
+  {
+   "id": "f01",
+   "type": "card-hook",
+   "narration": "महिनाको एक लाख अतिरिक्त कमाउने लक्ष्य छ भने, पहिले पाँच हजार कमाउनुस्।",
+   "transition": "none",
+   "data": {
+    "pill": "THE CFO PERSPECTIVE",
+    "media": "scenes/ff_mountain_climb",
+    "big": "Rs. 1 लाख / महिना?",
+    "bigCue": {
+     "on": "लाख"
+    },
+    "bigSize": 96,
+    "small": "पहिले Rs. 5,000 कमाउनुस्",
+    "smallCue": {
+     "on": "पहिले"
+    }
+   }
+  },
+  {
+   "id": "f02",
+   "type": "card",
+   "narration": "सुन्दा सामान्य लाग्न सक्छ, तर यसभित्र आम्दानी बढाउने एउटा महत्त्वपूर्ण सिद्धान्त लुकेको छ।",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/ff_dreamer",
+    "pill": "WHY 5,000?",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "सामान्य सुनिन्छ?",
+       "on": "सुन्दा",
+       "s": 64,
+       "tone": "muted"
+      },
+      {
+       "t": "आम्दानी बढाउने",
+       "on": "आम्दानी",
+       "s": 66,
+       "tone": "deep"
+      },
+      {
+       "t": "एउटा सिद्धान्त",
+       "on": "सिद्धान्त",
+       "s": 80,
+       "tone": "gold"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f03",
+   "type": "card",
+   "narration": "हामी ठूलो लक्ष्य राख्छौँ, तर सानो कदम चाल्न बिर्सन्छौँ।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_dreamer",
+    "pill": "THE GAP",
+    "panel": {
+     "kind": "text",
+     "keep": false,
+     "lines": [
+      {
+       "t": "ठूलो लक्ष्य  ✓",
+       "on": "ठूलो",
+       "s": 76,
+       "tone": "pos"
+      },
+      {
+       "t": "सानो कदम  ✗",
+       "on": "सानो",
+       "s": 76,
+       "tone": "neg"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f04",
+   "type": "card",
+   "narration": "एकैपटक एक लाख कमाउने उपाय खोज्छौँ, तर पहिलो ग्राहक कसरी बनाउने भन्ने सोच्दैनौँ।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_funnel",
+    "pill": "THE GAP",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "एकैपटक Rs. 1 लाख?",
+       "on": "एकैपटक",
+       "s": 70,
+       "tone": "muted"
+      },
+      {
+       "t": "पहिलो ग्राहक कसरी?",
+       "on": "पहिलो",
+       "s": 76,
+       "tone": "gold"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f05",
+   "type": "card",
+   "narration": "करोडौँको व्यवसाय गर्ने सपना देख्छौँ, तर हजार रुपैयाँको सेवा बेच्ने प्रयास गर्दैनौँ।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_planner_checklist",
+    "pill": "THE GAP",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "करोडौँको सपना",
+       "on": "करोडौँको",
+       "s": 74,
+       "tone": "muted"
+      },
+      {
+       "t": "हजारको सेवा बेच्ने प्रयास?",
+       "on": "हजार",
+       "s": 62,
+       "tone": "gold"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f06",
+   "type": "card",
+   "narration": "एकछिन सोच्नुस् त— तपाईंको ज्ञान, सीप वा अनुभवका लागि पाँच जना मानिसले महिनाको एक हजार रुपैयाँ तिर्न तयार भए भने?",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/ff_skill_icons",
+    "pill": "ज्ञान • सीप • अनुभव",
+    "panel": {
+     "kind": "people",
+     "count": 5,
+     "size": 120,
+     "on": "पाँच",
+     "big": "5 जना × Rs. 1,000",
+     "bigSize": 74,
+     "bigCue": {
+      "on": "हजार"
+     }
+    }
+   }
+  },
+  {
+   "id": "f07",
+   "type": "card",
+   "narration": "तपाईंको अतिरिक्त पाँच हजारको आम्दानी सुरु हुन्छ।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_customers_math",
+    "pill": "INCOME CREATION",
+    "panel": {
+     "kind": "formula",
+     "title": "पहिलो अतिरिक्त आम्दानी",
+     "tokens": [
+      {
+       "t": "5 Customers",
+       "on": "तपाईंको"
+      },
+      {
+       "t": "×",
+       "on": "तपाईंको",
+       "d": 6
+      },
+      {
+       "t": "Rs. 1,000",
+       "on": "तपाईंको",
+       "d": 12
+      }
+     ],
+     "result": {
+      "t": "Rs. 5,000",
+      "on": "पाँच",
+      "tone": "pos",
+      "s": 96,
+      "impact": true
+     }
+    }
+   }
+  },
+  {
+   "id": "f08",
+   "type": "card",
+   "narration": "तर याद राख्नुस्— तपाईंको पहिलो पाँच हजार रुपैयाँको वास्तविक मूल्य पाँच हजार मात्र होइन।",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/ff_handshake",
+    "pill": "THE REAL VALUE",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "पहिलो Rs. 5,000",
+       "on": "पहिलो",
+       "s": 80,
+       "tone": "gold"
+      },
+      {
+       "t": "मूल्य = Rs. 5,000 मात्र",
+       "on": "वास्तविक",
+       "s": 62,
+       "tone": "muted",
+       "strike": true
+      },
+      {
+       "t": "होइन!",
+       "on": "होइन",
+       "s": 80,
+       "tone": "neg"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f09",
+   "type": "card",
+   "narration": "त्यसको वास्तविक मूल्य भनेको तपाईंले पैसा कमाउने एउटा नयाँ बाटो पत्ता लगाउनु हो।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_mountain_climb",
+    "pill": "THE REAL VALUE",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "वास्तविक मूल्य =",
+       "on": "वास्तविक",
+       "s": 60,
+       "tone": "muted"
+      },
+      {
+       "t": "पैसा कमाउने",
+       "on": "पैसा",
+       "s": 76,
+       "tone": "deep"
+      },
+      {
+       "t": "नयाँ बाटो",
+       "on": "नयाँ",
+       "s": 96,
+       "tone": "gold"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f10",
+   "type": "card",
+   "narration": "तपाईंले आफ्नो सीपको बजार मूल्य बुझ्नुभयो। ग्राहकको आवश्यकता पहिचान गर्नुभयो। र आफ्नो क्षमताबाट आम्दानी सिर्जना गर्न सकिन्छ भन्ने प्रमाण पाउनुभयो।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_delivery_done",
+    "pill": "VALIDATION",
+    "panel": {
+     "kind": "checklist",
+     "title": "पहिलो बिक्रीले सिकायो",
+     "tone": "deep",
+     "items": [
+      {
+       "t": "सीपको Market Value",
+       "on": "बजार"
+      },
+      {
+       "t": "ग्राहकको आवश्यकता",
+       "on": "आवश्यकता"
+      },
+      {
+       "t": "Willingness to Pay को प्रमाण",
+       "on": "प्रमाण"
+      }
+     ],
+     "button": {
+      "t": "पहिलो संकेत, अन्तिम प्रमाण होइन",
+      "on": "पाउनुभयो",
+      "tone": "gold"
+     }
+    }
+   }
+  },
+  {
+   "id": "f11",
+   "type": "card",
+   "narration": "अब तपाईंको चुनौती शून्यबाट आम्दानी सिर्जना गर्नु मात्र होइन, सिर्जना भइसकेको आम्दानीलाई दिगो बनाउनु र विस्तार गर्नु हो।",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/ff_creation_scaling",
+    "pill": "THE TURNING POINT",
+    "panel": {
+     "kind": "formula",
+     "dir": "col",
+     "tokens": [
+      {
+       "t": "INCOME CREATION",
+       "on": "शून्यबाट"
+      },
+      {
+       "t": "↓",
+       "on": "दिगो"
+      },
+      {
+       "t": "INCOME SCALING",
+       "on": "विस्तार",
+       "tone": "gold"
+      }
+     ],
+     "result": {
+      "t": "0 → 1  ≠  1 → 20",
+      "on": "विस्तार",
+      "d": 14,
+      "tone": "deep",
+      "s": 64
+     }
+    }
+   }
+  },
+  {
+   "id": "f12",
+   "type": "card",
+   "narration": "ग्राहक बढाउनुस्। सेवाको गुणस्तर सुधार्नुस्। आफ्नो सीपको मूल्य बढाउनुस्। र आम्दानीको व्यवस्थित प्रणाली बनाउनुस्।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_system",
+    "pill": "SCALE SMART",
+    "panel": {
+     "kind": "steps",
+     "title": "HOW SCALING WORKS",
+     "items": [
+      {
+       "t": "More Customers",
+       "on": "ग्राहक",
+       "s": 54
+      },
+      {
+       "t": "Better Quality",
+       "on": "गुणस्तर",
+       "s": 54
+      },
+      {
+       "t": "Higher Value / Price",
+       "on": "मूल्य",
+       "s": 54
+      },
+      {
+       "t": "Income System",
+       "on": "प्रणाली",
+       "s": 54
+      }
+     ],
+     "note": "२० गुणा बढी मेहनत होइन, राम्रो System"
+    }
+   }
+  },
+  {
+   "id": "f13",
+   "type": "card",
+   "narration": "तर अतिरिक्त आम्दानीको उत्साहमा वित्तीय जोखिमलाई बेवास्ता नगर्नुस्।",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/ff_risk_opportunity",
+    "pill": "RISK",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "उत्साहमा...",
+       "on": "उत्साहमा",
+       "s": 60,
+       "tone": "muted"
+      },
+      {
+       "t": "RISK",
+       "on": "जोखिमलाई",
+       "s": 110,
+       "tone": "neg"
+      },
+      {
+       "t": "बेवास्ता नगर्नुस्",
+       "on": "बेवास्ता",
+       "s": 70,
+       "tone": "deep"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f14",
+   "type": "card",
+   "narration": "सुरुमै ठूलो ऋण नलिनुस्। बजारको माग नबुझी ठूलो लगानी नगर्नुस्। अतिरिक्त आम्दानीका लागि आफ्नो नियमित आम्दानी जोखिममा नपार्नुस्।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_no_loan",
+    "pill": "RISK",
+    "panel": {
+     "kind": "checklist",
+     "title": "DON'T",
+     "tone": "neg",
+     "items": [
+      {
+       "t": "सुरुमै ठूलो ऋण",
+       "on": "ऋण",
+       "cross": true
+      },
+      {
+       "t": "माग नबुझी ठूलो लगानी",
+       "on": "लगानी",
+       "cross": true
+      },
+      {
+       "t": "नियमित Job/आम्दानी जोखिममा",
+       "on": "नियमित",
+       "cross": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f15",
+   "type": "card",
+   "narration": "आफ्नो समय, पूँजी र क्षमताको सही मूल्याङ्कन गर्नुस्।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_balance",
+    "pill": "RISK",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "TIME",
+       "on": "समय",
+       "s": 84,
+       "tone": "deep"
+      },
+      {
+       "t": "CAPITAL",
+       "on": "पूँजी",
+       "s": 84,
+       "tone": "gold"
+      },
+      {
+       "t": "CAPACITY",
+       "on": "क्षमताको",
+       "s": 84,
+       "tone": "deep"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f16",
+   "type": "card",
+   "narration": "किनकि पाँच हजार कमाउने प्रयासमा पचास हजार गुमाउनु वित्तीय बुद्धिमानी होइन।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_burnout",
+    "pill": "CFO RULE",
+    "panel": {
+     "kind": "formula",
+     "tokens": [
+      {
+       "t": "+Rs. 5,000",
+       "on": "पाँच",
+       "tone": "pos"
+      },
+      {
+       "t": "≠",
+       "on": "पचास"
+      },
+      {
+       "t": "−Rs. 50,000",
+       "on": "पचास",
+       "tone": "neg"
+      }
+     ],
+     "result": {
+      "t": "वित्तीय बुद्धिमानी होइन",
+      "on": "बुद्धिमानी",
+      "tone": "neg",
+      "s": 66,
+      "impact": true
+     }
+    }
+   }
+  },
+  {
+   "id": "f17",
+   "type": "card",
+   "narration": "अर्को महत्त्वपूर्ण कुरा— पाँच हजारको कारोबार र पाँच हजारको नाफा एउटै होइन।",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/ff_rev_profit_chart",
+    "pill": "THE CFO PERSPECTIVE",
+    "panel": {
+     "kind": "formula",
+     "tokens": [
+      {
+       "t": "REVENUE 5,000",
+       "on": "कारोबार"
+      },
+      {
+       "t": "≠",
+       "on": "नाफा"
+      },
+      {
+       "t": "PROFIT 5,000",
+       "on": "नाफा",
+       "tone": "gold"
+      }
+     ],
+     "result": {
+      "t": "कारोबार ≠ नाफा",
+      "on": "एउटै",
+      "tone": "deep",
+      "s": 72
+     }
+    }
+   }
+  },
+  {
+   "id": "f18",
+   "type": "card",
+   "narration": "त्यसैले, आम्दानीको मात्र होइन, खर्च, नाफा र Cash Flow को पनि हिसाब राख्नुस्।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_rev_cost_profit",
+    "pill": "THE CFO PERSPECTIVE",
+    "panel": {
+     "kind": "bars",
+     "title": "उदाहरण (Rs.)",
+     "h": 250,
+     "w": 170,
+     "max": 5000,
+     "items": [
+      {
+       "label": "Revenue",
+       "value": 5000,
+       "text": "5,000",
+       "tone": "deep",
+       "on": "आम्दानीको"
+      },
+      {
+       "label": "Cost",
+       "value": 3000,
+       "text": "3,000",
+       "tone": "neg",
+       "on": "खर्च"
+      },
+      {
+       "label": "Profit",
+       "value": 2000,
+       "text": "2,000",
+       "tone": "pos",
+       "on": "नाफा"
+      }
+     ],
+     "note": "Cash Flow: पैसा हातमा कहिले आयो? + आफ्नो समयको मूल्य, कर"
+    }
+   }
+  },
+  {
+   "id": "f19",
+   "type": "card",
+   "narration": "पहिले सानो स्तरमा आफ्नो Business Idea परीक्षण गर्नुस्।",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/ff_planner_checklist",
+    "pill": "START SMALL",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "TEST SMALL",
+       "on": "सानो",
+       "s": 96,
+       "tone": "gold"
+      },
+      {
+       "t": "Business Idea Validation",
+       "on": "Business",
+       "s": 62,
+       "tone": "deep"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f20",
+   "type": "card",
+   "narration": "बजारको माग, ग्राहकको प्रतिक्रिया र नाफा हेर्नुस्। अनि मात्र व्यवसाय विस्तार गर्नुस्।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_accounts_calc",
+    "pill": "EVIDENCE FIRST",
+    "panel": {
+     "kind": "checklist",
+     "title": "पहिले हेर्नुस्",
+     "tone": "deep",
+     "items": [
+      {
+       "t": "Market Demand",
+       "on": "माग"
+      },
+      {
+       "t": "Customer Feedback",
+       "on": "प्रतिक्रिया"
+      },
+      {
+       "t": "Profit",
+       "on": "नाफा"
+      }
+     ],
+     "button": {
+      "t": "अनि मात्र SCALE",
+      "on": "विस्तार",
+      "tone": "pos"
+     }
+    }
+   }
+  },
+  {
+   "id": "f21",
+   "type": "card",
+   "narration": "पाँच हजारबाट दस हजार। दस हजारबाट बीस हजार। बीस हजारबाट पचास हजार। अनि पचास हजारबाट एक लाख।",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/ff_staircase",
+    "pill": "ILLUSTRATIVE PATH",
+    "panel": {
+     "kind": "bars",
+     "title": "मासिक अतिरिक्त आम्दानी (Rs.)",
+     "h": 250,
+     "w": 92,
+     "max": 100000,
+     "items": [
+      {
+       "label": "1",
+       "value": 5000,
+       "text": "5K",
+       "tone": "gold",
+       "on": "पाँच"
+      },
+      {
+       "label": "2",
+       "value": 10000,
+       "text": "10K",
+       "tone": "gold",
+       "on": "दस"
+      },
+      {
+       "label": "3",
+       "value": 20000,
+       "text": "20K",
+       "tone": "gold",
+       "on": "बीस"
+      },
+      {
+       "label": "4",
+       "value": 50000,
+       "text": "50K",
+       "tone": "gold",
+       "on": "पचास"
+      },
+      {
+       "label": "Goal",
+       "value": 100000,
+       "text": "1 Lakh",
+       "tone": "pos",
+       "on": "लाख"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f22",
+   "type": "card",
+   "narration": "यो यात्रा सम्भव छ, तर सुनिश्चित छैन।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_mountain_climb",
+    "pill": "NO GUARANTEE",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "सम्भव  ✓",
+       "on": "सम्भव",
+       "s": 90,
+       "tone": "pos"
+      },
+      {
+       "t": "सुनिश्चित छैन",
+       "on": "सुनिश्चित",
+       "s": 90,
+       "tone": "neg"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f23",
+   "type": "card",
+   "narration": "सही रणनीति, निरन्तर प्रयास, वित्तीय अनुशासन र जोखिम व्यवस्थापनले सफलताको सम्भावना बढाउँछ।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_shield_checklist",
+    "pill": "WHAT IMPROVES THE ODDS",
+    "panel": {
+     "kind": "checklist",
+     "title": "सम्भावना बढाउने",
+     "tone": "deep",
+     "items": [
+      {
+       "t": "Right Strategy",
+       "on": "रणनीति"
+      },
+      {
+       "t": "Consistent Effort",
+       "on": "निरन्तर"
+      },
+      {
+       "t": "Financial Discipline",
+       "on": "अनुशासन"
+      },
+      {
+       "t": "Risk Management",
+       "on": "व्यवस्थापनले"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f24",
+   "type": "card",
+   "narration": "ठूलो आम्दानीको यात्रा सधैँ ठूलो पूँजीबाट सुरु हुँदैन। कहिलेकाहीँ त्यो पहिलो ग्राहकबाट सुरु हुन्छ।",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/ff_handshake",
+    "pill": "THE FIRST CUSTOMER",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "ठूलो पूँजी",
+       "on": "पूँजीबाट",
+       "s": 80,
+       "tone": "muted",
+       "strike": true
+      },
+      {
+       "t": "पहिलो ग्राहक",
+       "on": "ग्राहकबाट",
+       "s": 96,
+       "tone": "gold"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f25",
+   "type": "card",
+   "narration": "त्यसैले, एक लाख कमाउने सपना देख्नुस्, तर पाँच हजार कमाउने काम आजै सुरु गर्नुस्।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_dreamer",
+    "mediaNext": {
+     "media": "scenes/ff_delivery_done",
+     "on": "काम"
+    },
+    "pill": "TODAY",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "सपना: Rs. 1 लाख",
+       "on": "सपना",
+       "s": 76,
+       "tone": "deep"
+      },
+      {
+       "t": "काम: Rs. 5,000",
+       "on": "काम",
+       "s": 84,
+       "tone": "gold"
+      },
+      {
+       "t": "आजै सुरु!",
+       "on": "आजै",
+       "s": 80,
+       "tone": "pos"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f26",
+   "type": "card",
+   "narration": "किनकि लक्ष्यले तपाईंलाई दिशा दिन्छ, सुरुवातले गति दिन्छ, र वित्तीय अनुशासनले तपाईंको यात्रालाई दिगो बनाउँछ।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_target",
+    "pill": "REMEMBER",
+    "panel": {
+     "kind": "steps",
+     "title": "लक्ष्य • सुरुवात • अनुशासन",
+     "items": [
+      {
+       "t": "लक्ष्य → दिशा",
+       "on": "दिशा",
+       "s": 60
+      },
+      {
+       "t": "सुरुवात → गति",
+       "on": "गति",
+       "s": 60
+      },
+      {
+       "t": "अनुशासन → दिगो यात्रा",
+       "on": "दिगो",
+       "s": 60
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f27",
+   "type": "card",
+   "narration": "Think Big. Start Small. Manage Risk. Scale Smart.",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/ff_start_small_list",
+    "pill": "GROWTH GRANTHA",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "Think Big.",
+       "on": "Think",
+       "s": 84,
+       "tone": "deep"
+      },
+      {
+       "t": "Start Small.",
+       "on": "Start",
+       "s": 84,
+       "tone": "gold"
+      },
+      {
+       "t": "Manage Risk.",
+       "on": "Manage",
+       "s": 84,
+       "tone": "neg"
+      },
+      {
+       "t": "Scale Smart.",
+       "on": "Scale",
+       "s": 84,
+       "tone": "pos"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f28",
+   "type": "card",
+   "narration": "अब तपाईं आफैँलाई एउटा प्रश्न गर्नुस्— मसँग भएको कुन ज्ञान, सीप वा अनुभवबाट म अतिरिक्त पाँच हजार रुपैयाँ कमाउन सक्छु? आफ्नो विचार Comment मा साझा गर्नुस्।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/ff_skill_icons",
+    "pill": "YOUR TURN",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "कुन ज्ञान, सीप, अनुभव?",
+       "on": "कुन",
+       "s": 64,
+       "tone": "deep"
+      },
+      {
+       "t": "पहिलो Rs. 5,000",
+       "on": "पाँच",
+       "s": 90,
+       "tone": "gold"
+      },
+      {
+       "t": "Comment मा लेख्नुहोस्",
+       "on": "Comment",
+       "s": 56,
+       "tone": "muted"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "f29",
+   "type": "card-outro",
+   "narration": "Growth Grantha — Finance Beyond the Numbers.",
+   "transition": "fade",
+   "data": {
+    "line": "FINANCE BEYOND THE NUMBERS",
+    "endAt": 110
+   }
+  }
+ ]
+}

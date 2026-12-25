@@ -369,3 +369,10 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   standing characters `inv_ch_*` (employee, payslip woman, banker in topi, fund manager, investor at desk, insurance agent,
   elderly couple, family under umbrella, saver with jar), chart cards `inv_cc_*` (RD, NAV, stock, gold, SSF %, monthly).
   Used in `projects/salary-invest-11`.
+
+## First 5,000 (`ff_info.png`, `ff_story.png`)
+- `scenes/ff_*` (28): flat illustrated young professional (dreamer, planner checklist, handshake, delivery done, accounts,
+  no-loan, burnout, balance, confident), income mountain / staircase (NPR 5K→100K), customers math, income creation vs scaling,
+  revenue–cost–profit, cash-flow cycle and chart, funnel, risk vs opportunity scale, shield checklist, target, skill icons,
+  5-step flow, revenue/profit/cash venn, start-small checklist, motto strip (Think Big / Start Small / Manage Risk / Scale Smart).
+  Used in `projects/first-5000` (card theme, navy palette).

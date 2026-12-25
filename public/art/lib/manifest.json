@@ -3110,5 +3110,117 @@
  "scenes/inv_cc_monthly": [
   1508,
   636
+ ],
+ "scenes/ff_mountain_climb": [
+  1240,
+  660
+ ],
+ "scenes/ff_growth_bars": [
+  912,
+  600
+ ],
+ "scenes/ff_customers_math": [
+  900,
+  680
+ ],
+ "scenes/ff_creation_scaling": [
+  740,
+  440
+ ],
+ "scenes/ff_rev_cost_profit": [
+  740,
+  480
+ ],
+ "scenes/ff_cashflow_cycle": [
+  532,
+  480
+ ],
+ "scenes/ff_skill_icons": [
+  970,
+  220
+ ],
+ "scenes/ff_risk_opportunity": [
+  770,
+  400
+ ],
+ "scenes/ff_shield_checklist": [
+  540,
+  356
+ ],
+ "scenes/ff_target": [
+  440,
+  380
+ ],
+ "scenes/ff_steps_flow": [
+  1520,
+  380
+ ],
+ "scenes/ff_rev_profit_cash_venn": [
+  620,
+  490
+ ],
+ "scenes/ff_start_small_list": [
+  772,
+  480
+ ],
+ "scenes/ff_dreamer": [
+  656,
+  534
+ ],
+ "scenes/ff_planner_checklist": [
+  710,
+  534
+ ],
+ "scenes/ff_handshake": [
+  642,
+  534
+ ],
+ "scenes/ff_delivery_done": [
+  632,
+  534
+ ],
+ "scenes/ff_accounts_calc": [
+  608,
+  534
+ ],
+ "scenes/ff_rev_profit_chart": [
+  676,
+  506
+ ],
+ "scenes/ff_cashflow_chart": [
+  616,
+  506
+ ],
+ "scenes/ff_funnel": [
+  388,
+  506
+ ],
+ "scenes/ff_staircase": [
+  1472,
+  506
+ ],
+ "scenes/ff_no_loan": [
+  684,
+  480
+ ],
+ "scenes/ff_burnout": [
+  604,
+  480
+ ],
+ "scenes/ff_balance": [
+  604,
+  480
+ ],
+ "scenes/ff_system": [
+  664,
+  480
+ ],
+ "scenes/ff_confident": [
+  652,
+  480
+ ],
+ "scenes/ff_motto": [
+  3268,
+  236
  ]
 }
