@@ -376,3 +376,11 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   revenue–cost–profit, cash-flow cycle and chart, funnel, risk vs opportunity scale, shield checklist, target, skill icons,
   5-step flow, revenue/profit/cash venn, start-small checklist, motto strip (Think Big / Start Small / Manage Risk / Scale Smart).
   Used in `projects/first-5000` (card theme, navy palette).
+
+## Biratnagar Jute Mills (`jm_future.png`, `jm_history.png`, `jm_photos.png`, `jm_title.png`)
+- `scenes/jm_*` (45): photo-style mill exterior / machinery / jute field / old production floor (`jm_ph_*`), aerial land (`jm_land_67`),
+  1947 labour movement, timeline, ownership donut, govt share 16→46.5%, weak reasons, performance decline, loan growth,
+  legacy liability, land split, old building / machinery / missing spare parts / staff, revival investment, value-added
+  products, eco packaging, India market map, contract farming, investment models, incentives, cost / production / unit
+  economics cards, risks, stakeholders, conclusion, supply chain, brownfield vs greenfield, opportunities, challenges,
+  title hero (`jm_hero`, `jm_hero_mill`). Used in `projects/jute-mill` (16:9 `doc` scenes).

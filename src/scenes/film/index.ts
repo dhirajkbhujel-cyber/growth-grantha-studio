@@ -1,3 +1,4 @@
+import {Doc} from '../doc/Doc';
 import type React from 'react';
 import {EmCatch, EmForest, EmHook, EmTrapped} from './Act1';
 import {EmHoney, EmIllusion, EmMice, EmReveal} from './Act2';
@@ -29,4 +30,5 @@ export const FILM_SCENES: Record<string, React.FC> = {
   'em-final': EmFinal,
   ...BACHAT_SCENES,
   'dk-panel': DkPanel,
+  doc: Doc,
 };

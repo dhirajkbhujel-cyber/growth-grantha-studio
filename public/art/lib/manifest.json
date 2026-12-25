@@ -3222,5 +3222,185 @@
  "scenes/ff_motto": [
   3268,
   236
+ ],
+ "scenes/jm_value_products": [
+  1530,
+  490
+ ],
+ "scenes/jm_eco_packaging": [
+  720,
+  490
+ ],
+ "scenes/jm_india_market": [
+  1010,
+  490
+ ],
+ "scenes/jm_contract_farming": [
+  1074,
+  410
+ ],
+ "scenes/jm_invest_models": [
+  1110,
+  410
+ ],
+ "scenes/jm_incentives": [
+  1090,
+  410
+ ],
+ "scenes/jm_employee_cost": [
+  1154,
+  284
+ ],
+ "scenes/jm_production_calc": [
+  1056,
+  284
+ ],
+ "scenes/jm_unit_econ": [
+  1074,
+  284
+ ],
+ "scenes/jm_risks": [
+  954,
+  570
+ ],
+ "scenes/jm_stakeholders": [
+  940,
+  570
+ ],
+ "scenes/jm_conclusion": [
+  1360,
+  570
+ ],
+ "scenes/jm_title_card": [
+  770,
+  530
+ ],
+ "scenes/jm_timeline": [
+  1020,
+  500
+ ],
+ "scenes/jm_ownership_donut": [
+  730,
+  500
+ ],
+ "scenes/jm_govt_share": [
+  750,
+  500
+ ],
+ "scenes/jm_labour_1947": [
+  790,
+  510
+ ],
+ "scenes/jm_weak_reasons": [
+  730,
+  500
+ ],
+ "scenes/jm_performance": [
+  870,
+  500
+ ],
+ "scenes/jm_loan_growth": [
+  850,
+  500
+ ],
+ "scenes/jm_prod_rev_liab": [
+  1060,
+  380
+ ],
+ "scenes/jm_legacy_4arba": [
+  880,
+  380
+ ],
+ "scenes/jm_land": [
+  1330,
+  380
+ ],
+ "scenes/jm_old_building": [
+  790,
+  370
+ ],
+ "scenes/jm_old_machinery": [
+  590,
+  370
+ ],
+ "scenes/jm_spare_missing": [
+  540,
+  370
+ ],
+ "scenes/jm_staff": [
+  570,
+  370
+ ],
+ "scenes/jm_revival_invest": [
+  730,
+  370
+ ],
+ "scenes/jm_ph_mill": [
+  1060,
+  480
+ ],
+ "scenes/jm_ph_machinery": [
+  780,
+  480
+ ],
+ "scenes/jm_ph_jute_field": [
+  670,
+  480
+ ],
+ "scenes/jm_ph_old_production": [
+  770,
+  480
+ ],
+ "scenes/jm_land_67": [
+  770,
+  464
+ ],
+ "scenes/jm_history_90": [
+  860,
+  464
+ ],
+ "scenes/jm_legacy_coins": [
+  980,
+  464
+ ],
+ "scenes/jm_rights_35": [
+  630,
+  330
+ ],
+ "scenes/jm_employment": [
+  656,
+  330
+ ],
+ "scenes/jm_production_125": [
+  660,
+  330
+ ],
+ "scenes/jm_supply_chain": [
+  1290,
+  350
+ ],
+ "scenes/jm_brown_green": [
+  1204,
+  440
+ ],
+ "scenes/jm_illustr_analysis": [
+  750,
+  440
+ ],
+ "scenes/jm_opportunities": [
+  640,
+  440
+ ],
+ "scenes/jm_challenges": [
+  670,
+  440
+ ],
+ "scenes/jm_hero": [
+  3344,
+  1882
+ ],
+ "scenes/jm_hero_mill": [
+  2500,
+  940
  ]
 }

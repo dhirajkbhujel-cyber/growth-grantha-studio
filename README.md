@@ -173,6 +173,16 @@ Until then a vector placeholder (white circle, green leaf, gold arrow) is used.
 - Coin/sparkle bursts and shockwave rings on reveals; squash & stretch on the mascot
 - Aurora background, bokeh, vignette, film grain; gold progress bar at the top
 
+## 16:9 documentary / case study (`doc` scenes, e.g. `projects/jute-mill`)
+- YouTube-only premium white / navy / gold look: project.json `"theme": "cinema", "palette": "navy"`, every scene `"type": "doc"`;
+  render with `bash scripts/render.sh <slug> youtube`. Subtitles sit in a navy strip at the bottom (keep content above y ~880).
+- `src/scenes/doc/Doc.tsx`. data: `kicker`, `title`, `img` + `ar` (picture card, left; `imgSide`, `sepia`, `imgTag`), `next`,
+  `full` (full-bleed hero with `shade`, `itemsY`), `note` (small source line), `outro` (EndCard), `hideWatermark`.
+  Items stack in the text column and reveal on spoken words (`on`, `n`, `delay`): text, badge, quote, count, stats,
+  formula (rows of `[text, on, tone|'res'|'resneg', n, sub]`), bars, donut, list (icons check/x/q/up/down or `num`), pillars,
+  timeline, split (VS), neq (A ≠ B), hub (centre + nodes).
+- `python3 scripts/make_srt.py <slug>` writes `out/<slug>/<slug>.srt` from the same word timing; thumbnail Still `DocThumb`.
+
 ## Audio
 
 - **Voice enhancement** (automatic in `npm run make`, or `npm run enhance-voice -- <slug> [--strength gentle|normal|strong]`):

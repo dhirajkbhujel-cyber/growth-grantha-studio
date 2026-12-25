@@ -363,7 +363,29 @@ FF_STORY = {'ff_dreamer': (6, 8, 334, 275), 'ff_planner_checklist': (343, 8, 698
             'ff_system': (998, 560, 1330, 800), 'ff_confident': (1342, 560, 1668, 800), 'ff_motto': (18, 812, 1652, 930)}
 
 
+JM_FUTURE = {'jm_value_products': (10, 10, 775, 255), 'jm_eco_packaging': (790, 10, 1150, 255), 'jm_india_market': (1160, 10, 1665, 255),
+             'jm_contract_farming': (8, 270, 545, 475), 'jm_invest_models': (555, 270, 1110, 475), 'jm_incentives': (1120, 270, 1665, 475),
+             'jm_employee_cost': (8, 488, 585, 630), 'jm_production_calc': (592, 488, 1120, 630), 'jm_unit_econ': (1128, 488, 1665, 630),
+             'jm_risks': (8, 645, 485, 930), 'jm_stakeholders': (500, 645, 970, 930), 'jm_conclusion': (985, 645, 1665, 930)}
+JM_HISTORY = {'jm_title_card': (0, 0, 385, 265), 'jm_timeline': (390, 10, 900, 260), 'jm_ownership_donut': (915, 10, 1280, 260),
+              'jm_govt_share': (1290, 10, 1665, 260), 'jm_labour_1947': (10, 275, 405, 530), 'jm_weak_reasons': (415, 275, 780, 525),
+              'jm_performance': (790, 275, 1225, 525), 'jm_loan_growth': (1240, 275, 1665, 525), 'jm_prod_rev_liab': (10, 540, 540, 730),
+              'jm_legacy_4arba': (550, 540, 990, 730), 'jm_land': (1000, 540, 1665, 730), 'jm_old_building': (10, 745, 405, 930),
+              'jm_old_machinery': (415, 745, 710, 930), 'jm_spare_missing': (720, 745, 990, 930), 'jm_staff': (1005, 745, 1290, 930),
+              'jm_revival_invest': (1300, 745, 1665, 930)}
+JM_PHOTOS = {'jm_ph_mill': (0, 0, 530, 240), 'jm_ph_machinery': (540, 0, 930, 240), 'jm_ph_jute_field': (935, 0, 1270, 240),
+             'jm_ph_old_production': (1280, 0, 1665, 240), 'jm_land_67': (335, 268, 720, 500), 'jm_history_90': (730, 268, 1160, 500),
+             'jm_legacy_coins': (1175, 268, 1665, 500), 'jm_rights_35': (15, 525, 330, 690), 'jm_employment': (340, 525, 668, 690),
+             'jm_production_125': (680, 525, 1010, 690), 'jm_supply_chain': (1020, 515, 1665, 690), 'jm_brown_green': (8, 715, 610, 935),
+             'jm_illustr_analysis': (615, 715, 990, 935), 'jm_opportunities': (1005, 715, 1325, 935), 'jm_challenges': (1330, 715, 1665, 935)}
+JM_TITLE = {'jm_hero': (0, 0, 1672, 941), 'jm_hero_mill': (0, 0, 1250, 470)}
+
+
 SHEETS = {
+    'jm_future.png': [('scenes', JM_FUTURE)],
+    'jm_history.png': [('scenes', JM_HISTORY)],
+    'jm_photos.png': [('scenes', JM_PHOTOS)],
+    'jm_title.png': [('scenes', JM_TITLE)],
     'ff_info.png': [('scenes', FF_INFO)],
     'ff_story.png': [('scenes', FF_STORY)],
     'inv_story.png': [('scenes', INV_STORY)],
@@ -426,7 +448,7 @@ SHEETS = {
 # per-asset override (cream objects that 'near' would eat)
 AMODE = {n: 'white' for n in ['receipt_percent', 'warning_notice', 'calendar_plain', 'phone_transfer', 'scale_green', 'invoice_doc', 'invoice_stack', 'report_chart', 'calendar_check2']}
 AMODE.update({n: 'ai-u2' for n in ['house_construction', 'house_coins_down', 'bank_classic_green']})
-MODE = {'ff_info.png': 'rect', 'ff_story.png': 'rect', 'inv_story.png': 'rect', 'inv_chars.png': 'rect', 'inv_charts.png': 'rect', 'inv_icons.png': 'rect', 'inv_years.png': 'rect', 'inv_badges.png': 'rect', 'cfo_people.png': 'rect', 'cfo_charts.png': 'rect', 'cfo_badges.png': 'rect', 'cfo_board.png': 'rect', 'cfo_cards.png': 'rect', 'ssf_sheet.png': 'rect', 'jb_story.png': 'rect', 'gm_story.png': 'rect', 'gm_assets.png': 'rect', 'mf_a.png': 'rect', 'mf_a_clean.png': 'rect', 'mf_b.png': 'rect', 'mf_c.png': 'rect', 'mf_d.png': 'rect', 'rs_icons.png': 'rect', 'rs_panels.png': 'rect', 'dst_storyboard.png': 'rect', 'dst_assets.png': 'rect', 'psy_invoice.png': 'rect', 'psy_icons.png': 'checker', 'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
+MODE = {'jm_future.png': 'rect', 'jm_history.png': 'rect', 'jm_photos.png': 'rect', 'jm_title.png': 'rect', 'ff_info.png': 'rect', 'ff_story.png': 'rect', 'inv_story.png': 'rect', 'inv_chars.png': 'rect', 'inv_charts.png': 'rect', 'inv_icons.png': 'rect', 'inv_years.png': 'rect', 'inv_badges.png': 'rect', 'cfo_people.png': 'rect', 'cfo_charts.png': 'rect', 'cfo_badges.png': 'rect', 'cfo_board.png': 'rect', 'cfo_cards.png': 'rect', 'ssf_sheet.png': 'rect', 'jb_story.png': 'rect', 'gm_story.png': 'rect', 'gm_assets.png': 'rect', 'mf_a.png': 'rect', 'mf_a_clean.png': 'rect', 'mf_b.png': 'rect', 'mf_c.png': 'rect', 'mf_d.png': 'rect', 'rs_icons.png': 'rect', 'rs_panels.png': 'rect', 'dst_storyboard.png': 'rect', 'dst_assets.png': 'rect', 'psy_invoice.png': 'rect', 'psy_icons.png': 'checker', 'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
 }
 
 

@@ -1,0 +1,1633 @@
+{
+ "fps": 30,
+ "theme": "cinema",
+ "palette": "navy",
+ "slug": "jute-mill",
+ "topic": "BiratnagarJuteMill",
+ "title": "नेपालको पहिलो उद्योग किन डुब्यो? अब कसले उठाउँछ?",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.5,
+  "transitionFrames": 12,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/jute-mill/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1.0,
+  "transition": 0.6,
+  "allTransitions": true
+ },
+ "brand": {
+  "logo": null,
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "j01",
+   "type": "doc",
+   "narration": "नेपाल सरकारले एउटा यस्तो उद्योगमा लगानी गर्न स्वदेशी तथा विदेशी Investors लाई आह्वान गरेको छ, जुन उद्योगसँग ६७ बिघा जग्गा छ, ९० वर्षको इतिहास छ, तर अर्बौं रुपैयाँको पुरानो दायित्व पनि छ।",
+   "transition": "none",
+   "data": {
+    "full": "scenes/jm_ph_mill",
+    "shade": 0.45,
+    "itemsY": 300,
+    "items": [
+     {
+      "k": "text",
+      "t": "लगानीका लागि आह्वान: स्वदेशी तथा विदेशी Investors",
+      "on": "लगानी",
+      "tone": "#E9D9A8",
+      "size": 52,
+      "align": "center",
+      "sfx": "swoosh"
+     },
+     {
+      "k": "stats",
+      "mt": 30,
+      "items": [
+       {
+        "to": 67,
+        "label": "बिघा जग्गा",
+        "on": "बिघा",
+        "tone": "pos"
+       },
+       {
+        "to": 90,
+        "label": "वर्षको इतिहास",
+        "on": "वर्षको",
+        "tone": "gold"
+       },
+       {
+        "v": "4",
+        "pre": "रु. ",
+        "post": " अर्ब",
+        "label": "पुरानो दायित्व",
+        "sub": "रिपोर्ट अनुसार, करिब",
+        "on": "अर्बौं",
+        "tone": "neg",
+        "dark": true
+       }
+      ]
+     }
+    ],
+    "note": "जग्गा, इतिहास र दायित्व: सार्वजनिक रिपोर्ट तथा सरकारी EOI मा उल्लेख अनुसार"
+   }
+  },
+  {
+   "id": "j02",
+   "type": "doc",
+   "narration": "सरकार भन्दै छ — आउनुहोस्, Investment गर्नुहोस्, पुराना दायित्व हामी व्यवस्थापन गर्छौँ, तपाईंलाई ३५ वर्षसम्म उद्योग सञ्चालन गर्न दिन्छौँ। दैनिक १२५ मेट्रिक टन उत्पादन गर्ने र पाँच हजारभन्दा बढी रोजगारी सिर्जना गर्ने लक्ष्य राखिएको छ।",
+   "transition": "fade",
+   "data": {
+    "kicker": "GOVERNMENT EOI",
+    "title": "सरकारको प्रस्ताव: \"आउनुहोस्, Investment गर्नुहोस्\"",
+    "items": [
+     {
+      "k": "badge",
+      "t": "PROPOSED TERMS & TARGETS: हासिल भइसकेको होइन",
+      "on": "आउनुहोस्",
+      "align": "center"
+     },
+     {
+      "k": "stats",
+      "mt": 20,
+      "sw": 370,
+      "items": [
+       {
+        "v": "पुरानो दायित्व",
+        "size": 50,
+        "label": "सरकारले व्यवस्थापन गर्ने",
+        "sub": "प्रस्ताव",
+        "on": "दायित्व",
+        "tone": "neg"
+       },
+       {
+        "to": 35,
+        "post": " वर्ष",
+        "label": "सञ्चालन अधिकार",
+        "sub": "प्रस्ताव",
+        "on": "वर्षसम्म",
+        "tone": "gold",
+        "dark": true
+       },
+       {
+        "to": 125,
+        "post": " MT",
+        "label": "दैनिक उत्पादन",
+        "sub": "लक्ष्य",
+        "on": "मेट्रिक",
+        "tone": "navy"
+       },
+       {
+        "to": 5000,
+        "post": "+",
+        "label": "रोजगारी",
+        "sub": "लक्ष्य",
+        "on": "रोजगारी",
+        "tone": "pos"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "j03",
+   "type": "doc",
+   "narration": "यो उद्योग हो — नेपालको पहिलो आधुनिक उद्योग, विराटनगर जुट मिल। तर प्रश्न उठ्छ, कुनै समय हजारौँलाई रोजगारी दिएको यो उद्योग आखिर किन बन्द भयो? र जुन उद्योगलाई विगतका Investors ले चलाउन सकेनन्, नयाँ Investor ले चाहिँ कसरी नाफामा चलाउन सक्छ? आज हामी यही विषयको Business र Financial Analysis गर्नेछौँ।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/jm_ph_mill",
+    "ar": 2.208,
+    "items": [
+     {
+      "k": "badge",
+      "t": "BIRATNAGAR JUTE MILLS · ESTD. 1936",
+      "on": "विराटनगर"
+     },
+     {
+      "k": "text",
+      "t": "नेपालको पहिलो आधुनिक उद्योग",
+      "on": "पहिलो",
+      "size": 54,
+      "tone": "muted"
+     },
+     {
+      "k": "quote",
+      "t": "नेपालको पहिलो उद्योग किन डुब्यो?",
+      "on": "बन्द",
+      "tone": "neg",
+      "size": 73,
+      "mt": 20,
+      "sfx": "impact"
+     },
+     {
+      "k": "quote",
+      "t": "अब कसले उठाउँछ?",
+      "on": "नाफामा",
+      "size": 73,
+      "sfx": "impact"
+     },
+     {
+      "k": "badge",
+      "t": "BUSINESS + FINANCIAL ANALYSIS",
+      "on": "Analysis",
+      "tone": "navy",
+      "mt": 20
+     }
+    ]
+   }
+  },
+  {
+   "id": "j04",
+   "type": "doc",
+   "narration": "कथा सुरु हुन्छ सन् १९३६ बाट। नेपालमा आधुनिक उद्योगको अवधारणा भर्खरै सुरु हुँदै गर्दा विराटनगर जुट मिल स्थापना भयो। रोचक कुरा के छ भने, यो उद्योग सुरुमा पूर्ण सरकारी उद्योग थिएन। यसमा Private Sector को ८४ प्रतिशत र सरकारको १६ प्रतिशत Investment थियो।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/jm_ph_old_production",
+    "ar": 1.604,
+    "sepia": true,
+    "imgTag": "ऐतिहासिक दृश्य (प्रतीकात्मक)",
+    "kicker": "HISTORY",
+    "title": "सन् 1936: सुरुवात",
+    "items": [
+     {
+      "k": "text",
+      "t": "सुरुमा पूर्ण सरकारी उद्योग थिएन",
+      "on": "थिएन",
+      "size": 50,
+      "tone": "gold"
+     },
+     {
+      "k": "donut",
+      "mt": 10,
+      "r": 120,
+      "sw": 46,
+      "center": "1936",
+      "parts": [
+       {
+        "value": 84,
+        "label": "Private Sector",
+        "tone": "navy",
+        "on": "८४"
+       },
+       {
+        "value": 16,
+        "label": "सरकार (Government)",
+        "tone": "neg",
+        "on": "१६"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "j05",
+   "type": "doc",
+   "narration": "त्यतिबेला विराटनगरमा उद्योग स्थापना गर्नुका पछाडि स्पष्ट Business Logic थियो। पूर्वी नेपालमा पर्याप्त जुट उत्पादन हुन्थ्यो। Labour उपलब्ध थियो। भारतको ठूलो Market नजिकै थियो। अर्थात्, Raw Material, Manpower र Market — कुनै पनि Manufacturing Business सफल हुन आवश्यक तीनवटै आधार उपलब्ध थिए।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/jm_india_market",
+    "ar": 2.061,
+    "kicker": "BUSINESS LOGIC",
+    "title": "किन विराटनगर?",
+    "items": [
+     {
+      "k": "pillars",
+      "ph": 295,
+      "size": 38,
+      "items": [
+       {
+        "num": "01",
+        "t": "RAW MATERIAL",
+        "sub": "पूर्वी नेपालको जुट",
+        "on": "जुट",
+        "tone": "pos"
+       },
+       {
+        "num": "02",
+        "t": "MANPOWER",
+        "sub": "उपलब्ध Labour",
+        "on": "Labour",
+        "tone": "gold"
+       },
+       {
+        "num": "03",
+        "t": "MARKET",
+        "sub": "भारतको ठूलो Market",
+        "on": "Market",
+        "tone": "navy"
+       }
+      ]
+     },
+     {
+      "k": "text",
+      "t": "= Manufacturing सफल हुने तीनवटै आधार",
+      "on": "तीनवटै",
+      "size": 45,
+      "tone": "pos",
+      "align": "center",
+      "mt": 10,
+      "sfx": "ding"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j06",
+   "type": "doc",
+   "narration": "सन् १९४७ मा यही उद्योगबाट ऐतिहासिक मजदुर आन्दोलन सुरु भयो, जसले नेपालको राजनीतिक परिवर्तनमा समेत महत्त्वपूर्ण भूमिका खेल्यो। तर समयसँगै उद्योगको Ownership र Management Structure परिवर्तन हुँदै गयो।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/jm_labour_1947",
+    "ar": 1.549,
+    "imgTag": "प्रतीकात्मक चित्र (Illustration)",
+    "kicker": "1947",
+    "items": [
+     {
+      "k": "count",
+      "to": 1947,
+      "grp": false,
+      "size": 153,
+      "on": "१९४७",
+      "tone": "navy",
+      "sfx": "impact"
+     },
+     {
+      "k": "text",
+      "t": "ऐतिहासिक मजदुर आन्दोलन",
+      "on": "मजदुर",
+      "size": 61
+     },
+     {
+      "k": "text",
+      "t": "नेपालको राजनीतिक परिवर्तनमा महत्त्वपूर्ण भूमिका",
+      "on": "राजनीतिक",
+      "size": 42,
+      "tone": "muted"
+     },
+     {
+      "k": "text",
+      "t": "समयसँगै बदलियो: Ownership + Management Structure",
+      "on": "Ownership",
+      "size": 45,
+      "tone": "gold",
+      "mt": 24
+     }
+    ]
+   }
+  },
+  {
+   "id": "j07",
+   "type": "doc",
+   "narration": "सन् १९६९–७० तिर सरकारले आफ्नो Shareholding बढाएर ४६.५ प्रतिशत पुर्‍यायो। समयसँगै उद्योगको Management मा सरकारी तथा राजनीतिक हस्तक्षेप बढ्दै गएको विवरण सरकारी आर्थिक सर्वेक्षणमै पाइन्छ।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/jm_ph_old_production",
+    "ar": 1.604,
+    "sepia": true,
+    "imgTag": "ऐतिहासिक दृश्य (प्रतीकात्मक)",
+    "kicker": "OWNERSHIP",
+    "title": "सरकारी Shareholding",
+    "items": [
+     {
+      "k": "bars",
+      "h": 280,
+      "bw": 150,
+      "gap": 60,
+      "max": 50,
+      "items": [
+       {
+        "label": "आरम्भ (1936)",
+        "value": 16,
+        "text": "16%",
+        "tone": "muted"
+       },
+       {
+        "label": "1969–70",
+        "value": 46.5,
+        "text": "46.5%",
+        "tone": "navy",
+        "on": "Shareholding"
+       }
+      ]
+     },
+     {
+      "k": "text",
+      "t": "Management मा सरकारी तथा राजनीतिक हस्तक्षेप बढ्दै गयो",
+      "on": "हस्तक्षेप",
+      "size": 42,
+      "tone": "neg"
+     }
+    ],
+    "note": "स्रोत: सरकारी आर्थिक सर्वेक्षणमा उल्लेख (narration अनुसार)"
+   }
+  },
+  {
+   "id": "j08",
+   "type": "doc",
+   "narration": "राजनीतिक नियुक्ति, Labour Dispute, पुरानो Technology, कमजोर Productivity र Financial Discipline को अभावले उद्योग कमजोर हुँदै गयो। सन् १९९३ पछि उद्योग निरन्तर घाटामा जान थाल्यो।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/jm_old_machinery",
+    "ar": 1.595,
+    "kicker": "WHY IT FAILED",
+    "title": "उद्योग किन कमजोर भयो?",
+    "items": [
+     {
+      "k": "list",
+      "icon": "x",
+      "size": 40,
+      "isz": 45,
+      "gap": 12,
+      "items": [
+       {
+        "t": "राजनीतिक नियुक्ति",
+        "sub": "Governance Issues",
+        "on": "राजनीतिक"
+       },
+       {
+        "t": "Labour Dispute",
+        "on": "Labour"
+       },
+       {
+        "t": "पुरानो Technology",
+        "on": "पुरानो"
+       },
+       {
+        "t": "कमजोर Productivity",
+        "on": "कमजोर"
+       },
+       {
+        "t": "Financial Discipline को अभाव",
+        "on": "Financial"
+       }
+      ]
+     },
+     {
+      "k": "text",
+      "t": "1993 पछि: निरन्तर घाटा",
+      "on": "घाटामा",
+      "size": 52,
+      "tone": "neg",
+      "mt": 8,
+      "sfx": "impact"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j09",
+   "type": "doc",
+   "narration": "उद्योग पुनः सञ्चालन गर्न गोल्छा समूहलाई जिम्मा दिइयो। पछि भारतको Winsome International लाई पनि सञ्चालनको जिम्मेवारी दिइयो। तर ती प्रयासहरू पनि दिगो हुन सकेनन्।",
+   "transition": "fade",
+   "data": {
+    "kicker": "REVIVAL ATTEMPTS",
+    "title": "पुनः सञ्चालनका प्रयास",
+    "items": [
+     {
+      "k": "timeline",
+      "mt": 40,
+      "items": [
+       {
+        "year": "1936",
+        "label": "स्थापना"
+       },
+       {
+        "year": "1947",
+        "label": "मजदुर आन्दोलन"
+       },
+       {
+        "year": "1969–70",
+        "label": "सरकारी हिस्सा वृद्धि"
+       },
+       {
+        "year": "2002",
+        "label": "गोल्छा समूह",
+        "on": "गोल्छा",
+        "tone": "gold"
+       },
+       {
+        "year": "2012",
+        "label": "Winsome International (भारत)",
+        "on": "Winsome",
+        "tone": "gold"
+       },
+       {
+        "year": "बन्द",
+        "label": "प्रयास दिगो भएनन्",
+        "on": "दिगो",
+        "tone": "neg"
+       }
+      ]
+     },
+     {
+      "k": "quote",
+      "t": "पटक-पटक खुल्यो, पटक-पटक बन्द भयो",
+      "on": "सकेनन्",
+      "size": 59,
+      "tone": "neg",
+      "mt": 30
+     }
+    ]
+   }
+  },
+  {
+   "id": "j10",
+   "type": "doc",
+   "narration": "अब एउटा रोचक Financial Data हेरौँ। सन् १९८२ मा नेपाल बैंकबाट लिएको एक करोड ७५ लाख रुपैयाँको Loan, सन् २०१५ को मूल्याङ्कनसम्म आइपुग्दा १५४ करोड रुपैयाँभन्दा बढी पुगेको विवरण पाइन्छ। अर्थात्, करिब ८८ गुणा।",
+   "transition": "slide",
+   "data": {
+    "kicker": "HISTORICAL REPORTED DEBT DATA",
+    "title": "ऋणको भयावह वृद्धि (Loan Growth)",
+    "items": [
+     {
+      "k": "bars",
+      "h": 330,
+      "bw": 190,
+      "gap": 140,
+      "max": 154.29,
+      "vs": 46,
+      "items": [
+       {
+        "label": "1982: नेपाल बैंकबाट ऋण",
+        "value": 1.75,
+        "text": "रु. 1.75 करोड",
+        "tone": "navy",
+        "on": "१९८२"
+       },
+       {
+        "label": "2015: मूल्याङ्कन अनुसार",
+        "value": 154.29,
+        "text": "रु. 154.29 करोड+",
+        "tone": "neg",
+        "on": "२०१५"
+       }
+      ]
+     },
+     {
+      "k": "count",
+      "to": 88,
+      "pre": "≈ ",
+      "post": "× वृद्धि",
+      "size": 99,
+      "tone": "neg",
+      "on": "गुणा",
+      "sfx": "impact"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j11",
+   "type": "doc",
+   "narration": "Production रोकिँदै गयो, Revenue घट्दै गयो, तर Financial Liability बढ्दै गयो। पछिल्ला सार्वजनिक रिपोर्टहरूमा उद्योगको कुल पुरानो Liability करिब चार अर्ब रुपैयाँ रहेको उल्लेख छ।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/jm_old_building",
+    "ar": 2.135,
+    "kicker": "FINANCIAL COLLAPSE",
+    "items": [
+     {
+      "k": "list",
+      "plain": true,
+      "size": 52,
+      "isz": 59,
+      "gap": 16,
+      "items": [
+       {
+        "t": "Production रोकियो",
+        "icon": "down",
+        "on": "Production",
+        "tone": "ink"
+       },
+       {
+        "t": "Revenue घट्यो",
+        "icon": "down",
+        "on": "Revenue",
+        "tone": "ink"
+       },
+       {
+        "t": "Liability बढ्यो",
+        "icon": "up",
+        "on": "Liability",
+        "tone": "neg"
+       }
+      ]
+     },
+     {
+      "k": "count",
+      "to": 4,
+      "pre": "रु. ",
+      "post": " अर्ब",
+      "size": 142,
+      "tone": "neg",
+      "on": "चार",
+      "label": "Legacy Liabilities: Reported Estimate",
+      "ls": 32,
+      "mt": 20,
+      "sfx": "impact"
+     },
+     {
+      "k": "text",
+      "t": "(audit भएको हालको balance होइन)",
+      "on": "चार",
+      "size": 33,
+      "tone": "muted",
+      "delay": 20
+     }
+    ]
+   }
+  },
+  {
+   "id": "j12",
+   "type": "doc",
+   "narration": "अब प्रश्न उठ्छ, आज यो उद्योगसँग के बाँकी छ त? आज यो उद्योगसँग भएको सबैभन्दा मूल्यवान् Asset भनेको यसको जग्गा हो। कुल ६७ बिघा जग्गामध्ये करिब १४ बिघा अतिक्रमणमा परेको रिपोर्ट छ।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/jm_land_67",
+    "ar": 1.659,
+    "kicker": "LAND ASSETS",
+    "title": "सबैभन्दा मूल्यवान् Asset: जग्गा",
+    "items": [
+     {
+      "k": "donut",
+      "r": 120,
+      "sw": 46,
+      "center": "67 बिघा",
+      "parts": [
+       {
+        "value": 79,
+        "label": "53 बिघा: बाँकी",
+        "tone": "pos",
+        "on": "६७"
+       },
+       {
+        "value": 21,
+        "label": "14 बिघा: अतिक्रमण",
+        "tone": "neg",
+        "on": "१४"
+       }
+      ]
+     }
+    ],
+    "note": "रिपोर्ट अनुसार; प्रतिशत लगभग (14/67 ≈ 21%)। बाँकी जग्गा कानुनी विवादमुक्त भन्ने अर्थ होइन।"
+   }
+  },
+  {
+   "id": "j13",
+   "type": "doc",
+   "narration": "Machinery मा खिया लागेको छ। कतिपय उपकरणका Spare Parts हराएका छन्। भवनहरू जीर्ण अवस्थामा छन्। कुनै समय हजारौँ कर्मचारी कार्यरत रहेको उद्योगमा अहिले सीमित Security र Administrative Staff मात्र बाँकी रहेको बताइएको छ।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/jm_ph_machinery",
+    "ar": 1.625,
+    "next": {
+     "img": "scenes/jm_staff",
+     "ar": 1.541,
+     "on": "हजारौँ"
+    },
+    "kicker": "CURRENT CONDITION",
+    "title": "हालको अवस्था",
+    "items": [
+     {
+      "k": "list",
+      "icon": "x",
+      "size": 42,
+      "isz": 47,
+      "gap": 14,
+      "items": [
+       {
+        "t": "Machinery मा खिया",
+        "on": "Machinery"
+       },
+       {
+        "t": "Spare Parts हराएका",
+        "on": "Spare"
+       },
+       {
+        "t": "भवनहरू जीर्ण",
+        "on": "भवनहरू"
+       },
+       {
+        "t": "हजारौँ कर्मचारी → सीमित Security र Admin Staff",
+        "sub": "बताइए अनुसार",
+        "on": "Security"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "j14",
+   "type": "doc",
+   "narration": "उद्योग पुनः सञ्चालन गर्न एकदेखि दुई अर्ब रुपैयाँ वा त्यसभन्दा बढी Investment आवश्यक पर्न सक्ने विभिन्न अनुमान छन्। तर Modern Technology सहित दैनिक १२५ मेट्रिक टन Production Capacity हासिल गर्न वास्तविक Capital Investment कति चाहिन्छ भन्ने विस्तृत Technical Assessment अझै आवश्यक छ। त्यसैले नयाँ Investor ले पुरानो उद्योग चलाउनेभन्दा पनि पुरानो औद्योगिक परिसरमा नयाँ Production System निर्माण गर्नुपर्ने हुन सक्छ।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/jm_revival_invest",
+    "ar": 1.973,
+    "kicker": "CAPITAL REQUIREMENT",
+    "title": "पुनः सञ्चालन: Investment कति?",
+    "items": [
+     {
+      "k": "quote",
+      "t": "रु. 100 – 200+ करोड",
+      "on": "एकदेखि",
+      "size": 101,
+      "tone": "navy",
+      "sfx": "impact"
+     },
+     {
+      "k": "badge",
+      "t": "विभिन्न अनुमान: पुष्टि भएको Project CAPEX होइन",
+      "on": "अनुमान",
+      "tone": "amber"
+     },
+     {
+      "k": "list",
+      "plain": true,
+      "size": 42,
+      "isz": 50,
+      "gap": 16,
+      "mt": 24,
+      "items": [
+       {
+        "t": "विस्तृत Technical Assessment अझै आवश्यक",
+        "icon": "q",
+        "on": "Technical"
+       },
+       {
+        "t": "पुरानो परिसरमा नयाँ Production System",
+        "icon": "check",
+        "on": "Production",
+        "n": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "j15",
+   "type": "doc",
+   "narration": "अब कुरा गरौँ, सरकारले नयाँ Investor आकर्षित गर्न के–के Incentives दिएको छ? सरकारले Expression of Interest, अर्थात् EOI मार्फत विभिन्न सुविधा प्रस्ताव गरेको छ। पहिलो, ३५ वर्षसम्म उद्योग सञ्चालन गर्ने अधिकार। दोस्रो, पुराना Financial Liability तथा कर्मचारीसम्बन्धी दायित्व नयाँ Investor लाई नलगाउने प्रस्ताव। तेस्रो, जग्गा तथा विद्यमान Industrial Assets उपयोग गर्न पाउने सुविधा। चौथो, प्रचलित कानुनअनुसार Tax तथा Machinery Import मा सहुलियत। पाँचौँ, प्रारम्भिक अवधिमा Lease Rent र Royalty मा सहुलियत दिने प्रस्ताव।",
+   "transition": "slide",
+   "data": {
+    "kicker": "PROPOSED EOI TERMS",
+    "title": "Government's Proposed Incentive Package",
+    "items": [
+     {
+      "k": "badge",
+      "t": "Expression of Interest (EOI) मार्फत प्रस्तावित",
+      "on": "Expression",
+      "align": "center"
+     },
+     {
+      "k": "pillars",
+      "ph": 389,
+      "size": 37,
+      "mt": 20,
+      "items": [
+       {
+        "num": "01",
+        "t": "35 वर्ष सञ्चालन अधिकार",
+        "sub": "Long-term Operating Rights",
+        "on": "पहिलो"
+       },
+       {
+        "num": "02",
+        "t": "पुरानो दायित्व नलगाउने",
+        "sub": "Legacy Liability Protection",
+        "on": "दोस्रो"
+       },
+       {
+        "num": "03",
+        "t": "जग्गा र Industrial Assets",
+        "sub": "Industrial Asset Access",
+        "on": "तेस्रो"
+       },
+       {
+        "num": "04",
+        "t": "Tax र Machinery Import सहुलियत",
+        "sub": "Tax & Import Facilitation",
+        "on": "चौथो"
+       },
+       {
+        "num": "05",
+        "t": "Lease Rent र Royalty सहुलियत",
+        "sub": "Lease & Royalty Grace Period",
+        "on": "पाँचौँ"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "j16",
+   "type": "doc",
+   "narration": "त्यस्तै, Royalty Based Lease, Joint Venture वा Build, Operate and Transfer अर्थात् BOT जस्ता विभिन्न Investment Model प्रस्ताव गर्न सकिने व्यवस्था छ।",
+   "transition": "fade",
+   "data": {
+    "kicker": "INVESTMENT MODELS",
+    "title": "प्रस्ताव गर्न सकिने Investment Model",
+    "items": [
+     {
+      "k": "pillars",
+      "ph": 354,
+      "pw": 440,
+      "size": 45,
+      "mt": 30,
+      "items": [
+       {
+        "t": "ROYALTY BASED LEASE",
+        "sub": "सरकारी सम्पत्ति प्रयोग, निश्चित Royalty / भाडा",
+        "on": "Royalty",
+        "dark": true
+       },
+       {
+        "t": "JOINT VENTURE",
+        "sub": "सरकार + निजी लगानीकर्ताको संयुक्त लगानी",
+        "on": "Joint",
+        "dark": true
+       },
+       {
+        "t": "BUILD–OPERATE–TRANSFER",
+        "sub": "निर्माण → सञ्चालन → तोकिएको अवधिपछि हस्तान्तरण",
+        "on": "Build",
+        "dark": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "j17",
+   "type": "doc",
+   "narration": "तर विशेष Tax छुटको दर कति हुने? Lease Rent कति हुने? Royalty कति तिर्नुपर्ने? Grace Period कति वर्षको हुने? यी विषय अझै स्पष्ट हुन बाँकी छन्। Investor का लागि यी सबै विषय Final Agreement मा सुनिश्चित हुनु अत्यन्त महत्त्वपूर्ण हुन्छ।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/jm_ph_mill",
+    "ar": 2.208,
+    "kicker": "OPEN QUESTIONS",
+    "title": "अझै स्पष्ट हुन बाँकी",
+    "items": [
+     {
+      "k": "list",
+      "icon": "q",
+      "size": 42,
+      "isz": 47,
+      "gap": 12,
+      "items": [
+       {
+        "t": "Tax Exemption Rate?",
+        "sub": "विशेष Tax छुटको दर कति?",
+        "on": "Tax"
+       },
+       {
+        "t": "Lease Rent?",
+        "on": "Lease"
+       },
+       {
+        "t": "Royalty Rate?",
+        "on": "Royalty"
+       },
+       {
+        "t": "Grace Period?",
+        "sub": "कति वर्ष?",
+        "on": "Grace"
+       }
+      ]
+     },
+     {
+      "k": "quote",
+      "t": "FINAL AGREEMENT MATTERS",
+      "on": "Final",
+      "size": 59,
+      "tone": "gold",
+      "mt": 14,
+      "sfx": "impact"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j18",
+   "type": "doc",
+   "narration": "अब यो उद्योगमा Investment गर्दा के–के Business Opportunities छन् त? पहिलो, ठूलो Industrial Land खरिद गर्नुपर्ने प्रारम्भिक Investment बच्न सक्छ। दोस्रो, भारतको ठूलो Market नजिकै छ। तेस्रो, विश्वभर Eco-friendly Packaging Materials को माग बढ्ने सम्भावना छ।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/jm_eco_packaging",
+    "ar": 1.469,
+    "kicker": "OPPORTUNITIES",
+    "title": "Business Opportunities",
+    "items": [
+     {
+      "k": "list",
+      "size": 45,
+      "gap": 18,
+      "items": [
+       {
+        "num": "01",
+        "t": "Industrial Land खरिद गर्नु नपर्ने",
+        "sub": "Lower Initial Land Investment",
+        "on": "पहिलो"
+       },
+       {
+        "num": "02",
+        "t": "भारतको ठूलो Market नजिक",
+        "sub": "Access to Indian Market",
+        "on": "दोस्रो"
+       },
+       {
+        "num": "03",
+        "t": "Eco-friendly Packaging को बढ्दो माग",
+        "sub": "सम्भावना",
+        "on": "तेस्रो"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "j19",
+   "type": "doc",
+   "narration": "जुटबाट परम्परागत बोरा मात्र होइन, Shopping Bags, Decorative Products, Industrial Packaging र Geotextiles जस्ता Value-added Products पनि उत्पादन गर्न सकिन्छ। स्थानीय किसानसँग Contract Farming गरेर जुट खेती विस्तार गर्न सकिन्छ। Modern Technology, Professional Management र International Market भएको कुनै Industrial Group का लागि यो एउटा ठूलो Business Opportunity बन्न सक्छ।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/jm_value_products",
+    "ar": 3.122,
+    "next": {
+     "img": "scenes/jm_supply_chain",
+     "ar": 3.686,
+     "on": "स्थानीय"
+    },
+    "kicker": "VALUE ADDITION",
+    "title": "बोरा मात्र होइन",
+    "items": [
+     {
+      "k": "list",
+      "plain": true,
+      "size": 40,
+      "isz": 42,
+      "gap": 8,
+      "items": [
+       {
+        "t": "Shopping Bags",
+        "on": "Shopping"
+       },
+       {
+        "t": "Decorative Products",
+        "on": "Decorative"
+       },
+       {
+        "t": "Industrial Packaging",
+        "on": "Industrial"
+       },
+       {
+        "t": "Geotextiles",
+        "on": "Geotextiles"
+       }
+      ]
+     },
+     {
+      "k": "text",
+      "t": "किसानसँग Contract Farming → जुट खेती विस्तार",
+      "on": "Contract",
+      "size": 40,
+      "tone": "pos",
+      "mt": 12
+     },
+     {
+      "k": "text",
+      "t": "Modern Technology + Professional Management + International Market = ठूलो अवसर",
+      "on": "Modern",
+      "size": 38,
+      "tone": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j20",
+   "type": "doc",
+   "narration": "तर Opportunity हुनु र Business Profitable हुनु एउटै कुरा होइन। अब केही सामान्य Financial Calculation गरौँ।",
+   "transition": "fade",
+   "data": {
+    "items": [
+     {
+      "k": "neq",
+      "a": "OPPORTUNITY",
+      "b": "PROFITABILITY",
+      "on": "Opportunity",
+      "onB": "Profitable",
+      "size": 113
+     },
+     {
+      "k": "text",
+      "t": "अब केही सामान्य Financial Calculation",
+      "on": "Calculation",
+      "size": 52,
+      "tone": "muted",
+      "mt": 40
+     },
+     {
+      "k": "badge",
+      "t": "ILLUSTRATIVE CALCULATIONS",
+      "on": "Calculation",
+      "delay": 10
+     }
+    ]
+   }
+  },
+  {
+   "id": "j21",
+   "type": "doc",
+   "narration": "दैनिक १२५ मेट्रिक टन उत्पादन गर्ने उद्योग वर्षमा ३०० दिन सञ्चालन भयो भने वार्षिक ३७ हजार ५०० मेट्रिक टन Finished Goods उत्पादन हुन्छ।",
+   "transition": "slide",
+   "data": {
+    "kicker": "PRODUCTION CAPACITY",
+    "title": "उत्पादन क्षमता (पूर्ण क्षमता आधारमा)",
+    "items": [
+     {
+      "k": "formula",
+      "size": 72,
+      "mt": 60,
+      "rows": [
+       [
+        [
+         "125 MT",
+         "१२५",
+         null,
+         null,
+         "प्रति दिन"
+        ],
+        [
+         "×",
+         "३००"
+        ],
+        [
+         "300 दिन",
+         "३००",
+         null,
+         null,
+         "वार्षिक सञ्चालन"
+        ],
+        [
+         "=",
+         "३७"
+        ],
+        [
+         "37,500 MT",
+         "३७",
+         "res",
+         null,
+         "वार्षिक Finished Goods"
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "badge",
+      "t": "Illustrative full-capacity calculation",
+      "on": "३७",
+      "delay": 20,
+      "mt": 40
+     }
+    ]
+   }
+  },
+  {
+   "id": "j22",
+   "type": "doc",
+   "narration": "तर पूर्वी क्षेत्रमा हाल वार्षिक करिब २० हजार मेट्रिक टन जुट उत्पादन हुने अनुमान छ। त्यो जुट पनि यही उद्योगका लागि मात्र उपलब्ध हुने होइन। अन्य जुट उद्योगलाई पनि Raw Material चाहिन्छ। त्यसैले पर्याप्त Raw Material कहाँबाट आउँछ भन्ने पहिलो चुनौती हो।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/jm_ph_jute_field",
+    "ar": 1.396,
+    "kicker": "RAW MATERIAL",
+    "items": [
+     {
+      "k": "bars",
+      "h": 300,
+      "bw": 170,
+      "gap": 70,
+      "max": 37500,
+      "vs": 38,
+      "lsz": 26,
+      "items": [
+       {
+        "label": "Finished Goods लक्ष्य (Illustrative)",
+        "value": 37500,
+        "text": "37,500 MT",
+        "tone": "navy"
+       },
+       {
+        "label": "पूर्वी क्षेत्रको कच्चा जुट (अनुमान)",
+        "value": 20000,
+        "text": "~20,000 MT",
+        "tone": "amber",
+        "on": "२०"
+       }
+      ]
+     },
+     {
+      "k": "text",
+      "t": "अन्य जुट उद्योगलाई पनि Raw Material चाहिन्छ",
+      "on": "अन्य",
+      "size": 40,
+      "tone": "muted",
+      "mt": 10
+     },
+     {
+      "k": "badge",
+      "t": "RAW MATERIAL SUPPLY RISK",
+      "on": "चुनौती",
+      "tone": "neg",
+      "size": 38,
+      "sfx": "impact"
+     }
+    ],
+    "note": "कच्चा जुट र तयार उत्पादन फरक हुन्; फरकलाई सिधै \"कमी\" मान्न मिल्दैन (प्रशोधन क्षति र अन्य माग पनि हुन्छ)।"
+   }
+  },
+  {
+   "id": "j23",
+   "type": "doc",
+   "narration": "अब Employee Cost को हिसाब गरौँ। पाँच हजार कर्मचारीलाई प्रतिव्यक्ति मासिक औसत ३० हजार रुपैयाँ खर्च लाग्ने मान्ने हो भने Monthly Employee Cost मात्रै १५ करोड रुपैयाँ हुन्छ। अर्थात्, वार्षिक १८० करोड रुपैयाँ।",
+   "transition": "fade",
+   "data": {
+    "kicker": "EMPLOYEE COST",
+    "title": "Employee Cost (उदाहरणात्मक हिसाब)",
+    "items": [
+     {
+      "k": "formula",
+      "size": 54,
+      "mt": 30,
+      "rows": [
+       [
+        [
+         "5,000 कर्मचारी",
+         "पाँच"
+        ],
+        [
+         "×",
+         "३०"
+        ],
+        [
+         "रु. 30,000",
+         "३०",
+         null,
+         null,
+         "मासिक, प्रति व्यक्ति"
+        ],
+        [
+         "=",
+         "१५"
+        ],
+        [
+         "रु. 15 करोड",
+         "१५",
+         "res",
+         null,
+         "मासिक"
+        ]
+       ],
+       [
+        [
+         "रु. 15 करोड",
+         "वार्षिक"
+        ],
+        [
+         "×",
+         "वार्षिक"
+        ],
+        [
+         "12 महिना",
+         "वार्षिक"
+        ],
+        [
+         "=",
+         "१८०"
+        ],
+        [
+         "रु. 180 करोड",
+         "१८०",
+         "resneg",
+         null,
+         "वार्षिक"
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "badge",
+      "t": "Illustrative assumption: सरकारी तथ्यांक होइन",
+      "on": "मान्ने",
+      "tone": "amber",
+      "align": "center",
+      "mt": 30
+     }
+    ]
+   }
+  },
+  {
+   "id": "j24",
+   "type": "doc",
+   "narration": "पूर्ण Production Capacity मा उद्योग सञ्चालन गर्दा पनि प्रतिकिलो ४८ रुपैयाँ Labour Cost पर्न जान्छ। यसमा Raw Material Cost, Electricity Cost, Transportation, Interest, Maintenance र अन्य Operating Expenses जोड्न बाँकी नै छ।",
+   "transition": "fade",
+   "data": {
+    "kicker": "UNIT ECONOMICS",
+    "title": "प्रति KG Labour Cost",
+    "items": [
+     {
+      "k": "formula",
+      "size": 58,
+      "mt": 10,
+      "rows": [
+       [
+        [
+         "रु. 180 करोड",
+         "पूर्ण",
+         null,
+         null,
+         "वार्षिक Labour Cost"
+        ],
+        [
+         "÷",
+         "Capacity"
+        ],
+        [
+         "37.5 मिलियन KG",
+         "Capacity",
+         null,
+         null,
+         "वार्षिक उत्पादन"
+        ],
+        [
+         "=",
+         "प्रतिकिलो"
+        ],
+        [
+         "रु. 48 / KG",
+         "४८",
+         "resneg",
+         null,
+         "Labour Cost मात्र"
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "text",
+      "t": "+ अझै जोड्न बाँकी:",
+      "on": "यसमा",
+      "size": 42,
+      "tone": "muted",
+      "align": "center",
+      "mt": 30
+     },
+     {
+      "k": "pillars",
+      "ph": 130,
+      "size": 33,
+      "items": [
+       {
+        "t": "Raw Material",
+        "on": "Raw",
+        "tone": "neg"
+       },
+       {
+        "t": "Electricity",
+        "on": "Electricity",
+        "tone": "neg"
+       },
+       {
+        "t": "Transportation",
+        "on": "Transportation",
+        "tone": "neg"
+       },
+       {
+        "t": "Interest",
+        "on": "Interest",
+        "tone": "neg"
+       },
+       {
+        "t": "Maintenance",
+        "on": "Maintenance",
+        "tone": "neg"
+       },
+       {
+        "t": "अन्य Operating Expenses",
+        "on": "अन्य",
+        "tone": "neg"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "j25",
+   "type": "doc",
+   "narration": "त्यसमाथि भारतको Anti-dumping Duty, Market Competition, जग्गा विवाद र राजनीतिक हस्तक्षेपको सम्भावना पनि छ।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/jm_spare_missing",
+    "ar": 1.459,
+    "kicker": "COMMERCIAL RISKS",
+    "title": "थप जोखिमहरू",
+    "items": [
+     {
+      "k": "list",
+      "icon": "x",
+      "size": 42,
+      "isz": 47,
+      "gap": 14,
+      "items": [
+       {
+        "t": "भारतको Anti-dumping Duty",
+        "sub": "Export & Tariff Risk",
+        "on": "Anti"
+       },
+       {
+        "t": "Market Competition",
+        "on": "Market"
+       },
+       {
+        "t": "जग्गा विवाद",
+        "sub": "Land & Legal Risk",
+        "on": "जग्गा"
+       },
+       {
+        "t": "राजनीतिक हस्तक्षेप",
+        "sub": "Governance Risk",
+        "on": "राजनीतिक"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "j26",
+   "type": "doc",
+   "narration": "त्यसैले Investor ले दुईवटा Investment Options को तुलना गर्नुपर्ने हुन्छ। पहिलो, पुरानो उद्योगलाई पुनः सञ्चालन गर्ने, जसलाई Brownfield Investment भनिन्छ। दोस्रो, नयाँ ठाउँमा आधुनिक उद्योग स्थापना गर्ने, जसलाई Greenfield Investment भनिन्छ।",
+   "transition": "slide",
+   "data": {
+    "kicker": "TWO OPTIONS",
+    "title": "Brownfield vs Greenfield",
+    "items": [
+     {
+      "k": "split",
+      "mt": 20,
+      "left": {
+       "title": "BROWNFIELD",
+       "sub": "पुरानो उद्योग पुनः सञ्चालन",
+       "tone": "amber",
+       "on": "पहिलो",
+       "img": "scenes/jm_old_building",
+       "ih": 230,
+       "items": [
+        "विद्यमान Industrial Land",
+        "पुरानो Infrastructure",
+        "Rehabilitation आवश्यक"
+       ]
+      },
+      "right": {
+       "title": "GREENFIELD",
+       "sub": "नयाँ ठाउँमा आधुनिक उद्योग",
+       "tone": "pos",
+       "on": "दोस्रो",
+       "img": "scenes/jm_ph_jute_field",
+       "ih": 230,
+       "items": [
+        "नयाँ Industrial Land",
+        "Modern Infrastructure",
+        "नयाँ Project Development"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "j27",
+   "type": "doc",
+   "narration": "यी दुईमध्ये कुन विकल्पमा Investment Cost कम हुन्छ? कुनमा Operating Cost कम हुन्छ? कुनमा Risk कम हुन्छ? र कुनबाट राम्रो Return प्राप्त हुन्छ? यही Analysis ले Investor को वास्तविक Investment Decision निर्धारण गर्छ।",
+   "transition": "fade",
+   "data": {
+    "kicker": "INVESTMENT DECISION",
+    "items": [
+     {
+      "k": "hub",
+      "on": "Analysis",
+      "center": "INVESTMENT DECISION",
+      "cw": 320,
+      "cs": 34,
+      "r": 330,
+      "rot": 0.785,
+      "h": 620,
+      "nw": 280,
+      "fs": 44,
+      "nodes": [
+       {
+        "t": "CAPEX",
+        "sub": "Investment Cost",
+        "on": "Investment"
+       },
+       {
+        "t": "OPEX",
+        "sub": "Operating Cost",
+        "on": "Operating"
+       },
+       {
+        "t": "RISK",
+        "sub": "कुनमा कम?",
+        "on": "Risk"
+       },
+       {
+        "t": "RETURN",
+        "sub": "कुनबाट राम्रो?",
+        "on": "Return"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "j28",
+   "type": "doc",
+   "narration": "विराटनगर जुट मिलको इतिहासले हामीलाई एउटा महत्त्वपूर्ण Business Lesson सिकाउँछ। ठूलो Asset हुँदैमा Business सफल हुँदैन। सरकारी सहयोग हुँदैमा Business Profitable हुँदैन। र ऐतिहासिक प्रतिष्ठा हुँदैमा भविष्य सुरक्षित हुँदैन।",
+   "transition": "fade",
+   "data": {
+    "kicker": "BUSINESS LESSON",
+    "title": "विराटनगर जुट मिलको पाठ",
+    "items": [
+     {
+      "k": "neq",
+      "a": "Large Assets",
+      "b": "Business Success",
+      "on": "ठूलो",
+      "onB": "सफल",
+      "size": 76,
+      "mt": 30
+     },
+     {
+      "k": "neq",
+      "a": "Government Support",
+      "b": "Guaranteed Profit",
+      "on": "सरकारी",
+      "onB": "Profitable",
+      "size": 76
+     },
+     {
+      "k": "neq",
+      "a": "Historical Legacy",
+      "b": "Future Security",
+      "on": "ऐतिहासिक",
+      "onB": "भविष्य",
+      "size": 76
+     }
+    ]
+   }
+  },
+  {
+   "id": "j29",
+   "type": "doc",
+   "narration": "Business सफल हुन Professional Management, Financial Discipline, Operational Efficiency, पर्याप्त Working Capital र Competitive Market आवश्यक पर्छ।",
+   "transition": "fade",
+   "data": {
+    "kicker": "WHAT MAKES A BUSINESS SUCCESSFUL",
+    "title": "Business सफल हुन के चाहिन्छ?",
+    "items": [
+     {
+      "k": "pillars",
+      "ph": 378,
+      "size": 40,
+      "mt": 40,
+      "items": [
+       {
+        "num": "01",
+        "t": "Professional Management",
+        "on": "Professional",
+        "dark": true
+       },
+       {
+        "num": "02",
+        "t": "Financial Discipline",
+        "on": "Financial",
+        "dark": true
+       },
+       {
+        "num": "03",
+        "t": "Operational Efficiency",
+        "on": "Operational",
+        "dark": true
+       },
+       {
+        "num": "04",
+        "t": "Working Capital",
+        "on": "Working",
+        "dark": true
+       },
+       {
+        "num": "05",
+        "t": "Competitive Market",
+        "on": "Competitive",
+        "dark": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "j30",
+   "type": "doc",
+   "narration": "सरकारका लागि यो Employment Creation गर्ने Project हो। किसानका लागि आफ्नो उत्पादनको Market सिर्जना गर्ने Opportunity हो। तर Investor का लागि यो Return कमाउनुपर्ने Business हो। यी तीनवटै उद्देश्यलाई Balance गर्न सकियो भने मात्रै विराटनगर जुट मिलको पुनर्जीवन दिगो हुन सक्छ।",
+   "transition": "fade",
+   "data": {
+    "kicker": "STAKEHOLDERS",
+    "itemsY": 110,
+    "items": [
+     {
+      "k": "hub",
+      "on": "Balance",
+      "center": "SUSTAINABLE INDUSTRIAL REVIVAL",
+      "cw": 300,
+      "cs": 28,
+      "r": 300,
+      "h": 730,
+      "nw": 300,
+      "fs": 40,
+      "nodes": [
+       {
+        "t": "सरकार",
+        "sub": "Employment",
+        "on": "सरकारका"
+       },
+       {
+        "t": "INVESTOR",
+        "sub": "Financial Return",
+        "on": "Investor"
+       },
+       {
+        "t": "किसान",
+        "sub": "Market Access",
+        "on": "किसानका",
+        "tone": "pos"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "j31",
+   "type": "doc",
+   "narration": "किनकि सरकारले उद्योग सञ्चालन गर्न दिन सक्छ, तर Profit को Guarantee दिन सक्दैन। उद्योग खोल्नु एउटा उपलब्धि हो, तर उद्योगलाई निरन्तर नाफामा सञ्चालन गर्नु वास्तविक सफलता हो।",
+   "transition": "slide",
+   "data": {
+    "full": "scenes/jm_ph_mill",
+    "shade": 0.62,
+    "itemsY": 240,
+    "items": [
+     {
+      "k": "text",
+      "t": "सरकारले उद्योग सञ्चालन गर्न दिन सक्छ,",
+      "on": "सरकारले",
+      "tone": "#FFFFFF",
+      "size": 54,
+      "align": "center"
+     },
+     {
+      "k": "text",
+      "t": "तर Profit को Guarantee दिन सक्दैन।",
+      "on": "Guarantee",
+      "tone": "#E9D9A8",
+      "size": 54,
+      "align": "center"
+     },
+     {
+      "k": "quote",
+      "t": "उद्योग खोल्नु उपलब्धि हो।",
+      "on": "उपलब्धि",
+      "tone": "#FFFFFF",
+      "size": 99,
+      "align": "center",
+      "mt": 50,
+      "sfx": "impact"
+     },
+     {
+      "k": "quote",
+      "t": "नाफामा चलाउनु वास्तविक सफलता हो।",
+      "on": "नाफामा",
+      "tone": "#E9D9A8",
+      "size": 99,
+      "align": "center",
+      "sfx": "impact"
+     }
+    ]
+   }
+  },
+  {
+   "id": "j32",
+   "type": "doc",
+   "narration": "तपाईंको विचारमा सरकारले दिएको Incentive Package पर्याप्त छ? कि नयाँ Investor आकर्षित गर्न सरकारले अझै थप आर्थिक सुविधा दिनुपर्छ? आफ्नो विचार Comment मा लेख्नुहोस्। यस्तै Business Case Study, Financial Analysis र आर्थिक विषयलाई सरल तरिकाले बुझ्न Growth Grantha लाई Subscribe गर्नुहोस्। धन्यवाद।",
+   "transition": "fade",
+   "data": {
+    "kicker": "YOUR VIEW",
+    "hideWatermark": true,
+    "outro": {
+     "last": 120
+    },
+    "items": [
+     {
+      "k": "quote",
+      "t": "Is the Incentive Package Enough?",
+      "on": "Incentive",
+      "size": 90,
+      "align": "center"
+     },
+     {
+      "k": "text",
+      "t": "कि नयाँ Investor का लागि थप आर्थिक सुविधा चाहिन्छ?",
+      "on": "थप",
+      "size": 52,
+      "tone": "muted",
+      "align": "center"
+     },
+     {
+      "k": "badge",
+      "t": "आफ्नो विचार Comment मा लेख्नुहोस्",
+      "on": "Comment",
+      "tone": "navy",
+      "size": 42,
+      "align": "center",
+      "mt": 20,
+      "sfx": "pop"
+     },
+     {
+      "k": "text",
+      "t": "GROWTH GRANTHA · FINANCE BEYOND THE NUMBERS · THE CFO PERSPECTIVE",
+      "on": "Growth",
+      "size": 35,
+      "tone": "gold",
+      "align": "center",
+      "mt": 30
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -76,6 +76,8 @@ export const Subtitles: React.FC = () => {
   const cinema = tl.theme === 'cinema';
   const size = cinema ? (L.vertical ? 62 : 54) : L.vertical ? 76 : 64;
   const light = tl.theme === 'light';
+  // cinema + palette navy, 16:9 (white documentary scenes, theme doc): navy strip behind the line
+  const strip = cinema && (tl as {palette?: string | null}).palette === 'navy' && !L.vertical;
 
   return (
     <div
@@ -90,6 +92,7 @@ export const Subtitles: React.FC = () => {
         gap: `0 ${size * 0.36}px`,
         transform: `translateY(${(1 - enter) * 24}px)`,
         opacity: enter,
+        ...(strip ? {left: 240, right: 240, top: y - size * 0.9, padding: '4px 28px', borderRadius: 14, background: 'rgba(20,45,78,0.95)', boxShadow: '0 10px 30px rgba(20,45,78,0.25)', borderBottom: '3px solid #B39554'} : {}),
       }}
     >
       {line.words.map((w, i) => {
