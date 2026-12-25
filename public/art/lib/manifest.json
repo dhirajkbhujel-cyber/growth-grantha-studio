@@ -2930,5 +2930,185 @@
  "scenes/cfo_c_hierarchy": [
   944,
   692
+ ],
+ "scenes/inv_salary_cash": [
+  700,
+  696
+ ],
+ "scenes/inv_rd_jar_calendar": [
+  692,
+  696
+ ],
+ "scenes/inv_bank_passbook": [
+  696,
+  696
+ ],
+ "scenes/inv_fd_lock_certificate": [
+  708,
+  696
+ ],
+ "scenes/inv_retire_piggy": [
+  700,
+  692
+ ],
+ "scenes/inv_epf_contrib": [
+  692,
+  692
+ ],
+ "scenes/inv_family_umbrella": [
+  696,
+  692
+ ],
+ "scenes/inv_mf_portfolio": [
+  708,
+  692
+ ],
+ "scenes/inv_stock_laptop": [
+  700,
+  716
+ ],
+ "scenes/inv_ipo_phone": [
+  692,
+  716
+ ],
+ "scenes/inv_govt_bond": [
+  696,
+  716
+ ],
+ "scenes/inv_gold_insurance": [
+  708,
+  716
+ ],
+ "scenes/inv_10y": [
+  1140,
+  1716
+ ],
+ "scenes/inv_20y": [
+  1140,
+  1716
+ ],
+ "scenes/inv_30y": [
+  1140,
+  1716
+ ],
+ "scenes/inv_b_500": [
+  1064,
+  556
+ ],
+ "scenes/inv_b_1000": [
+  1056,
+  556
+ ],
+ "scenes/inv_b_10000": [
+  1060,
+  556
+ ],
+ "scenes/inv_b_11": [
+  1064,
+  540
+ ],
+ "scenes/inv_b_20": [
+  1056,
+  540
+ ],
+ "scenes/inv_b_31": [
+  1060,
+  540
+ ],
+ "scenes/inv_b_10y": [
+  1064,
+  564
+ ],
+ "scenes/inv_b_20y": [
+  1056,
+  564
+ ],
+ "scenes/inv_b_30y": [
+  1060,
+  564
+ ],
+ "scenes/inv_st_salary_credited": [
+  1180,
+  782
+ ],
+ "scenes/inv_st_bank_rd_fd": [
+  1180,
+  782
+ ],
+ "scenes/inv_st_advisor": [
+  1180,
+  782
+ ],
+ "scenes/inv_st_ipo_home": [
+  1180,
+  786
+ ],
+ "scenes/inv_st_family_docs": [
+  1180,
+  786
+ ],
+ "scenes/inv_st_family_happy": [
+  1180,
+  786
+ ],
+ "scenes/inv_ch_employee_phone": [
+  680,
+  680
+ ],
+ "scenes/inv_ch_woman_payslip": [
+  840,
+  680
+ ],
+ "scenes/inv_ch_banker": [
+  600,
+  680
+ ],
+ "scenes/inv_ch_fund_manager": [
+  680,
+  680
+ ],
+ "scenes/inv_ch_investor_desk": [
+  840,
+  680
+ ],
+ "scenes/inv_ch_insurance_agent": [
+  600,
+  680
+ ],
+ "scenes/inv_ch_elderly_couple": [
+  680,
+  688
+ ],
+ "scenes/inv_ch_family_umbrella": [
+  840,
+  688
+ ],
+ "scenes/inv_ch_saver_jar": [
+  600,
+  688
+ ],
+ "scenes/inv_cc_rd": [
+  1508,
+  640
+ ],
+ "scenes/inv_cc_nav": [
+  1508,
+  640
+ ],
+ "scenes/inv_cc_stock": [
+  1508,
+  632
+ ],
+ "scenes/inv_cc_gold": [
+  1508,
+  632
+ ],
+ "scenes/inv_cc_ssf": [
+  1508,
+  636
+ ],
+ "scenes/inv_cc_monthly": [
+  1508,
+  636
  ]
 }

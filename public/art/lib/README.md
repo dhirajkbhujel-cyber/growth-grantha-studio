@@ -361,3 +361,11 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   (invoices+clock, handshake contract, laptop dashboard, wallet, receipts, target), dark chart tiles `cfo_ch_*`, gold title
   badges `cfo_b_*` (finance/leadership problem, explaining variance, owning the cause, shared accountability, action plan, ...),
   boardroom panels `cfo_bd_*`, chart cards `cfo_c_*` (incl. accountability hierarchy). Used in `projects/cfo-perspective`.
+
+## Salary investment options (`inv_icons/years/badges/story/chars/charts.png`)
+- `scenes/inv_*` (45): finance props (salary cash, RD jar + calendar, bank + passbook, FD lock + certificate, retirement piggy,
+  EPF contribution, family umbrella, MF portfolio, stock laptop, IPO phone, govt bond, gold + insurance), 10/20/30-year cards,
+  number badges `inv_b_*`, story panels `inv_st_*` (salary credited, bank RD/FD, advisor, IPO at home, family documents, happy family),
+  standing characters `inv_ch_*` (employee, payslip woman, banker in topi, fund manager, investor at desk, insurance agent,
+  elderly couple, family under umbrella, saver with jar), chart cards `inv_cc_*` (RD, NAV, stock, gold, SSF %, monthly).
+  Used in `projects/salary-invest-11`.

@@ -1,0 +1,1739 @@
+{
+ "fps": 30,
+ "theme": "cinema",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.5,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/salary-invest-11/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1.0,
+  "transition": 0.7,
+  "allTransitions": true
+ },
+ "brand": {
+  "logo": null,
+  "handle": "@growthgrantha"
+ },
+ "slug": "salary-invest-11",
+ "topic": "SalaryInvest11",
+ "title": "नेपालमा तलबबाट मासिक लगानी गर्ने ११ विकल्प",
+ "scenes": [
+  {
+   "id": "i01",
+   "type": "dk-panel",
+   "narration": "तपाईं हरेक महिना तलब पाउनुहुन्छ।",
+   "transition": "none",
+   "data": {
+    "img": "scenes/inv_st_salary_credited",
+    "ar": 1.509,
+    "items": [
+     {
+      "k": "text",
+      "text": "MONTHLY SALARY",
+      "on": "तलब",
+      "n": 1,
+      "y": 944.9138502319418,
+      "c": "#F5F5F5",
+      "size": 86,
+      "sfx": "cash",
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "i02",
+   "type": "dk-panel",
+   "narration": "तर के तपाईंलाई थाहा छ, नेपालमा आफ्नो तलबबाट नियमित रूपमा लगानी गर्ने कति वटा विकल्प छन्?",
+   "transition": "slide",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "MONTHLY SALARY",
+      "on": "तर",
+      "n": 1,
+      "y": 420,
+      "c": "#9AA6BD",
+      "size": 60,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "↓",
+      "on": "नियमित",
+      "n": 1,
+      "y": 540,
+      "c": "#F3CF7A",
+      "size": 80,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "MONTHLY INVESTMENT",
+      "on": "लगानी",
+      "n": 1,
+      "y": 660,
+      "c": "#F5F5F5",
+      "size": 80,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "नेपालमा",
+      "on": "नेपालमा",
+      "n": 1,
+      "y": 860,
+      "c": "#9AA6BD",
+      "size": 60,
+      "cps": 48
+     },
+     {
+      "k": "count",
+      "to": 11,
+      "on": "नेपालमा",
+      "n": 1,
+      "y": 1040,
+      "post": " विकल्प",
+      "size": 170,
+      "dur": 30,
+      "sfx": "impact"
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "i03",
+   "type": "dk-panel",
+   "narration": "धेरैलाई लाग्छ, लगानी गर्न कि त शेयर बजारमा जानुपर्छ, कि त घरजग्गा किन्नुपर्छ।",
+   "transition": "slide",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "धेरैलाई लाग्छ...",
+      "on": "धेरैलाई",
+      "n": 1,
+      "y": 300,
+      "c": "#9AA6BD",
+      "size": 60,
+      "cps": 48
+     },
+     {
+      "k": "pic",
+      "img": "scenes/inv_stock_laptop",
+      "ar": 0.978,
+      "on": "शेयर",
+      "y": 400,
+      "w": 420,
+      "x": 540
+     },
+     {
+      "k": "text",
+      "text": "SHARE MARKET",
+      "on": "शेयर",
+      "n": 1,
+      "y": 880,
+      "c": "#F5F5F5",
+      "size": 80,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "वा",
+      "on": "कि",
+      "n": 2,
+      "y": 1000,
+      "c": "#9AA6BD",
+      "size": 56,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "REAL ESTATE",
+      "on": "घरजग्गा",
+      "n": 1,
+      "y": 1110,
+      "c": "#F5F5F5",
+      "size": 80,
+      "sfx": "pop",
+      "cps": 48
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "i04",
+   "type": "dk-panel",
+   "narration": "तर वास्तविकता त्यस्तो होइन। नेपालमा थोरै रकमबाट पनि नियमित बचत र लगानी सुरु गर्ने विभिन्न विकल्प छन्।",
+   "transition": "slide",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "लगानी यति मात्र होइन!",
+      "on": "वास्तविकता",
+      "n": 1,
+      "y": 250,
+      "c": "#F3CF7A",
+      "size": 70,
+      "sfx": "impact",
+      "cps": 48
+     },
+     {
+      "k": "hub",
+      "on": "थोरै",
+      "y": 840,
+      "r": 375,
+      "fs": 32,
+      "text": "MONTHLY INVESTMENT",
+      "nodes": [
+       [
+        "RD",
+        "थोरै"
+       ],
+       [
+        "FD",
+        "थोरै"
+       ],
+       [
+        "CIT",
+        "थोरै"
+       ],
+       [
+        "EPF",
+        "थोरै"
+       ],
+       [
+        "SSF",
+        "नियमित"
+       ],
+       [
+        "SIP",
+        "नियमित"
+       ],
+       [
+        "SHARE",
+        "नियमित"
+       ],
+       [
+        "IPO",
+        "नियमित"
+       ],
+       [
+        "BOND",
+        "विभिन्न"
+       ],
+       [
+        "GOLD",
+        "विभिन्न"
+       ],
+       [
+        "INSURANCE",
+        "विभिन्न"
+       ]
+      ]
+     },
+     {
+      "k": "text",
+      "text": "थोरै रकमबाट पनि सुरु",
+      "on": "सुरु",
+      "n": 1,
+      "y": 1340,
+      "c": "#F5F5F5",
+      "size": 56,
+      "cps": 48
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "i05",
+   "type": "dk-panel",
+   "narration": "पहिलो — Recurring Deposit अर्थात् RD। यसमा प्रत्येक महिना निश्चित रकम बैंकमा जम्मा गरिन्छ।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/inv_st_bank_rd_fd",
+    "ar": 1.509,
+    "items": [
+     {
+      "k": "chip",
+      "text": "01 / 11",
+      "on": "पहिलो",
+      "y": 944.9138502319418,
+      "c": "#F3CF7A"
+     },
+     {
+      "k": "text",
+      "text": "RECURRING DEPOSIT (RD)",
+      "on": "पहिलो",
+      "n": 1,
+      "y": 1054.9138502319418,
+      "c": "#F3CF7A",
+      "size": 72,
+      "delay": 4,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "हरेक महिना निश्चित रकम → बैंक",
+      "on": "प्रत्येक",
+      "n": 1,
+      "y": 1184.9138502319418,
+      "c": "#F5F5F5",
+      "size": 58,
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "i06",
+   "type": "dk-panel",
+   "narration": "केही बैंकमा मासिक पाँच सय रुपैयाँबाट पनि सुरु गर्न सकिन्छ। तोकिएको अवधि पूरा भएपछि जम्मा गरेको रकम र ब्याज प्राप्त हुन्छ।",
+   "transition": "slide",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "रु. ५०० बाट सुरु",
+      "on": "पाँच",
+      "n": 1,
+      "y": 300,
+      "c": "#F3CF7A",
+      "size": 96,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "(केही बैंकमा)",
+      "on": "पाँच",
+      "n": 1,
+      "y": 410,
+      "c": "#9AA6BD",
+      "size": 46,
+      "cps": 48
+     },
+     {
+      "k": "cbars",
+      "y": 520,
+      "h": 420,
+      "bw": 170,
+      "gap": 50,
+      "bars": [
+       [
+        "Month 1",
+        0.22,
+        "#4A78C2",
+        "तोकिएको"
+       ],
+       [
+        "Month 2",
+        0.42,
+        "#4A78C2",
+        "अवधि"
+       ],
+       [
+        "Month 3",
+        0.62,
+        "#4A78C2",
+        "पूरा"
+       ],
+       [
+        "Maturity",
+        1.0,
+        "#D4AF37",
+        "भएपछि"
+       ]
+      ]
+     },
+     {
+      "k": "text",
+      "text": "Principal + Interest",
+      "on": "ब्याज",
+      "n": 1,
+      "y": 1080,
+      "c": "#22C55E",
+      "size": 70,
+      "sfx": "ding",
+      "cps": 48
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "i07",
+   "type": "dk-panel",
+   "narration": "दोस्रो — Fixed Deposit अर्थात् FD। हरेक महिना बचत गरेको रकम जम्मा गर्दै निश्चित रकम पुगेपछि मुद्दती निक्षेपमा राख्न सकिन्छ। यसबाट तोकिएको अवधिसम्म निश्चित ब्याजदरमा आम्दानी प्राप्त हुन्छ।",
+   "transition": "whip",
+   "data": {
+    "items": [
+     {
+      "k": "chip",
+      "text": "02 / 11",
+      "on": "दोस्रो",
+      "y": 250,
+      "c": "#F3CF7A"
+     },
+     {
+      "k": "text",
+      "text": "FIXED DEPOSIT (FD)",
+      "on": "दोस्रो",
+      "n": 1,
+      "y": 360,
+      "c": "#F3CF7A",
+      "size": 72,
+      "delay": 4,
+      "cps": 48
+     },
+     {
+      "k": "chain",
+      "y": 520,
+      "steps": [
+       [
+        "MONTHLY SAVINGS",
+        "बचत"
+       ],
+       [
+        "ACCUMULATED FUND",
+        "पुगेपछि"
+       ],
+       [
+        "FIXED DEPOSIT",
+        "मुद्दती"
+       ],
+       [
+        "INTEREST INCOME",
+        "आम्दानी"
+       ]
+      ]
+     },
+     {
+      "k": "text",
+      "text": "RD = मासिक जम्मा  |  FD = एकमुष्ट",
+      "on": "ब्याजदरमा",
+      "n": 1,
+      "y": 1240,
+      "c": "#F5F5F5",
+      "size": 50,
+      "cps": 48
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "i08",
+   "type": "dk-panel",
+   "narration": "तेस्रो — नागरिक लगानी कोष अर्थात् CIT। कर्मचारीले आफ्नो तलबबाट प्रत्येक महिना निश्चित रकम नागरिक लगानी कोषमा जम्मा गर्न सक्छन्। यसले दीर्घकालीन अवकाश बचत निर्माण गर्नुका साथै प्रचलित कानुनअनुसार कर सुविधा पनि प्रदान गर्न सक्छ।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/inv_retire_piggy",
+    "ar": 1.012,
+    "imgW": 440,
+    "imgH": 440,
+    "items": [
+     {
+      "k": "chip",
+      "text": "03 / 11",
+      "on": "तेस्रो",
+      "y": 809.7826086956522,
+      "c": "#F3CF7A"
+     },
+     {
+      "k": "text",
+      "text": "नागरिक लगानी कोष (CIT)",
+      "on": "तेस्रो",
+      "n": 1,
+      "y": 919.7826086956522,
+      "c": "#F3CF7A",
+      "size": 72,
+      "delay": 4,
+      "cps": 48
+     },
+     {
+      "k": "checks",
+      "y": 1039.7826086956522,
+      "items": [
+       [
+        "Monthly Contribution",
+        true,
+        "तलबबाट"
+       ],
+       [
+        "Retirement Savings",
+        true,
+        "अवकाश"
+       ],
+       [
+        "Eligible Tax Benefits",
+        true,
+        "कर"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "i09",
+   "type": "dk-panel",
+   "narration": "चौथो — कर्मचारी सञ्चय कोष अर्थात् EPF। यसमा आबद्ध कर्मचारीको तलबबाट नियमित रकम कट्टा गरिन्छ र रोजगारदाताले पनि तोकिएअनुसार रकम थप गर्छन्। यसको मुख्य उद्देश्य अवकाशपछिको आर्थिक सुरक्षा हो।",
+   "transition": "whip",
+   "data": {
+    "items": [
+     {
+      "k": "chip",
+      "text": "04 / 11",
+      "on": "चौथो",
+      "y": 250,
+      "c": "#F3CF7A"
+     },
+     {
+      "k": "text",
+      "text": "कर्मचारी सञ्चय कोष (EPF)",
+      "on": "चौथो",
+      "n": 1,
+      "y": 360,
+      "c": "#F3CF7A",
+      "size": 72,
+      "delay": 4,
+      "cps": 48
+     },
+     {
+      "k": "pic",
+      "img": "scenes/inv_epf_contrib",
+      "ar": 1.0,
+      "on": "कट्टा",
+      "y": 500,
+      "w": 330,
+      "x": 540,
+      "border": false
+     },
+     {
+      "k": "chain",
+      "y": 860,
+      "steps": [
+       [
+        "EMPLOYEE  +  EMPLOYER",
+        "रोजगारदाताले"
+       ],
+       [
+        "PROVIDENT FUND",
+        "उद्देश्य"
+       ],
+       [
+        "RETIREMENT SECURITY",
+        "सुरक्षा"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "i10",
+   "type": "dk-panel",
+   "narration": "पाँचौँ — सामाजिक सुरक्षा कोष अर्थात् SSF। औपचारिक क्षेत्रका आबद्ध कर्मचारीको आधारभूत तलबबाट ११ प्रतिशत र रोजगारदाताबाट २० प्रतिशत गरी कुल ३१ प्रतिशत योगदान हुन्छ।",
+   "transition": "whip",
+   "data": {
+    "items": [
+     {
+      "k": "chip",
+      "text": "05 / 11",
+      "on": "पाँचौँ",
+      "y": 250,
+      "c": "#F3CF7A"
+     },
+     {
+      "k": "text",
+      "text": "सामाजिक सुरक्षा कोष (SSF)",
+      "on": "पाँचौँ",
+      "n": 1,
+      "y": 360,
+      "c": "#F3CF7A",
+      "size": 72,
+      "delay": 4,
+      "cps": 48
+     },
+     {
+      "k": "count",
+      "to": 11,
+      "on": "आधारभूत",
+      "n": 1,
+      "y": 600,
+      "pre": "EMPLOYEE  ",
+      "post": "%",
+      "size": 96,
+      "c": "#F5F5F5",
+      "sfx": "pop"
+     },
+     {
+      "k": "text",
+      "text": "+",
+      "on": "रोजगारदाताबाट",
+      "n": 1,
+      "y": 710,
+      "c": "#F3CF7A",
+      "size": 70,
+      "cps": 48
+     },
+     {
+      "k": "count",
+      "to": 20,
+      "on": "रोजगारदाताबाट",
+      "n": 1,
+      "y": 820,
+      "pre": "EMPLOYER  ",
+      "post": "%",
+      "size": 96,
+      "c": "#F5F5F5",
+      "sfx": "pop"
+     },
+     {
+      "k": "text",
+      "text": "=",
+      "on": "गरी",
+      "n": 1,
+      "y": 930,
+      "c": "#F3CF7A",
+      "size": 70,
+      "cps": 48
+     },
+     {
+      "k": "count",
+      "to": 31,
+      "on": "गरी",
+      "n": 1,
+      "y": 1050,
+      "pre": "TOTAL  ",
+      "post": "%",
+      "size": 120,
+      "c": "#F3CF7A",
+      "sfx": "impact"
+     },
+     {
+      "k": "text",
+      "text": "*आधारभूत तलब (Basic Remuneration) मा",
+      "on": "योगदान",
+      "n": 1,
+      "y": 1180,
+      "c": "#9AA6BD",
+      "size": 42,
+      "cps": 48
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "i11",
+   "type": "dk-panel",
+   "narration": "यसले अवकाश सुरक्षासँगै स्वास्थ्य उपचार, दुर्घटना तथा आश्रित परिवार सुरक्षासम्बन्धी सुविधा पनि प्रदान गर्छ। तर यो सम्पूर्ण रकम व्यक्तिगत अवकाश बचतमा जाने भने होइन।",
+   "transition": "slide",
+   "data": {
+    "img": "scenes/inv_st_family_docs",
+    "ar": 1.501,
+    "imgW": 700,
+    "items": [
+     {
+      "k": "checks",
+      "y": 841.3557628247836,
+      "items": [
+       [
+        "Retirement Security",
+        true,
+        "अवकाश"
+       ],
+       [
+        "Medical Benefits",
+        true,
+        "स्वास्थ्य"
+       ],
+       [
+        "Accident Protection",
+        true,
+        "दुर्घटना"
+       ],
+       [
+        "Dependent Family Protection",
+        true,
+        "आश्रित"
+       ]
+      ]
+     },
+     {
+      "k": "text",
+      "text": "Social Protection + Retirement",
+      "on": "प्रदान",
+      "n": 1,
+      "y": 1231.3557628247836,
+      "c": "#F3CF7A",
+      "size": 56,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "31% ≠ व्यक्तिगत बचत मात्र",
+      "on": "होइन",
+      "n": 1,
+      "y": 1331.3557628247836,
+      "c": "#EF4444",
+      "size": 58,
+      "sfx": "notify",
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "i12",
+   "type": "dk-panel",
+   "narration": "छैटौँ — Systematic Investment Plan अर्थात् SIP। नेपालमा विभिन्न Open-ended Mutual Fund हरूले SIP सुविधा उपलब्ध गराएका छन्। केही योजनामा मासिक एक हजार रुपैयाँबाट पनि लगानी सुरु गर्न सकिन्छ।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/inv_st_advisor",
+    "ar": 1.509,
+    "imgW": 640,
+    "items": [
+     {
+      "k": "chip",
+      "text": "06 / 11",
+      "on": "छैटौँ",
+      "y": 799.1219350563288,
+      "c": "#F3CF7A"
+     },
+     {
+      "k": "text",
+      "text": "SIP (Mutual Fund)",
+      "on": "छैटौँ",
+      "n": 1,
+      "y": 909.1219350563288,
+      "c": "#F3CF7A",
+      "size": 72,
+      "delay": 4,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "Open-ended Mutual Fund",
+      "on": "Open",
+      "n": 1,
+      "y": 1029.1219350563288,
+      "c": "#F5F5F5",
+      "size": 58,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "रु. १,००० बाट सुरु",
+      "on": "हजार",
+      "n": 1,
+      "y": 1139.1219350563288,
+      "c": "#F3CF7A",
+      "size": 80,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "(केही योजनामा)",
+      "on": "हजार",
+      "n": 1,
+      "y": 1229.1219350563288,
+      "c": "#9AA6BD",
+      "size": 44,
+      "cps": 48
+     }
+    ],
+    "footnote": "उदाहरण: NIBL Sahabhagita Fund • NMB Saral Bachat Fund–E • Siddhartha Systematic Investment Scheme (सिफारिस होइन)",
+    "footY": 1290,
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "i13",
+   "type": "dk-panel",
+   "narration": "तपाईंको रकम पेशागत Fund Manager ले विभिन्न धितोपत्रमा लगानी गर्छन्। तर SIP को प्रतिफल निश्चित हुँदैन र बजारको अवस्थाअनुसार लगानीको मूल्य घटबढ हुन सक्छ।",
+   "transition": "slide",
+   "data": {
+    "items": [
+     {
+      "k": "chain",
+      "y": 240,
+      "steps": [
+       [
+        "YOU: MONTHLY SIP",
+        "तपाईंको"
+       ],
+       [
+        "FUND MANAGER",
+        "Fund"
+       ],
+       [
+        "DIVERSIFIED PORTFOLIO",
+        "धितोपत्रमा"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "on": "प्रतिफल",
+      "y": 800,
+      "h": 360,
+      "series": [
+       {
+        "pts": [
+         0.35,
+         0.55,
+         0.42,
+         0.7,
+         0.5,
+         0.62,
+         0.4,
+         0.75,
+         0.6,
+         0.82
+        ],
+        "c": "#F3CF7A",
+        "label": "NAV",
+        "on": "प्रतिफल"
+       }
+      ]
+     },
+     {
+      "k": "text",
+      "text": "Market-Linked | Not Guaranteed",
+      "on": "घटबढ",
+      "n": 1,
+      "y": 1260,
+      "c": "#EF4444",
+      "size": 56,
+      "sfx": "notify",
+      "cps": 48
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "i14",
+   "type": "dk-panel",
+   "narration": "सातौँ — Direct Share Investment। हरेक महिना निश्चित रकम छुट्याएर नेपाल स्टक एक्सचेन्ज अर्थात् NEPSE मा सूचीकृत कम्पनीका शेयर खरिद गर्न सकिन्छ। यसबाट Dividend र Capital Gain प्राप्त हुन सक्छ।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/inv_ch_investor_desk",
+    "ar": 1.235,
+    "imgW": 460,
+    "imgH": 420,
+    "items": [
+     {
+      "k": "chip",
+      "text": "07 / 11",
+      "on": "सातौँ",
+      "y": 770,
+      "c": "#F3CF7A"
+     },
+     {
+      "k": "text",
+      "text": "DIRECT SHARE (NEPSE)",
+      "on": "सातौँ",
+      "n": 1,
+      "y": 880,
+      "c": "#F3CF7A",
+      "size": 72,
+      "delay": 4,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "DIVIDEND",
+      "on": "Dividend",
+      "n": 1,
+      "y": 1020,
+      "c": "#22C55E",
+      "size": 80,
+      "sfx": "coin",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "+ CAPITAL GAIN",
+      "on": "Capital",
+      "n": 1,
+      "y": 1130,
+      "c": "#22C55E",
+      "size": 80,
+      "sfx": "coin",
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "i15",
+   "type": "dk-panel",
+   "narration": "तर कम्पनीको वित्तीय अवस्था, व्यावसायिक सम्भावना र बजार मूल्यको विश्लेषण आवश्यक हुन्छ। यसमा लगानी गुम्ने जोखिम पनि हुन्छ।",
+   "transition": "slide",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "विश्लेषण आवश्यक",
+      "on": "तर",
+      "n": 1,
+      "y": 250,
+      "c": "#F3CF7A",
+      "size": 72,
+      "cps": 48
+     },
+     {
+      "k": "checks",
+      "y": 340,
+      "items": [
+       [
+        "Financial Performance",
+        true,
+        "वित्तीय"
+       ],
+       [
+        "Business Prospects",
+        true,
+        "व्यावसायिक"
+       ],
+       [
+        "Market Valuation",
+        true,
+        "बजार"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "on": "विश्लेषण",
+      "y": 660,
+      "h": 380,
+      "series": [
+       {
+        "pts": [
+         0.4,
+         0.62,
+         0.5,
+         0.78,
+         0.55,
+         0.35,
+         0.5,
+         0.3,
+         0.48,
+         0.42
+        ],
+        "c": "#EF4444",
+        "label": "Price",
+        "on": "विश्लेषण"
+       }
+      ]
+     },
+     {
+      "k": "text",
+      "text": "Higher Risk | Growth Potential",
+      "on": "जोखिम",
+      "n": 1,
+      "y": 1140,
+      "c": "#EF4444",
+      "size": 58,
+      "sfx": "notify",
+      "cps": 48
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "i16",
+   "type": "dk-panel",
+   "narration": "आठौँ — IPO Investment। कम्पनीको सार्वजनिक शेयर निष्कासन खुलेको समयमा Mero Share मार्फत आवेदन दिन सकिन्छ। तर IPO हरेक महिना उपलब्ध हुने वा आवेदन दिएको शेयर निश्चित रूपमा पर्ने भन्ने हुँदैन।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/inv_st_ipo_home",
+    "ar": 1.501,
+    "imgW": 560,
+    "items": [
+     {
+      "k": "chip",
+      "text": "08 / 11",
+      "on": "आठौँ",
+      "y": 748.0846102598268,
+      "c": "#F3CF7A"
+     },
+     {
+      "k": "text",
+      "text": "IPO INVESTMENT",
+      "on": "आठौँ",
+      "n": 1,
+      "y": 858.0846102598268,
+      "c": "#F3CF7A",
+      "size": 72,
+      "delay": 4,
+      "cps": 48
+     },
+     {
+      "k": "chain",
+      "y": 968.0846102598268,
+      "steps": [
+       [
+        "APPLY (Mero Share)",
+        "आवेदन"
+       ],
+       [
+        "ALLOTMENT ?",
+        "IPO",
+        2
+       ],
+       [
+        "SHARES  /  FUND RELEASE",
+        "पर्ने"
+       ]
+      ]
+     },
+     {
+      "k": "text",
+      "text": "Allotment Not Guaranteed",
+      "on": "हुँदैन",
+      "n": 1,
+      "y": 1488.0846102598268,
+      "c": "#EF4444",
+      "size": 54,
+      "sfx": "notify",
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "i17",
+   "type": "dk-panel",
+   "narration": "नवौँ — Debenture तथा सरकारी बचतपत्र। यी ऋणमा आधारित लगानीका साधन हुन्। यसबाट तोकिएको सर्तअनुसार ब्याज आम्दानी प्राप्त गर्न सकिन्छ। हरेक महिना रकम छुट्याएर यस्ता ऋणपत्र उपलब्ध भएको समयमा लगानी गर्न सकिन्छ।",
+   "transition": "whip",
+   "data": {
+    "items": [
+     {
+      "k": "chip",
+      "text": "09 / 11",
+      "on": "नवौँ",
+      "y": 250,
+      "c": "#F3CF7A"
+     },
+     {
+      "k": "text",
+      "text": "DEBENTURE / बचतपत्र",
+      "on": "नवौँ",
+      "n": 1,
+      "y": 360,
+      "c": "#F3CF7A",
+      "size": 72,
+      "delay": 4,
+      "cps": 48
+     },
+     {
+      "k": "pic",
+      "img": "scenes/inv_govt_bond",
+      "ar": 0.972,
+      "on": "ऋणमा",
+      "y": 490,
+      "w": 400,
+      "x": 540
+     },
+     {
+      "k": "chain",
+      "y": 960,
+      "steps": [
+       [
+        "BOND / DEBENTURE",
+        "ऋणमा"
+       ],
+       [
+        "INTEREST PAYMENTS",
+        "ब्याज"
+       ],
+       [
+        "MATURITY",
+        "सर्तअनुसार"
+       ]
+      ]
+     },
+     {
+      "k": "text",
+      "text": "Issuer Risk | उपलब्ध हुँदा मात्र",
+      "on": "उपलब्ध",
+      "n": 1,
+      "y": 1450,
+      "c": "#EF4444",
+      "size": 52,
+      "cps": 48
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "i18",
+   "type": "dk-panel",
+   "narration": "दसौँ — सुन अर्थात् Gold। नियमित बचतबाट निश्चित रकम जम्मा भएपछि सुन खरिद गरेर पनि सम्पत्तिलाई विविधीकरण गर्न सकिन्छ। तर सुनको मूल्य घटबढ हुन्छ र यसबाट नियमित ब्याज वा लाभांश प्राप्त हुँदैन।",
+   "transition": "whip",
+   "data": {
+    "items": [
+     {
+      "k": "chip",
+      "text": "10 / 11",
+      "on": "दसौँ",
+      "y": 250,
+      "c": "#F3CF7A"
+     },
+     {
+      "k": "text",
+      "text": "सुन (GOLD)",
+      "on": "दसौँ",
+      "n": 1,
+      "y": 360,
+      "c": "#F3CF7A",
+      "size": 72,
+      "delay": 4,
+      "cps": 48
+     },
+     {
+      "k": "line",
+      "on": "विविधीकरण",
+      "y": 500,
+      "h": 340,
+      "series": [
+       {
+        "pts": [
+         0.3,
+         0.45,
+         0.4,
+         0.6,
+         0.52,
+         0.7,
+         0.58,
+         0.66,
+         0.5,
+         0.72
+        ],
+        "c": "#D4AF37",
+        "label": "Gold Price",
+        "on": "विविधीकरण"
+       }
+      ]
+     },
+     {
+      "k": "checks",
+      "y": 940,
+      "items": [
+       [
+        "Asset Diversification",
+        true,
+        "विविधीकरण"
+       ],
+       [
+        "Price Fluctuation",
+        false,
+        "घटबढ"
+       ],
+       [
+        "No Regular Interest",
+        false,
+        "ब्याज"
+       ],
+       [
+        "No Dividend",
+        false,
+        "लाभांश"
+       ]
+      ]
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "i19",
+   "type": "dk-panel",
+   "narration": "एघारौँ — जीवन बीमा। केही जीवन बीमा योजनामा नियमित प्रिमियम भुक्तानी गरेर आर्थिक सुरक्षासँगै दीर्घकालीन बचत पनि निर्माण गर्न सकिन्छ। तर याद राख्नुहोस्, जीवन बीमाको प्राथमिक उद्देश्य आर्थिक जोखिमबाट सुरक्षा प्रदान गर्नु हो, लगानीको प्रतिफल मात्र होइन।",
+   "transition": "whip",
+   "data": {
+    "img": "scenes/inv_ch_insurance_agent",
+    "ar": 0.882,
+    "imgW": 420,
+    "imgH": 420,
+    "items": [
+     {
+      "k": "chip",
+      "text": "11 / 11",
+      "on": "एघारौँ",
+      "y": 795,
+      "c": "#F3CF7A"
+     },
+     {
+      "k": "text",
+      "text": "जीवन बीमा",
+      "on": "एघारौँ",
+      "n": 1,
+      "y": 905,
+      "c": "#F3CF7A",
+      "size": 72,
+      "delay": 4,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "PROTECTION",
+      "on": "सुरक्षासँगै",
+      "n": 1,
+      "y": 1025,
+      "c": "#22C55E",
+      "size": 76,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "+ SAVINGS COMPONENT",
+      "on": "दीर्घकालीन",
+      "n": 1,
+      "y": 1125,
+      "c": "#F5F5F5",
+      "size": 62,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "Insurance = Protection First",
+      "on": "प्राथमिक",
+      "n": 1,
+      "y": 1245,
+      "c": "#F3CF7A",
+      "size": 60,
+      "sfx": "ding",
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "i20",
+   "type": "dk-panel",
+   "narration": "अब सबैभन्दा महत्त्वपूर्ण कुरा। मानौँ, तपाईंले प्रत्येक महिना १० हजार रुपैयाँ नियमित लगानी गर्नुभयो। वार्षिक औसत ८ प्रतिशत प्रतिफल प्राप्त भएको काल्पनिक अवस्थामा,",
+   "transition": "fade",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "सबैभन्दा महत्त्वपूर्ण कुरा...",
+      "on": "अब",
+      "n": 1,
+      "y": 300,
+      "c": "#9AA6BD",
+      "size": 60,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "MONTHLY INVESTMENT",
+      "on": "मानौँ",
+      "n": 1,
+      "y": 480,
+      "c": "#F5F5F5",
+      "size": 60,
+      "cps": 48
+     },
+     {
+      "k": "count",
+      "to": 10000,
+      "on": "१०",
+      "n": 1,
+      "y": 600,
+      "pre": "Rs. ",
+      "size": 120,
+      "sfx": "cash"
+     },
+     {
+      "k": "text",
+      "text": "ASSUMED ANNUAL RETURN",
+      "on": "वार्षिक",
+      "n": 1,
+      "y": 800,
+      "c": "#F5F5F5",
+      "size": 60,
+      "cps": 48
+     },
+     {
+      "k": "count",
+      "to": 8,
+      "on": "८",
+      "n": 1,
+      "y": 920,
+      "post": "%",
+      "size": 120,
+      "sfx": "pop"
+     },
+     {
+      "k": "text",
+      "text": "FV = P × [((1 + r)^n − 1) / r]",
+      "on": "काल्पनिक",
+      "n": 1,
+      "y": 1100,
+      "c": "#F3CF7A",
+      "size": 52,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "Monthly compounding • Hypothetical",
+      "on": "काल्पनिक",
+      "n": 1,
+      "y": 1190,
+      "c": "#9AA6BD",
+      "size": 40,
+      "delay": 12,
+      "cps": 48
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "i21",
+   "type": "dk-panel",
+   "narration": "१० वर्षमा करिब १८ लाख २९ हजार रुपैयाँ, २० वर्षमा करिब ५८ लाख ९० हजार रुपैयाँ, र ३० वर्षमा करिब १ करोड ४९ लाख रुपैयाँको सम्पत्ति निर्माण हुन सक्छ।",
+   "transition": "slide",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "Rs. 10,000 / month @ 8%",
+      "on": "१०",
+      "n": 1,
+      "y": 240,
+      "c": "#F5F5F5",
+      "size": 54,
+      "cps": 48
+     },
+     {
+      "k": "stack",
+      "y": 420,
+      "h": 640,
+      "bars": [
+       [
+        "10 YRS",
+        18.29,
+        12,
+        "१०"
+       ],
+       [
+        "20 YRS",
+        58.9,
+        24,
+        "२०"
+       ],
+       [
+        "30 YRS",
+        149.04,
+        36,
+        "३०"
+       ]
+      ]
+     },
+     {
+      "k": "text",
+      "text": "Invested: 12L  •  24L  •  36L",
+      "on": "निर्माण",
+      "n": 1,
+      "y": 1240,
+      "c": "#7FA8F5",
+      "size": 46,
+      "cps": 48
+     }
+    ],
+    "footnote": "*8% वार्षिक प्रतिफल मानिएको, ग्यारेन्टी होइन। कर/शुल्क/मुद्रास्फीति नजोडिएको।",
+    "footY": 1340,
+    "subtitles": false
+   }
+  },
+  {
+   "id": "i22",
+   "type": "dk-panel",
+   "narration": "यो निश्चित प्रतिफल होइन, Compounding को शक्ति बुझाउने एउटा उदाहरण मात्र हो।",
+   "transition": "fade",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "POWER OF COMPOUNDING",
+      "on": "Compounding",
+      "n": 1,
+      "y": 280,
+      "c": "#F3CF7A",
+      "size": 70,
+      "sfx": "impact",
+      "cps": 48
+     },
+     {
+      "k": "line",
+      "on": "यो",
+      "y": 400,
+      "h": 520,
+      "series": [
+       {
+        "pts": [
+         0,
+         0.04,
+         0.09,
+         0.15,
+         0.23,
+         0.33,
+         0.45,
+         0.6,
+         0.78,
+         1.0
+        ],
+        "c": "#D4AF37",
+        "label": "0 → 30 yrs",
+        "on": "यो"
+       }
+      ]
+     },
+     {
+      "k": "text",
+      "text": "Illustrative only. Actual returns may vary.",
+      "on": "उदाहरण",
+      "n": 1,
+      "y": 1040,
+      "c": "#EF4444",
+      "size": 46,
+      "cps": 48
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "i23",
+   "type": "dk-panel",
+   "narration": "हरेक लगानीको जोखिम, प्रतिफल, रकम फिर्ता लिन सकिने समय र उद्देश्य फरक हुन्छ।",
+   "transition": "slide",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "text": "हरेक लगानी फरक",
+      "on": "हरेक",
+      "n": 1,
+      "y": 300,
+      "c": "#9AA6BD",
+      "size": 60,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "RISK",
+      "on": "जोखिम",
+      "n": 1,
+      "y": 470,
+      "c": "#EF4444",
+      "size": 96,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "RETURN",
+      "on": "प्रतिफल",
+      "n": 1,
+      "y": 620,
+      "c": "#22C55E",
+      "size": 96,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "LIQUIDITY",
+      "on": "फिर्ता",
+      "n": 1,
+      "y": 770,
+      "c": "#7FA8F5",
+      "size": 96,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "INVESTMENT HORIZON",
+      "on": "समय",
+      "n": 1,
+      "y": 920,
+      "c": "#F3CF7A",
+      "size": 84,
+      "sfx": "pop",
+      "cps": 48
+     }
+    ],
+    "subtitles": false
+   }
+  },
+  {
+   "id": "i24",
+   "type": "dk-panel",
+   "narration": "त्यसैले वित्तीय लक्ष्य, लगानी अवधि र जोखिम वहन गर्ने क्षमताका आधारमा लगानीका विकल्पहरू बुझ्नु आवश्यक छ।",
+   "transition": "slide",
+   "data": {
+    "items": [
+     {
+      "k": "checks",
+      "y": 260,
+      "items": [
+       [
+        "Financial Goal",
+        true,
+        "लक्ष्य"
+       ],
+       [
+        "Investment Horizon",
+        true,
+        "अवधि"
+       ],
+       [
+        "Risk Capacity",
+        true,
+        "क्षमताका"
+       ]
+      ]
+     },
+     {
+      "k": "cbars",
+      "on": "विकल्पहरू",
+      "y": 620,
+      "h": 360,
+      "bw": 170,
+      "gap": 50,
+      "bars": [
+       [
+        "Deposits",
+        0.25,
+        "#22C55E",
+        "विकल्पहरू"
+       ],
+       [
+        "Bonds",
+        0.45,
+        "#84CC16",
+        "विकल्पहरू"
+       ],
+       [
+        "SIP",
+        0.68,
+        "#F59E0B",
+        "बुझ्नु"
+       ],
+       [
+        "Shares",
+        0.95,
+        "#EF4444",
+        "आवश्यक"
+       ]
+      ]
+     },
+     {
+      "k": "text",
+      "text": "Lower Risk  →  Higher Risk",
+      "on": "आवश्यक",
+      "n": 1,
+      "y": 1120,
+      "c": "#F5F5F5",
+      "size": 52,
+      "cps": 48
+     }
+    ],
+    "footnote": "Conceptual only. EPF/CIT/SSF = retirement savings; Insurance = protection.",
+    "footY": 1210,
+    "subtitles": false
+   }
+  },
+  {
+   "id": "i25",
+   "type": "dk-panel",
+   "narration": "सम्पत्ति निर्माण गर्न ठूलो आम्दानी मात्र होइन, नियमितता र वित्तीय अनुशासन पनि आवश्यक हुन्छ।",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/inv_30y",
+    "ar": 0.664,
+    "imgW": 440,
+    "imgH": 560,
+    "items": [
+     {
+      "k": "text",
+      "text": "CONSISTENCY",
+      "on": "नियमितता",
+      "n": 1,
+      "y": 935,
+      "c": "#F3CF7A",
+      "size": 84,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "DISCIPLINE",
+      "on": "अनुशासन",
+      "n": 1,
+      "y": 1055,
+      "c": "#F5F5F5",
+      "size": 84,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "COMPOUNDING",
+      "on": "आवश्यक",
+      "n": 1,
+      "y": 1175,
+      "c": "#F3CF7A",
+      "size": 84,
+      "sfx": "pop",
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "i26",
+   "type": "dk-panel",
+   "narration": "तपाईं आफ्नो मासिक तलबबाट कुन माध्यममा लगानी गर्दै हुनुहुन्छ?",
+   "transition": "fade",
+   "data": {
+    "img": "scenes/inv_st_family_happy",
+    "ar": 1.501,
+    "imgW": 700,
+    "items": [
+     {
+      "k": "text",
+      "text": "तपाईंको मासिक लगानी",
+      "on": "तपाईं",
+      "n": 1,
+      "y": 841.3557628247836,
+      "c": "#F5F5F5",
+      "size": 84,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "कहाँ छ?",
+      "on": "कुन",
+      "n": 1,
+      "y": 981.3557628247836,
+      "c": "#F3CF7A",
+      "size": 110,
+      "sfx": "pop",
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "Comment मा लेख्नुहोस्",
+      "on": "हुनुहुन्छ",
+      "n": 1,
+      "y": 1181.3557628247836,
+      "c": "#9AA6BD",
+      "size": 56,
+      "cps": 48
+     }
+    ],
+    "subtitles": false,
+    "imgY": 260
+   }
+  },
+  {
+   "id": "i27",
+   "type": "dk-panel",
+   "narration": "Growth Grantha. Finance Beyond the Numbers. The CFO Perspective.",
+   "transition": "fade",
+   "data": {
+    "hideWatermark": true,
+    "items": [
+     {
+      "k": "logo",
+      "on": "Growth",
+      "y": 600
+     },
+     {
+      "k": "text",
+      "text": "GROWTH GRANTHA",
+      "on": "Growth",
+      "n": 1,
+      "y": 900,
+      "c": "#F3CF7A",
+      "size": 86,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "FINANCE BEYOND THE NUMBERS",
+      "on": "Finance",
+      "n": 1,
+      "y": 1010,
+      "c": "#F5F5F5",
+      "size": 52,
+      "cps": 48
+     },
+     {
+      "k": "text",
+      "text": "THE CFO PERSPECTIVE",
+      "on": "CFO",
+      "n": 1,
+      "y": 1110,
+      "c": "#F3CF7A",
+      "size": 58,
+      "cps": 48
+     },
+     {
+      "k": "endcard",
+      "last": 110
+     }
+    ],
+    "subtitles": false
+   }
+  }
+ ]
+}

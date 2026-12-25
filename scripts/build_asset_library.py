@@ -334,7 +334,30 @@ CFO_CARDS = grid(['cfo_c_revenue', 'cfo_c_margin', 'cfo_c_receivables', 'cfo_c_o
                   'cfo_c_action_plan', 'cfo_c_hierarchy'], [(12, 484), (494, 956), (966, 1438)], [(32, 362), (374, 690), (708, 1054)])
 
 
+INV_ICONS = grid(['inv_salary_cash', 'inv_rd_jar_calendar', 'inv_bank_passbook', 'inv_fd_lock_certificate', 'inv_retire_piggy',
+                  'inv_epf_contrib', 'inv_family_umbrella', 'inv_mf_portfolio', 'inv_stock_laptop', 'inv_ipo_phone', 'inv_govt_bond',
+                  'inv_gold_insurance'], [(8, 358), (370, 716), (728, 1076), (1086, 1440)], [(8, 356), (366, 712), (722, 1080)])
+INV_YEARS = grid(['inv_10y', 'inv_20y', 'inv_30y'], [(14, 584), (602, 1172), (1190, 1760)], [(14, 872)])
+INV_BADGES = grid(['inv_b_500', 'inv_b_1000', 'inv_b_10000', 'inv_b_11', 'inv_b_20', 'inv_b_31', 'inv_b_10y', 'inv_b_20y', 'inv_b_30y'],
+                  [(16, 548), (574, 1102), (1128, 1658)], [(26, 304), (330, 600), (626, 908)])
+
+
+INV_STORY = grid(['inv_st_salary_credited', 'inv_st_bank_rd_fd', 'inv_st_advisor', 'inv_st_ipo_home', 'inv_st_family_docs',
+                  'inv_st_family_happy'], [(12, 602), (631, 1221), (1249, 1839)], [(18, 409), (437, 830)])
+INV_CHARS = grid(['inv_ch_employee_phone', 'inv_ch_woman_payslip', 'inv_ch_banker', 'inv_ch_fund_manager', 'inv_ch_investor_desk',
+                  'inv_ch_insurance_agent', 'inv_ch_elderly_couple', 'inv_ch_family_umbrella', 'inv_ch_saver_jar'],
+                 [(120, 460), (560, 980), (1120, 1420)], [(0, 340), (340, 680), (680, 1024)])
+INV_CHARTS = grid(['inv_cc_rd', 'inv_cc_nav', 'inv_cc_stock', 'inv_cc_gold', 'inv_cc_ssf', 'inv_cc_monthly'],
+                  [(8, 762), (776, 1530)], [(16, 336), (352, 668), (686, 1004)])
+
+
 SHEETS = {
+    'inv_story.png': [('scenes', INV_STORY)],
+    'inv_chars.png': [('scenes', INV_CHARS)],
+    'inv_charts.png': [('scenes', INV_CHARTS)],
+    'inv_icons.png': [('scenes', INV_ICONS)],
+    'inv_years.png': [('scenes', INV_YEARS)],
+    'inv_badges.png': [('scenes', INV_BADGES)],
     'cfo_people.png': [('scenes', CFO_PEOPLE)],
     'cfo_charts.png': [('scenes', CFO_CHARTS)],
     'cfo_badges.png': [('scenes', CFO_BADGES)],
@@ -389,7 +412,7 @@ SHEETS = {
 # per-asset override (cream objects that 'near' would eat)
 AMODE = {n: 'white' for n in ['receipt_percent', 'warning_notice', 'calendar_plain', 'phone_transfer', 'scale_green', 'invoice_doc', 'invoice_stack', 'report_chart', 'calendar_check2']}
 AMODE.update({n: 'ai-u2' for n in ['house_construction', 'house_coins_down', 'bank_classic_green']})
-MODE = {'cfo_people.png': 'rect', 'cfo_charts.png': 'rect', 'cfo_badges.png': 'rect', 'cfo_board.png': 'rect', 'cfo_cards.png': 'rect', 'ssf_sheet.png': 'rect', 'jb_story.png': 'rect', 'gm_story.png': 'rect', 'gm_assets.png': 'rect', 'mf_a.png': 'rect', 'mf_a_clean.png': 'rect', 'mf_b.png': 'rect', 'mf_c.png': 'rect', 'mf_d.png': 'rect', 'rs_icons.png': 'rect', 'rs_panels.png': 'rect', 'dst_storyboard.png': 'rect', 'dst_assets.png': 'rect', 'psy_invoice.png': 'rect', 'psy_icons.png': 'checker', 'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
+MODE = {'inv_story.png': 'rect', 'inv_chars.png': 'rect', 'inv_charts.png': 'rect', 'inv_icons.png': 'rect', 'inv_years.png': 'rect', 'inv_badges.png': 'rect', 'cfo_people.png': 'rect', 'cfo_charts.png': 'rect', 'cfo_badges.png': 'rect', 'cfo_board.png': 'rect', 'cfo_cards.png': 'rect', 'ssf_sheet.png': 'rect', 'jb_story.png': 'rect', 'gm_story.png': 'rect', 'gm_assets.png': 'rect', 'mf_a.png': 'rect', 'mf_a_clean.png': 'rect', 'mf_b.png': 'rect', 'mf_c.png': 'rect', 'mf_d.png': 'rect', 'rs_icons.png': 'rect', 'rs_panels.png': 'rect', 'dst_storyboard.png': 'rect', 'dst_assets.png': 'rect', 'psy_invoice.png': 'rect', 'psy_icons.png': 'checker', 'ford_storyboard.png': 'rect', 'ford_clipart.png': 'rect', 'ford_storyboard24.png': 'rect', 'hl_chars.png': 'ai', 'hl_icons.png': 'ai', 'hl_photos_a.png': 'rect', 'hl_photos_b.png': 'rect', 'lego_icons.png': 'ai', 'lego_chars.png': 'ai', 'lego_photos_a.png': 'rect', 'lego_photos_b.png': 'rect', 'dell_chars.png': 'ai', 'dell_icons.png': 'ai', 'dell_scenes.png': 'rect', 'dell_photos.png': 'rect', 'bank_a.png': 'checker', 'bank_b.png': 'checker', 'ff_icons.png': 'near', 'ff_panels.png': 'rect', 'loan_icons.png': 'near', 'loan_characters.png': 'near', 'loan_panels.png': 'rect'
 }
 
 

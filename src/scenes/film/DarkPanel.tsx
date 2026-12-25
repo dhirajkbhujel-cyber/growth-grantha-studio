@@ -432,7 +432,7 @@ export const DkPanel: React.FC = () => {
               return (
                 <React.Fragment key={i}>
                   <At x={540 + Math.cos(a) * R} y={cy + Math.sin(a) * R} s={pop(ti + 8)}>
-                    <div style={{padding: '18px 28px', borderRadius: 20, background: '#142238', border: `3px solid ${DK.gold}`, fontFamily: SANS, fontWeight: 800, fontSize: 40, color: DK.white, whiteSpace: 'nowrap'}}>{lb}</div>
+                    <div style={{padding: '18px 28px', borderRadius: 20, background: '#142238', border: `3px solid ${DK.gold}`, fontFamily: SANS, fontWeight: 800, fontSize: it.fs ?? 40, color: DK.white, whiteSpace: 'nowrap'}}>{lb}</div>
                   </At>
                   <Sfx name="tick" at={ti + 8} volume={0.15} />
                 </React.Fragment>
@@ -491,6 +491,37 @@ export const DkPanel: React.FC = () => {
               );
             })}
           </div>
+        );
+      }
+      case 'stack': {
+        const bars = it.bars as [string, number, number, string, number?][];
+        const H = it.h ?? 560, bw = 200, gap = 90;
+        const max = Math.max(...bars.map((b) => b[1]));
+        const x0 = 540 - (bars.length * bw + (bars.length - 1) * gap) / 2;
+        return (
+          <React.Fragment key={idx}>
+            <div style={{position: 'absolute', left: x0 - 40, top: it.y + H, width: bars.length * (bw + gap) - gap + 80, height: 4, background: DK.white}} />
+            {bars.map(([lb, tot, base, on, n], i) => {
+              const ti = at(on, n ?? 1);
+              const p = rp(f, ti, ti + 26, Easing.out(Easing.cubic));
+              const hb = (base / max) * H * Math.min(1, p * 1.6);
+              const ht = (tot / max) * H * p;
+              const x = x0 + i * (bw + gap);
+              return p > 0 ? (
+                <React.Fragment key={i}>
+                  <div style={{position: 'absolute', left: x, top: it.y + H - ht, width: bw, height: ht - hb, borderRadius: '10px 10px 0 0', background: `linear-gradient(180deg, ${DK.goldL}, ${DK.gold})`}} />
+                  <div style={{position: 'absolute', left: x, top: it.y + H - hb, width: bw, height: hb, background: 'linear-gradient(180deg, #4A78C2, #2F5597)'}} />
+                  <div style={{position: 'absolute', left: x - 50, top: it.y + H - ht - 70, width: bw + 100, textAlign: 'center', fontFamily: SANS, fontWeight: 800, fontSize: 46, color: DK.goldL}}>{(tot * p).toFixed(2)}L</div>
+                  <div style={{position: 'absolute', left: x - 50, top: it.y + H + 14, width: bw + 100, textAlign: 'center', fontFamily: SANS, fontWeight: 800, fontSize: 42, color: DK.white}}>{lb}</div>
+                  <Sfx name="rise" at={ti} volume={0.15} />
+                </React.Fragment>
+              ) : null;
+            })}
+            <div style={{position: 'absolute', left: 120, top: it.y + H + 80, width: 840, display: 'flex', justifyContent: 'center', gap: 40, fontFamily: SANS, fontWeight: 700, fontSize: 34, color: DK.dim}}>
+              <span><span style={{color: '#4A78C2'}}>■</span> Invested</span>
+              <span><span style={{color: DK.gold}}>■</span> Estimated Growth</span>
+            </div>
+          </React.Fragment>
         );
       }
       case 'endcard':
