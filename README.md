@@ -207,3 +207,10 @@ parallel. A 15 s video takes about 2 min 10 s on 4 CPU cores (bundled once, both
 
 See [ASSETS.md](ASSETS.md). Everything bundled may be used commercially. No paid APIs are used;
 whisper and its model are free and run locally.
+
+## One-shot micro-film from keyframes (`film: "boat"`, e.g. `projects/golden-boat`)
+- theme `brand` + `"film": "boat"` draws `src/scenes/boat/GoldenBoat.tsx` (one continuous camera) instead of BrandFilm.
+- `scripts/prep_boat_frames.py <sheet> <EDSR_x2.pb>` cuts the keyframes from a storyboard sheet, paints out burned-in
+  badges/captions (cv2 inpaint) and upscales x2 (opencv-contrib `<5`, EDSR model from github Saafke/EDSR_Tensorflow).
+- `projects/<slug>/build_voice.py` paces the user's own recording with pauses (no speed change); `scripts/make_boat_audio.py`
+  synthesises the water / leak / impact / sinking sound design and score.

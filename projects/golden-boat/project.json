@@ -1,0 +1,190 @@
+{
+ "slug": "golden-boat",
+ "topic": "GoldenBoat",
+ "title": "The Golden Boat — नाफामा रहेको व्यवसाय पनि किन बन्द हुन्छ?",
+ "fps": 30,
+ "theme": "brand",
+ "film": "boat",
+ "timing": {
+  "leadSec": 1.1,
+  "endHoldSec": 2.6,
+  "transitionFrames": 8,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/golden-boat/score.mp3",
+  "volume": 1,
+  "duckedVolume": 1
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "captions": "bottom",
+ "scenes": [
+  {
+   "id": "g01",
+   "type": "brand-line",
+   "narration": "कल्पना गर्नुस्, एउटा डुङ्गा छ।",
+   "transition": "none",
+   "data": {
+    "subtitles": false,
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "g02",
+   "type": "brand-line",
+   "narration": "डुङ्गाभरि सुन छ। करोडौँको सम्पत्ति छ।",
+   "transition": "none",
+   "data": {
+    "subtitles": false,
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "g03",
+   "type": "brand-line",
+   "narration": "तर डुङ्गाको तल एउटा सानो प्वाल छ।",
+   "transition": "none",
+   "data": {
+    "subtitles": false,
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "g04",
+   "type": "brand-line",
+   "narration": "बिस्तारै पानी पसिरहेको छ।",
+   "transition": "none",
+   "data": {
+    "subtitles": false,
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "g05",
+   "type": "brand-line",
+   "narration": "अब भन्नुस्, त्यो डुङ्गालाई बचाउन थप सुन चाहिन्छ कि प्वाल बन्द गर्नुपर्छ?",
+   "transition": "none",
+   "data": {
+    "subtitles": false,
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "g06",
+   "type": "brand-line",
+   "narration": "व्यवसायमा पनि यस्तै हुन्छ।",
+   "transition": "none",
+   "data": {
+    "subtitles": false,
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "g07",
+   "type": "brand-line",
+   "narration": "मानौँ, एउटा व्यवसायले महिनाको बीस लाखको बिक्री गर्छ। सबै खर्च कटाउँदा पाँच लाख नाफा हुन्छ।",
+   "transition": "none",
+   "data": {
+    "subtitles": false,
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "g08",
+   "type": "brand-line",
+   "narration": "तर ग्राहकबाट जम्मा आठ लाख रुपैयाँ उठेको छ। तिर्नुपर्ने खर्च पन्ध्र लाख छ।",
+   "transition": "none",
+   "data": {
+    "subtitles": false,
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "g09",
+   "type": "brand-line",
+   "narration": "कागजमा पाँच लाख नाफा।",
+   "transition": "none",
+   "data": {
+    "subtitles": false,
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "g10",
+   "type": "brand-line",
+   "narration": "तर नगदमा सात लाखको कमी।",
+   "transition": "none",
+   "data": {
+    "subtitles": false,
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "g11",
+   "type": "brand-line",
+   "narration": "त्यो डुङ्गाभित्रको सुन नाफा हो।",
+   "transition": "none",
+   "data": {
+    "subtitles": false,
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "g12",
+   "type": "brand-line",
+   "narration": "अनि डुङ्गालाई तैराइराख्ने क्षमता Liquidity हो।",
+   "transition": "none",
+   "data": {
+    "subtitles": false,
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "g13",
+   "type": "brand-line",
+   "narration": "याद राख्नुस्।",
+   "transition": "none",
+   "data": {
+    "subtitles": false,
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "g14",
+   "type": "brand-line",
+   "narration": "नाफाले व्यवसायलाई मूल्यवान् बनाउँछ।",
+   "transition": "none",
+   "data": {
+    "subtitles": false,
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "g15",
+   "type": "brand-line",
+   "narration": "तर Cash Flow ले व्यवसायलाई जीवित राख्छ।",
+   "transition": "none",
+   "data": {
+    "subtitles": false,
+    "hideWatermark": true
+   }
+  },
+  {
+   "id": "g16",
+   "type": "brand-line",
+   "narration": "Growth Grantha. Finance Beyond the Numbers.",
+   "transition": "none",
+   "data": {
+    "subtitles": false,
+    "hideWatermark": true
+   }
+  }
+ ]
+}

@@ -16,6 +16,7 @@ import {Sfx} from './components/ui';
 import {SceneProvider, TimelineProvider, useLayout} from './lib/context';
 import {SCENES} from './scenes';
 import {BrandFilm} from './scenes/brand/BrandFilm';
+import {GoldenBoat} from './scenes/boat/GoldenBoat';
 import type {Timeline, VideoProps} from './types';
 
 const presentation = (name: string, W: number, H: number): TransitionPresentation<any> | null => {
@@ -130,7 +131,7 @@ export const GrowthGranthaVideo: React.FC<VideoProps> = ({timeline}) => {
         {/* card theme: the media card (camera recording or art) sits behind the scenes' panels */}
         {tl.theme === 'card' && <CardStage />}
         {/* brand film: one absolute-time picture track; project.json scenes only carry the narration */}
-        {tl.theme === 'brand' ? <BrandFilm /> : <TransitionSeries>{series}</TransitionSeries>}
+        {tl.theme === 'brand' ? ((tl as {film?: string | null}).film === 'boat' ? <GoldenBoat /> : <BrandFilm />) : <TransitionSeries>{series}</TransitionSeries>}
         <AvatarTrack />
         {tl.theme === 'card' || tl.theme === 'brand' ? <CardCaptions /> : <Subtitles />}
         <Watermark tl={tl} />

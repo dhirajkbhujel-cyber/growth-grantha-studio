@@ -211,6 +211,7 @@ const timeline = {
   theme: proj.theme ?? 'dark',
   palette: proj.palette ?? null, // theme card: "navy" = white / navy / gold corporate look
   captions: proj.captions ?? null, // theme card: "bottom" = subtitles in a strip at the bottom of the video
+  film: proj.film ?? null, // theme brand: which one-shot film draws the picture (default BrandFilm; "boat" = GoldenBoat)
   cardFit: proj.cardFit ?? null, // theme card: "contain" = show scene art whole in the media card
   thumbnail: proj.thumbnail ?? null,
   scenes: out,
