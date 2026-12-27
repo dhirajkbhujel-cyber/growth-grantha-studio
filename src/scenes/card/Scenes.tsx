@@ -7,6 +7,7 @@ import {Logo} from '../../components/Logo';
 import {Sfx, SfxName} from '../../components/ui';
 import {useScene, useTimeline} from '../../lib/context';
 import {BRAND, FONT} from '../../theme';
+import {FlowScene} from '../flow/Flow';
 
 /**
  * Generic, data-driven scenes for the "card" theme: a video is built from project.json alone.
@@ -835,4 +836,5 @@ export const CARD_SCENES: Record<string, React.FC> = {
   card: CardScene,
   'card-hook': CardHook,
   'card-outro': CardOutro,
+  flow: FlowScene,
 };

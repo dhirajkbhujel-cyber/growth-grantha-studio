@@ -1,0 +1,927 @@
+{
+ "slug": "brand-cashflow-flow",
+ "topic": "BrandCashflowFlow",
+ "title": "पसलमा सामान प्रशस्तै थियो, तर Cash Flow मा समस्या थियो! (flow style)",
+ "fps": 30,
+ "theme": "card",
+ "palette": "navy",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.0,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/brand-cashflow-flow/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0.7
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "c01",
+   "type": "flow",
+   "narration": "केही समयअघि हाम्रो एउटा Client को व्यवसायमा Cash Flow सम्बन्धी समस्या देखिएको थियो।",
+   "transition": "none",
+   "data": {
+    "title": "BUSINESS CLINIC · EP 02",
+    "items": [
+     {
+      "photo": true,
+      "x": 500,
+      "y": 640,
+      "h": 560,
+      "art": "scenes/bc2_owner_worried",
+      "on": "केही"
+     },
+     {
+      "label": "Cash Flow Problem",
+      "on": "Cash",
+      "y": 1110,
+      "s": 78,
+      "tone": "neg",
+      "x": 500,
+      "sub": "पसल भरि सामान, तर...",
+      "subS": 44
+     }
+    ],
+    "note": "Illustrative reenactment of a business case."
+   }
+  },
+  {
+   "id": "c02",
+   "type": "flow",
+   "narration": "उहाँले दसवटा विभिन्न Brand का Product हरू बिक्री गर्दै आउनुभएको रहेछ।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "x": 500,
+      "y": 620,
+      "h": 520,
+      "art": "scenes/bc2_ten_products",
+      "on": "उहाँले"
+     },
+     {
+      "label": "10 Brands",
+      "on": "दसवटा",
+      "y": 1110,
+      "s": 96,
+      "tone": "deep",
+      "x": 500,
+      "sub": "विभिन्न Brand का Product",
+      "subS": 44
+     }
+    ]
+   }
+  },
+  {
+   "id": "c03",
+   "type": "flow",
+   "narration": "व्यवसाय चलिरहेको थियो। बिक्री पनि भइरहेको थियो। पसलमा सामान पनि प्रशस्तै थियो।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "photo": true,
+      "x": 500,
+      "y": 470,
+      "h": 380,
+      "label": "बिक्री भइरहेको  ✓",
+      "tone": "pos",
+      "s": 46,
+      "art": "scenes/bc2_customer_buying",
+      "on": "व्यवसाय"
+     },
+     {
+      "photo": true,
+      "x": 500,
+      "y": 1050,
+      "h": 380,
+      "label": "सामान प्रशस्तै  ✓",
+      "tone": "pos",
+      "s": 46,
+      "art": "scenes/bc2_warehouse_full",
+      "on": "पसलमा"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c04",
+   "type": "flow",
+   "narration": "तर नियमित रूपमा Cash Flow मा समस्या आइरहेको थियो।",
+   "transition": "none",
+   "data": {
+    "arrowTone": "neg",
+    "items": [
+     {
+      "photo": true,
+      "pre": true,
+      "x": 500,
+      "y": 420,
+      "h": 300,
+      "label": "Full Inventory.",
+      "tone": "pos",
+      "s": 54,
+      "art": "scenes/bc2_warehouse_full"
+     },
+     {
+      "photo": true,
+      "x": 500,
+      "y": 1000,
+      "h": 380,
+      "label": "Limited Cash.",
+      "tone": "neg",
+      "s": 64,
+      "art": "scenes/bc2_owner_cash_drawer",
+      "on": "Cash"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c05",
+   "type": "flow",
+   "narration": "हाम्रो Team ले प्रत्येक Brand को Sales Performance, Profit Margin, Inventory Turnover र Inventory Holding Period को विस्तृत Analysis गर्‍यो।",
+   "transition": "none",
+   "data": {
+    "title": "Brand-wise Analysis",
+    "titleOn": "हाम्रो",
+    "chain": false,
+    "items": [
+     {
+      "photo": true,
+      "x": 500,
+      "y": 470,
+      "h": 330,
+      "art": "scenes/bc2_team_with_owner",
+      "on": "हाम्रो"
+     },
+     {
+      "label": "Sales Performance",
+      "on": "Sales",
+      "y": 800,
+      "s": 40,
+      "tone": "deep",
+      "x": 290,
+      "chip": true,
+      "w": 440
+     },
+     {
+      "label": "Profit Margin",
+      "on": "Profit",
+      "y": 800,
+      "s": 40,
+      "tone": "deep",
+      "x": 710,
+      "chip": true,
+      "w": 440
+     },
+     {
+      "label": "Inventory Turnover",
+      "on": "Turnover",
+      "y": 920,
+      "s": 40,
+      "tone": "deep",
+      "x": 290,
+      "chip": true,
+      "w": 440
+     },
+     {
+      "label": "Holding Period",
+      "on": "Holding",
+      "y": 920,
+      "s": 40,
+      "tone": "deep",
+      "x": 710,
+      "chip": true,
+      "w": 440
+     },
+     {
+      "x": 500,
+      "y": 1220,
+      "h": 300,
+      "art": "scenes/bc2_brand_sales_bars",
+      "on": "Analysis"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c06",
+   "type": "flow",
+   "narration": "त्यसक्रममा एउटा रोचक कुरा पत्ता लाग्यो।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "photo": true,
+      "x": 500,
+      "y": 620,
+      "h": 520,
+      "art": "scenes/bc2_slow_box_magnify",
+      "on": "त्यसक्रममा"
+     },
+     {
+      "label": "एउटा रोचक कुरा...",
+      "on": "रोचक",
+      "y": 1110,
+      "s": 72,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "c07",
+   "type": "flow",
+   "narration": "जुन Brand का Product मा Profit Margin कम थियो, त्यही Brand का Product हरू बिक्री हुन पनि धेरै समय लागिरहेको थियो।",
+   "transition": "none",
+   "data": {
+    "title": "Low Margin, Slow Movement",
+    "titleOn": "जुन",
+    "chain": false,
+    "note": "Illustrative figures — not actual client data.",
+    "items": [
+     {
+      "x": 280,
+      "y": 520,
+      "h": 250,
+      "w": 440,
+      "label": "Profit Margin",
+      "s": 38,
+      "art": "scenes/bc2_margin_a8_b15",
+      "on": "जुन"
+     },
+     {
+      "x": 720,
+      "y": 520,
+      "h": 250,
+      "w": 440,
+      "label": "Holding Period",
+      "s": 38,
+      "art": "scenes/bc2_holding_a120_b30",
+      "on": "समय"
+     },
+     {
+      "label": "Brand A:  8% Margin · 120 Days",
+      "on": "त्यही",
+      "y": 900,
+      "s": 50,
+      "tone": "neg",
+      "x": 500
+     },
+     {
+      "label": "Brand B:  15% Margin · 30 Days",
+      "on": "धेरै",
+      "y": 1010,
+      "s": 50,
+      "tone": "pos",
+      "x": 500
+     },
+     {
+      "label": "कम नाफा + ढिलो बिक्री",
+      "on": "लागिरहेको",
+      "y": 1170,
+      "s": 60,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "c08",
+   "type": "flow",
+   "narration": "अर्थात्, एकातिर नाफा कम थियो भने अर्कोतिर व्यवसायको पैसा लामो समयसम्म Inventory मै अड्किरहेको थियो।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "photo": true,
+      "x": 500,
+      "y": 470,
+      "h": 380,
+      "label": "व्यवसायको पैसा",
+      "s": 42,
+      "art": "scenes/bc2_cash_locked_box",
+      "on": "अर्थात्"
+     },
+     {
+      "photo": true,
+      "x": 500,
+      "y": 980,
+      "h": 300,
+      "art": "scenes/bc2_calendar_dusty_boxes",
+      "on": "लामो"
+     },
+     {
+      "label": "Cash Locked in Inventory",
+      "on": "अड्किरहेको",
+      "y": 1310,
+      "s": 66,
+      "tone": "gold",
+      "x": 500,
+      "from": -1
+     }
+    ]
+   }
+  },
+  {
+   "id": "c09",
+   "type": "flow",
+   "narration": "यसले व्यवसायको Working Capital र Cash Flow मा दबाब सिर्जना गरिरहेको थियो।",
+   "transition": "none",
+   "data": {
+    "title": "Working Capital Pressure",
+    "titleOn": "यसले",
+    "arrowTone": "neg",
+    "items": [
+     {
+      "x": 500,
+      "y": 520,
+      "h": 380,
+      "label": "Cash → Inventory → Sales → Cash",
+      "s": 40,
+      "art": "scenes/bc2_cash_cycle",
+      "on": "यसले"
+     },
+     {
+      "photo": true,
+      "x": 500,
+      "y": 1080,
+      "h": 280,
+      "label": "Inventory मा ढिलो = दबाब",
+      "tone": "neg",
+      "s": 50,
+      "art": "scenes/bc2_inventory_bottleneck",
+      "on": "दबाब"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c10",
+   "type": "flow",
+   "narration": "हेर्नुस्, कुनै Product ले कति नाफा दिन्छ भन्ने कुरा मात्र महत्त्वपूर्ण हुँदैन।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "x": 500,
+      "y": 480,
+      "h": 330,
+      "label": "Supplier • Rent • Salary",
+      "s": 42,
+      "tone": "muted",
+      "art": "scenes/bc2_invoice_rent_staff",
+      "on": "हेर्नुस्"
+     },
+     {
+      "label": "Profit Margin मात्र?",
+      "on": "नाफा",
+      "y": 960,
+      "s": 70,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "पुग्दैन",
+      "on": "हुँदैन",
+      "y": 1110,
+      "s": 84,
+      "tone": "neg",
+      "x": 500,
+      "from": -1
+     }
+    ]
+   }
+  },
+  {
+   "id": "c11",
+   "type": "flow",
+   "narration": "त्यो Product मा लगाएको पैसा कति समयमा फिर्ता आउँछ भन्ने कुरा पनि उत्तिकै महत्त्वपूर्ण हुन्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Time Matters",
+    "titleOn": "त्यो",
+    "chain": false,
+    "note": "Illustrative figures — not actual client data.",
+    "items": [
+     {
+      "x": 500,
+      "y": 470,
+      "h": 330,
+      "label": "पैसा कति छिटो फिर्ता आउँछ?",
+      "s": 44,
+      "art": "scenes/bc2_boxes_to_cart",
+      "on": "त्यो"
+     },
+     {
+      "label": "120 दिनमा, A: 1 Cycle",
+      "on": "लगाएको",
+      "y": 880,
+      "s": 52,
+      "tone": "neg",
+      "x": 500
+     },
+     {
+      "label": "120 दिनमा, B: 4 Cycles",
+      "on": "फिर्ता",
+      "y": 980,
+      "s": 52,
+      "tone": "pos",
+      "x": 500
+     },
+     {
+      "label": "Profit Margin\n+ Capital Efficiency",
+      "on": "उत्तिकै",
+      "y": 1210,
+      "s": 62,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "c12",
+   "type": "flow",
+   "narration": "हाम्रो Team ले Brand-wise Profitability र Inventory Performance का आधारमा व्यवसायको Financial Management सुधार गर्ने काम सुरु गर्‍यो।",
+   "transition": "none",
+   "data": {
+    "title": "Our Team's Intervention",
+    "titleOn": "हाम्रो",
+    "chain": false,
+    "items": [
+     {
+      "photo": true,
+      "x": 500,
+      "y": 470,
+      "h": 340,
+      "art": "scenes/bc2_dashboard_laptop",
+      "on": "हाम्रो"
+     },
+     {
+      "label": "Profitability",
+      "on": "Profitability",
+      "y": 820,
+      "s": 40,
+      "tone": "deep",
+      "x": 290,
+      "chip": true,
+      "w": 440
+     },
+     {
+      "label": "Inventory Ageing",
+      "on": "Inventory",
+      "y": 820,
+      "s": 40,
+      "tone": "deep",
+      "x": 710,
+      "chip": true,
+      "w": 440
+     },
+     {
+      "label": "Slow-moving",
+      "on": "Performance",
+      "y": 940,
+      "s": 40,
+      "tone": "deep",
+      "x": 290,
+      "chip": true,
+      "w": 440
+     },
+     {
+      "label": "Capital Use",
+      "on": "आधारमा",
+      "y": 940,
+      "s": 40,
+      "tone": "deep",
+      "x": 710,
+      "chip": true,
+      "w": 440
+     },
+     {
+      "label": "Cash Flow Monitoring",
+      "on": "Financial",
+      "y": 1060,
+      "s": 40,
+      "tone": "gold",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "x": 500,
+      "y": 1290,
+      "h": 200,
+      "art": "scenes/bc2_ageing_bars",
+      "on": "सुधार"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c13",
+   "type": "flow",
+   "narration": "अहिले हामी उक्त व्यवसायलाई नियमित Financial Management Service प्रदान गरिरहेका छौँ।",
+   "transition": "none",
+   "data": {
+    "title": "Ongoing Support",
+    "titleOn": "अहिले",
+    "items": [
+     {
+      "photo": true,
+      "x": 500,
+      "y": 640,
+      "h": 520,
+      "art": "scenes/bc2_team_monthly_review",
+      "on": "अहिले"
+     },
+     {
+      "label": "Ongoing\nFinancial Management",
+      "on": "नियमित",
+      "y": 1170,
+      "s": 62,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "c14",
+   "type": "flow",
+   "narration": "उहाँ आफ्नो व्यवसाय, ग्राहक, बिक्री र Business Growth मा केन्द्रित हुनुहुन्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "photo": true,
+      "x": 500,
+      "y": 520,
+      "h": 440,
+      "label": "Business Owner",
+      "tone": "gold",
+      "s": 50,
+      "art": "scenes/bc2_owner_and_team_split",
+      "on": "उहाँ"
+     },
+     {
+      "label": "Customers",
+      "on": "ग्राहक",
+      "y": 1000,
+      "s": 42,
+      "tone": "deep",
+      "x": 260,
+      "chip": true,
+      "w": 300
+     },
+     {
+      "label": "Sales",
+      "on": "बिक्री",
+      "y": 1000,
+      "s": 42,
+      "tone": "deep",
+      "x": 530,
+      "chip": true,
+      "w": 240
+     },
+     {
+      "label": "Growth",
+      "on": "Growth",
+      "y": 1000,
+      "s": 42,
+      "tone": "deep",
+      "x": 770,
+      "chip": true,
+      "w": 260
+     }
+    ]
+   }
+  },
+  {
+   "id": "c15",
+   "type": "flow",
+   "narration": "Financial Analysis, Reporting, Inventory Management सम्बन्धी विश्लेषण र Cash Flow Management मा हाम्रो Team ले सहयोग गरिरहेको छ।",
+   "transition": "none",
+   "data": {
+    "title": "Working Together",
+    "chain": false,
+    "items": [
+     {
+      "x": 500,
+      "y": 440,
+      "h": 300,
+      "art": "scenes/bc2_shop_and_team",
+      "on": "Financial"
+     },
+     {
+      "label": "Business Owner",
+      "on": "Financial",
+      "y": 730,
+      "s": 44,
+      "tone": "gold",
+      "x": 280,
+      "w": 420
+     },
+     {
+      "label": "Finance Team",
+      "on": "Financial",
+      "y": 730,
+      "s": 44,
+      "tone": "deep",
+      "x": 720,
+      "w": 420
+     },
+     {
+      "label": "Customers",
+      "on": "Financial",
+      "y": 840,
+      "s": 38,
+      "tone": "gold",
+      "x": 280,
+      "w": 420,
+      "chip": true
+     },
+     {
+      "label": "Sales",
+      "on": "Financial",
+      "y": 950,
+      "s": 38,
+      "tone": "gold",
+      "x": 280,
+      "w": 420,
+      "chip": true,
+      "d": 4
+     },
+     {
+      "label": "Operations",
+      "on": "Financial",
+      "y": 1060,
+      "s": 38,
+      "tone": "gold",
+      "x": 280,
+      "w": 420,
+      "chip": true,
+      "d": 8
+     },
+     {
+      "label": "Growth",
+      "on": "Financial",
+      "y": 1170,
+      "s": 38,
+      "tone": "gold",
+      "x": 280,
+      "w": 420,
+      "chip": true,
+      "d": 12
+     },
+     {
+      "label": "Analysis",
+      "on": "Analysis",
+      "y": 840,
+      "s": 38,
+      "tone": "deep",
+      "x": 720,
+      "w": 420,
+      "chip": true
+     },
+     {
+      "label": "Reporting",
+      "on": "Reporting",
+      "y": 950,
+      "s": 38,
+      "tone": "deep",
+      "x": 720,
+      "w": 420,
+      "chip": true
+     },
+     {
+      "label": "Inventory",
+      "on": "Inventory",
+      "y": 1060,
+      "s": 38,
+      "tone": "deep",
+      "x": 720,
+      "w": 420,
+      "chip": true
+     },
+     {
+      "label": "Cash Flow",
+      "on": "Cash",
+      "y": 1170,
+      "s": 38,
+      "tone": "deep",
+      "x": 720,
+      "w": 420,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c16",
+   "type": "flow",
+   "narration": "हरेक व्यवसायले Full-time CFO नियुक्त गर्नैपर्छ भन्ने छैन।",
+   "transition": "none",
+   "data": {
+    "title": "The Outsourced CFO Insight",
+    "chain": false,
+    "items": [
+     {
+      "x": 500,
+      "y": 480,
+      "h": 360,
+      "art": "scenes/bc2_calc_report_cash",
+      "on": "हरेक"
+     },
+     {
+      "label": "Full-time CFO?",
+      "on": "Full",
+      "y": 880,
+      "s": 66,
+      "tone": "muted",
+      "x": 500,
+      "strike": true
+     },
+     {
+      "label": "Financial Expertise",
+      "on": "नियुक्त",
+      "y": 1010,
+      "s": 60,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "Without a Full-time Hire",
+      "on": "छैन",
+      "y": 1110,
+      "s": 48,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "c17",
+   "type": "flow",
+   "narration": "तर हरेक व्यवसायलाई प्रभावकारी Financial Management भने आवश्यक छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "x": 500,
+      "y": 470,
+      "h": 360,
+      "art": "scenes/bc2_checklist_growth_shield",
+      "on": "तर"
+     },
+     {
+      "label": "Retail • Restaurant • Wholesale",
+      "on": "हरेक",
+      "y": 830,
+      "s": 40,
+      "tone": "muted",
+      "x": 500
+     },
+     {
+      "label": "Manufacturing • Service",
+      "on": "व्यवसायलाई",
+      "y": 900,
+      "s": 40,
+      "tone": "muted",
+      "x": 500
+     },
+     {
+      "label": "Every Business Needs",
+      "on": "प्रभावकारी",
+      "y": 1040,
+      "s": 56,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "Financial Management",
+      "on": "आवश्यक",
+      "y": 1140,
+      "s": 70,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "c18",
+   "type": "flow",
+   "narration": "तपाईं आफ्नो व्यवसाय विस्तार गर्नुस्। त्यसको वित्तीय व्यवस्थापनमा हामी सहयोग गर्छौँ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "photo": true,
+      "x": 500,
+      "y": 540,
+      "h": 470,
+      "art": "scenes/bc2_team_presentation",
+      "on": "तपाईं"
+     },
+     {
+      "label": "You Focus on Business.",
+      "on": "विस्तार",
+      "y": 1000,
+      "s": 58,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "We Support Your Finance.",
+      "on": "सहयोग",
+      "y": 1110,
+      "s": 58,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "c19",
+   "type": "flow",
+   "narration": "Growth Grantha — Real Business. Real Problems. Practical Solutions.",
+   "transition": "none",
+   "data": {
+    "title": "GROWTH GRANTHA · BUSINESS CLINIC",
+    "chain": false,
+    "items": [
+     {
+      "photo": true,
+      "x": 500,
+      "y": 540,
+      "h": 440,
+      "art": "scenes/bc2_handshake_team",
+      "on": "Growth"
+     },
+     {
+      "label": "Real Business.",
+      "on": "Real",
+      "y": 900,
+      "s": 62,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "Real Problems.",
+      "on": "Problems",
+      "y": 990,
+      "s": 62,
+      "tone": "neg",
+      "x": 500
+     },
+     {
+      "label": "Practical Solutions.",
+      "on": "Practical",
+      "y": 1080,
+      "s": 62,
+      "tone": "pos",
+      "x": 500
+     },
+     {
+      "label": "DM for SME Financial Management Support.",
+      "on": "Practical",
+      "y": 1190,
+      "s": 36,
+      "tone": "muted",
+      "x": 500,
+      "d": 14
+     }
+    ]
+   }
+  },
+  {
+   "id": "c20",
+   "type": "card-outro",
+   "narration": "Finance Beyond the Numbers.",
+   "transition": "fade",
+   "data": {
+    "line": "FINANCE BEYOND THE NUMBERS",
+    "endAt": 75
+   }
+  }
+ ]
+}

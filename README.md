@@ -216,3 +216,10 @@ whisper and its model are free and run locally.
   badges/captions (cv2 inpaint) and upscales x2 (opencv-contrib `<5`, EDSR model from github Saafke/EDSR_Tensorflow).
 - `projects/<slug>/build_voice.py` paces the user's own recording with pauses (no speed change); `scripts/make_boat_audio.py`
   synthesises the water / leak / impact / sinking sound design and score.
+
+## Flow style (`"type": "flow"` in a card project, e.g. `projects/brand-cashflow-flow`)
+White explainer board (user's reference, Dec 2026): clip art / photos pop in on spoken words, joined by drawn arrows, optional
+navy title bar top-left; watermark, bottom captions and `card-outro` + EndCard stay. `src/scenes/flow/Flow.tsx`.
+`data`: `title`, `titleOn`, `chain` (arrow from previous item, default true), `arrowTone`, `note`, `items[]`:
+`{art, photo, h, x, y, w, label, s, tone, sub, subTone, chip, strike, box, on, n, d, pre, from}` (x, y = centre; h = art height).
+Clip art is blended with `multiply`; whiten off-white sheet backgrounds first (min channel > 218 -> white) so no grey box shows.

@@ -119,7 +119,7 @@ export const ramp = (f: number, a: number, b: number) =>
   interpolate(f, [a, b], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)});
 
 /** stage mode of a scene: data.stage = card | full | small | hidden (default card) */
-export const stageOf = (s: TimelineScene) => (s.data?.stage as string) ?? (s.type === 'card-hook' || s.type === 'card-outro' ? 'hidden' : 'card');
+export const stageOf = (s: TimelineScene) => (s.data?.stage as string) ?? (s.type === 'card-hook' || s.type === 'card-outro' || s.type === 'flow' ? 'hidden' : 'card');
 
 // ------------------------------------------------------------ background
 export const CardBackground: React.FC = () => {
@@ -284,7 +284,7 @@ export const CardCaptions: React.FC = () => {
   if (s.data?.subtitles === false) return null;
   const mode = stageOf(s);
   const hook = s.type === 'card-hook';
-  if (mode === 'hidden' && !hook && s.data?.capY === undefined) return null;
+  if (mode === 'hidden' && !hook && s.type !== 'flow' && s.data?.capY === undefined) return null;
   const full = mode === 'full' || hook;
   const size = full ? 54 : mode === 'small' ? 34 : 40;
   const y = s.data?.capY ?? (hook ? 1480 : full ? 1430 : mode === 'small' ? 540 : MC.y + MC.h - 92);
