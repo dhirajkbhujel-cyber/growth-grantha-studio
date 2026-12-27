@@ -80,7 +80,12 @@ export const CXC = (X0 + X1) / 2;
 /** media card in "card" mode */
 export const MC = {x: CXC - 300, y: 170, w: 600, h: 660, r: 36};
 /** top of the info card */
-export const INFO_Y = 890;
+export let INFO_Y = 890;
+/** card geometry per video (project.json "cardShape"): portrait (default 600x660) or "wide" (880x600, for landscape photos) */
+const SHAPES: Record<string, {mc: typeof MC; info: number}> = {
+  portrait: {mc: {x: CXC - 300, y: 170, w: 600, h: 660, r: 36}, info: 890},
+  wide: {mc: {x: X0, y: 170, w: X1 - X0, h: 600, r: 36}, info: 830},
+};
 
 type Rect = {x: number; y: number; w: number; h: number; r: number; o: number; rot: number};
 const RECTS: Record<string, Rect> = {
@@ -88,6 +93,13 @@ const RECTS: Record<string, Rect> = {
   full: {x: 0, y: 0, w: 1080, h: 1920, r: 0, o: 1, rot: 0},
   small: {x: CXC - 190, y: 170, w: 380, h: 420, r: 30, o: 1, rot: 0},
   hidden: {x: MC.x + 60, y: MC.y + 60, w: MC.w - 120, h: MC.h - 120, r: 36, o: 0, rot: 0},
+};
+export const applyShape = (name?: string | null) => {
+  const sh = SHAPES[name ?? 'portrait'] ?? SHAPES.portrait;
+  Object.assign(MC, sh.mc);
+  INFO_Y = sh.info;
+  Object.assign(RECTS.card, {...MC, o: 1, rot: 0});
+  Object.assign(RECTS.hidden, {x: MC.x + 60, y: MC.y + 60, w: MC.w - 120, h: MC.h - 120, r: 36, o: 0, rot: 0});
 };
 const mix = (a: Rect, b: Rect, p: number): Rect => ({
   x: a.x + (b.x - a.x) * p,

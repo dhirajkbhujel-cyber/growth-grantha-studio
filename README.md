@@ -86,6 +86,8 @@ Tones: `pos` (green), `neg` (red), `gold`, `deep`, `ink`, `muted`. Overlays: `ba
 `arrows[{dir: up|down, side, tone}]`, `stickers[{art, side, w}]`, `say[{t, s, tone}]` (big words, e.g. over `stage: full`).
 
 Palette: project `"palette": "navy"` = white / navy / gold corporate look (default mint).
+Shape: project `"cardShape": "wide"` = 880x600 media card (info card at y 830) for landscape photos/sheet crops (e.g. `projects/billing-clinic`).
+Sheet crops: `scripts/crop_upscale.py <sheet> <boxes.json> <EDSR_x2.pb>` cuts named boxes and upscales x2.
 
 Subtitles: project `"captions": "bottom"` puts them in a strip at the bottom of the frame (default for new videos); otherwise they sit inside the media card.
 Second picture in one scene: `data.mediaNext: {media, fit, on}` crossfades on a spoken word.

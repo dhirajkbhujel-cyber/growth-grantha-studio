@@ -1,0 +1,680 @@
+{
+ "slug": "billing-clinic",
+ "topic": "BillingClinic",
+ "title": "पैसा आइसकेको थियो, तर Bill जारी गर्न छुटेको रहेछ!",
+ "fps": 30,
+ "theme": "card",
+ "palette": "navy",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.0,
+  "transitionFrames": 12,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/billing-clinic/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0.7
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "cardShape": "wide",
+ "scenes": [
+  {
+   "id": "b01",
+   "type": "card-hook",
+   "narration": "केही समयअघि हाम्रो एउटा Client को व्यवसायमा एउटा अनौठो समस्या देखियो।",
+   "transition": "none",
+   "data": {
+    "pill": "BUSINESS CLINIC · EP 01",
+    "media": "scenes/bc_shop_owner",
+    "big": "A Real Business Case",
+    "bigCue": {
+     "on": "Client"
+    },
+    "bigSize": 84,
+    "small": "एउटा अनौठो समस्या...",
+    "smallCue": {
+     "on": "अनौठो"
+    },
+    "note": "Illustrative reenactment of a business case."
+   }
+  },
+  {
+   "id": "b02",
+   "type": "card",
+   "narration": "ग्राहकबाट पैसा आइसकेको थियो,",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/bc_qr_payment",
+    "mediaNext": {
+     "media": "scenes/bc_phone_success",
+     "on": "आइसकेको",
+     "fit": "cover"
+    },
+    "pill": "THE MISSING BILL",
+    "panel": {
+     "kind": "checklist",
+     "title": "ग्राहकको Payment",
+     "tone": "deep",
+     "items": [
+      {
+       "t": "Payment Received",
+       "on": "आइसकेको"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "b03",
+   "type": "card",
+   "narration": "तर सम्बन्धित Bill जारी गर्न छुटेको रहेछ।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/bc_printer_error",
+    "pill": "THE MISSING BILL",
+    "panel": {
+     "kind": "checklist",
+     "title": "ग्राहकको Payment",
+     "tone": "deep",
+     "keep": true,
+     "items": [
+      {
+       "t": "Payment Received",
+       "on": "तर",
+       "pre": true
+      },
+      {
+       "t": "Invoice Missing!",
+       "on": "छुटेको",
+       "cross": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "b04",
+   "type": "card",
+   "narration": "ग्राहकहरूले पनि Bill लिनुपर्छ भन्ने नसोचेर Bill लिएका रहेनछन्।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/bc_customer_leaving",
+    "mediaNext": {
+     "media": "scenes/bc_cash_bank_qr",
+     "on": "लिएका",
+     "fit": "contain"
+    },
+    "pill": "CUSTOMER BEHAVIOUR",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "Payment ✓",
+       "on": "ग्राहकहरूले",
+       "s": 76,
+       "tone": "pos"
+      },
+      {
+       "t": "Bill माग्नुपर्छ? सोचेनन्",
+       "on": "नसोचेर",
+       "s": 56,
+       "tone": "muted"
+      },
+      {
+       "t": "Bill लिएनन्",
+       "on": "लिएका",
+       "s": 76,
+       "tone": "neg"
+      }
+     ],
+     "note": "जानीजानी होइन: बेवास्ताले छुटेको"
+    }
+   }
+  },
+  {
+   "id": "b05",
+   "type": "card",
+   "narration": "Business Owner लाई कुन कारोबारको Billing छुटेको हो र त्यसलाई Accounting मा कसरी मिलाउने भन्ने कुराले अप्ठ्यारो भइरहेको थियो।",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/bc_owner_stressed",
+    "mediaNext": {
+     "media": "scenes/bc_owner_confused",
+     "on": "Accounting",
+     "fit": "cover"
+    },
+    "pill": "THE OWNER'S PROBLEM",
+    "panel": {
+     "kind": "checklist",
+     "title": "अप्ठ्यारो",
+     "tone": "neg",
+     "items": [
+      {
+       "t": "कुन कारोबार? Unmatched Transactions",
+       "on": "कुन",
+       "cross": true
+      },
+      {
+       "t": "Missing Invoices",
+       "on": "Billing",
+       "cross": true
+      },
+      {
+       "t": "Accounting मा कसरी मिलाउने?",
+       "on": "मिलाउने",
+       "cross": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "b06",
+   "type": "card",
+   "narration": "हाम्रो Team ले Bank Statement, Sales Record र Billing Record एकआपसमा Reconcile गर्‍यो।",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/bc_team_meeting",
+    "mediaNext": {
+     "media": "scenes/bc_three_records",
+     "on": "Bank",
+     "fit": "cover"
+    },
+    "pill": "FINANCIAL RECONCILIATION",
+    "panel": {
+     "kind": "icons",
+     "title": "तीन Record, एकै ठाउँमा",
+     "cols": 3,
+     "artH": 150,
+     "items": [
+      {
+       "art": "scenes/bc_doc_bank",
+       "t": "Bank Statement",
+       "on": "Bank"
+      },
+      {
+       "art": "scenes/bc_doc_sales",
+       "t": "Sales Record",
+       "on": "Sales"
+      },
+      {
+       "art": "scenes/bc_doc_bill",
+       "t": "Billing Record",
+       "on": "Billing"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "b07",
+   "type": "card",
+   "narration": "सम्बन्धित कारोबारहरू पहिचान गरेर छुटेको Billing र Accounting मिलायो।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/bc_bill_magnify",
+    "mediaNext": {
+     "media": "scenes/bc_records_matched",
+     "on": "मिलायो",
+     "fit": "contain"
+    },
+    "pill": "THE CORRECTIVE ACTION",
+    "panel": {
+     "kind": "steps",
+     "title": "छुटेको कारोबार",
+     "items": [
+      {
+       "t": "Identified",
+       "on": "पहिचान",
+       "s": 60
+      },
+      {
+       "t": "Reconciled",
+       "on": "Billing",
+       "s": 60
+      },
+      {
+       "t": "Corrected",
+       "on": "मिलायो",
+       "s": 60
+      }
+     ]
+    },
+    "fit": "contain"
+   }
+  },
+  {
+   "id": "b08",
+   "type": "card",
+   "narration": "तर समस्या समाधान गरेर मात्र पुग्दैन।",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/bc_stack_verified",
+    "mediaNext": {
+     "media": "scenes/bc_bill_warning",
+     "on": "पुग्दैन",
+     "fit": "contain"
+    },
+    "pill": "THE TURNING POINT",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "एक पटक Reconcile ✓",
+       "on": "तर",
+       "s": 64,
+       "tone": "pos"
+      },
+      {
+       "t": "भोलि नयाँ Unmatched?",
+       "on": "पुग्दैन",
+       "s": 64,
+       "tone": "neg"
+      }
+     ]
+    },
+    "fit": "contain"
+   }
+  },
+  {
+   "id": "b09",
+   "type": "card",
+   "narration": "भोलि फेरि यही समस्या नदोहोरियोस् भनेर हाम्रो Team ले Payment Received, Sales र Billing Records बीच नियमित Reconciliation गर्ने System पनि Setup गर्‍यो।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/bc_flow_payments",
+    "mediaNext": {
+     "media": "scenes/bc_dashboard_exceptions",
+     "on": "System",
+     "fit": "contain"
+    },
+    "pill": "FINANCIAL CONTROL SYSTEM",
+    "panel": {
+     "kind": "steps",
+     "title": "नियमित Reconciliation",
+     "items": [
+      {
+       "t": "Payment Received",
+       "on": "Payment",
+       "s": 50
+      },
+      {
+       "t": "Sales Record",
+       "on": "Sales",
+       "s": 50
+      },
+      {
+       "t": "Billing Record",
+       "on": "Billing",
+       "s": 50
+      },
+      {
+       "t": "Exception → Review → Resolve",
+       "on": "System",
+       "s": 50
+      }
+     ]
+    },
+    "fit": "contain"
+   }
+  },
+  {
+   "id": "b10",
+   "type": "card",
+   "narration": "अहिले उक्त System सञ्चालनमा छ।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/bc_mess_to_files",
+    "pill": "FROM PROBLEM TO SYSTEM",
+    "panel": {
+     "kind": "formula",
+     "dir": "col",
+     "tokens": [
+      {
+       "t": "PROBLEM",
+       "on": "अहिले",
+       "tone": "neg"
+      },
+      {
+       "t": "↓",
+       "on": "System"
+      },
+      {
+       "t": "SYSTEM",
+       "on": "System",
+       "tone": "pos"
+      }
+     ],
+     "result": {
+      "t": "सञ्चालनमा छ",
+      "on": "सञ्चालनमा",
+      "tone": "deep",
+      "s": 64
+     }
+    }
+   }
+  },
+  {
+   "id": "b11",
+   "type": "card",
+   "narration": "हुन सक्छ, तपाईंको व्यवसायमा पनि यस्तै समस्या भइरहेको छ र तपाईंलाई त्यसको जानकारी नै छैन।",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/bc_qr_payment",
+    "mediaNext": {
+     "media": "scenes/bc_owner_tax_doubt",
+     "on": "जानकारी",
+     "fit": "cover"
+    },
+    "pill": "YOUR BUSINESS?",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "Shop • Restaurant",
+       "on": "तपाईंको",
+       "s": 58,
+       "tone": "muted"
+      },
+      {
+       "t": "Clothing • Service",
+       "on": "व्यवसायमा",
+       "s": 58,
+       "tone": "muted"
+      },
+      {
+       "t": "तपाईंलाई थाहा छ?",
+       "on": "जानकारी",
+       "s": 76,
+       "tone": "gold"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "b12",
+   "type": "card",
+   "narration": "हेर्दा सामान्य Accounting Mistake जस्तो लागे पनि यसले भविष्यमा Tax Compliance सम्बन्धी समस्या निम्त्याउन सक्छ।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/bc_bill_warning",
+    "pill": "TAX COMPLIANCE RISK",
+    "panel": {
+     "kind": "formula",
+     "dir": "col",
+     "tokens": [
+      {
+       "t": "Missing Invoice",
+       "on": "हेर्दा",
+       "tone": "neg"
+      },
+      {
+       "t": "↓",
+       "on": "भविष्यमा"
+      },
+      {
+       "t": "Tax Compliance Risk",
+       "on": "Tax",
+       "tone": "neg"
+      }
+     ]
+    },
+    "fit": "contain"
+   }
+  },
+  {
+   "id": "b13",
+   "type": "card",
+   "narration": "लागू हुने कर कानुनअनुसार अनावश्यक Fine र Penalty समेत व्यहोर्नुपर्ने अवस्था आउन सक्छ।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/bc_owner_tax_doubt",
+    "pill": "TAX COMPLIANCE RISK",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "Potential",
+       "on": "लागू",
+       "s": 56,
+       "tone": "muted"
+      },
+      {
+       "t": "Fine & Penalty",
+       "on": "Fine",
+       "s": 88,
+       "tone": "neg"
+      }
+     ],
+     "note": "लागू हुने कर कानुनअनुसार; रकम परिस्थितिमा निर्भर"
+    }
+   }
+  },
+  {
+   "id": "b14",
+   "type": "card",
+   "narration": "त्यसैले ग्राहकले Bill मागे पनि नमागे पनि बिल जारी गर्नुपर्ने प्रत्येक कारोबारको Billing सुनिश्चित गर्नुस्।",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/bc_owner_issuing_bill",
+    "pill": "PRACTICAL GUIDANCE",
+    "panel": {
+     "kind": "formula",
+     "tokens": [
+      {
+       "t": "Payment",
+       "on": "त्यसैले"
+      },
+      {
+       "t": "+",
+       "on": "नमागे"
+      },
+      {
+       "t": "Invoice",
+       "on": "नमागे",
+       "tone": "gold"
+      }
+     ],
+     "result": {
+      "t": "हरेक कारोबारमा Billing",
+      "on": "सुनिश्चित",
+      "tone": "pos",
+      "s": 62
+     }
+    }
+   }
+  },
+  {
+   "id": "b15",
+   "type": "card",
+   "narration": "Cash, Bank वा QR मार्फत प्राप्त भएको रकम र Sales तथा Billing Records बीच नियमित Reconciliation गर्नुस्।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/bc_cash_bank_qr",
+    "mediaNext": {
+     "media": "scenes/bc_records_matched",
+     "on": "Reconciliation",
+     "fit": "contain"
+    },
+    "pill": "REGULAR RECONCILIATION",
+    "panel": {
+     "kind": "checklist",
+     "title": "नियमित मिलान",
+     "tone": "deep",
+     "items": [
+      {
+       "t": "Cash • Bank • QR रकम",
+       "on": "Cash"
+      },
+      {
+       "t": "Sales Records",
+       "on": "Sales"
+      },
+      {
+       "t": "Billing Records",
+       "on": "Billing"
+      }
+     ],
+     "button": {
+      "t": "Mismatch? → Review",
+      "on": "Reconciliation",
+      "tone": "gold"
+     }
+    },
+    "fit": "contain"
+   }
+  },
+  {
+   "id": "b16",
+   "type": "card",
+   "narration": "याद राख्नुस्— व्यवसायमा पैसा आउनु एउटा कुरा हो।",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/bc_phone_success",
+    "pill": "REMEMBER",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "Money Received",
+       "on": "याद",
+       "s": 80,
+       "tone": "deep"
+      },
+      {
+       "t": "= एउटा कुरा",
+       "on": "कुरा",
+       "s": 60,
+       "tone": "muted"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "b17",
+   "type": "card",
+   "narration": "त्यो पैसा सही कारोबारसँग जोडिनु र व्यवस्थित रूपमा Accounting हुनु अर्को कुरा हो।",
+   "transition": "none",
+   "data": {
+    "media": "scenes/bc_records_matched",
+    "pill": "REMEMBER",
+    "panel": {
+     "kind": "checklist",
+     "title": "Money Received +",
+     "tone": "pos",
+     "items": [
+      {
+       "t": "Verified Transaction",
+       "on": "त्यो"
+      },
+      {
+       "t": "Invoice",
+       "on": "जोडिनु"
+      },
+      {
+       "t": "Accounting Record",
+       "on": "Accounting"
+      }
+     ],
+     "button": {
+      "t": "= अर्को कुरा",
+      "on": "अर्को",
+      "tone": "deep"
+     }
+    },
+    "fit": "contain"
+   }
+  },
+  {
+   "id": "b18",
+   "type": "card",
+   "narration": "Accounting भनेको हिसाब राख्नु मात्र होइन, व्यवसायमाथि नियन्त्रण कायम गर्नु र वित्तीय जोखिम व्यवस्थापन गर्नु पनि हो।",
+   "transition": "slide",
+   "data": {
+    "media": "scenes/bc_book_shield_growth",
+    "mediaNext": {
+     "media": "scenes/bc_owner_confident",
+     "on": "वित्तीय",
+     "fit": "cover"
+    },
+    "pill": "THE CFO PERSPECTIVE",
+    "panel": {
+     "kind": "steps",
+     "title": "Accounting is Financial Control.",
+     "items": [
+      {
+       "t": "Accounting",
+       "on": "हिसाब",
+       "s": 58
+      },
+      {
+       "t": "Financial Control",
+       "on": "नियन्त्रण",
+       "s": 58
+      },
+      {
+       "t": "Risk Management",
+       "on": "जोखिम",
+       "s": 58
+      }
+     ]
+    },
+    "fit": "contain"
+   }
+  },
+  {
+   "id": "b19",
+   "type": "card",
+   "narration": "Growth Grantha — Real Business. Real Problems. Practical Solutions.",
+   "transition": "none",
+   "data": {
+    "media": "scenes/bc_team_happy",
+    "pill": "BUSINESS CLINIC",
+    "panel": {
+     "kind": "text",
+     "lines": [
+      {
+       "t": "Real Business.",
+       "on": "Real",
+       "s": 72,
+       "tone": "deep"
+      },
+      {
+       "t": "Real Problems.",
+       "on": "Problems",
+       "s": 72,
+       "tone": "neg"
+      },
+      {
+       "t": "Practical Solutions.",
+       "on": "Practical",
+       "s": 72,
+       "tone": "pos"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "b20",
+   "type": "card-outro",
+   "narration": "Finance Beyond the Numbers.",
+   "transition": "fade",
+   "data": {
+    "line": "FINANCE BEYOND THE NUMBERS",
+    "endAt": 75
+   }
+  }
+ ]
+}

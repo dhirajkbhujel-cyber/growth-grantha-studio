@@ -7,7 +7,7 @@ import {iris} from '@remotion/transitions/iris';
 import {AbsoluteFill, Audio, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Background, GrainPreload} from './components/Background';
 import {LightBackground} from './components/LightBackground';
-import {applyPalette, CardBackground, CardCaptions, CardStage} from './components/card/kit';
+import {applyPalette, applyShape, CardBackground, CardCaptions, CardStage} from './components/card/kit';
 import {Camera, ProgressBar, whip} from './components/fx';
 import {Logo} from './components/Logo';
 import {Subtitles} from './components/Subtitles';
@@ -94,6 +94,7 @@ export const GrowthGranthaVideo: React.FC<VideoProps> = ({timeline}) => {
   const {width, height} = useVideoConfig();
   if (!timeline) return <AbsoluteFill style={{background: 'black'}} />;
   const tl = timeline;
+  applyShape(tl.cardShape);
   applyPalette(tl.palette); // card colours for this video (mint default, navy)
   const T = tl.transitionFrames;
 

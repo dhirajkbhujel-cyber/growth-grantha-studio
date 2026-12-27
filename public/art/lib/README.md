@@ -384,3 +384,9 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   products, eco packaging, India market map, contract farming, investment models, incentives, cost / production / unit
   economics cards, risks, stakeholders, conclusion, supply chain, brownfield vs greenfield, opportunities, challenges,
   title hero (`jm_hero`, `jm_hero_mill`). Used in `projects/jute-mill` (16:9 `doc` scenes).
+
+## Business Clinic EP01 (`bc_clinic01.png`, 5x5 grid, upscaled x2 with `scripts/crop_upscale.py`)
+- `scenes/bc_*` (25): Nepali shop owner in blue shirt (shop front, QR sale, stressed at desk, confused cartoon, tax doubt cartoon,
+  issuing bill, confident), customer leaving, finance team (meeting, happy), phone payment success, printer error, bank / sales /
+  bill documents, three records, bill under magnifier, matched records, verified stack, bill warning, payment flow,
+  exceptions dashboard, mess-to-files, cash/bank/QR, book/shield/growth. Landscape crops: use `"cardShape": "wide"`.

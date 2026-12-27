@@ -35,6 +35,7 @@ export type Timeline = {
   presenter?: {src: string; fromFrame: number} | null;
   /** theme card: "contain" shows scene art whole (cut-outs) instead of filling the card */
   cardFit?: string | null;
+  cardShape?: string | null;
   captions?: string | null;
   /** theme card: colour palette, "mint" (default) or "navy" (white / navy / gold) */
   palette?: string | null;
