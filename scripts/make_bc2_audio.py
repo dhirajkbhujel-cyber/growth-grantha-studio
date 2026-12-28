@@ -3,7 +3,7 @@
 piano/pads, shop ambience, payment dings, a hollow drawer + near-silence at the contradiction,
 analysis ticks, a deep lock/thud for "cash locked in inventory" (WOW), a slowing pulse for working-capital pressure and a warm brand lift. All synthesised; voice-ducked.
 
-  python3 scripts/make_bc_audio.py [slug]     -> public/projects/<slug>/score.mp3
+  python3 scripts/make_bc2_audio.py [slug]     -> public/projects/<slug>/score.mp3
 """
 import sys
 from pathlib import Path

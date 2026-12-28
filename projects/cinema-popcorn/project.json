@@ -1,0 +1,746 @@
+{
+ "slug": "cinema-popcorn",
+ "topic": "CinemaPopcorn",
+ "title": "टिकट रु. ४००, पपकर्न रु. ५००: किन?",
+ "fps": 30,
+ "theme": "card",
+ "palette": "navy",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.0,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/cinema-popcorn/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0.7
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "p01",
+   "type": "flow",
+   "narration": "फिल्म हलमा टिकटको मूल्य ४०० रुपैयाँ,",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "pre": true,
+      "x": 500,
+      "y": 450,
+      "h": 400,
+      "art": "scenes/cin_hall"
+     },
+     {
+      "x": 500,
+      "y": 1010,
+      "h": 380,
+      "art": "scenes/cin_ticket",
+      "on": "टिकटको"
+     }
+    ]
+   }
+  },
+  {
+   "id": "p02",
+   "type": "flow",
+   "narration": "तर एक बट्टा पपकर्नको मूल्य ५०० रुपैयाँ!",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "pre": true,
+      "x": 270,
+      "y": 560,
+      "h": 250,
+      "w": 420,
+      "art": "scenes/cin_ticket"
+     },
+     {
+      "x": 730,
+      "y": 540,
+      "h": 440,
+      "w": 440,
+      "art": "scenes/cin_popcorn",
+      "on": "पपकर्नको"
+     },
+     {
+      "label": "Popcorn > Ticket ?!",
+      "on": "५००",
+      "y": 1000,
+      "s": 84,
+      "tone": "neg",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "p03",
+   "type": "flow",
+   "narration": "आखिर किन? कहिल्यै सोच्नुभएको छ?",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "x": 500,
+      "y": 620,
+      "h": 560,
+      "art": "scenes/cin_confused",
+      "on": "आखिर"
+     },
+     {
+      "label": "WHY?",
+      "on": "किन",
+      "y": 1150,
+      "s": 120,
+      "tone": "neg",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "p04",
+   "type": "flow",
+   "narration": "यसको पछाडि एउटा रोचक Financial Funda छ।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "x": 500,
+      "y": 620,
+      "h": 520,
+      "art": "scenes/cin_funda",
+      "on": "यसको"
+     },
+     {
+      "label": "Ticket vs Popcorn को हिसाब",
+      "on": "रोचक",
+      "y": 1110,
+      "s": 52,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "p05",
+   "type": "flow",
+   "narration": "फिल्मको टिकट बिक्रीबाट आएको सबै पैसा फिल्म हलको हुँदैन।",
+   "transition": "none",
+   "data": {
+    "title": "Ticket Revenue Sharing",
+    "titleOn": "फिल्मको",
+    "items": [
+     {
+      "x": 500,
+      "y": 520,
+      "h": 360,
+      "art": "scenes/cin_ticket",
+      "on": "फिल्मको"
+     },
+     {
+      "label": "सबै पैसा हलको होइन",
+      "on": "हुँदैन",
+      "y": 1000,
+      "s": 70,
+      "tone": "neg",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "p06",
+   "type": "flow",
+   "narration": "त्यसको केही हिस्सा फिल्म निर्माता तथा वितरकलाई जान्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Ticket Revenue Sharing",
+    "chain": false,
+    "items": [
+     {
+      "x": 500,
+      "y": 520,
+      "h": 300,
+      "art": "scenes/cin_revshare",
+      "on": "त्यसको"
+     },
+     {
+      "label": "Producer",
+      "on": "निर्माता",
+      "y": 930,
+      "s": 46,
+      "tone": "deep",
+      "x": 230,
+      "chip": true,
+      "w": 320,
+      "from": 0
+     },
+     {
+      "label": "Distributor",
+      "on": "वितरकलाई",
+      "y": 930,
+      "s": 46,
+      "tone": "deep",
+      "x": 500,
+      "chip": true,
+      "w": 320,
+      "from": 0
+     },
+     {
+      "label": "Cinema Hall",
+      "on": "जान्छ",
+      "y": 930,
+      "s": 46,
+      "tone": "gold",
+      "x": 780,
+      "chip": true,
+      "w": 320,
+      "from": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "p07",
+   "type": "flow",
+   "narration": "तर पपकर्न बिक्रीबाट हुने आम्दानीको अधिकांश हिस्सा फिल्म हलकै हुन्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Food & Beverage Revenue",
+    "titleOn": "तर",
+    "items": [
+     {
+      "x": 500,
+      "y": 560,
+      "h": 440,
+      "art": "scenes/cin_counter",
+      "on": "तर"
+     },
+     {
+      "label": "अधिकांश हिस्सा → Cinema Hall",
+      "on": "अधिकांश",
+      "y": 1060,
+      "s": 56,
+      "tone": "pos",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "p08",
+   "type": "flow",
+   "narration": "उदाहरणका लागि, मानौँ ४०० रुपैयाँको टिकटबाट हललाई २०० रुपैयाँ बाँकी रहन्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Illustrative Example",
+    "titleOn": "उदाहरणका",
+    "note": "Illustrative example only. Contribution ≠ Net Profit.",
+    "items": [
+     {
+      "x": 500,
+      "y": 420,
+      "h": 260,
+      "art": "scenes/cin_ticket",
+      "on": "उदाहरणका"
+     },
+     {
+      "x": 500,
+      "y": 920,
+      "h": 430,
+      "art": "scenes/cin_tab_ticket",
+      "on": "२००"
+     }
+    ]
+   }
+  },
+  {
+   "id": "p09",
+   "type": "flow",
+   "narration": "तर ८० रुपैयाँ प्रत्यक्ष लागत परेको पपकर्न ५०० रुपैयाँमा बेच्दा ४२० रुपैयाँ बाँकी रहन्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Illustrative Example",
+    "note": "Illustrative example only. Contribution ≠ Net Profit.",
+    "items": [
+     {
+      "x": 500,
+      "y": 390,
+      "h": 300,
+      "label": "प्रत्यक्ष लागत Rs. 80",
+      "s": 44,
+      "tone": "neg",
+      "art": "scenes/cin_popcorn",
+      "on": "तर"
+     },
+     {
+      "x": 500,
+      "y": 930,
+      "h": 400,
+      "art": "scenes/cin_tab_popcorn",
+      "on": "बेच्दा"
+     },
+     {
+      "label": "Rs. 500 − Rs. 80 = Rs. 420",
+      "on": "४२०",
+      "y": 1290,
+      "s": 54,
+      "tone": "pos",
+      "x": 500,
+      "from": -1
+     }
+    ]
+   }
+  },
+  {
+   "id": "p10",
+   "type": "flow",
+   "narration": "Financial Management को भाषामा यसलाई Contribution Margin भनिन्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Contribution Margin",
+    "titleOn": "Financial",
+    "note": "Illustrative example only. Contribution ≠ Net Profit.",
+    "items": [
+     {
+      "x": 500,
+      "y": 470,
+      "h": 360,
+      "art": "scenes/cin_contrib_bars",
+      "on": "Financial"
+     },
+     {
+      "x": 500,
+      "y": 980,
+      "h": 400,
+      "art": "scenes/cin_margin_donuts",
+      "on": "Contribution"
+     },
+     {
+      "label": "200 ÷ 400 = 50%   ·   420 ÷ 500 = 84%",
+      "on": "भनिन्छ",
+      "y": 1300,
+      "s": 40,
+      "tone": "muted",
+      "x": 500,
+      "from": -1
+     }
+    ]
+   }
+  },
+  {
+   "id": "p11",
+   "type": "flow",
+   "narration": "अर्कोतर्फ, एकपटक ग्राहक फिल्म हलभित्र प्रवेश गरेपछि खानेकुरा किन्ने विकल्प सीमित हुन्छन्।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "photo": true,
+      "x": 500,
+      "y": 430,
+      "h": 340,
+      "label": "Customer Inside Cinema",
+      "s": 44,
+      "art": "scenes/cin_captive",
+      "on": "अर्कोतर्फ"
+     },
+     {
+      "x": 500,
+      "y": 1010,
+      "h": 330,
+      "art": "scenes/cin_alternatives",
+      "on": "विकल्प"
+     }
+    ]
+   }
+  },
+  {
+   "id": "p12",
+   "type": "flow",
+   "narration": "यसलाई Captive Market भनिन्छ।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "photo": true,
+      "x": 500,
+      "y": 560,
+      "h": 420,
+      "art": "scenes/cin_captive",
+      "on": "यसलाई"
+     },
+     {
+      "label": "Captive Market",
+      "on": "Captive",
+      "y": 1080,
+      "s": 100,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "p13",
+   "type": "flow",
+   "narration": "अब यसबाट हामीले आफ्नो व्यवसायमा के सिक्ने?",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "x": 500,
+      "y": 600,
+      "h": 470,
+      "art": "scenes/cin_lesson",
+      "on": "अब"
+     },
+     {
+      "label": "हाम्रो व्यवसायमा के सिक्ने?",
+      "on": "के",
+      "y": 1100,
+      "s": 62,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "p14",
+   "type": "flow",
+   "narration": "व्यवसायमा सबै उत्पादन समान नाफा कमाउनका लागि राखिएका हुँदैनन्।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "x": 270,
+      "y": 520,
+      "h": 240,
+      "w": 420,
+      "art": "scenes/cin_ticket",
+      "on": "व्यवसायमा"
+     },
+     {
+      "d": 6,
+      "x": 730,
+      "y": 500,
+      "h": 320,
+      "w": 420,
+      "art": "scenes/cin_popcorn",
+      "on": "व्यवसायमा"
+     },
+     {
+      "label": "सबै उत्पादन",
+      "on": "सबै",
+      "y": 870,
+      "s": 64,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "उस्तै नाफाका लागि होइनन्",
+      "on": "हुँदैनन्",
+      "y": 980,
+      "s": 60,
+      "tone": "neg",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "p15",
+   "type": "flow",
+   "narration": "केही उत्पादन ग्राहक आकर्षित गर्न राखिन्छन् भने केही उत्पादन नाफा बढाउन राखिन्छन्।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "x": 270,
+      "y": 560,
+      "h": 320,
+      "w": 440,
+      "art": "scenes/cin_acquisition",
+      "on": "केही"
+     },
+     {
+      "x": 730,
+      "y": 560,
+      "h": 320,
+      "w": 440,
+      "art": "scenes/cin_profitgen",
+      "on": "भने"
+     },
+     {
+      "label": "ग्राहक तान्ने",
+      "on": "आकर्षित",
+      "y": 880,
+      "s": 52,
+      "tone": "deep",
+      "x": 270,
+      "w": 440
+     },
+     {
+      "label": "नाफा बढाउने",
+      "on": "बढाउन",
+      "y": 880,
+      "s": 52,
+      "tone": "pos",
+      "x": 730,
+      "w": 440
+     }
+    ]
+   }
+  },
+  {
+   "id": "p16",
+   "type": "flow",
+   "narration": "त्यसैले आफ्नो व्यवसायमा कुन उत्पादन धेरै बिक्री भइरहेको छ भन्ने मात्र नहेर्नुहोस्।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "x": 500,
+      "y": 520,
+      "h": 380,
+      "art": "scenes/cin_productwise",
+      "on": "त्यसैले"
+     },
+     {
+      "label": "High Sales ≠ High Profit",
+      "on": "मात्र",
+      "y": 1000,
+      "s": 66,
+      "tone": "neg",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "p17",
+   "type": "flow",
+   "narration": "कुन उत्पादनले ग्राहक आकर्षित गरिरहेको छ, कुन उत्पादनले सञ्चालन खर्च धानिरहेको छ र कुन उत्पादनले नाफा बढाइरहेको छ भन्ने पनि विश्लेषण गर्नुहोस्।",
+   "transition": "none",
+   "data": {
+    "title": "Product-wise Analysis",
+    "titleOn": "कुन",
+    "chain": false,
+    "items": [
+     {
+      "x": 500,
+      "y": 470,
+      "h": 300,
+      "art": "scenes/cin_three_roles",
+      "on": "कुन"
+     },
+     {
+      "label": "Customer Acquisition",
+      "on": "आकर्षित",
+      "y": 820,
+      "s": 48,
+      "tone": "deep",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "Fixed Cost Coverage",
+      "on": "सञ्चालन",
+      "y": 940,
+      "s": 48,
+      "tone": "gold",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "Profit Generation",
+      "on": "बढाइरहेको",
+      "y": 1060,
+      "s": 48,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "विश्लेषण गर्नुहोस्",
+      "on": "विश्लेषण",
+      "y": 1210,
+      "s": 56,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "p18",
+   "type": "flow",
+   "narration": "किनकि सबैभन्दा धेरै बिक्री हुने उत्पादन नै सबैभन्दा धेरै नाफा दिने उत्पादन नहुन सक्छ।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "x": 500,
+      "y": 560,
+      "h": 420,
+      "art": "scenes/cin_drivers",
+      "on": "किनकि"
+     },
+     {
+      "label": "Revenue Driver ≠ Profit Driver",
+      "on": "नाफा",
+      "y": 1060,
+      "s": 58,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "p19",
+   "type": "flow",
+   "narration": "व्यवसायमा बिक्री बढाउनु मात्र पर्याप्त हुँदैन, सही Revenue Mix र Profit Margin व्यवस्थापन गर्न पनि जान्नुपर्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Revenue Mix + Margin Management",
+    "titleOn": "व्यवसायमा",
+    "titleS": 44,
+    "chain": false,
+    "items": [
+     {
+      "x": 500,
+      "y": 500,
+      "h": 380,
+      "art": "scenes/cin_revmix",
+      "on": "व्यवसायमा"
+     },
+     {
+      "label": "बिक्री मात्र पर्याप्त छैन",
+      "on": "पर्याप्त",
+      "y": 890,
+      "s": 58,
+      "tone": "neg",
+      "x": 500
+     },
+     {
+      "label": "Revenue Mix + Profit Margin",
+      "on": "Revenue",
+      "y": 1010,
+      "s": 58,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "p20",
+   "type": "flow",
+   "narration": "यस्तै Financial Insights मार्फत तपाईंको व्यवसायको वित्तीय अवस्था बुझ्न, सही व्यावसायिक निर्णय लिन र नाफा बढाउन Growth Grantha ले तपाईंलाई सहयोग गर्न सक्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "x": 500,
+      "y": 500,
+      "h": 400,
+      "art": "scenes/cin_insights",
+      "on": "यस्तै"
+     },
+     {
+      "label": "बुझ्न",
+      "on": "बुझ्न",
+      "y": 880,
+      "s": 48,
+      "tone": "deep",
+      "x": 230,
+      "chip": true,
+      "w": 300
+     },
+     {
+      "label": "निर्णय",
+      "on": "निर्णय",
+      "y": 880,
+      "s": 48,
+      "tone": "deep",
+      "x": 500,
+      "chip": true,
+      "w": 300
+     },
+     {
+      "label": "नाफा",
+      "on": "नाफा",
+      "y": 880,
+      "s": 48,
+      "tone": "pos",
+      "x": 770,
+      "chip": true,
+      "w": 300
+     },
+     {
+      "label": "Growth Grantha ले सहयोग गर्न सक्छ",
+      "on": "Growth",
+      "y": 1030,
+      "s": 52,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "p21",
+   "type": "flow",
+   "narration": "व्यवसाय र वित्तीय व्यवस्थापनसम्बन्धी यस्तै उपयोगी जानकारीका लागि Growth Grantha लाई Follow गर्न नभुल्नुहोला।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "x": 500,
+      "y": 600,
+      "h": 540,
+      "art": "scenes/cin_phone_follow",
+      "on": "व्यवसाय"
+     },
+     {
+      "label": "Follow Growth Grantha",
+      "on": "Follow",
+      "y": 1130,
+      "s": 70,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "p22",
+   "type": "card-outro",
+   "narration": "Growth Grantha — Finance Beyond the Numbers.",
+   "transition": "fade",
+   "data": {
+    "line": "FINANCE BEYOND THE NUMBERS",
+    "endAt": 80
+   }
+  }
+ ]
+}

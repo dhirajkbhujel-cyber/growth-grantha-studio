@@ -390,3 +390,11 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   issuing bill, confident), customer leaving, finance team (meeting, happy), phone payment success, printer error, bank / sales /
   bill documents, three records, bill under magnifier, matched records, verified stack, bill warning, payment flow,
   exceptions dashboard, mess-to-files, cash/bank/QR, book/shield/growth. Landscape crops: use `"cardShape": "wide"`.
+
+## Business Clinic EP02 (`bc_clinic02.png`) and Cinema Popcorn (`gg_cinema_popcorn.png`)
+- `scenes/bc2_*` (25): retail owner (worried, cash drawer), ten generic products, warehouse, finance team, margin / holding-period
+  charts, cash locked in a box, dusty boxes + calendar, cash cycle, inventory bottleneck, dashboards, handshake.
+- `scenes/cin_*` (22): cinema hall, Rs. 400 ticket, Rs. 500 popcorn, confused customer, Financial Funda, revenue sharing,
+  popcorn counter, ticket / popcorn contribution tables, contribution bars + 50% / 84% donuts, captive market, limited
+  alternatives, business lesson, acquisition vs profit product, product-wise analysis, three roles, revenue vs profit driver,
+  revenue mix, insights, phone Follow. Off-white backgrounds were whitened for the white flow style.
