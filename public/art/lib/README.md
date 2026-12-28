@@ -391,10 +391,14 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   bill documents, three records, bill under magnifier, matched records, verified stack, bill warning, payment flow,
   exceptions dashboard, mess-to-files, cash/bank/QR, book/shield/growth. Landscape crops: use `"cardShape": "wide"`.
 
-## Business Clinic EP02 (`bc_clinic02.png`) and Cinema Popcorn (`gg_cinema_popcorn.png`)
+## Business Clinic EP02 (`bc_clinic02.png`), Cinema Popcorn (`gg_cinema_popcorn.png`), Working Capital (`gg_working_capital.png`)
 - `scenes/bc2_*` (25): retail owner (worried, cash drawer), ten generic products, warehouse, finance team, margin / holding-period
   charts, cash locked in a box, dusty boxes + calendar, cash cycle, inventory bottleneck, dashboards, handshake.
 - `scenes/cin_*` (22): cinema hall, Rs. 400 ticket, Rs. 500 popcorn, confused customer, Financial Funda, revenue sharing,
   popcorn counter, ticket / popcorn contribution tables, contribution bars + 50% / 84% donuts, captive market, limited
   alternatives, business lesson, acquisition vs profit product, product-wise analysis, three roles, revenue vs profit driver,
   revenue mix, insights, phone Follow. Off-white backgrounds were whitened for the white flow style.
+- `scenes/wc_*` (27): glasses-wearing navy-suit presenter (think, idea, arms crossed, clipboard, presenting, bulb), supplier
+  handshake (dhaka topi), thumbs-up customer, warehouse, truck, operating cycle, bank, cash + coins, shelves, team, calendar,
+  profit easel, calculator, Day 0/15/30/75 timeline, CCC formula (30 + 45 − 15 = 60), optimize inventory / faster receivable /
+  optimize payable icons, right use / wrong use of loans, Profit ≠ Cash scale.

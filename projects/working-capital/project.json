@@ -1,0 +1,726 @@
+{
+ "slug": "working-capital",
+ "topic": "WorkingCapital",
+ "title": "नाफामा हुँदा पनि किन Loan चाहिन्छ? Working Capital",
+ "fps": 30,
+ "theme": "card",
+ "palette": "navy",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.0,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/working-capital/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0.7
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "w01",
+   "type": "flow",
+   "narration": "व्यवसाय नाफामा हुँदा पनि किन बैंकबाट Loan लिनुपर्छ?",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "pre": true,
+      "y": 480,
+      "h": 430,
+      "art": "scenes/wc_think"
+     },
+     {
+      "y": 1010,
+      "h": 270,
+      "x": 270,
+      "w": 440,
+      "art": "scenes/wc_profit_easel",
+      "on": "नाफामा"
+     },
+     {
+      "y": 1010,
+      "h": 230,
+      "x": 730,
+      "w": 440,
+      "art": "scenes/wc_bank",
+      "on": "बैंकबाट"
+     },
+     {
+      "label": "Profitable Business, But No Cash?",
+      "on": "Loan",
+      "y": 1270,
+      "s": 52,
+      "tone": "neg",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "w02",
+   "type": "flow",
+   "narration": "यसको एउटा प्रमुख कारण हो, Working Capital Requirement.",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "y": 620,
+      "h": 620,
+      "art": "scenes/wc_cycle",
+      "on": "यसको"
+     },
+     {
+      "label": "Working Capital Requirement",
+      "on": "Working",
+      "y": 1180,
+      "s": 62,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "w03",
+   "type": "flow",
+   "narration": "मानौं, तपाईंको एउटा Trading Business छ।",
+   "transition": "none",
+   "data": {
+    "title": "Trading Business",
+    "titleOn": "मानौं",
+    "items": [
+     {
+      "y": 470,
+      "h": 300,
+      "art": "scenes/wc_warehouse",
+      "on": "मानौं"
+     },
+     {
+      "y": 970,
+      "h": 300,
+      "art": "scenes/wc_team",
+      "on": "Trading"
+     }
+    ]
+   }
+  },
+  {
+   "id": "w04",
+   "type": "flow",
+   "narration": "Supplier बाट खरिद गरेको सामानको पैसा १५ दिनमा तिर्नुपर्छ।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "y": 440,
+      "h": 300,
+      "art": "scenes/wc_truck",
+      "on": "Supplier"
+     },
+     {
+      "y": 900,
+      "h": 280,
+      "label": "Supplier Credit: 15 Days",
+      "tone": "neg",
+      "s": 56,
+      "art": "scenes/wc_calendar",
+      "on": "१५"
+     }
+    ]
+   }
+  },
+  {
+   "id": "w05",
+   "type": "flow",
+   "narration": "तर सामान बिक्री गर्न ३० दिन र ग्राहकबाट पैसा उठाउन थप ४५ दिन लाग्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "y": 540,
+      "h": 320,
+      "label": "Inventory Days: 30",
+      "s": 44,
+      "x": 270,
+      "w": 440,
+      "art": "scenes/wc_shelves",
+      "on": "सामान"
+     },
+     {
+      "y": 540,
+      "h": 280,
+      "label": "Receivable Days: 45",
+      "s": 44,
+      "tone": "gold",
+      "x": 730,
+      "w": 440,
+      "art": "scenes/wc_cash",
+      "on": "ग्राहकबाट"
+     },
+     {
+      "label": "खरिद → बिक्री → असुली = 75 दिन",
+      "on": "लाग्छ",
+      "y": 1010,
+      "s": 52,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "w06",
+   "type": "flow",
+   "narration": "अर्थात्, Supplier लाई १५औं दिनमा पैसा तिर्नुपर्छ, तर ग्राहकबाट ७५औं दिनमा मात्र पैसा प्राप्त हुन्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "y": 460,
+      "h": 260,
+      "art": "scenes/wc_timeline",
+      "on": "अर्थात्"
+     },
+     {
+      "label": "Day 15: Supplier लाई भुक्तानी",
+      "on": "१५औं",
+      "y": 770,
+      "s": 50,
+      "tone": "neg",
+      "x": 500
+     },
+     {
+      "label": "Day 75: ग्राहकबाट असुली",
+      "on": "७५औं",
+      "y": 880,
+      "s": 50,
+      "tone": "pos",
+      "x": 500
+     },
+     {
+      "label": "60 Days Funding Gap",
+      "on": "प्राप्त",
+      "y": 1060,
+      "s": 76,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "w07",
+   "type": "flow",
+   "narration": "बीचको ६० दिनको अन्तरलाई Cash Conversion Cycle भनिन्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Cash Conversion Cycle",
+    "titleOn": "बीचको",
+    "items": [
+     {
+      "y": 580,
+      "h": 420,
+      "art": "scenes/wc_ccc_formula",
+      "on": "बीचको"
+     },
+     {
+      "label": "30 + 45 − 15 = 60 Days",
+      "on": "Cash",
+      "y": 1080,
+      "s": 72,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "w08",
+   "type": "flow",
+   "narration": "यदि तपाईंको मासिक सामानको लागत ३० लाख रुपैयाँ छ भने, अनुमानित ६० लाख रुपैयाँ सञ्चालन पूँजी आवश्यक पर्न सक्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Working Capital Estimate",
+    "titleOn": "यदि",
+    "chain": false,
+    "note": "Simplified cost-based estimate (30 days a month).",
+    "items": [
+     {
+      "y": 400,
+      "h": 260,
+      "art": "scenes/wc_calculator",
+      "on": "यदि"
+     },
+     {
+      "label": "Monthly Cost: Rs. 30 Lakhs",
+      "on": "मासिक",
+      "y": 650,
+      "s": 50,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "Daily Cost: Rs. 1 Lakh",
+      "on": "लाख",
+      "y": 745,
+      "s": 50,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "Cash Conversion Cycle: 60 Days",
+      "on": "अनुमानित",
+      "y": 840,
+      "s": 50,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "Rs. 1 Lakh × 60 = Rs. 60 Lakhs",
+      "on": "सञ्चालन",
+      "y": 990,
+      "s": 64,
+      "tone": "gold",
+      "x": 500
+     },
+     {
+      "label": "Estimated Working Capital",
+      "on": "आवश्यक",
+      "y": 1090,
+      "s": 46,
+      "tone": "muted",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "w09",
+   "type": "flow",
+   "narration": "आफ्नो पूँजीले यो आवश्यकता पूरा गर्न नसकेमा व्यवसायले Working Capital Loan लिन्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "y": 480,
+      "h": 270,
+      "label": "Own Capital",
+      "s": 46,
+      "x": 270,
+      "w": 440,
+      "art": "scenes/wc_cash",
+      "on": "आफ्नो"
+     },
+     {
+      "y": 480,
+      "h": 230,
+      "label": "Bank Loan",
+      "s": 46,
+      "tone": "gold",
+      "x": 730,
+      "w": 440,
+      "art": "scenes/wc_bank",
+      "on": "Loan"
+     },
+     {
+      "label": "Requirement − Own Capital = Funding Gap",
+      "on": "नसकेमा",
+      "y": 880,
+      "s": 44,
+      "tone": "neg",
+      "x": 500
+     },
+     {
+      "label": "Working Capital Loan",
+      "on": "Working",
+      "y": 1010,
+      "s": 70,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "w10",
+   "type": "flow",
+   "narration": "तर Loan लिनुअघि तीनवटा कुरामा ध्यान दिनुहोस्।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "y": 600,
+      "h": 520,
+      "art": "scenes/wc_presenter_bulb",
+      "on": "तर"
+     },
+     {
+      "label": "Loan अघि ३ कुरा",
+      "on": "तीनवटा",
+      "y": 1110,
+      "s": 76,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "w11",
+   "type": "flow",
+   "narration": "पहिलो, अनावश्यक Stock घटाउनुहोस्।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "x": 200,
+      "y": 540,
+      "h": 300,
+      "w": 300,
+      "art": "scenes/wc_opt_inventory",
+      "on": "पहिलो"
+     },
+     {
+      "label": "१. अनावश्यक Stock घटाउनुहोस्",
+      "on": "अनावश्यक",
+      "y": 890,
+      "s": 50,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "y": 1160,
+      "h": 260,
+      "art": "scenes/wc_shelves",
+      "on": "Stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "w12",
+   "type": "flow",
+   "narration": "दोस्रो, ग्राहकबाट समयमै पैसा उठाउनुहोस्।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "pre": true,
+      "x": 200,
+      "y": 540,
+      "h": 300,
+      "w": 300,
+      "art": "scenes/wc_opt_inventory"
+     },
+     {
+      "x": 500,
+      "y": 540,
+      "h": 300,
+      "w": 300,
+      "art": "scenes/wc_fast_receivable",
+      "on": "दोस्रो"
+     },
+     {
+      "label": "२. समयमै पैसा उठाउनुहोस्",
+      "on": "समयमै",
+      "y": 890,
+      "s": 50,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "y": 1150,
+      "h": 240,
+      "art": "scenes/wc_cash",
+      "on": "उठाउनुहोस्"
+     }
+    ]
+   }
+  },
+  {
+   "id": "w13",
+   "type": "flow",
+   "narration": "तेस्रो, Supplier सँग उचित Credit Period मिलाउनुहोस्।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "pre": true,
+      "x": 200,
+      "y": 540,
+      "h": 300,
+      "w": 300,
+      "art": "scenes/wc_opt_inventory"
+     },
+     {
+      "pre": true,
+      "x": 500,
+      "y": 540,
+      "h": 300,
+      "w": 300,
+      "art": "scenes/wc_fast_receivable"
+     },
+     {
+      "x": 800,
+      "y": 540,
+      "h": 300,
+      "w": 300,
+      "art": "scenes/wc_opt_payable",
+      "on": "तेस्रो"
+     },
+     {
+      "label": "३. उचित Credit Period मिलाउनुहोस्",
+      "on": "उचित",
+      "y": 890,
+      "s": 50,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "y": 1160,
+      "h": 250,
+      "art": "scenes/wc_handshake",
+      "on": "मिलाउनुहोस्"
+     }
+    ]
+   }
+  },
+  {
+   "id": "w14",
+   "type": "flow",
+   "narration": "यसले Loan को आवश्यकता र ब्याज खर्च दुवै घटाउन सक्छ।",
+   "transition": "none",
+   "data": {
+    "arrowTone": "pos",
+    "items": [
+     {
+      "label": "Lower Funding Gap  ↓",
+      "on": "यसले",
+      "y": 520,
+      "s": 52,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "Lower Loan Requirement  ↓",
+      "on": "आवश्यकता",
+      "y": 680,
+      "s": 52,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "Lower Interest Cost  ↓",
+      "on": "ब्याज",
+      "y": 840,
+      "s": 52,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "y": 1150,
+      "h": 330,
+      "from": -1,
+      "art": "scenes/wc_thumbs",
+      "on": "घटाउन"
+     }
+    ]
+   }
+  },
+  {
+   "id": "w15",
+   "type": "flow",
+   "narration": "याद राख्नुहोस्, Working Capital Loan व्यवसायको कारोबार सञ्चालन गर्न हो, निरन्तर घाटा धान्न होइन।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "y": 560,
+      "h": 380,
+      "x": 270,
+      "w": 440,
+      "art": "scenes/wc_right_use",
+      "on": "याद"
+     },
+     {
+      "y": 560,
+      "h": 380,
+      "x": 730,
+      "w": 440,
+      "art": "scenes/wc_wrong_use",
+      "on": "निरन्तर"
+     },
+     {
+      "label": "Finance Operations,\nNot Continuous Losses.",
+      "on": "होइन",
+      "y": 1000,
+      "s": 54,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "w16",
+   "type": "flow",
+   "narration": "किनकि नाफा र नगद एउटै कुरा होइनन्।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "y": 600,
+      "h": 420,
+      "art": "scenes/wc_profit_cash",
+      "on": "किनकि"
+     },
+     {
+      "label": "Profit ≠ Cash",
+      "on": "होइनन्",
+      "y": 1070,
+      "s": 100,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "w17",
+   "type": "flow",
+   "narration": "व्यवसाय नाफाले सफल हुन्छ, तर Cash Flow ले चलिरहन्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "y": 560,
+      "h": 360,
+      "label": "नाफा → सफल",
+      "s": 50,
+      "x": 270,
+      "w": 440,
+      "art": "scenes/wc_profit_easel",
+      "on": "व्यवसाय"
+     },
+     {
+      "y": 580,
+      "h": 300,
+      "label": "Cash Flow → चलिरहन्छ",
+      "s": 46,
+      "tone": "pos",
+      "x": 730,
+      "w": 440,
+      "art": "scenes/wc_cash",
+      "on": "Cash"
+     }
+    ]
+   }
+  },
+  {
+   "id": "w18",
+   "type": "flow",
+   "narration": "त्यसैले व्यवसायमा Loan लिनु गलत होइन। तर Loan लिनुअघि आफ्नो Working Capital Requirement र Cash Flow Cycle बुझ्नु आवश्यक छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "y": 560,
+      "h": 460,
+      "art": "scenes/wc_clipboard",
+      "on": "त्यसैले"
+     },
+     {
+      "label": "Loan लिनु गलत होइन",
+      "on": "गलत",
+      "y": 1000,
+      "s": 60,
+      "tone": "pos",
+      "x": 500
+     },
+     {
+      "label": "पहिले बुझ्नुहोस्:\nWorking Capital + Cash Flow Cycle",
+      "on": "Working",
+      "y": 1160,
+      "s": 46,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "w19",
+   "type": "flow",
+   "narration": "सही उद्देश्यका लागि लिएको ऋण व्यवसाय वृद्धिको माध्यम बन्न सक्छ भने गलत उद्देश्यका लागि लिएको ऋण वित्तीय बोझ बन्न सक्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "y": 560,
+      "h": 380,
+      "label": "वृद्धिको माध्यम",
+      "s": 48,
+      "tone": "pos",
+      "x": 270,
+      "w": 440,
+      "art": "scenes/wc_right_use",
+      "on": "सही"
+     },
+     {
+      "y": 560,
+      "h": 380,
+      "label": "वित्तीय बोझ",
+      "s": 48,
+      "tone": "neg",
+      "x": 730,
+      "w": 440,
+      "art": "scenes/wc_wrong_use",
+      "on": "गलत"
+     },
+     {
+      "label": "Right Purpose. Right Amount.\nRight Financing.",
+      "on": "बोझ",
+      "y": 1060,
+      "s": 52,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "w20",
+   "type": "card-outro",
+   "narration": "Growth Grantha — वित्तीय ज्ञान, व्यावसायिक सफलता।",
+   "transition": "fade",
+   "data": {
+    "line": "वित्तीय ज्ञान, व्यावसायिक सफलता।",
+    "endAt": 75
+   }
+  }
+ ]
+}
