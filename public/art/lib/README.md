@@ -402,3 +402,9 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   handshake (dhaka topi), thumbs-up customer, warehouse, truck, operating cycle, bank, cash + coins, shelves, team, calendar,
   profit easel, calculator, Day 0/15/30/75 timeline, CCC formula (30 + 45 − 15 = 60), optimize inventory / faster receivable /
   optimize payable icons, right use / wrong use of loans, Profit ≠ Cash scale.
+
+## One Crore investment (`gg_one_crore.png`)
+- `scenes/oc_*` (19): presenter poses (think, idea, present, clipboard, fist), Rs 1,00,00,000 cash pile, real estate, NEPSE laptop,
+  business shop, bank + FD certificate, pros/risk cards for each option (re/share/biz/fd_card), thinking about 4 options,
+  return-vs-risk balance, diversification wheel, 4 decision factors, "तपाईंको रोजाइ?" poll clipboard.
+- `scripts/clean_edges.py <png>...` removes neighbour slivers along crop edges.

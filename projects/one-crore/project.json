@@ -1,0 +1,541 @@
+{
+ "slug": "one-crore",
+ "topic": "OneCrore",
+ "title": "१ करोड भए कहाँ लगानी गर्ने?",
+ "fps": 30,
+ "theme": "card",
+ "palette": "navy",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.0,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/one-crore/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0.7
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "k01",
+   "type": "flow",
+   "narration": "कल्पना गर्नुहोस्, आज तपाईंसँग एक करोड रुपैयाँ छ।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "pre": true,
+      "y": 480,
+      "h": 440,
+      "art": "scenes/oc_fist"
+     },
+     {
+      "y": 1040,
+      "h": 330,
+      "art": "scenes/oc_crore",
+      "on": "एक"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k02",
+   "type": "flow",
+   "narration": "तपाईं कहाँ लगानी गर्नुहुन्छ?",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "y": 600,
+      "h": 540,
+      "art": "scenes/oc_think_options",
+      "on": "तपाईं"
+     },
+     {
+      "label": "Where Would You Invest?",
+      "on": "कहाँ",
+      "y": 1130,
+      "s": 62,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "k03",
+   "type": "flow",
+   "narration": "पहिलो विकल्प, घरजग्गा।",
+   "transition": "none",
+   "data": {
+    "title": "Option 1",
+    "titleOn": "पहिलो",
+    "items": [
+     {
+      "y": 620,
+      "h": 480,
+      "art": "scenes/oc_realestate",
+      "on": "पहिलो"
+     },
+     {
+      "label": "घरजग्गा (Real Estate)",
+      "on": "घरजग्गा",
+      "y": 1110,
+      "s": 62,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "k04",
+   "type": "flow",
+   "narration": "सम्पत्तिको मूल्य बढ्न सक्छ, भाडाबाट आम्दानी पनि हुन सक्छ। तर आवश्यक परेको बेला तुरुन्तै बेच्न कठिन हुन सक्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Option 1 · घरजग्गा",
+    "chain": false,
+    "items": [
+     {
+      "y": 560,
+      "h": 560,
+      "art": "scenes/oc_re_card",
+      "on": "सम्पत्तिको"
+     },
+     {
+      "label": "✓  Capital Appreciation",
+      "on": "बढ्न",
+      "y": 1000,
+      "s": 46,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "✓  Rental Income",
+      "on": "भाडाबाट",
+      "y": 1110,
+      "s": 46,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "!  Low Liquidity",
+      "on": "बेच्न",
+      "y": 1220,
+      "s": 46,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "k05",
+   "type": "flow",
+   "narration": "दोस्रो विकल्प, शेयर बजार।",
+   "transition": "none",
+   "data": {
+    "title": "Option 2",
+    "titleOn": "दोस्रो",
+    "items": [
+     {
+      "y": 620,
+      "h": 480,
+      "art": "scenes/oc_nepse",
+      "on": "दोस्रो"
+     },
+     {
+      "label": "शेयर बजार (Share Market)",
+      "on": "शेयर",
+      "y": 1110,
+      "s": 60,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "k06",
+   "type": "flow",
+   "narration": "Dividend र Capital Gain बाट प्रतिफल प्राप्त गर्न सकिन्छ। तर बजार घट्दा आफ्नो पूँजी पनि गुम्न सक्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Option 2 · शेयर बजार",
+    "chain": false,
+    "items": [
+     {
+      "y": 560,
+      "h": 560,
+      "art": "scenes/oc_share_card",
+      "on": "Dividend"
+     },
+     {
+      "label": "✓  Dividend",
+      "on": "Dividend",
+      "y": 1000,
+      "s": 46,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "✓  Capital Gain",
+      "on": "Capital",
+      "y": 1110,
+      "s": 46,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "!  Market Risk",
+      "on": "घट्दा",
+      "y": 1220,
+      "s": 46,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "k07",
+   "type": "flow",
+   "narration": "तेस्रो विकल्प, व्यवसाय।",
+   "transition": "none",
+   "data": {
+    "title": "Option 3",
+    "titleOn": "तेस्रो",
+    "items": [
+     {
+      "y": 620,
+      "h": 480,
+      "art": "scenes/oc_business",
+      "on": "तेस्रो"
+     },
+     {
+      "label": "व्यवसाय (Business)",
+      "on": "व्यवसाय",
+      "y": 1110,
+      "s": 62,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "k08",
+   "type": "flow",
+   "narration": "उच्च प्रतिफल र व्यवसाय विस्तारको सम्भावना हुन्छ। तर समय, सीप, व्यवस्थापन र व्यावसायिक जोखिम पनि उत्तिकै हुन्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Option 3 · व्यवसाय",
+    "chain": false,
+    "items": [
+     {
+      "y": 560,
+      "h": 560,
+      "art": "scenes/oc_biz_card",
+      "on": "उच्च"
+     },
+     {
+      "label": "✓  Growth Potential",
+      "on": "उच्च",
+      "y": 1000,
+      "s": 46,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "✓  Business Expansion",
+      "on": "विस्तारको",
+      "y": 1110,
+      "s": 46,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "!  Time • Skill • Business Risk",
+      "on": "समय",
+      "y": 1220,
+      "s": 46,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "k09",
+   "type": "flow",
+   "narration": "चौथो विकल्प, Fixed Deposit।",
+   "transition": "none",
+   "data": {
+    "title": "Option 4",
+    "titleOn": "चौथो",
+    "items": [
+     {
+      "y": 620,
+      "h": 480,
+      "art": "scenes/oc_bank_fd",
+      "on": "चौथो"
+     },
+     {
+      "label": "Fixed Deposit (FD)",
+      "on": "Fixed",
+      "y": 1110,
+      "s": 62,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "k10",
+   "type": "flow",
+   "narration": "तुलनात्मक रूपमा स्थिर ब्याज आम्दानी हुन्छ। तर मुद्रास्फीतिका कारण वास्तविक प्रतिफल कम हुन सक्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Option 4 · Fixed Deposit",
+    "chain": false,
+    "items": [
+     {
+      "y": 560,
+      "h": 560,
+      "art": "scenes/oc_fd_card",
+      "on": "तुलनात्मक"
+     },
+     {
+      "label": "✓  Lower Relative Risk",
+      "on": "तुलनात्मक",
+      "y": 1000,
+      "s": 46,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "✓  Predictable Interest",
+      "on": "स्थिर",
+      "y": 1110,
+      "s": 46,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "!  Inflation Risk",
+      "on": "मुद्रास्फीतिका",
+      "y": 1220,
+      "s": 46,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "k11",
+   "type": "flow",
+   "narration": "अब प्रश्न उठ्छ, यीमध्ये सबैभन्दा राम्रो लगानी कुन हो?",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "y": 420,
+      "h": 230,
+      "x": 270,
+      "w": 440,
+      "art": "scenes/oc_realestate",
+      "on": "अब"
+     },
+     {
+      "d": 5,
+      "y": 420,
+      "h": 230,
+      "x": 730,
+      "w": 440,
+      "art": "scenes/oc_nepse",
+      "on": "अब"
+     },
+     {
+      "y": 730,
+      "h": 230,
+      "x": 270,
+      "w": 440,
+      "art": "scenes/oc_business",
+      "on": "प्रश्न"
+     },
+     {
+      "d": 5,
+      "y": 730,
+      "h": 230,
+      "x": 730,
+      "w": 440,
+      "art": "scenes/oc_bank_fd",
+      "on": "प्रश्न"
+     },
+     {
+      "label": "Which Investment Is Best?",
+      "on": "राम्रो",
+      "y": 1060,
+      "s": 64,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "k12",
+   "type": "flow",
+   "narration": "यसको उत्तर तपाईंको वित्तीय लक्ष्य, जोखिम बहन गर्ने क्षमता, नगद आवश्यकता र लगानी अवधिमा निर्भर गर्छ।",
+   "transition": "none",
+   "data": {
+    "title": "It Depends On",
+    "titleOn": "यसको",
+    "chain": false,
+    "items": [
+     {
+      "y": 640,
+      "h": 600,
+      "x": 250,
+      "w": 440,
+      "art": "scenes/oc_factors",
+      "on": "यसको"
+     },
+     {
+      "label": "Financial Goal",
+      "on": "लक्ष्य",
+      "y": 430,
+      "s": 40,
+      "tone": "deep",
+      "x": 790,
+      "chip": true,
+      "w": 320
+     },
+     {
+      "label": "Risk Appetite",
+      "on": "जोखिम",
+      "y": 580,
+      "s": 40,
+      "tone": "neg",
+      "x": 790,
+      "chip": true,
+      "w": 320
+     },
+     {
+      "label": "Liquidity",
+      "on": "नगद",
+      "y": 730,
+      "s": 40,
+      "tone": "gold",
+      "x": 790,
+      "chip": true,
+      "w": 320
+     },
+     {
+      "label": "Investment Horizon",
+      "on": "अवधिमा",
+      "y": 880,
+      "s": 40,
+      "tone": "pos",
+      "x": 790,
+      "chip": true,
+      "w": 320
+     },
+     {
+      "label": "उत्तर: तपाईंमा निर्भर",
+      "on": "निर्भर",
+      "y": 1110,
+      "s": 62,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "k13",
+   "type": "flow",
+   "narration": "लगानीमा प्रतिफल मात्र होइन, जोखिम र पूँजीको सुरक्षा पनि महत्त्वपूर्ण हुन्छ।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "y": 600,
+      "h": 520,
+      "art": "scenes/oc_balance",
+      "on": "लगानीमा"
+     },
+     {
+      "label": "Return + Risk + Capital Safety",
+      "on": "सुरक्षा",
+      "y": 1110,
+      "s": 54,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "k14",
+   "type": "flow",
+   "narration": "त्यसो भए, तपाईंसँग एक करोड रुपैयाँ भए कहाँ लगानी गर्नुहुन्थ्यो?",
+   "transition": "none",
+   "data": {
+    "note": "शैक्षिक जानकारी मात्र; लगानी सल्लाह होइन।",
+    "items": [
+     {
+      "y": 620,
+      "h": 600,
+      "art": "scenes/oc_poll",
+      "on": "त्यसो"
+     },
+     {
+      "label": "Comment मा लेख्नुहोस्",
+      "on": "कहाँ",
+      "y": 1150,
+      "s": 58,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "k15",
+   "type": "card-outro",
+   "narration": "Growth Grantha — वित्तीय ज्ञान, व्यावसायिक सफलता।",
+   "transition": "fade",
+   "data": {
+    "line": "वित्तीय ज्ञान, व्यावसायिक सफलता।",
+    "endAt": 75
+   }
+  }
+ ]
+}
