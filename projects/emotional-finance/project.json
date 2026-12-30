@@ -1,0 +1,498 @@
+{
+ "slug": "emotional-finance",
+ "topic": "EmotionalFinance",
+ "title": "Emotional Financial Decisions",
+ "fps": 30,
+ "theme": "card",
+ "palette": "navy",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.5,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/emotional-finance/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0.6
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "e01",
+   "type": "flow",
+   "narration": "तपाईंको पैसा तपाईंले चलाइरहनुभएको छ, कि तपाईंको भावनाले?",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/ef_puppet",
+      "pre": true,
+      "y": 620,
+      "h": 612
+     },
+     {
+      "label": "WHO CONTROLS\nYOUR MONEY?",
+      "on": "कि",
+      "y": 1150,
+      "s": 87,
+      "tone": "neg",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "e02",
+   "type": "flow",
+   "narration": "धेरै पैसा कमाएर पनि आर्थिक रूपमा अगाडि बढ्न नसक्नुको एउटा प्रमुख कारण हो — Emotional Financial Decision.",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "art": "scenes/ef_earn_wealth",
+      "y": 430,
+      "h": 400,
+      "on": "धेरै"
+     },
+     {
+      "art": "scenes/ef_wallet_fly",
+      "y": 900,
+      "h": 400,
+      "on": "नसक्नुको"
+     },
+     {
+      "label": "Emotional Financial\nDecisions",
+      "on": "Emotional",
+      "y": 1300,
+      "s": 73,
+      "tone": "neg",
+      "x": 500,
+      "from": -1
+     }
+    ]
+   }
+  },
+  {
+   "id": "e03",
+   "type": "flow",
+   "narration": "जब लोभ हावी हुन्छ, अरूले शेयरबाट कमाएको देखेर हामी अध्ययन नै नगरी लगानी गर्छौं।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "label": "GREED — लोभ",
+      "on": "लोभ",
+      "y": 250,
+      "s": 72,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "art": "scenes/ef_greed_buy",
+      "y": 700,
+      "h": 564,
+      "on": "जब"
+     },
+     {
+      "label": "अध्ययन नगरी लगानी",
+      "on": "अध्ययन",
+      "y": 1150,
+      "s": 60,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "e04",
+   "type": "flow",
+   "narration": "जब डर हावी हुन्छ, बजार घट्नेबित्तिकै आत्तिएर घाटामै शेयर बेच्छौं।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "label": "FEAR — डर",
+      "on": "डर",
+      "y": 250,
+      "s": 72,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "art": "scenes/ef_fear_sell",
+      "y": 700,
+      "h": 586,
+      "on": "जब"
+     },
+     {
+      "label": "घाटामै बिक्री",
+      "on": "घाटामै",
+      "y": 1150,
+      "s": 60,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "e05",
+   "type": "flow",
+   "narration": "जब अहंकार हावी हुन्छ, आफ्नो आवश्यकताभन्दा अरूको जीवनशैली हेरेर महँगा सामान किन्छौं।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "label": "EGO — अहंकार",
+      "on": "अहंकार",
+      "y": 250,
+      "s": 72,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "art": "scenes/ef_ego_car",
+      "y": 700,
+      "h": 515,
+      "on": "जब"
+     },
+     {
+      "label": "अरूको जीवनशैली हेरेर खर्च",
+      "on": "जीवनशैली",
+      "y": 1150,
+      "s": 60,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "e06",
+   "type": "flow",
+   "narration": "जब खुसी हावी हुन्छ, बजेट बिर्सेर खर्च गर्छौं।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "label": "EXCITEMENT — उत्साह",
+      "on": "खुसी",
+      "y": 250,
+      "s": 72,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "art": "scenes/ef_happy_spend",
+      "y": 700,
+      "h": 465,
+      "on": "जब"
+     },
+     {
+      "label": "बजेट बिर्सेर खर्च",
+      "on": "बजेट",
+      "y": 1150,
+      "s": 60,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "e07",
+   "type": "flow",
+   "narration": "अनि जब दुःखी हुन्छौं, मनलाई खुसी बनाउन अनावश्यक किनमेल गर्छौं।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "label": "EMOTIONAL SPENDING",
+      "on": "दुःखी",
+      "y": 250,
+      "s": 68,
+      "tone": "neg",
+      "x": 500,
+      "chip": true,
+      "from": -1
+     },
+     {
+      "art": "scenes/ef_sad_shop",
+      "y": 560,
+      "h": 420,
+      "on": "अनि",
+      "from": -1
+     },
+     {
+      "art": "scenes/ef_worried_exp",
+      "y": 1060,
+      "h": 420,
+      "on": "अनावश्यक"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e08",
+   "type": "flow",
+   "narration": "यसरी कहिले लोभले, कहिले डरले, त कहिले सामाजिक दबाबले हाम्रो आर्थिक निर्णय गरिरहेको हुन्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/ef_logic_emotion",
+      "y": 640,
+      "h": 523,
+      "on": "यसरी"
+     },
+     {
+      "label": "लोभ • डर • सामाजिक दबाब",
+      "on": "सामाजिक",
+      "y": 1080,
+      "s": 62,
+      "tone": "neg",
+      "x": 500
+     },
+     {
+      "label": "EMOTION vs LOGIC",
+      "on": "निर्णय",
+      "y": 1200,
+      "s": 73,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "e09",
+   "type": "flow",
+   "narration": "त्यसैले कुनै पनि ठूलो आर्थिक निर्णय लिनुअघि आफैँलाई तीनवटा प्रश्न सोध्नुहोस्।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/ef_brain_q",
+      "y": 640,
+      "h": 417,
+      "on": "त्यसैले"
+     },
+     {
+      "label": "THINK BEFORE\nYOU SPEND",
+      "on": "तीनवटा",
+      "y": 1150,
+      "s": 82,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "e10",
+   "type": "flow",
+   "narration": "के यो मेरो वास्तविक आवश्यकता हो?",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/ef_q1",
+      "y": 640,
+      "h": 593,
+      "on": "के"
+     },
+     {
+      "label": "NEED OR WANT?",
+      "on": "वास्तविक",
+      "y": 1150,
+      "s": 85,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "e11",
+   "type": "flow",
+   "narration": "के मेरो आर्थिक क्षमताले यसलाई धान्न सक्छ?",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/ef_q2",
+      "y": 640,
+      "h": 586,
+      "on": "के"
+     },
+     {
+      "label": "CAN I AFFORD IT?",
+      "on": "क्षमताले",
+      "y": 1150,
+      "s": 85,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "e12",
+   "type": "flow",
+   "narration": "के भोलि पनि मलाई यो निर्णय सही लाग्नेछ?",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/ef_q3",
+      "y": 640,
+      "h": 560,
+      "on": "के"
+     },
+     {
+      "label": "WILL I REGRET IT?",
+      "on": "भोलि",
+      "y": 1150,
+      "s": 85,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "e13",
+   "type": "flow",
+   "narration": "याद राख्नुहोस्, भावना क्षणिक हुन्छ, तर भावनामा बगेर लिएको आर्थिक निर्णयको असर वर्षौंसम्म रहन सक्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/ef_emotion_years",
+      "y": 620,
+      "h": 417,
+      "on": "याद"
+     },
+     {
+      "label": "TEMPORARY EMOTION.",
+      "on": "क्षणिक",
+      "y": 1060,
+      "s": 69,
+      "tone": "neg",
+      "x": 500
+     },
+     {
+      "label": "LONG-TERM CONSEQUENCES.",
+      "on": "वर्षौंसम्म",
+      "y": 1160,
+      "s": 69,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "e14",
+   "type": "flow",
+   "narration": "पैसाको निर्णय भावनाले होइन, विवेकले गर्नुहोस्।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "art": "scenes/ef_free",
+      "y": 470,
+      "h": 396,
+      "on": "पैसाको"
+     },
+     {
+      "art": "scenes/ef_slogan",
+      "y": 880,
+      "h": 300,
+      "on": "विवेकले",
+      "from": -1
+     },
+     {
+      "label": "CONTROL YOUR EMOTIONS.\nCONTROL YOUR MONEY.",
+      "on": "गर्नुहोस्",
+      "y": 1250,
+      "s": 60,
+      "tone": "deep",
+      "x": 500,
+      "from": -1
+     }
+    ]
+   }
+  },
+  {
+   "id": "e15",
+   "type": "flow",
+   "narration": "अनि भन्नुहोस्, तपाईंको आर्थिक निर्णयमा सबैभन्दा बढी हावी हुने भावना कुन हो?",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/ef_comment_poll",
+      "y": 640,
+      "h": 255,
+      "on": "अनि"
+     },
+     {
+      "label": "लोभ | डर | अहंकार | खुसी",
+      "on": "भावना",
+      "y": 960,
+      "s": 67,
+      "tone": "neg",
+      "x": 500
+     },
+     {
+      "label": "Comment Below",
+      "on": "कुन",
+      "y": 1100,
+      "s": 72,
+      "tone": "deep",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "e16",
+   "type": "card-outro",
+   "narration": "Growth Grantha",
+   "transition": "fade",
+   "data": {
+    "line": "वित्तीय ज्ञान, व्यावसायिक सफलता।",
+    "endAt": 75,
+    "subtitles": false
+   }
+  }
+ ]
+}

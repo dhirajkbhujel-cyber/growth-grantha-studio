@@ -408,3 +408,9 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   business shop, bank + FD certificate, pros/risk cards for each option (re/share/biz/fd_card), thinking about 4 options,
   return-vs-risk balance, diversification wheel, 4 decision factors, "तपाईंको रोजाइ?" poll clipboard.
 - `scripts/clean_edges.py <png>...` removes neighbour slivers along crop edges.
+
+## Emotional Finance (`gg_emotional_finance.png`)
+- `scenes/ef_*` (21): emotion puppets (लोभ/डर/अहंकार/खुसी), thinking with heart-vs-money balance, income up / wealth flat,
+  money flying from wallet, greed BUY, fear SELL, ego car + loan, salary excitement shopping, sad online shopping, happy box,
+  worried expenses, logic vs emotion brain, blue brain with 3 questions, question cards 1-3, emotion (short) vs years (long),
+  breaking free, financial plan, slogan "पैसाको निर्णय भावनाले होइन, विवेकले गर्नुहोस्।", emotion poll + Comment Below.
