@@ -414,3 +414,10 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   money flying from wallet, greed BUY, fear SELL, ego car + loan, salary excitement shopping, sad online shopping, happy box,
   worried expenses, logic vs emotion brain, blue brain with 3 questions, question cards 1-3, emotion (short) vs years (long),
   breaking free, financial plan, slogan "पैसाको निर्णय भावनाले होइन, विवेकले गर्नुहोस्।", emotion poll + Comment Below.
+
+## Stock Broker (`gg_stock_broker.png`)
+- `scenes/sb_*` (20): profit/commission/loss investors, Share Brokerage office, active vs slow market offices, Nepal brokerage
+  commission slab table (0.36%-0.24%), commission distribution pie (Broker/NEPSE/SEBON), market cycle, trading volume bars,
+  active/slow market examples (48 L / 9.6 L), operating profit/loss tables, happy/worried/sad broker, credit/liquidity/
+  financing/regulatory risk icons, key takeaway (profit -> reserve -> sustainability).
+  (Prefix `sb_`, not `bk_`: `bk_*` is the earlier banking set.)

@@ -1,0 +1,664 @@
+{
+ "slug": "stock-broker",
+ "topic": "StockBroker",
+ "title": "Share Broker ko Business",
+ "fps": 30,
+ "theme": "card",
+ "palette": "navy",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.5,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/stock-broker/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0.6
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "b01",
+   "type": "flow",
+   "narration": "तपाईंले शेयर बजारमा नाफा कमाउनुस् वा घाटा व्यहोर्नुस्, शेयर ब्रोकरले भने हरेक कारोबारबाट कमिसन कमाउँछ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/sb_hook",
+      "pre": true,
+      "y": 560,
+      "h": 324
+     },
+     {
+      "label": "Investor: Profit or Loss",
+      "on": "घाटा",
+      "y": 1000,
+      "s": 56,
+      "tone": "neg",
+      "x": 500
+     },
+     {
+      "label": "Broker Earns Commission",
+      "on": "कमिसन",
+      "y": 1110,
+      "s": 64,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "b02",
+   "type": "flow",
+   "narration": "तर के शेयर ब्रोकरको व्यवसाय सधैं नाफामा हुन्छ त?",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "art": "scenes/sb_office",
+      "y": 470,
+      "h": 440,
+      "on": "तर"
+     },
+     {
+      "art": "scenes/sb_worried",
+      "y": 900,
+      "h": 380,
+      "on": "सधैं",
+      "from": -1
+     },
+     {
+      "label": "Is Brokerage Always Profitable?",
+      "on": "नाफामा",
+      "y": 1200,
+      "s": 60,
+      "tone": "neg",
+      "x": 500,
+      "from": -1
+     }
+    ]
+   }
+  },
+  {
+   "id": "b03",
+   "type": "flow",
+   "narration": "नेपालमा शेयर ब्रोकरले कारोबार रकमअनुसार ०.२४ प्रतिशतदेखि ०.३६ प्रतिशतसम्म कमिसन उठाउँछ।",
+   "transition": "none",
+   "data": {
+    "title": "Brokerage Commission",
+    "titleOn": "नेपालमा",
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/sb_comm_table",
+      "y": 640,
+      "h": 620,
+      "on": "नेपालमा"
+     },
+     {
+      "label": "0.24% – 0.36%",
+      "on": "०.२४",
+      "y": 1110,
+      "s": 96,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "b04",
+   "type": "flow",
+   "narration": "उठाएको सम्पूर्ण कमिसन भने ब्रोकरको आम्दानी हुँदैन। त्यसको केही हिस्सा NEPSE र SEBON लाई बुझाउनुपर्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/sb_pie",
+      "y": 600,
+      "h": 560,
+      "on": "उठाएको"
+     },
+     {
+      "label": "Broker • NEPSE • SEBON",
+      "on": "NEPSE",
+      "y": 1050,
+      "s": 56,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "Gross Commission ≠ Net Revenue",
+      "on": "हुँदैन",
+      "y": 1160,
+      "s": 48,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "b05",
+   "type": "flow",
+   "narration": "अन्य व्यवसायजस्तै शेयर ब्रोकरको व्यवसायमा पनि Season र Off-season हुन्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/sb_active",
+      "x": 500,
+      "y": 440,
+      "h": 440,
+      "on": "अन्य"
+     },
+     {
+      "art": "scenes/sb_slow",
+      "x": 500,
+      "y": 930,
+      "h": 440,
+      "on": "Season"
+     },
+     {
+      "label": "Active Market vs Slow Market",
+      "on": "Off-season",
+      "y": 1290,
+      "s": 58,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "b06",
+   "type": "flow",
+   "narration": "तर यसको Season चाडपर्व वा मौसमले होइन, Market Cycle र Trading Volume ले निर्धारण गर्छ।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "art": "scenes/sb_cycle",
+      "y": 480,
+      "h": 460,
+      "on": "तर"
+     },
+     {
+      "art": "scenes/sb_volume",
+      "y": 980,
+      "h": 420,
+      "on": "Trading"
+     },
+     {
+      "label": "Volume decides Revenue",
+      "on": "निर्धारण",
+      "y": 1300,
+      "s": 58,
+      "tone": "gold",
+      "x": 500,
+      "from": -1
+     }
+    ]
+   }
+  },
+  {
+   "id": "b07",
+   "type": "flow",
+   "narration": "अब एउटा उदाहरण हेरौं। मानौं, एउटा ब्रोकरको दैनिक कारोबार १० करोड, प्रभावकारी खुद कमिसन दर ०.२४ प्रतिशत र महिनामा २० कारोबार दिन छन्।",
+   "transition": "none",
+   "data": {
+    "title": "Example: Active Market",
+    "titleOn": "अब",
+    "chain": false,
+    "note": "Illustrative Example",
+    "items": [
+     {
+      "label": "Illustrative Example",
+      "on": "अब",
+      "y": 300,
+      "s": 44,
+      "tone": "gold",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "Daily Turnover: Rs. 10 Crore",
+      "on": "१०",
+      "y": 520,
+      "s": 64,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "Net Commission: 0.24%",
+      "on": "०.२४",
+      "y": 680,
+      "s": 64,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "Trading Days: 20",
+      "on": "२०",
+      "y": 840,
+      "s": 64,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "b08",
+   "type": "flow",
+   "narration": "यसरी मासिक आम्दानी ४८ लाख हुन्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Monthly Revenue",
+    "chain": false,
+    "note": "Illustrative Example",
+    "items": [
+     {
+      "label": "Rs. 10 Crore × 0.24% × 20",
+      "on": "यसरी",
+      "y": 360,
+      "s": 60,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "= Rs. 48,00,000",
+      "on": "४८",
+      "y": 500,
+      "s": 92,
+      "tone": "pos",
+      "x": 500
+     },
+     {
+      "art": "scenes/sb_ex_active",
+      "y": 920,
+      "h": 480,
+      "on": "मासिक"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b09",
+   "type": "flow",
+   "narration": "मासिक सञ्चालन खर्च १५ लाख छ भने नाफा ३३ लाख हुन्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Operating Profit",
+    "chain": false,
+    "note": "Illustrative Example",
+    "items": [
+     {
+      "label": "Revenue: Rs. 48 Lakh",
+      "on": "मासिक",
+      "y": 330,
+      "s": 58,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "Operating Cost: − Rs. 15 Lakh",
+      "on": "१५",
+      "y": 450,
+      "s": 58,
+      "tone": "neg",
+      "x": 500
+     },
+     {
+      "label": "Operating Profit: Rs. 33 Lakh",
+      "on": "३३",
+      "y": 580,
+      "s": 54,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "art": "scenes/sb_happy_broker",
+      "y": 960,
+      "h": 440,
+      "on": "३३"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b10",
+   "type": "flow",
+   "narration": "तर बजार सुस्त भएर दैनिक कारोबार २ करोडमा झर्‍यो भने?",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/sb_slow",
+      "y": 520,
+      "h": 480,
+      "on": "तर"
+     },
+     {
+      "label": "Rs. 10 Crore → Rs. 2 Crore",
+      "on": "२",
+      "y": 930,
+      "s": 66,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "Trading Volume Down 80%",
+      "on": "झर्‍यो",
+      "y": 1060,
+      "s": 66,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "b11",
+   "type": "flow",
+   "narration": "मासिक आम्दानी ९ लाख ६० हजारमा सीमित हुन्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Example: Slow Market",
+    "chain": false,
+    "note": "Illustrative Example",
+    "items": [
+     {
+      "label": "Rs. 2 Crore × 0.24% × 20",
+      "on": "मासिक",
+      "y": 360,
+      "s": 60,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "= Rs. 9,60,000",
+      "on": "९",
+      "y": 500,
+      "s": 92,
+      "tone": "neg",
+      "x": 500
+     },
+     {
+      "label": "Rs. 48 Lakh → Rs. 9.6 Lakh",
+      "on": "सीमित",
+      "y": 640,
+      "s": 54,
+      "tone": "gold",
+      "x": 500
+     },
+     {
+      "art": "scenes/sb_ex_slow",
+      "y": 1000,
+      "h": 440,
+      "on": "सीमित"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b12",
+   "type": "flow",
+   "narration": "तर सञ्चालन खर्च १५ लाख नै रह्यो भने मासिक ५ लाख ४० हजार घाटा हुन्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Operating Loss",
+    "chain": false,
+    "note": "Illustrative Example",
+    "items": [
+     {
+      "label": "Revenue: Rs. 9.6 Lakh",
+      "on": "तर",
+      "y": 330,
+      "s": 58,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "Operating Cost: − Rs. 15 Lakh",
+      "on": "१५",
+      "y": 450,
+      "s": 58,
+      "tone": "neg",
+      "x": 500
+     },
+     {
+      "label": "Operating Loss: Rs. 5.4 Lakh",
+      "on": "हजार",
+      "y": 580,
+      "s": 54,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "art": "scenes/sb_sad",
+      "y": 960,
+      "h": 440,
+      "on": "घाटा"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b13",
+   "type": "flow",
+   "narration": "यसबाहेक ग्राहकले समयमा पैसा नतिर्ने Credit Risk, Settlement गर्न पैसा नपुग्ने Liquidity Risk, बैंकको ब्याज खर्च र नियामकीय परिवर्तनको जोखिम पनि हुन्छ।",
+   "transition": "none",
+   "data": {
+    "title": "Major Risks",
+    "titleOn": "यसबाहेक",
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/sb_credit",
+      "y": 480,
+      "h": 360,
+      "x": 270,
+      "w": 440,
+      "on": "ग्राहकले"
+     },
+     {
+      "art": "scenes/sb_liquidity",
+      "y": 480,
+      "h": 360,
+      "x": 730,
+      "w": 440,
+      "on": "Settlement"
+     },
+     {
+      "art": "scenes/sb_financing",
+      "y": 900,
+      "h": 360,
+      "x": 270,
+      "w": 440,
+      "on": "बैंकको"
+     },
+     {
+      "art": "scenes/sb_regulatory",
+      "y": 900,
+      "h": 360,
+      "x": 730,
+      "w": 440,
+      "on": "नियामकीय"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b14",
+   "type": "flow",
+   "narration": "त्यसैले शेयर ब्रोकरको व्यवसाय बाहिरबाट हेर्दा आकर्षक देखिए पनि यो अत्यन्तै Market-dependent र Risk-sensitive व्यवसाय हो।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/sb_office",
+      "y": 520,
+      "h": 480,
+      "on": "त्यसैले"
+     },
+     {
+      "label": "Market-Dependent Business",
+      "on": "Market-dependent",
+      "y": 940,
+      "s": 60,
+      "tone": "deep",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "Risk-Sensitive Business",
+      "on": "Risk-sensitive",
+      "y": 1080,
+      "s": 60,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "b15",
+   "type": "flow",
+   "narration": "सक्रिय बजारमा नाफा कमाउनु अवसर हो, तर सुस्त बजारमा पनि व्यवसाय टिकाउन सक्नु वास्तविक वित्तीय व्यवस्थापन हो।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/sb_takeaway",
+      "y": 560,
+      "h": 366,
+      "on": "सक्रिय"
+     },
+     {
+      "label": "Earning Profit is an Opportunity.",
+      "on": "अवसर",
+      "y": 960,
+      "s": 52,
+      "tone": "pos",
+      "x": 500
+     },
+     {
+      "label": "Sustaining Business is\nFinancial Management.",
+      "on": "टिकाउन",
+      "y": 1100,
+      "s": 58,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "b16",
+   "type": "flow",
+   "narration": "यस्तै वित्तीय तथा व्यावसायिक ज्ञानका लागि Growth Grantha सँग जोडिनुहोस्।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "label": "GROWTH GRANTHA",
+      "on": "यस्तै",
+      "y": 600,
+      "s": 96,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "Learn. Understand. Grow.",
+      "on": "ज्ञानका",
+      "y": 740,
+      "s": 58,
+      "tone": "gold",
+      "x": 500
+     },
+     {
+      "label": "Follow for More Financial Insights.",
+      "on": "जोडिनुहोस्",
+      "y": 880,
+      "s": 48,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "b17",
+   "type": "flow",
+   "narration": "Disclaimer: प्रस्तुत गणना काल्पनिक उदाहरण तथा अनुमानमा आधारित छ। वास्तविक आम्दानी र नाफा फरक हुन सक्छ। यस गणनामा बैंकको ब्याज, आयकर तथा अन्य अतिरिक्त खर्च समावेश गरिएको छैन।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "label": "Disclaimer",
+      "on": "Disclaimer",
+      "y": 400,
+      "s": 64,
+      "tone": "gold",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "The calculations are illustrative,\nbased on assumed trading volumes,\nnet commission rates and operating\nexpenses. Actual revenue and profit\nmay vary. Financing costs, income tax\nand other expenses are excluded.",
+      "on": "प्रस्तुत",
+      "y": 760,
+      "s": 46,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "This video is for educational purposes only.",
+      "on": "समावेश",
+      "y": 1130,
+      "s": 44,
+      "tone": "neg",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "b18",
+   "type": "card-outro",
+   "narration": "Growth Grantha",
+   "transition": "fade",
+   "data": {
+    "line": "Learn. Understand. Grow.",
+    "endAt": 75,
+    "subtitles": false
+   }
+  }
+ ]
+}
