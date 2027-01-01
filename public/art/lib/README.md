@@ -421,3 +421,9 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   active/slow market examples (48 L / 9.6 L), operating profit/loss tables, happy/worried/sad broker, credit/liquidity/
   financing/regulatory risk icons, key takeaway (profit -> reserve -> sustainability).
   (Prefix `sb_`, not `bk_`: `bk_*` is the earlier banking set.)
+
+## Income Sources 2027 (`gg_income_2027_a.png`, `gg_income_2027_b.png`)
+- `scenes/is_*` (24): hook "2027 मा पैसा कमाउने TOP 5", numbered panels 01-05 (AI & Automation, Content Creation, Freelancing &
+  Remote Jobs, Online Business, Investment & Asset Income with risk note), AI man + robot, creator, freelancer (Upwork/Fiverr),
+  online shop man, investor, thinking man, learn -> idea, skill books, growth man, goal target, money plant, TOP 5 badge,
+  Build Skills / Create Value / Earn Better cards + slogan, key-skills strip, learning journey strip.

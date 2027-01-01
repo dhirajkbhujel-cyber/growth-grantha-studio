@@ -1,0 +1,361 @@
+{
+ "slug": "income-2027",
+ "topic": "IncomeSources2027",
+ "title": "2027 मा पैसा कमाउने Top 5 Income Sources",
+ "fps": 30,
+ "theme": "card",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.0,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/income-2027/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0.6
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "i01",
+   "type": "flow",
+   "narration": "2027 मा पैसा कमाउन चाहनुहुन्छ? यी पाँचवटा Income Sources बारे आजै बुझ्नुहोस्।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/is_hook",
+      "pre": true,
+      "x": 500,
+      "y": 560,
+      "h": 640
+     },
+     {
+      "label": "TOP 5 INCOME SOURCES · 2027",
+      "on": "पाँचवटा",
+      "y": 1060,
+      "s": 52,
+      "tone": "gold",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "i02",
+   "type": "flow",
+   "narration": "Number 1 – AI & Automation AI Tools प्रयोग गरेर व्यवसायका कामहरू Automate गर्ने र विभिन्न Digital Services प्रदान गरेर पैसा कमाउन सकिन्छ।",
+   "transition": "none",
+   "data": {
+    "title": "01 | AI & Automation",
+    "titleOn": "Number",
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/is_ai_panel",
+      "x": 500,
+      "y": 600,
+      "h": 640,
+      "on": "Number"
+     },
+     {
+      "label": "AI Tools → Automate",
+      "on": "Automate",
+      "y": 1020,
+      "s": 48,
+      "tone": "deep",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "Digital Services",
+      "on": "Digital",
+      "y": 1155,
+      "s": 48,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "i03",
+   "type": "flow",
+   "narration": "Number 2 – Content Creation Facebook, YouTube, TikTok, Online Courses र Digital Products पनि आम्दानीका स्रोत बन्न सक्छन्।",
+   "transition": "none",
+   "data": {
+    "title": "02 | Content Creation",
+    "titleOn": "Number",
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/is_content_panel",
+      "x": 500,
+      "y": 600,
+      "h": 601,
+      "on": "Number"
+     },
+     {
+      "label": "Facebook • YouTube • TikTok",
+      "on": "Facebook",
+      "y": 1020,
+      "s": 48,
+      "tone": "deep",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "Online Courses • Digital Products",
+      "on": "Online",
+      "y": 1155,
+      "s": 48,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "i04",
+   "type": "flow",
+   "narration": "Number 3 – Freelancing & Remote Jobs Accounting, Video Editing, Graphic Design, Coding वा Digital Marketing जस्ता सीपबाट नेपालमै बसेर विदेशी मुद्रा कमाउन सकिन्छ।",
+   "transition": "none",
+   "data": {
+    "title": "03 | Freelancing & Remote Jobs",
+    "titleOn": "Number",
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/is_freelance_panel",
+      "x": 500,
+      "y": 600,
+      "h": 559,
+      "on": "Number"
+     },
+     {
+      "label": "Accounting • Design • Coding",
+      "on": "Accounting",
+      "y": 1020,
+      "s": 48,
+      "tone": "deep",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "नेपालमै बसेर विदेशी मुद्रा",
+      "on": "नेपालमै",
+      "y": 1155,
+      "s": 48,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "i05",
+   "type": "flow",
+   "narration": "Number 4 – Online Business E-commerce, Reselling तथा आफ्नै Product वा Service अनलाइनमार्फत बिक्री गरेर आम्दानी गर्न सकिन्छ।",
+   "transition": "none",
+   "data": {
+    "title": "04 | Online Business",
+    "titleOn": "Number",
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/is_online_panel",
+      "x": 500,
+      "y": 600,
+      "h": 533,
+      "on": "Number"
+     },
+     {
+      "label": "E-commerce • Reselling",
+      "on": "E-commerce",
+      "y": 1020,
+      "s": 48,
+      "tone": "deep",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "आफ्नै Product / Service",
+      "on": "आफ्नै",
+      "y": 1155,
+      "s": 48,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "i06",
+   "type": "flow",
+   "narration": "Number 5 – Investment Share Market, Mutual Fund, Fixed Deposit तथा अन्य सम्पत्तिमा लगानी गरेर पनि आम्दानी गर्न सकिन्छ। तर लगानीको जोखिम बुझ्न जरुरी छ।",
+   "transition": "none",
+   "data": {
+    "title": "05 | Investment & Asset Income",
+    "titleOn": "Number",
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/is_invest_panel",
+      "x": 500,
+      "y": 600,
+      "h": 533,
+      "on": "Number"
+     },
+     {
+      "label": "Share • Mutual Fund • FD • Property",
+      "on": "Share",
+      "y": 1020,
+      "s": 48,
+      "tone": "deep",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "जोखिम बुझ्न जरुरी",
+      "on": "जोखिम",
+      "y": 1155,
+      "s": 48,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "Income opportunities involve varying levels of skill,\neffort and risk. Investment returns are not guaranteed.",
+      "on": "तर",
+      "y": 1330,
+      "s": 34,
+      "tone": "deep",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "i07",
+   "type": "flow",
+   "narration": "तर याद राख्नुहोस्, पैसा कमाउने अवसरहरू जति नै धेरै भए पनि, ती अवसरलाई आम्दानीमा बदल्न तपाईंले आफूलाई Skilled बनाउनै पर्छ।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "art": "scenes/is_think",
+      "x": 500,
+      "y": 420,
+      "h": 380,
+      "on": "तर"
+     },
+     {
+      "art": "scenes/is_skill_books",
+      "x": 500,
+      "y": 880,
+      "h": 380,
+      "on": "आम्दानीमा"
+     },
+     {
+      "label": "अवसर → Skill → आम्दानी",
+      "on": "Skilled",
+      "y": 1240,
+      "s": 62,
+      "tone": "gold",
+      "x": 500,
+      "from": -1
+     }
+    ]
+   }
+  },
+  {
+   "id": "i08",
+   "type": "flow",
+   "narration": "त्यसैले 2027 मा पैसा कमाउने लक्ष्य मात्र नराख्नुहोस्, पैसा कमाउन सक्ने क्षमता विकास गर्ने लक्ष्य पनि राख्नुहोस्।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "art": "scenes/is_learn_q",
+      "x": 500,
+      "y": 330,
+      "h": 320,
+      "on": "त्यसैले"
+     },
+     {
+      "art": "scenes/is_growth_man",
+      "x": 500,
+      "y": 760,
+      "h": 380,
+      "on": "विकास"
+     },
+     {
+      "art": "scenes/is_slogan",
+      "x": 500,
+      "y": 1200,
+      "h": 380,
+      "from": -1,
+      "on": "पनि"
+     }
+    ]
+   }
+  },
+  {
+   "id": "i09",
+   "type": "flow",
+   "narration": "Learn More, Earn Better, Grow Together.",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/is_build",
+      "x": 500,
+      "y": 380,
+      "h": 260,
+      "on": "Learn"
+     },
+     {
+      "art": "scenes/is_create",
+      "x": 500,
+      "y": 680,
+      "h": 260,
+      "on": "Earn"
+     },
+     {
+      "art": "scenes/is_earn",
+      "x": 500,
+      "y": 980,
+      "h": 260,
+      "on": "Grow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "i10",
+   "type": "card-outro",
+   "narration": "Growth Grantha.",
+   "transition": "fade",
+   "data": {
+    "line": "Finance | Business | Investment | Growth",
+    "endAt": 75
+   }
+  }
+ ]
+}
