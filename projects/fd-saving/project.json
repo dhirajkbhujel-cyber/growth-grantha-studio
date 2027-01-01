@@ -1,0 +1,514 @@
+{
+ "slug": "fd-saving",
+ "topic": "FDSavingOrInvestment",
+ "title": "Fixed Deposit बचत हो कि लगानी?",
+ "fps": 30,
+ "theme": "card",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.0,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/fd-saving/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0.6
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "f01",
+   "type": "flow",
+   "narration": "तपाईंले बैंकमा Fixed Deposit गर्नुभएको छ?",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/fs_bank",
+      "x": 500,
+      "pre": true,
+      "y": 560,
+      "h": 560
+     },
+     {
+      "label": "FIXED DEPOSIT (FD)",
+      "on": "Fixed",
+      "y": 1000,
+      "s": 80,
+      "tone": "deep",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "f02",
+   "type": "flow",
+   "narration": "तर कहिल्यै सोच्नुभएको छ, Fixed Deposit बचत हो कि लगानी?",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/fs_question",
+      "x": 500,
+      "y": 430,
+      "h": 420,
+      "on": "तर"
+     },
+     {
+      "art": "scenes/fs_piggy_invest",
+      "x": 500,
+      "y": 900,
+      "h": 378,
+      "on": "बचत"
+     },
+     {
+      "label": "FD = Saving or Investment?",
+      "on": "लगानी",
+      "y": 1230,
+      "s": 64,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "f03",
+   "type": "flow",
+   "narration": "यो बुझ्न पहिले Saving र Investment बीचको फरक बुझ्नुपर्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/fs_vs",
+      "x": 500,
+      "y": 420,
+      "h": 380,
+      "on": "यो"
+     },
+     {
+      "art": "scenes/fs_jars",
+      "x": 500,
+      "y": 900,
+      "h": 460,
+      "on": "Saving"
+     }
+    ]
+   }
+  },
+  {
+   "id": "f04",
+   "type": "flow",
+   "narration": "Saving भनेको आफ्नो आम्दानीबाट केही रकम भविष्यका लागि छुट्याउनु हो।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "art": "scenes/fs_salary",
+      "x": 500,
+      "y": 450,
+      "h": 440,
+      "on": "Saving"
+     },
+     {
+      "art": "scenes/fs_safe",
+      "x": 500,
+      "y": 900,
+      "h": 360,
+      "on": "भविष्यका"
+     },
+     {
+      "label": "Saving = Setting Money Aside",
+      "on": "छुट्याउनु",
+      "y": 1230,
+      "s": 60,
+      "tone": "deep",
+      "x": 500,
+      "chip": true,
+      "from": -1
+     }
+    ]
+   }
+  },
+  {
+   "id": "f05",
+   "type": "flow",
+   "narration": "Investment भनेको आफ्नो पैसालाई प्रतिफल कमाउने उद्देश्यले परिचालन गर्नु हो।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/fs_plant_coins",
+      "x": 500,
+      "y": 580,
+      "h": 600,
+      "on": "Investment"
+     },
+     {
+      "label": "Investment =\nMoney Working for You",
+      "on": "प्रतिफल",
+      "y": 1090,
+      "s": 62,
+      "tone": "pos",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "f06",
+   "type": "flow",
+   "narration": "मानौं, तपाईंले आफ्नो आम्दानीबाट एक लाख रुपैयाँ बचत गर्नुभयो।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/fs_bag",
+      "x": 500,
+      "y": 560,
+      "h": 560,
+      "on": "मानौं"
+     },
+     {
+      "label": "Total Savings",
+      "on": "एक",
+      "y": 990,
+      "s": 56,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "NPR 1,00,000",
+      "on": "लाख",
+      "y": 1100,
+      "s": 96,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "f07",
+   "type": "flow",
+   "narration": "त्यो पैसा घरमै राख्नुभयो भने त्यो बचत हो।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/fs_safe",
+      "x": 500,
+      "y": 560,
+      "h": 540,
+      "on": "त्यो"
+     },
+     {
+      "label": "Cash at Home",
+      "on": "घरमै",
+      "y": 980,
+      "s": 60,
+      "tone": "deep",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "NPR 1,00,000 → NPR 1,00,000",
+      "on": "बचत",
+      "y": 1110,
+      "s": 60,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "f08",
+   "type": "flow",
+   "narration": "तर त्यही एक लाख रुपैयाँ बैंकमा वार्षिक पाँच प्रतिशत ब्याजदरमा Fixed Deposit गर्नुभयो भने,",
+   "transition": "none",
+   "data": {
+    "title": "FIXED DEPOSIT @ 5%",
+    "titleOn": "तर",
+    "chain": false,
+    "note": "Illustrative example (assumed rates)",
+    "items": [
+     {
+      "art": "scenes/fs_bank_desk",
+      "x": 500,
+      "y": 470,
+      "h": 440,
+      "on": "तर"
+     },
+     {
+      "art": "scenes/fs_details",
+      "x": 500,
+      "y": 940,
+      "h": 380,
+      "on": "पाँच"
+     }
+    ]
+   }
+  },
+  {
+   "id": "f09",
+   "type": "flow",
+   "narration": "एक वर्षमा कर कटाउनुअघि पाँच हजार रुपैयाँ ब्याज कमाउनुहुन्छ।",
+   "transition": "none",
+   "data": {
+    "title": "After 1 Year",
+    "chain": false,
+    "note": "Illustrative example (assumed rates)",
+    "items": [
+     {
+      "art": "scenes/fs_calc",
+      "x": 500,
+      "y": 420,
+      "h": 380,
+      "on": "एक"
+     },
+     {
+      "label": "Principal: NPR 1,00,000",
+      "on": "एक",
+      "y": 720,
+      "s": 56,
+      "tone": "deep",
+      "x": 500
+     },
+     {
+      "label": "Interest: + NPR 5,000",
+      "on": "पाँच",
+      "y": 830,
+      "s": 60,
+      "tone": "pos",
+      "x": 500
+     },
+     {
+      "label": "Total: NPR 1,05,000",
+      "on": "ब्याज",
+      "y": 960,
+      "s": 76,
+      "tone": "gold",
+      "x": 500,
+      "chip": true
+     },
+     {
+      "label": "Before Tax",
+      "on": "कटाउनुअघि",
+      "y": 1080,
+      "s": 46,
+      "tone": "neg",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "f10",
+   "type": "flow",
+   "narration": "यसरी तपाईंको पैसाले पनि पैसा कमाउन थाल्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/fs_ok_cash",
+      "x": 500,
+      "y": 560,
+      "h": 520,
+      "on": "यसरी"
+     },
+     {
+      "label": "Let Your Money\nWork for You!",
+      "on": "कमाउन",
+      "y": 1040,
+      "s": 72,
+      "tone": "pos",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "f11",
+   "type": "flow",
+   "narration": "त्यसैले Fixed Deposit लाई Low-Risk, Fixed-Income Investment मानिन्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/fs_fd_card",
+      "x": 500,
+      "y": 560,
+      "h": 560,
+      "on": "त्यसैले"
+     },
+     {
+      "label": "Low-Risk • Fixed-Income",
+      "on": "Investment",
+      "y": 1010,
+      "s": 58,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "f12",
+   "type": "flow",
+   "narration": "तर Fixed Deposit पनि पूर्ण रूपमा जोखिमरहित भने हुँदैन।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/fs_zero_risk",
+      "x": 500,
+      "y": 580,
+      "h": 600,
+      "on": "तर"
+     },
+     {
+      "label": "Low Risk ≠ Zero Risk",
+      "on": "जोखिमरहित",
+      "y": 1050,
+      "s": 80,
+      "tone": "neg",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "f13",
+   "type": "flow",
+   "narration": "मुद्रास्फीति ब्याजदरभन्दा बढी भएमा तपाईंको पैसाको वास्तविक क्रयशक्ति घट्न सक्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "note": "Illustrative: 5% FD and 7% inflation are assumed rates.",
+    "items": [
+     {
+      "art": "scenes/fs_inflation",
+      "x": 500,
+      "y": 540,
+      "h": 520,
+      "on": "मुद्रास्फीति"
+     },
+     {
+      "label": "Inflation 7% > FD Interest 5%",
+      "on": "बढी",
+      "y": 960,
+      "s": 58,
+      "tone": "neg",
+      "x": 500
+     },
+     {
+      "label": "Purchasing Power ↓",
+      "on": "क्रयशक्ति",
+      "y": 1080,
+      "s": 72,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "f14",
+   "type": "flow",
+   "narration": "याद राख्नुहोस्, बचतले पूँजी निर्माण गर्छ भने लगानीले त्यो पूँजी बढाउने अवसर दिन्छ।",
+   "transition": "none",
+   "data": {
+    "items": [
+     {
+      "art": "scenes/fs_saving_builds",
+      "x": 500,
+      "y": 400,
+      "h": 420,
+      "on": "याद"
+     },
+     {
+      "art": "scenes/fs_invest_grows",
+      "x": 500,
+      "y": 860,
+      "h": 420,
+      "on": "लगानीले"
+     },
+     {
+      "label": "SAVING BUILDS CAPITAL.\nINVESTMENT HELPS IT GROW.",
+      "on": "अवसर",
+      "y": 1250,
+      "s": 56,
+      "tone": "deep",
+      "x": 500,
+      "from": -1
+     }
+    ]
+   }
+  },
+  {
+   "id": "f15",
+   "type": "flow",
+   "narration": "Learn More, Earn Better, Grow Together.",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/fs_learn",
+      "x": 500,
+      "y": 390,
+      "h": 380,
+      "on": "Learn"
+     },
+     {
+      "art": "scenes/fs_earn",
+      "x": 500,
+      "y": 790,
+      "h": 380,
+      "on": "Earn"
+     },
+     {
+      "art": "scenes/fs_grow",
+      "x": 500,
+      "y": 1190,
+      "h": 380,
+      "on": "Grow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "f16",
+   "type": "card-outro",
+   "narration": "Growth Grantha.",
+   "transition": "fade",
+   "data": {
+    "line": "Finance | Business | Investment | Growth",
+    "endAt": 75
+   }
+  }
+ ]
+}

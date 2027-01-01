@@ -427,3 +427,10 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   Remote Jobs, Online Business, Investment & Asset Income with risk note), AI man + robot, creator, freelancer (Upwork/Fiverr),
   online shop man, investor, thinking man, learn -> idea, skill books, growth man, goal target, money plant, TOP 5 badge,
   Build Skills / Create Value / Earn Better cards + slogan, key-skills strip, learning journey strip.
+
+## FD: Saving or Investment (`gg_fd_saving.png`)
+- `scenes/fs_*` (28): glasses man in green jacket (think, idea, ok + cash, laptop, writing, presenting), bank, "FD Saving or
+  Investment?" bubble, piggy vs investment, Saving vs Investment, saving/investment jars, salary, bills, NPR 1,00,000 bag,
+  safe, bank desk FD, FD details card, calculator 1,00,000 x 5% = 5,000, total 1,05,000 card, coin plant, FD low risk card,
+  Low Risk ≠ Zero Risk, FD 5% < inflation 7%, "Saving builds capital" / "Investment helps it grow", Learn/Earn/Grow badges.
+  (Prefix `fs_`: `fd_*` is an earlier set.)
