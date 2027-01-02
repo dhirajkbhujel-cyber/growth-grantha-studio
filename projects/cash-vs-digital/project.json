@@ -1,0 +1,540 @@
+{
+ "slug": "cash-vs-digital",
+ "topic": "CashVsDigital",
+ "title": "के अब फेरि नगद बोकेर हिँड्ने बेला आएको हो?",
+ "fps": 30,
+ "theme": "card",
+ "palette": "navy",
+ "captions": "bottom",
+ "timing": {
+  "leadSec": 0.3,
+  "endHoldSec": 4.0,
+  "transitionFrames": 10,
+  "cutBeforeWordSec": 0.25
+ },
+ "music": {
+  "file": "projects/cash-vs-digital/score.mp3",
+  "volume": 1.0,
+  "duckedVolume": 1.0
+ },
+ "sfx": {
+  "level": 1,
+  "transition": 0.6
+ },
+ "brand": {
+  "logo": "brand/logo.png",
+  "handle": "@growthgrantha"
+ },
+ "scenes": [
+  {
+   "id": "d01",
+   "type": "flow",
+   "narration": "के अब फेरि नगद बोकेर हिँड्ने बेला आएको हो?",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/dp_phone_cash",
+      "x": 500,
+      "pre": true,
+      "y": 560,
+      "h": 560
+     },
+     {
+      "label": "CASH vs DIGITAL PAYMENT",
+      "on": "नगद",
+      "y": 1000,
+      "s": 70,
+      "tone": "deep",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d02",
+   "type": "flow",
+   "narration": "कल्पना गर्नुहोस्, तपाईंको बैंक खातामा पर्याप्त पैसा छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/dp_idea",
+      "x": 500,
+      "y": 540,
+      "h": 520,
+      "on": "कल्पना"
+     },
+     {
+      "label": "Sufficient Bank Balance ✓",
+      "on": "पर्याप्त",
+      "y": 1000,
+      "s": 62,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d03",
+   "type": "flow",
+   "narration": "तर पसलमा QR बाट भुक्तानी गर्न सक्नुभएन।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/dp_shop",
+      "x": 500,
+      "y": 430,
+      "h": 420,
+      "on": "तर"
+     },
+     {
+      "art": "scenes/dp_failed",
+      "x": 500,
+      "y": 900,
+      "h": 380,
+      "on": "सक्नुभएन"
+     },
+     {
+      "label": "Payment Failed!",
+      "on": "सक्नुभएन",
+      "y": 1200,
+      "s": 72,
+      "tone": "neg",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "d04",
+   "type": "flow",
+   "narration": "Mobile Banking चल्दैन, Digital Wallet पनि बन्द छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/dp_mobile_down",
+      "x": 270,
+      "y": 480,
+      "h": 460,
+      "w": 440,
+      "on": "Mobile"
+     },
+     {
+      "art": "scenes/dp_wallet_down",
+      "x": 730,
+      "y": 480,
+      "h": 460,
+      "w": 440,
+      "on": "Digital"
+     },
+     {
+      "art": "scenes/dp_network_down",
+      "x": 500,
+      "y": 930,
+      "h": 300,
+      "on": "बन्द"
+     },
+     {
+      "label": "Service Unavailable",
+      "on": "बन्द",
+      "y": 1200,
+      "s": 66,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d05",
+   "type": "flow",
+   "narration": "अब तपाईं के गर्नुहुन्छ?",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/dp_stress",
+      "x": 500,
+      "y": 560,
+      "h": 560,
+      "on": "अब"
+     },
+     {
+      "label": "What's Your Backup?",
+      "on": "के",
+      "y": 1000,
+      "s": 76,
+      "tone": "gold",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "d06",
+   "type": "flow",
+   "narration": "बढ्दो डिजिटल कारोबारसँगै Cyberattack, Data Theft र Payment System Disruption को जोखिम पनि बढिरहेको छ।",
+   "transition": "none",
+   "data": {
+    "title": "Growing Digital Risks",
+    "titleOn": "बढ्दो",
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/dp_cyber",
+      "x": 500,
+      "y": 430,
+      "h": 380,
+      "on": "Cyberattack"
+     },
+     {
+      "art": "scenes/dp_data_theft",
+      "x": 270,
+      "y": 860,
+      "h": 340,
+      "w": 440,
+      "on": "Data"
+     },
+     {
+      "art": "scenes/dp_disruption",
+      "x": 730,
+      "y": 860,
+      "h": 340,
+      "w": 440,
+      "on": "Payment"
+     },
+     {
+      "label": "Risks grow with digital use",
+      "on": "जोखिम",
+      "y": 1150,
+      "s": 52,
+      "tone": "neg",
+      "x": 500
+     }
+    ]
+   }
+  },
+  {
+   "id": "d07",
+   "type": "flow",
+   "narration": "साइबर आक्रमण हुँदा पैसा चोरी हुने जोखिम मात्र होइन,",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/dp_bank_lock",
+      "x": 500,
+      "y": 560,
+      "h": 540,
+      "on": "साइबर"
+     },
+     {
+      "label": "Financial Security Risk",
+      "on": "चोरी",
+      "y": 1000,
+      "s": 66,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d08",
+   "type": "flow",
+   "narration": "आफ्नो पैसा सुरक्षित हुँदाहुँदै पनि प्रयोग गर्न नपाउने अवस्था आउन सक्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/dp_vault",
+      "x": 500,
+      "y": 540,
+      "h": 520,
+      "on": "आफ्नो"
+     },
+     {
+      "label": "Money Safe ✓",
+      "on": "सुरक्षित",
+      "y": 960,
+      "s": 62,
+      "tone": "pos",
+      "x": 500
+     },
+     {
+      "label": "Access Unavailable!",
+      "on": "नपाउने",
+      "y": 1080,
+      "s": 70,
+      "tone": "neg",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d09",
+   "type": "flow",
+   "narration": "त्यसैले डिजिटल भुक्तानी प्रयोग गर्दा चारवटा कुरामा ध्यान दिनुहोस्।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/dp_tips",
+      "x": 500,
+      "y": 580,
+      "h": 577,
+      "on": "त्यसैले"
+     },
+     {
+      "label": "4 Financial Safety Tips",
+      "on": "चारवटा",
+      "y": 1040,
+      "s": 66,
+      "tone": "deep",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d10",
+   "type": "flow",
+   "narration": "पहिलो, आकस्मिक आवश्यकताका लागि केही नगद साथमा राख्नुहोस्।",
+   "transition": "none",
+   "data": {
+    "title": "Tip 1",
+    "titleOn": "पहिलो,",
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/dp_tip1",
+      "x": 500,
+      "y": 600,
+      "h": 517,
+      "on": "पहिलो,"
+     },
+     {
+      "label": "Keep Some Emergency Cash",
+      "on": "नगद",
+      "y": 1040,
+      "s": 58,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d11",
+   "type": "flow",
+   "narration": "दोस्रो, एउटै Payment System मा मात्र निर्भर नहुनुहोस्।",
+   "transition": "none",
+   "data": {
+    "title": "Tip 2",
+    "titleOn": "दोस्रो,",
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/dp_tip2",
+      "x": 500,
+      "y": 600,
+      "h": 538,
+      "on": "दोस्रो,"
+     },
+     {
+      "label": "Use Multiple Payment Options",
+      "on": "निर्भर",
+      "y": 1040,
+      "s": 58,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d12",
+   "type": "flow",
+   "narration": "तेस्रो, आफ्नो OTP, Password र PIN कसैलाई नदिनुहोस्।",
+   "transition": "none",
+   "data": {
+    "title": "Tip 3",
+    "titleOn": "तेस्रो,",
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/dp_tip3",
+      "x": 500,
+      "y": 600,
+      "h": 524,
+      "on": "तेस्रो,"
+     },
+     {
+      "label": "Never Share OTP, Password, PIN",
+      "on": "कसैलाई",
+      "y": 1040,
+      "s": 58,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d13",
+   "type": "flow",
+   "narration": "चौथो, शंकास्पद Link र QR Code बाट सावधान रहनुहोस्।",
+   "transition": "none",
+   "data": {
+    "title": "Tip 4",
+    "titleOn": "चौथो,",
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/dp_tip4",
+      "x": 500,
+      "y": 600,
+      "h": 524,
+      "on": "चौथो,"
+     },
+     {
+      "label": "Verify Before You Pay",
+      "on": "सावधान",
+      "y": 1040,
+      "s": 58,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d14",
+   "type": "flow",
+   "narration": "यसको अर्थ डिजिटल भुक्तानी त्याग्नुपर्छ भन्ने होइन।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/dp_pay_shop",
+      "x": 270,
+      "y": 420,
+      "h": 309,
+      "w": 440,
+      "on": "यसको"
+     },
+     {
+      "art": "scenes/dp_pay_rest",
+      "x": 730,
+      "y": 420,
+      "h": 339,
+      "w": 440,
+      "on": "डिजिटल"
+     },
+     {
+      "art": "scenes/dp_supermarket",
+      "x": 500,
+      "y": 820,
+      "h": 340,
+      "on": "भुक्तानी"
+     },
+     {
+      "label": "Digital Payment = Convenience",
+      "on": "होइन",
+      "y": 1110,
+      "s": 60,
+      "tone": "pos",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d15",
+   "type": "flow",
+   "narration": "प्रविधिको प्रयोगसँगै सम्भावित जोखिम व्यवस्थापन गर्न पनि सिक्नुपर्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/dp_balance",
+      "x": 500,
+      "y": 560,
+      "h": 556,
+      "on": "प्रविधिको"
+     },
+     {
+      "label": "Technology + Risk Management",
+      "on": "व्यवस्थापन",
+      "y": 1000,
+      "s": 58,
+      "tone": "deep",
+      "x": 500,
+      "chip": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d16",
+   "type": "flow",
+   "narration": "Digital Payment हाम्रो सुविधा हो, तर नगद हाम्रो वैकल्पिक माध्यम बन्न सक्छ।",
+   "transition": "none",
+   "data": {
+    "chain": false,
+    "items": [
+     {
+      "art": "scenes/dp_phone_wallet",
+      "x": 500,
+      "y": 430,
+      "h": 420,
+      "on": "Digital"
+     },
+     {
+      "art": "scenes/dp_digital_cash",
+      "x": 500,
+      "y": 900,
+      "h": 400,
+      "on": "नगद"
+     }
+    ]
+   }
+  },
+  {
+   "id": "d17",
+   "type": "card-outro",
+   "narration": "Growth Grantha — वित्तीय ज्ञान, व्यावसायिक सफलता।",
+   "transition": "fade",
+   "data": {
+    "line": "वित्तीय ज्ञान, व्यावसायिक सफलता।",
+    "endAt": 75
+   }
+  }
+ ]
+}

@@ -434,3 +434,10 @@ Small story scenes and grouped props. Note: in `owner_dashboard_review`, `owner_
   safe, bank desk FD, FD details card, calculator 1,00,000 x 5% = 5,000, total 1,05,000 card, coin plant, FD low risk card,
   Low Risk ≠ Zero Risk, FD 5% < inflation 7%, "Saving builds capital" / "Investment helps it grow", Learn/Earn/Grow badges.
   (Prefix `fs_`: `fd_*` is an earlier set.)
+
+## Cash vs Digital Payment (`gg_digital_payment.png`)
+- `scenes/dp_*` (28): navy-suit glasses man (think, phone + cash, stressed at laptop, idea, thumbs-up shield, scanning QR),
+  पसल shop with QR Pay, payment successful / failed phones, mobile banking / digital wallet "service unavailable",
+  network + server down, cyberattack, data theft, system disruption, bank with lock shield, vault, "4 Financial Safety Tips",
+  tip cards 01-04 (emergency cash, multiple payment options, never share OTP/PIN, verify before you pay), QR pay at shop /
+  restaurant, supermarket, technology vs risk-management scale, phone + wallet man, "Digital for Convenience. Cash for Backup."
